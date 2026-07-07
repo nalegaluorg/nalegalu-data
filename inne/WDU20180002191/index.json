@@ -1,0 +1,663 @@
+{
+  "address": "WDU20180002191",
+  "articles": [
+    {
+      "content_hash": "6c9963eb8d23c67092cf5069435f5783f704f08ae64b9f2561a839ccb4304aef",
+      "key": "1",
+      "label": "Art. 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zasady przesyłania drogą elektroniczną ustrukturyzowanych faktur elektronicznych oraz innych ustrukturyzowanych dokumentów elektronicznych związanych z realizacją zamówień publicznych, koncesji na roboty budowlane lub usługi oraz partnerstwa publiczno-prywatnego za pośrednictwem systemu teleinformatycznego, zwanego dalej „platformą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zadania ministra właściwego do spraw gospodarki związane z funkcjonowaniem platformy i warunki powierzania tych zadań innym podmiotom."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ustawa określa:"
+    },
+    {
+      "content_hash": "0d950d707862af2bfd1e977529de027e16db0a878214dedbbd31cf8ae0aac342",
+      "key": "2",
+      "label": "Art. 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "normie europejskiej – należy przez to rozumieć normę lub normy europejskie dotyczące fakturowania elektronicznego oraz syntaktyki, do których odniesienia zostały opublikowane w decyzji wykonawczej Komisji (UE) 2017/1870 z dnia 16 października 2017 r. w sprawie publikacji odniesienia do normy europejskiej dotyczącej fakturowania elektronicznego i wykazu syntaktyk zgodnie z dyrektywą Parlamentu Europejskiego i Rady 2014/55/UE (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 266 z 17.10.2017, str. 19);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "OpenPEPPOL – należy przez to rozumieć stowarzyszenie międzynarodowe z siedzibą w Brukseli, którego podstawowym celem jest zapewnienie europejskim przedsiębiorcom komunikacji elektronicznej z europejskimi podmiotami sektora publicznego w procesach związanych z udzielaniem i realizacją zamówień publicznych, koncesji na roboty budowlane lub usługi oraz partnerstwa publiczno-prywatnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "innym ustrukturyzowanym dokumencie elektronicznym – należy przez to rozumieć dokument elektroniczny inny niż ustrukturyzowana faktura elektroniczna, o którym mowa w art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), spełniający wymagania umożliwiające przesyłanie za pośrednictwem platformy, związany z realizacją zamówień publicznych, koncesji na roboty budowlane lub usługi oraz partnerstwa publiczno-prywatnego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ustrukturyzowanej fakturze elektronicznej – należy przez to rozumieć spełniającą wymagania umożliwiające przesyłanie za pośrednictwem platformy fakturę elektroniczną, o której mowa w art. 2 pkt 32 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896, 1203, 1541 i 1811);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wykonawcę w rozumieniu art. 7 pkt 30 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn."
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykonawcę w rozumieniu art. 2 pkt 10 ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2025 r. poz. 1688), zwanej dalej „ustawą o umowie koncesji”,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "partnera prywatnego w rozumieniu art. 2 pkt 2 ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykonawcy – należy przez to rozumieć: zm. ), zwanej dalej „ustawą – Prawo zamówień publicznych”,"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "podwykonawcę w rozumieniu ustawy – Prawo zamówień publicznych, jeżeli zgodnie z ustawą, decyzją właściwego organu, orzeczeniem sądu lub umową jest uprawniony do domagania się zapłaty od zamawiającego;"
+                }
+              ],
+              "key": "1637",
+              "kind": "punkt",
+              "label": "1637)",
+              "text": ", zwanej dalej „ustawą o partnerstwie publiczno-prywatnym”,"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zamawiającego w rozumieniu art. 7 pkt 31 ustawy – Prawo zamówień publicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zamawiającego w rozumieniu art. 2 pkt 11 ustawy o umowie koncesji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "podmiot publiczny w rozumieniu art. 2 pkt 1 ustawy o partnerstwie publiczno-prywatnym;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zamawiającym – należy przez to rozumieć:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zamówienia publiczne w rozumieniu art. 7 pkt 32 ustawy – Prawo zamówień publicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "umowę koncesji w rozumieniu art. 3 ust. 1 ustawy o umowie koncesji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "umowę o partnerstwie publiczno-prywatnym w rozumieniu art. 7 ust. 1 ustawy o partnerstwie publiczno-prywatnym."
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zamówieniach publicznych – należy przez to rozumieć:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w niniejszej ustawie jest mowa o:"
+    },
+    {
+      "content_hash": "58bdbcc8ef15d0fb32283577e45b5ae2af2ed8a9166a4fb03ee360210297459e",
+      "key": "3",
+      "label": "Art. 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przepisy ustawy stosuje się do przesyłania między wykonawcami a zamawiającymi ustrukturyzowanych faktur elektronicznych oraz innych ustrukturyzowanych dokumentów elektronicznych związanych z realizacją zamówień publicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zamówień publicznych, o których mowa w art. 12 ust. 1 oraz art. 13 ust. 1 pkt 1–4, 6 i 7 ustawy – Prawo zamówień publicznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "umów koncesji, o których mowa w art. 5 ust. 1 pkt 2 lit. d ustawy o umowie koncesji."
+            }
+          ],
+          "text": "Przepisów ustawy nie stosuje się do:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5290d7fb79ede55449be25964c5c441c7d32a7dd35003bddc7e2f4d42bc30370",
+      "key": "4",
+      "label": "Art. 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zamawiający jest obowiązany do odbierania od wykonawcy ustrukturyzowanych faktur elektronicznych przesłanych za pośrednictwem platformy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wykonawca nie jest obowiązany do wysyłania ustrukturyzowanych faktur elektronicznych do zamawiającego za pośrednictwem platformy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku zamówień publicznych, do których nie stosuje się przepisów ustawy – Prawo zamówień publicznych, ustawy o umowie koncesji albo ustawy o partnerstwie publiczno-prywatnym, zamawiający może w umowie, w ogłoszeniu o zamówieniu, w specyfikacji warunków zamówienia albo w innym dokumencie rozpoczynającym postępowanie o udzielenie zamówienia publicznego, postępowanie o zawarcie umowy koncesji albo postępowanie w sprawie wyboru partnera prywatnego wyłączyć stosowanie ustrukturyzowanych faktur elektronicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zamawiający i wykonawca mogą wysyłać i odbierać inne ustrukturyzowane dokumenty elektroniczne za pośrednictwem platformy, jeżeli druga strona wyrazi na to zgodę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Zamawiający może upoważnić do odbioru ustrukturyzowanej faktury elektronicznej oraz innych ustrukturyzowanych dokumentów elektronicznych przesłanych za pośrednictwem platformy inne osoby lub jednostki organizacyjne nieposiadające osobowości prawnej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2401818bd00214d6bc32fda3d6fde7b5f0c2527a35f8696300b1d77d2dd50a14",
+      "key": "5",
+      "label": "Art. 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zamawiający jest obowiązany do posiadania konta na platformie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zamawiający zakłada konto na platformie przed przewidywanym terminem otrzymania pierwszej ustrukturyzowanej faktury elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy wykonawca wysyła ustrukturyzowane faktury elektroniczne oraz inne ustrukturyzowane dokumenty elektroniczne, wykorzystuje własne konto na platformie, chyba że upoważnił do ich wysyłania inną osobę lub jednostkę organizacyjną nieposiadającą osobowości prawnej. Jeżeli ustrukturyzowaną fakturę elektroniczną lub inne ustrukturyzowane dokumenty elektroniczne wysyła upoważniona osoba lub jednostka organizacyjna nieposiadająca osobowości prawnej, w ich treści zamieszcza się stosowną adnotację o wykonawcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Korzystanie z platformy jest bezpłatne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Uwierzytelnienie użytkownika platformy następuje w sposób określony w art. 20a ust. 1 albo 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "617be5c43b3641e499976f01033f34b4591577208bf81275083d5fe5ad1b5eb7",
+      "key": "6",
+      "label": "Art. 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacje dotyczące odbiorcy płatności;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wskazanie umowy w sprawie zamówienia publicznego."
+            }
+          ],
+          "text": "Ustrukturyzowana faktura elektroniczna składa się z danych wymaganych przepisami o podatku od towarów i usług oraz danych zawierających:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W ustrukturyzowanej fakturze elektronicznej, poza danymi określonymi w ust. 1, mogą być zamieszczone także inne dane, jeżeli są niezbędne ze względu na specyfikę zamówień publicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Inny ustrukturyzowany dokument elektroniczny zawiera wskazanie umowy w sprawie zamówienia publicznego lub ustrukturyzowanej faktury elektronicznej, których dotyczy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "99c491c32c6f73e7accf4dedea2302a1ac48b9f84258886b5ea5c8a6e4ef4ae5",
+      "key": "7",
+      "label": "Art. 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister właściwy do spraw gospodarki zapewnia funkcjonowanie platformy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Platforma umożliwia przesyłanie ustrukturyzowanych faktur elektronicznych oraz innych ustrukturyzowanych dokumentów elektronicznych za swoim pośrednictwem, a także przy wykorzystaniu systemu teleinformatycznego obsługiwanego przez OpenPEPPOL.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7855e1fe5c3678416c1d36e837b1ad2bd6a635e871acd85b0660bb00672cd066",
+      "key": "8",
+      "label": "Art. 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister właściwy do spraw gospodarki jest członkiem OpenPEPPOL i pełni rolę krajowej jednostki zarządzającej w ramach OpenPEPPOL.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minister właściwy do spraw gospodarki może, w drodze porozumienia, powierzyć instytutowi badawczemu w rozumieniu ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534, z 2025 r. poz. 1017 i 1080 oraz z 2026 r. poz. 160) lub instytutowi działającemu w ramach Sieci Badawczej Łukasiewicz w rozumieniu ustawy z dnia 21 lutego 2019 r. o Sieci Badawczej Łukasiewicz (Dz. U. z 2026 r. poz. 194) realizację niektórych zadań wynikających z pełnienia na terytorium Rzeczypospolitej Polskiej roli krajowej jednostki zarządzającej w ramach OpenPEPPOL, mając na uwadze zakres działalności tego instytutu i zapewnienie efektywnego fakturowania elektronicznego w zamówieniach publicznych, zapewniając niezbędne finansowanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zadania, o których mowa w ust. 2, są finansowane z budżetu państwa z części, której dysponentem jest minister właściwy do spraw gospodarki w formie dotacji celowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Minister właściwy do spraw gospodarki, w zakresie zadań, o których mowa w ust. 2, współdziała z ministrem nadzorującym instytut badawczy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "990bf35476db1d5f98545b3264e0b6f33e9608c2dc405ce5a1e51a9914afde9d",
+      "key": "9",
+      "label": "Art. 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ustrukturyzowana faktura elektroniczna oraz inny ustrukturyzowany dokument elektroniczny spełniają wymagania określone w normie europejskiej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minister właściwy do spraw gospodarki określi, w drodze rozporządzenia, listę innych ustrukturyzowanych dokumentów elektronicznych, które mogą być przesyłane za pośrednictwem platformy, uwzględniając rodzaje dokumentów stosowanych przez zamawiających i wykonawców w związku z realizacją zamówień publicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "opis funkcjonowania oraz korzystania z platformy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opisy, schematy, instrukcje i inne materiały dotyczące ustrukturyzowanej faktury elektronicznej oraz innych ustrukturyzowanych dokumentów elektronicznych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wymagania techniczne i organizacyjne konta na platformie."
+            }
+          ],
+          "text": "Minister właściwy do spraw gospodarki zamieszcza na platformie dokumentację organizacyjno-techniczną platformy, zawierającą w szczególności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "124938e3f7d08471231295ba80db9f97c78c171e95b3931f54cdd53d9ab218bf",
+      "key": "10",
+      "label": "Art. 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister właściwy do spraw gospodarki jest administratorem przetwarzanych na platformie danych osobowych w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm. ).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane osobowe zgromadzone na platformie są przetwarzane w celu zapewnienia sprawności i rzetelności elektronicznego fakturowania w zamówieniach publicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Administrator może publikować w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw gospodarki, w przypadkach określonych w art. 8 dyrektywy Parlamentu Europejskiego i Rady 2014/55/UE z dnia 16 kwietnia 2014 r. w sprawie fakturowania elektronicznego w zamówieniach publicznych (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 133 z 06.05.2014, str. 1), dane osobowe zgromadzone w związku z fakturowaniem elektronicznym w zamówieniach publicznych, w zakresie niezbędnym do zapewnienia przejrzystości i rozliczalności oraz z poszanowaniem zasady ochrony prywatności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "08e21ff5b8c7bebf5fc6a92df6165448490ae7942b5682f5d4341e46321121e2",
+      "key": "11",
+      "label": "Art. 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "2019 r. – 1 730 000 zł;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "2020 r. – 2 850 000 zł;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "2021 r. – 2 850 000 zł;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "2022 r. – 2 850 000 zł;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "2023 r. – 2 850 000 zł;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "2024 r. – 2 850 000 zł;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "2025 r. – 2 850 000 zł;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "2026 r. – 2 850 000 zł;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "2027 r. – 2 850 000 zł;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "2028 r. – 2 850 000 zł."
+            }
+          ],
+          "text": "W latach 2019–2028 maksymalny limit wydatków z budżetu państwa przeznaczonych na wykonywanie zadań wynikających z niniejszej ustawy wynosi 27 380 000 zł, w tym w:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minister właściwy do spraw gospodarki monitoruje wykorzystanie limitu wydatków, o którym mowa w ust. 1, i przynajmniej cztery razy w roku dokonuje, według stanu na koniec każdego kwartału, oceny wykorzystania limitu wydatków na dany rok.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku zagrożenia przekroczeniem lub przekroczenia przyjętego na dany rok budżetowy maksymalnego limitu wydatków, o którym mowa w ust. 1, minister właściwy do spraw gospodarki wdraża mechanizm korygujący polegający na ograniczeniu kosztów rzeczowych związanych z realizacją zadań bieżących.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "01e176f31826ce356023639919890534b4254af36a135c5fb1b184780b00885c",
+      "key": "12",
+      "label": "Art. 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do zamówień publicznych, o których mowa w art. 2 ust. 1 pkt 1 ustawy – Prawo zamówień publicznych, umów koncesji, o których mowa w art. 3 ust. 1 ustawy o umowie koncesji, oraz umów o partnerstwie publiczno-prywatnym, o których mowa w art. 4 ust. 3 ustawy o partnerstwie publiczno-prywatnym, przepisy niniejszej ustawy stosuje się od dnia 1 sierpnia 2019 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisów niniejszej ustawy nie stosuje się do postępowań o udzielenie zamówienia publicznego, postępowań o zawarcie umowy koncesji oraz postępowań w sprawie wyboru partnera prywatnego, wszczętych przed dniem wejścia w życie niniejszej ustawy, i umów zawartych w wyniku takich postępowań.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a5d51e7f57c383dc45d5b92337e75bbba659fdd1b20c59e4263991d2c5b9aed3",
+      "key": "13",
+      "label": "Art. 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Tworzy się platformę."
+    },
+    {
+      "content_hash": "3c37898f0139a84426f73c602730e9a7ce326877ecd3c59d5fa71c4858d5560a",
+      "key": "14",
+      "label": "Art. 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ustawa wchodzi w życie z dniem 18 kwietnia 2019 r., z wyjątkiem art. 9 ust. 3 i art. 13, które wchodzą w życie z dniem 1 stycznia 2019 r."
+    }
+  ],
+  "content_hash": "e46b37e39b6255d0b923c1aedc8c5223c392e177906fec1e7f5616d570093a17",
+  "eli": "DU/2018/2191",
+  "metadata": {
+    "act_type": "Ustawa",
+    "announced_date": "2018-11-09",
+    "display_address": "Dz.U. 2018 poz. 2191",
+    "domain": "inne",
+    "has_text_html": true,
+    "has_text_pdf": true,
+    "in_force": true,
+    "issued_date": "2018-11-23",
+    "last_change_date": "2026-03-12T11:34:55",
+    "pdf_type": "U",
+    "pos": 2191,
+    "publisher": "DU",
+    "repealed_date": null,
+    "source": "pdf",
+    "status": "akt posiada tekst jednolity",
+    "text_type": null,
+    "valid_from": null,
+    "valid_to": null,
+    "year": 2018
+  },
+  "orzecznictwo_path": "inne/WDU20180002191/orzecznictwo.json",
+  "public_markdown_path": "inne/WDU20180002191/index.md",
+  "schema_version": 1,
+  "title": "Ustawa z dnia 9 listopada 2018 r. o elektronicznym fakturowaniu w zamówieniach publicznych, koncesjach na roboty budowlane lub usługi oraz partnerstwie publiczno-prywatnym"
+}
