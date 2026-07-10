@@ -4710,7 +4710,7 @@
       "text": ""
     },
     {
-      "content_hash": "1ae8756b9026f64f6d3bae490a067f3d731d912e401e1d13276be0b774cb4673",
+      "content_hash": "69b5602b410067a7fbebbff2dd01614f01d6370596270828db0faafb8995adc6",
       "key": "36",
       "label": "Art. 36.",
       "paragraphs": [
@@ -4894,7 +4894,14 @@
           "key": "13",
           "label": "13.",
           "points": [],
-          "text": "O wszelkich zmianach w stosunku do danych wykazanych w zgłoszeniach, o których mowa w ust. 10–12, płatnik składek zawiadamia Zakład w terminie 7 dni od zaistnienia zmian, stwierdzenia nieprawidłowości we własnym zakresie lub otrzymania zawiadomienia o stwierdzeniu nieprawidłowości przez Zakład.",
+          "text": "O wszelkich zmianach w stosunku do danych wykazanych w zgłoszeniach, o których mowa w ust. 10–12, płatnik składek zawiadamia Zakład w terminie 7 dni od zaistnienia zmian, stwierdzenia nieprawidłowości we własnym zakresie lub otrzymania zawiadomienia o stwierdzeniu nieprawidłowości przez Zakład. <13a. O zmianie adresu zameldowania na stałe miejsce pobytu, adresu zamieszkania, jeżeli jest inny niż adres zameldowania na stałe miejsce pobytu, adresu do korespondencji, jeżeli jest inny niż adres zameldowania na stałe miejsce pobytu i adres zamieszkania, a także zmianie innych danych kontaktowych ubezpieczony może zawiadomić Zakład za pomocą profilu informacyjnego utworzonego w systemie teleinformatycznym udostępnionym przez Zakład.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13b",
+          "label": "13b.",
+          "points": [],
+          "text": "Zakład informuje płatnika składek za pośrednictwem profilu informacyjnego utworzonego w systemie teleinformatycznym udostępnionym przez Zakład lub w sposób wskazany w art. 47a ust. 6 o dokonanych przez ubezpieczonego zmianach objętych zgłoszeniem do ubezpieczeń społecznych.",
           "uses_paragraph_sign": false
         },
         {
@@ -8377,7 +8384,7 @@
       "text": ""
     },
     {
-      "content_hash": "2d6e39ee3bf26ee352c93444625a5516649d01e1b0e77570b8774690c2f21976",
+      "content_hash": "99e3b10d66aa5c5fcd8ad607de654e0d640ecf49fc1d0950d3aae9b27ceab4ab",
       "key": "50",
       "label": "Art. 50.",
       "paragraphs": [
@@ -9813,6 +9820,63 @@
             }
           ],
           "text": "Dane, o których mowa w ust. 15, obejmują:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "16a",
+          "label": "16a.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę urodzenia,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer PESEL,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "obywatelstwo,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykazane w imiennym raporcie miesięcznym okresy przerw w opłacaniu składek,"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "informację o okresach niezdolności do pracy, za które wypłacono zasiłki, świadczenie rehabilitacyjne oraz za które odmówiono wypłaty tych świadczeń z podaniem przyczyny odmowy,"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wypłacane świadczenia z ubezpieczenia emerytalnego i ubezpieczeń rentowych – w zakresie niezbędnym do realizacji zadań określonych w ustawie z dnia 16 listopada 2022 r. o systemie teleinformatycznym eUmowy do obsługi niektórych umów."
+            }
+          ],
+          "text": "Zakład przekazuje za pośrednictwem systemu, o którym mowa w art. 1 ust. 1 ustawy z dnia 16 listopada 2022 r. o systemie teleinformatycznym eUmowy do obsługi niektórych umów (Dz. U. z 2024 r. poz. 1661, z 2025 r. poz. 620 oraz z 2026 r. poz. 734), drogą elektroniczną, płatnikowi składek dane ubezpieczonego obejmujące:",
           "uses_paragraph_sign": false
         },
         {
@@ -17209,7 +17273,7 @@
       "text": "Ustawa wchodzi w życie z dniem 1 stycznia 1999 r., z wyjątkiem:"
     }
   ],
-  "content_hash": "4ff7e2c1ff5395e72e14682289eb9d85f569509cf67e5775469480a85978d4cf",
+  "content_hash": "73e2261eadb9637c2de16f7b0b39b508f00b936164ff986b4c7afb4e276c22b9",
   "eli": "DU/1998/887",
   "metadata": {
     "act_type": "Ustawa",
@@ -17220,7 +17284,7 @@
     "has_text_pdf": true,
     "in_force": true,
     "issued_date": "1998-11-10",
-    "last_change_date": "2026-06-05T00:00:00",
+    "last_change_date": "2026-06-25T00:00:00",
     "pdf_type": "U",
     "pos": 887,
     "publisher": "DU",

@@ -12,7 +12,7 @@
       "text": "Ustawa reguluje sprawy związane z zachowaniem i rozwojem tożsamości kulturowej mniejszości narodowych i etnicznych, zachowaniem i rozwojem języka regionalnego, integracją obywatelską i społeczną osób należących do mniejszości narodowych i etnicznych, a także sposób realizacji zasady równego traktowania osób bez względu na pochodzenie etniczne oraz określa zadania i kompetencje organów administracji rządowej i jednostek samorządu terytorialnego w zakresie tych spraw."
     },
     {
-      "content_hash": "efabfe013a73cb26c9cfabcd4db5dea10b4a18e353513f2474e751483f49bc9b",
+      "content_hash": "617b4dfb545ea6d4d7f3eaf0a215ab71188665bb59f9fed2509518997e6dd6ca",
       "key": "2",
       "label": "Art. 2.",
       "paragraphs": [
@@ -83,6 +83,13 @@
               "kind": "punkt",
               "label": "2)",
               "text": "czeską;"
+            },
+            {
+              "children": [],
+              "key": "2a",
+              "kind": "punkt",
+              "label": "2a)",
+              "text": "grecką;"
             },
             {
               "children": [],
@@ -1384,7 +1391,7 @@
       "text": ""
     },
     {
-      "content_hash": "8960a320241972f5925986a32a696124056a92c882437aec49a6e446727f51f7",
+      "content_hash": "0b997387fb3d601b68acacae5680950e643b2c7df2e0b13270e3c3a3a9ad1e07",
       "key": "24",
       "label": "Art. 24.",
       "paragraphs": [
@@ -1512,7 +1519,7 @@
                   "key": "b",
                   "kind": "litera",
                   "label": "b)",
-                  "text": "jeden przedstawiciel mniejszości czeskiej,"
+                  "text": "jeden przedstawiciel mniejszości czeskiej, <ba) jeden przedstawiciel mniejszości greckiej,>"
                 },
                 {
                   "children": [],
@@ -1856,23 +1863,15 @@
       "text": ""
     },
     {
-      "content_hash": "90e706afe1036d632a31092ac7ce366fed1e14f1b148315d7e28bb456c048863",
+      "content_hash": "0e7b2e75cc507b8f4dac3b863a7e2288804ea158cb71ca7dd47cf4640769a428",
       "key": "30a",
       "label": "Art. 30a.",
       "paragraphs": [
         {
-          "key": "",
-          "label": ".",
-          "points": [
-            {
-              "children": [],
-              "key": "1",
-              "kind": "punkt",
-              "label": "1)",
-              "text": "1. Obsługę merytoryczną i administracyjną wchodzących w skład Komisji Wspólnej przedstawicieli mniejszości oraz przedstawicieli społeczności posługującej się językiem, o którym mowa w art. 19, w tym współprzewodniczącego Komisji Wspólnej, będącego przedstawicielem tych mniejszości i społeczności, zapewnia Kancelaria Sejmu."
-            }
-          ],
-          "text": "",
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Obsługę merytoryczną i administracyjną wchodzących w skład Komisji Wspólnej przedstawicieli mniejszości oraz przedstawicieli społeczności posługującej się językiem, o którym mowa w art. 19, w tym współprzewodniczącego Komisji Wspólnej, będącego przedstawicielem tych mniejszości i społeczności, zapewnia Kancelaria Sejmu.",
           "uses_paragraph_sign": false
         },
         {
@@ -2023,7 +2022,7 @@
       "text": "Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia , z wyjątkiem art. 36, art. 39, art. 41 i art. 42, które wchodzą w życie z dniem ogłoszenia."
     }
   ],
-  "content_hash": "ec0f701d7be09c93e3bf2c82380fb062e4f814b6aab871a488366acaaff59478",
+  "content_hash": "932a9b098930f7bf5f21da941fd90fcb4955e317e8660355123d0ebbd3d708e5",
   "eli": "DU/2026/75",
   "metadata": {
     "act_type": "Obwieszczenie",
@@ -2034,8 +2033,8 @@
     "has_text_pdf": true,
     "in_force": true,
     "issued_date": "2026-01-23",
-    "last_change_date": "2026-01-26T10:48:46",
-    "pdf_type": "T",
+    "last_change_date": "2026-06-22T11:52:25",
+    "pdf_type": "U",
     "pos": 75,
     "publisher": "DU",
     "repealed_date": null,

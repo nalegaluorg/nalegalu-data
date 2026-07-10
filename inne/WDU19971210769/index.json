@@ -155,7 +155,7 @@
       "text": ""
     },
     {
-      "content_hash": "847b6b02720873a3eb2330bca1a93d31d45183c247e9becb8ac6f7ba304785d5",
+      "content_hash": "fec07cf6d86dcdccce18f5b409d7a79cb78930111847e15401af0a063f70d7f8",
       "key": "4",
       "label": "Art. 4.",
       "paragraphs": [
@@ -205,8 +205,16 @@
         {
           "key": "3",
           "label": "3.",
-          "points": [],
-          "text": "Centralna Informacja wydaje odpisy, wyciągi i zaświadczenia oraz udziela informacji z Rejestru, które mają moc dokumentów urzędowych, jeżeli zostały wydane w postaci papierowej lub elektronicznej.",
+          "points": [
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pełnienie funkcji organu zbierającego dane w rozumieniu art. 2 pkt 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju (Dz. Urz. UE L 2023/2859 z 20.12.2023, z późn. zm. ) w zakresie informacji, o których mowa w art. 63zf ust. 1 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640 i 644)."
+            }
+          ],
+          "text": "Centralna Informacja wydaje odpisy, wyciągi i zaświadczenia oraz udziela informacji z Rejestru, które mają moc dokumentów urzędowych, jeżeli zostały wydane w postaci papierowej lub elektronicznej;",
           "uses_paragraph_sign": false
         },
         {
@@ -1329,7 +1337,7 @@
       "text": ""
     },
     {
-      "content_hash": "00ccc27ba3fe52319479b88873616fbd6f24d4efe407bef814adc9cb783cef50",
+      "content_hash": "0f17856044facb861da4427f168cb040af52b0490c7dddf90d55a58d37ff187c",
       "key": "10a",
       "label": "Art. 10a.",
       "paragraphs": [
@@ -1349,17 +1357,31 @@
               "key": "2",
               "kind": "punkt",
               "label": "2)",
-              "text": "dokonaniu wpisu w pozycji Rejestru obejmująca numer w Rejestrze, sygnaturę sprawy, datę dokonania wpisu i numer wpisu – dotycząca podmiotu wpisanego do rejestru, o którym mowa w art. 1 ust. 2 pkt 1 lub 2, jest automatycznie przesyłana za pośrednictwem systemu teleinformatycznego każdemu, kto za pośrednictwem tego systemu wskazał numer w Rejestrze podmiotu, którego informacja ta ma dotyczyć. <1a. Informacje, o których mowa w ust. 1, mogą być automatycznie przesyłane za pośrednictwem aplikacji mObywatel, o której mowa w ustawie z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019), użytkownikowi tej aplikacji, który za jej pośrednictwem wskazał numer w Rejestrze podmiotu, którego informacja ta ma dotyczyć, a z którym użytkownik ten jest powiązany przez numer PESEL.>"
+              "text": "dokonaniu wpisu w pozycji Rejestru obejmująca numer w Rejestrze, sygnaturę sprawy, datę dokonania wpisu i numer wpisu – dotycząca podmiotu wpisanego do rejestru, o którym mowa w art. 1 ust. 2 pkt 1 lub 2, jest automatycznie przesyłana za pośrednictwem systemu teleinformatycznego każdemu, kto za pośrednictwem tego systemu wskazał numer w Rejestrze podmiotu, którego informacja ta ma dotyczyć."
             }
           ],
           "text": "Informacja o:",
           "uses_paragraph_sign": false
         },
         {
+          "key": "1a",
+          "label": "1a.",
+          "points": [],
+          "text": "Informacje, o których mowa w ust. 1, mogą być automatycznie przesyłane za pośrednictwem aplikacji mObywatel, o której mowa w ustawie z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019), użytkownikowi tej aplikacji, który za jej pośrednictwem wskazał numer w Rejestrze podmiotu, którego informacja ta ma dotyczyć, a z którym użytkownik ten jest powiązany przez numer PESEL.",
+          "uses_paragraph_sign": false
+        },
+        {
           "key": "2",
           "label": "2.",
           "points": [],
-          "text": "[Informacje, o których mowa w ust. 1, są przesyłane przez wskazany okres, nie dłużej niż przez rok, albo do chwili rezygnacji z otrzymywania tych informacji.] <Informacje, o których mowa w ust. 1 i 1a, są przesyłane przez wskazany okres, niedłużej niż przez rok, albo do chwili rezygnacji z otrzymywania tych informacji.> Dopuszczalne jest przedłużanie tego okresu, każdorazowo na czas nie dłuższy niż rok. [3. Każdemu przesyła się jednocześnie informacje dotyczące nie więcej niż pięćdziesięciu podmiotów.] <3. Jednocześnie przesyła się informacje, o których mowa w ust. 1 i 1a, dotyczące niewięcej niż pięćdziesięciu podmiotów za pośrednictwem systemu teleinformatycznego i niewięcej niż pięćdziesięciu podmiotów za pośrednictwem aplikacji mObywatel.>",
+          "text": "Informacje, o których mowa w ust. 1 i 1a, są przesyłane przez wskazany okres, niedłużej niż przez rok, albo do chwili rezygnacji z otrzymywania tych informacji. Dopuszczalne jest przedłużanie tego okresu, każdorazowo na czas nie dłuższy niż rok.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jednocześnie przesyła się informacje, o których mowa w ust. 1 i 1a, dotyczące niewięcej niż pięćdziesięciu podmiotów za pośrednictwem systemu teleinformatycznego i niewięcej niż pięćdziesięciu podmiotów za pośrednictwem aplikacji mObywatel.",
           "uses_paragraph_sign": false
         },
         {
@@ -1381,7 +1403,7 @@
               "text": "dokonaniu wpisu w pozycji Rejestru podmiotu, którego numer w Rejestrze wskazano – w przypadku informacji, o której mowa w ust. 1 pkt 2."
             }
           ],
-          "text": "[Informacja jest przesyłana automatycznie po:]<Informacje, o których mowa w ust. 1 i 1a, są przesyłane automatycznie po:>",
+          "text": "Informacje, o których mowa w ust. 1 i 1a, są przesyłane automatycznie po:",
           "uses_paragraph_sign": false
         }
       ],
@@ -1930,7 +1952,7 @@
       "text": ""
     },
     {
-      "content_hash": "6a216ab31fa4926946b9d20adbd598ec3c1c138c36c2ac0305554d25d58da95c",
+      "content_hash": "ba511aaebb7314f95596b5a89f5e993e6c66ac86f87265f5378f2b2c2ce61fed",
       "key": "20",
       "label": "Art. 20.",
       "paragraphs": [
@@ -2002,14 +2024,7 @@
           "key": "1g",
           "label": "1g.",
           "points": [],
-          "text": "Po zamieszczeniu w repozytorium dokumentów finansowych sprawozdania finansowego lub sprawozdania z badania są one przesyłane za pośrednictwem systemu teleinformatycznego do Centralnego Rejestru Danych Podatkowych.",
-          "uses_paragraph_sign": false
-        },
-        {
-          "key": "1h",
-          "label": "1h.",
-          "points": [],
-          "text": "Wpis informacji o otwarciu likwidacji, zakończeniu likwidacji, ogłoszeniu upadłości, zakończeniu postępowania upadłościowego oraz o wykreśleniu przedsiębiorcy zagranicznego polega na ich automatycznym zamieszczeniu w Rejestrze po przekazaniu z właściwych rejestrów za pośrednictwem systemu integracji rejestrów.",
+          "text": "Po zamieszczeniu w repozytorium dokumentów finansowych sprawozdania finansowego lub sprawozdania z badania są one przesyłane za pośrednictwem systemu teleinformatycznego do Centralnego Rejestru Danych Podatkowych. <1ga. Dokumenty, o których mowa w art. 63zf ust. 1 ustawy z dnia 29 września 1994 r. o rachunkowości, po ich zamieszczeniu w repozytorium dokumentów finansowych są przekazywane za pośrednictwem systemu teleinformatycznego do europejskiego pojedynczego punktu dostępu w rozumieniu art. 1 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju.> 1h. Wpis informacji o otwarciu likwidacji, zakończeniu likwidacji, ogłoszeniu upadłości, zakończeniu postępowania upadłościowego oraz o wykreśleniu przedsiębiorcy zagranicznego polega na ich automatycznym zamieszczeniu w Rejestrze po przekazaniu z właściwych rejestrów za pośrednictwem systemu integracji rejestrów.",
           "uses_paragraph_sign": false
         },
         {
@@ -2845,7 +2860,7 @@
       "text": ""
     },
     {
-      "content_hash": "ba80c817138355c8f5199ce3c11c8e97118cb4d251a6e182278479013637a046",
+      "content_hash": "8e1339db23f6f7a1c965463aecca12aaed41b584cf2674cdaec41b76f58969cf",
       "key": "25e",
       "label": "Art. 25e.",
       "paragraphs": [
@@ -2901,16 +2916,8 @@
         {
           "key": "8",
           "label": "8.",
-          "points": [
-            {
-              "children": [],
-              "key": "725",
-              "kind": "punkt",
-              "label": "725)",
-              "text": ", a spółdzielcze własnościowe prawo do lokalu przekształca się w prawo odrębnej własności lokalu lub we własność domu jednorodzinnego."
-            }
-          ],
-          "text": "W przypadku gdy podmiotem wykreślonym z Rejestru jest spółdzielnia mieszkaniowa z chwilą nabycia przez Skarb Państwa jej mienia spółdzielcze lokatorskie prawo do lokalu mieszkalnego przekształca się w prawo najmu podlegające przepisom ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz.",
+          "points": [],
+          "text": "W przypadku gdy podmiotem wykreślonym z Rejestru jest spółdzielnia mieszkaniowa z chwilą nabycia przez Skarb Państwa jej mienia spółdzielcze lokatorskie prawo do lokalu mieszkalnego przekształca się w prawo najmu podlegające przepisom ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725), a spółdzielcze własnościowe prawo do lokalu przekształca się w prawo odrębnej własności lokalu lub we własność domu jednorodzinnego.",
           "uses_paragraph_sign": false
         },
         {
@@ -5042,7 +5049,7 @@
       "text": "Ustawa wchodzi w życie w terminie i na zasadach określonych ustawą – Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym , z wyjątkiem:"
     }
   ],
-  "content_hash": "f8ba81347a7d1961fcc7c3e87375249d06569cd9bde79a99c7634f449acde26b",
+  "content_hash": "336e9cb798c43005a2415b8c58372efc6634910f59d5e203722e93cd2f705cfc",
   "eli": "DU/1997/769",
   "metadata": {
     "act_type": "Ustawa",
@@ -5053,7 +5060,7 @@
     "has_text_pdf": true,
     "in_force": true,
     "issued_date": "1997-10-07",
-    "last_change_date": "2026-05-14T00:00:00",
+    "last_change_date": "2026-06-18T08:55:57",
     "pdf_type": "U",
     "pos": 769,
     "publisher": "DU",
