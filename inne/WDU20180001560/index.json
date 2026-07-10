@@ -3699,7 +3699,7 @@
       "text": "Podmiot kluczowy lub podmiot ważny w celu realizacji zadań, o których mowa w art. 8 oraz w art. 9–13, powołuje wewnętrzne struktury odpowiedzialne za cyberbezpieczeństwo lub zawiera umowę z dostawcą usług zarządzanych w zakresie cyberbezpieczeństwa."
     },
     {
-      "content_hash": "c6ab16e3e0c4923590d5b14e2387b7a7524eba5e1187339a9ea79aa09406e065",
+      "content_hash": "6be64691938062f6b7db9abdfebd91896711f7392ff84a901ada492ac0058c21",
       "key": "15",
       "label": "Art. 15.",
       "paragraphs": [
@@ -3869,7 +3869,7 @@
               "key": "2",
               "kind": "punkt",
               "label": "2)",
-              "text": "dyrektora Rządowego Centrum Bezpieczeństwa – w przypadku gdy podmiot kluczowy lub podmiot ważny jest jednocześnie właścicielem, posiadaczem samoistnym albo posiadaczem zależnym obiektów, instalacji, urządzeń lub usług wchodzących w skład infrastruktury krytycznej, wymienionych w wykazie, o którym mowa w art. 5b ust. 7 pkt 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym;"
+              "text": "dyrektora Rządowego Centrum Bezpieczeństwa – w przypadku gdy podmiot kluczowy lub podmiot ważny jest jednocześnie operatorem infrastruktury krytycznej, o którym mowa w art. 3 pkt 3a ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2026 r. poz. 574 i 815);"
             },
             {
               "children": [],
@@ -4342,7 +4342,7 @@
       "text": "Jednostka wyznaczona, o której mowa w art. 16e:"
     },
     {
-      "content_hash": "f03fc6e3714a1623b8fa327c18bda93c788ea6edc55331ca83a40558d044c792",
+      "content_hash": "b66af735878307de73064f7ac47129d047ac6ba9db46ef0a37cff697a5fa266a",
       "key": "26",
       "label": "Art. 26.",
       "paragraphs": [
@@ -4547,7 +4547,7 @@
               "key": "13",
               "kind": "punkt",
               "label": "13)",
-              "text": "wspólne opracowywanie i przekazywanie ministrowi właściwemu do spraw informatyzacji części Raportu o zagrożeniach bezpieczeństwa narodowego, o którym mowa w art. 5a ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym, dotyczącej cyberbezpieczeństwa;"
+              "text": "wspólne opracowywanie i przekazywanie ministrowi właściwemu do spraw informatyzacji propozycji do ujęcia w projekcie Krajowej Oceny Ryzyka, o której mowa w art. 6e ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym, dotyczących cyberbezpieczeństwa;"
             },
             {
               "children": [
@@ -4733,7 +4733,7 @@
               "key": "1",
               "kind": "punkt",
               "label": "1)",
-              "text": "podmioty podległe Ministrowi Obrony Narodowej lub przez niego nadzorowane, w tym podmioty, których systemy teleinformatyczne lub sieci teleinformatyczne objęte są jednolitym wykazem obiektów, instalacji, urządzeń i usług wchodzących w skład infrastruktury krytycznej, o którym mowa w art. 5b ust. 7 pkt 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym;"
+              "text": "podmioty podległe Ministrowi Obrony Narodowej lub przez niego nadzorowane;"
             },
             {
               "children": [],
@@ -4953,14 +4953,14 @@
               "key": "5",
               "kind": "punkt",
               "label": "5)",
-              "text": "inne niż wymienione w pkt 1–4 oraz ust. 5 podmioty, których systemy teleinformatyczne lub sieci teleinformatyczne objęte są jednolitym wykazem obiektów, instalacji, urządzeń i usług wchodzących w skład infrastruktury krytycznej, o którym mowa w art. 5b ust. 7 pkt 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym;"
+              "text": "inne niż wymienione w pkt 1–4 oraz ust. 5 podmioty, których systemy teleinformatyczne lub sieci teleinformatyczne objęte są wykazem, o którym mowa w art. 6r ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym;"
             },
             {
               "children": [],
               "key": "6",
               "kind": "punkt",
               "label": "6)",
-              "text": "podmioty, o których mowa w ust. 6, jeżeli incydent dotyczy systemów teleinformatycznych lub sieci teleinformatycznych objętych jednolitym wykazem obiektów, instalacji, urządzeń i usług wchodzących w skład infrastruktury krytycznej, o którym mowa w art. 5b ust. 7 pkt 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym."
+              "text": "podmioty, o których mowa w ust. 6, jeżeli incydent dotyczy systemów teleinformatycznych lub sieci teleinformatycznych objętych wykazem, o którym mowa w art. 6r ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym."
             }
           ],
           "text": "Do zadań CSIRT GOV należy koordynacja obsługi incydentów zgłaszanych przez:",
@@ -8132,7 +8132,7 @@
       "text": ""
     },
     {
-      "content_hash": "87389c6845962dce12911e2257e8c37eb93a722a366e63e5d41019a7a3ff2cc3",
+      "content_hash": "ca5955b478dc23acc27571153d67322d603fb37c5e2f9a083e80447afe854054",
       "key": "46",
       "label": "Art. 46.",
       "paragraphs": [
@@ -8205,6 +8205,13 @@
           "label": "1a.",
           "points": [],
           "text": "W systemie teleinformatycznym prowadzi się wykaz.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1b",
+          "label": "1b.",
+          "points": [],
+          "text": "System teleinformatyczny zapewnia wymianę informacji między organami do spraw podmiotów krytycznych, o których mowa w art. 6zk ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym, dyrektorem Rządowego Centrum Bezpieczeństwa a podmiotami krytycznymi, o których mowa w art. 3 pkt 1a tej ustawy.",
           "uses_paragraph_sign": false
         },
         {
@@ -14932,7 +14939,7 @@
       "text": "Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia ."
     }
   ],
-  "content_hash": "25a018f4b70daacf7a8604828a0f9ac6a1927fc79ea1e047ee972c2e1aefb9ec",
+  "content_hash": "845a7af0a17b93d5e1480c469b826367e514f394ee4ce000bb21f1531e456185",
   "eli": "DU/2018/1560",
   "metadata": {
     "act_type": "Ustawa",
@@ -14943,7 +14950,7 @@
     "has_text_pdf": true,
     "in_force": true,
     "issued_date": "2018-08-13",
-    "last_change_date": "2026-06-19T00:00:00",
+    "last_change_date": "2026-07-07T13:58:55",
     "pdf_type": "U",
     "pos": 1560,
     "publisher": "DU",
