@@ -1,7 +1,256 @@
 {
   "address": "WDU20220002508",
-  "articles": [],
-  "content_hash": "bbc5a4fb06e3480a9e4c09c1041e96d1fde5aad5b7b4b57f76ac80439e42afe9",
+  "articles": [
+    {
+      "content_hash": "80e36690b1cc29fe8222a827c3e8caaf91dce831c552127a67d9e5055a632dbc",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób tworzenia, utrwalania, przekazywania, przechowywania i zabezpieczania dokumentów sporządzanych w formie dokumentu elektronicznego, związanych z czynnościami dotyczącymi usług finansowania społecznościowego dokonywanymi na podstawie przepisów ustawy z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom, zwanej dalej „ustawą”, lub rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/1503 z dnia 7 października 2020 r. w sprawie europejskich dostawców usług finansowania społecznościowego dla przedsięwzięć gospodarczych oraz zmieniającego rozporządzenie (UE) 2017/1129 i dyrektywę (UE) 2019/1937 (Dz. Urz. UE L 347 z 20.10.2020, str. 1), zwanego dalej „rozporządzeniem 2020/1503”, oraz związanych z innymi czynnościami wykonywanymi w ramach działalności dostawcy usług finansowania społecznościowego w zakresie regulowanym przepisami ustawy lub rozporządzenia 2020/1503."
+    },
+    {
+      "content_hash": "bd63de94230e3b1e99b42766984129add4e02faaf5a87fe34c043326bf32381e",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informatycznym nośniku danych – rozumie się przez to informatyczny nośnik danych w rozumieniu art. 3 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2021 r. poz. 2070 oraz z 2022 r. poz. 1087);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "integralności – rozumie się przez to właściwość dokumentu polegającą na tym, że jego zawartość nie uległa zmianie od chwili jego utworzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "ccb366a6b8aea23bc95c08ac2e1a1115b910cfc6c42f0eed153cbc5b0ad57045",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Utworzenie dokumentu polega na zapisaniu na informatycznym nośniku danych sekwencji danych związanych z czynnością dotyczącą usługi finansowania społecznościowego lub inną czynnością wykonywaną w ramach działalności dostawcy usług finansowania społecznościowego w zakresie regulowanym ustawą lub rozporządzeniem 2020/1503."
+    },
+    {
+      "content_hash": "cf6f1470f3c4dde76235f8f806676262deecea41386f0f6e25a4bd7c7bf3992d",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Utrwalenie dokumentu polega na jego trwałym zapisaniu na informatycznym nośniku danych w sposób zapewniający możliwość sprawdzenia jego integralności, weryfikacji kwalifikowanego podpisu elektronicznego, podpisu zaufanego albo podpisu osobistego, w przypadku opatrzenia go takim podpisem, oraz odczytania wszystkich informacji zawartych w tym dokumencie – aż do zakończenia okresu przechowywania dokumentu."
+    },
+    {
+      "content_hash": "e2e550258e10301577bad51f21ef30d584d22405cd5be464c5649a09f4a6ce08",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przekazanie dokumentu następuje przez przekazanie informatycznego nośnika danych, na którym dokument został utrwalony, lub dokonanie elektronicznej transmisji dokumentu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokument przekazuje się w sposób zapewniający zachowanie jego integralności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przekazanie dokumentu odbywa się zgodnie z warunkami określonymi w § 8 ust. 1 pkt 1 i 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c12e7e8dbd06c2aafb2fe2b7fb9304aa47ac697772f720f4d3a4765d475862ac",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przechowywany może być tylko dokument utrwalony.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokument przechowuje się w sposób umożliwiający ustalenie daty jego utrwalenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli okres trwałości zapisu na informatycznym nośniku danych gwarantowany przez producenta tego nośnika jest krótszy od wymaganego okresu przechowywania dokumentu, utrwalone na nośniku dokumenty należy przenieść na inny informatyczny nośnik danych przed upływem gwarantowanego przez producenta okresu trwałości zapisu. Informatyczny nośnik danych, z którego przeniesiono dokumenty, podlega modyfikacji w sposób uniemożliwiający odtworzenie zapisanych na nim dokumentów, a w przypadku gdy nie jest to możliwe, nośnik ten podlega zniszczeniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Po upływie wymaganego okresu przechowywania dokument zostaje usunięty z informatycznego nośnika danych w sposób nieodwracalny. W przypadku gdy wymagany okres przechowywania wszystkich dokumentów utrwalonych na informatycznym nośniku danych upłynął, nośnik ten podlega modyfikacji w sposób uniemożliwiający odtworzenie zapisanych na nim dokumentów, a w przypadku gdy nie jest to możliwe, nośnik ten podlega zniszczeniu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2a1026a4bda610ed66a1d3a1dc38c5ed5de82857ff578488629c1e6c05077eb7",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokument oraz jego kopię przechowuje się na odrębnych informatycznych nośnikach danych. Sposób przechowywania informatycznych nośników danych, na których zostały utrwalone dokument i jego kopia, powinien zapewniać bezpieczeństwo zapisanych na nich dokumentów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Treść kopii dokumentu powinna być identyczna z treścią dokumentu, z którego utworzono kopię.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dokument może być kopiowany jedynie pod nadzorem osób, które zostały do tego uprawnione zgodnie z wewnętrznymi procedurami podmiotu, z zachowaniem zasad bezpieczeństwa oraz ochrony interesów inwestorów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Informatyczny nośnik danych użyty do przechowywania dokumentu albo jego kopii powinien zawierać oznaczenie umożliwiające identyfikację tego nośnika (identyfikator).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5822354b96d92961e6f4da5e436cefc8d65675148ba2a1ffac7f57474b91035e",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dostęp do niego mają wyłącznie osoby uprawnione;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jest chroniony przed przypadkowym lub nieuprawnionym zniszczeniem;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zastosowano metody i środki ochrony dokumentu, których skuteczność w czasie ich zastosowania jest powszechnie uznawana."
+            }
+          ],
+          "text": "Dokument uważa się za zabezpieczony, jeżeli są spełnione łącznie, w sposób ciągły, następujące warunki:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "systematycznego szacowania ryzyka w zakresie spełnienia warunków, o których mowa w ust. 1;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opracowania i stosowania procedur zabezpieczania dokumentów i systemów ich przetwarzania, w tym procedur dostępu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stosowania środków bezpieczeństwa adekwatnych do oszacowanego ryzyka w zakresie spełnienia warunków, o których mowa w ust. 1;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "bieżącego kontrolowania funkcjonowania wszystkich organizacyjnych i techniczno-informatycznych sposobów zabezpieczenia dokumentów, a także okresowego oceniania skuteczności tych sposobów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "bieżącej weryfikacji przyjętych metod i środków ochrony dokumentów."
+            }
+          ],
+          "text": "Zabezpieczenie dokumentów wymaga w szczególności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "89afea81f163abc17de5dfa42da78590f0f1d8d720c94c0fcf08bb02c4df2fdc",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Finansów: M. Rzeczkowska"
+    }
+  ],
+  "content_hash": "beba0f32cc6494b01b6173bed1488e2cb414df5487ea0cbc1100132b2ae76c7c",
   "eli": "DU/2022/2508",
   "metadata": {
     "act_type": "Rozporządzenie",

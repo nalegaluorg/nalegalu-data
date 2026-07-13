@@ -1,7 +1,947 @@
 {
   "address": "WDU20210002342",
-  "articles": [],
-  "content_hash": "8374ad3c349fb01c3d3cd7ac5c1f4a08767e256ce12a83390fdba58c16c34f27",
+  "articles": [
+    {
+      "content_hash": "123d130408910c67d2810838c9dcb93a86c7afa885ad616d6b7d810ca25b5448",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa program pilotażowy przeglądów lekowych, zwany dalej „pilotażem”."
+    },
+    {
+      "content_hash": "4b32ffdcfde63eb6dd3854290224f657cd464fd29a1c60fee2977be5905f9046",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "apteka – aptekę ogólnodostępną, o której mowa w ustawie z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2021 r. poz. 1977 i 2120);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "lek – produkt leczniczy, o którym mowa w ustawie z dnia 6 września 2001 r. – Prawo farmaceutyczne;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pacjent – świadczeniobiorcę w rozumieniu art. 2 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "preparat – produkt niebędący lekiem, posiadający status suplementu diety, wyrobu medycznego, żywności specjalnego przeznaczenia medycznego albo jakikolwiek inny status, mogący być przez pacjenta traktowany jako lek albo jego ekwiwalent;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wielochorobowość – stan pacjenta przejawiający się jednoczesnym występowaniem u niego co najmniej 3 chorób, których przebieg ma charakter przewlekły;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wielolekowość – stan przyjmowania przez pacjenta wielu leków jednocześnie, związany z wielochorobowością tego pacjenta."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "1acf839adc099715abce1115659622b0e9dad6567e1661d7135f9b119bd0f72b",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Celem pilotażu jest sprawdzenie skuteczności praktycznej przeglądów lekowych, o których mowa w § 8, zwanych dalej „przeglądami lekowymi”, w warunkach świadczenia opieki farmaceutycznej oraz sprawdzenie ich wartości klinicznej, wpływu na system opieki zdrowotnej, a w konsekwencji wypracowanie optymalnego modelu, procedur oraz standardów tego elementu opieki farmaceutycznej jako świadczenia zdrowotnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ocena przeglądów lekowych jako adekwatnego i efektywnego narzędzia identyfikacji i ograniczania zjawiska nadmiernego stosowania leków, w tym wielolekowości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ocena adekwatności i praktycznej efektywności przeglądów lekowych jako narzędzia identyfikacji źródeł zjawiska nadmiernego stosowania leków, w tym wielolekowości w populacji, oraz ocena możliwości zastosowania przeglądów lekowych w ograniczaniu tego zjawiska;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ocena zasadności uwzględnienia przeglądu lekowego jako części opieki farmaceutycznej i uznania jej za świadczenia opieki zdrowotnej oraz finansowania ich ze środków publicznych jako tego rodzaju świadczenia, dokonana przez pryzmat ocen, o których mowa w pkt 1 i 2;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wypracowanie optymalnego modelu prowadzenia dokumentacji opieki farmaceutycznej na bazie dokumentacji przygotowanej na podstawie przeprowadzonych przeglądów lekowych."
+            }
+          ],
+          "text": "Do celów pilotażu należy również:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "358c32f30a82f85faba94a7ef17755b0b5b2b11439c8db339d29ce861ca3bb45",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pilotaż jest prowadzony przez podmiot leczniczy prowadzony przez Uniwersytet Medyczny im. Karola Marcinkowskiego w Poznaniu, zwany dalej „podmiotem leczniczym”, który jest odpowiedzialny za wybór realizatorów pilotażu, jego przeprowadzenie według modelu przeglądu lekowego oraz opiekę merytoryczną nad farmaceutami uczestniczącymi w pilotażu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgłosiła podmiotowi leczniczemu gotowość do udziału w pilotażu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "realizuje umowę na realizację recept refundowanych zawartą z Narodowym Funduszem Zdrowia, zwanym dalej „Funduszem”, i przedstawi jej kopię podmiotowi leczniczemu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nie toczy się postępowanie administracyjne w przedmiocie cofnięcia zezwolenia na jej prowadzenie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "spełnia warunki określone w § 5;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zatrudnia farmaceutę spełniającego wymagania, o których mowa w § 6;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wyrazi zgodę na poddanie się nadzorowi podmiotu leczniczego w zakresie realizacji pilotażu."
+            }
+          ],
+          "text": "Realizatorem pilotażu może być apteka, która spełnia następujące wymagania:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot leczniczy w celu wyłonienia realizatorów pilotażu przeprowadza postępowanie w przedmiocie zawarcia umowy o realizację pilotażu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "udziału podmiotów z obszaru całego kraju, przy czym należy dążyć do zapewnienia udziału podmiotów ze wszystkich województw, zarówno z terenów miejskich, jak i wiejskich;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kolejności zgłoszeń;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "uczestnictwa w pilotażu nie więcej niż 75 farmaceutów."
+            }
+          ],
+          "text": "Wyboru realizatorów pilotażu w liczbie nie większej niż 75 podmiot leczniczy dokonuje z uwzględnieniem:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Podmiot leczniczy występuje do wojewódzkiego inspektora farmaceutycznego właściwego ze względu na miejsce lokalizacji apteki o przekazanie informacji w zakresie określonym w ust. 2 pkt 3 oraz o opinię o spełnianiu warunków określonych § 5. Informacja i opinia są przekazywane w terminie 30 dni od dnia otrzymania wystąpienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "aptece informację w sprawie zakwalifikowania do pilotażu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Funduszowi listę realizatorów pilotażu."
+            }
+          ],
+          "text": "Podmiot leczniczy przekazuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Apteka zakwalifikowana do pilotażu ma obowiązek informowania podmiotu leczniczego o wszelkich zmianach w zakresie spełniania wymagań określonych w ust. 2 pkt 2–5.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b12e9169fdcd3ac81dda0fbfc4d20e91283c729d681d6c22169d6585abf41141",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przeprowadzać przeglądy lekowe w miejscu i w sposób zapewniający poszanowanie praw pacjenta oraz bezpieczeństwo przekazywanych przez niego informacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewnić miejsce siedzące dla pacjenta;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przechowywać dokumentację związaną z prowadzonym pilotażem zgodnie z ogólnie przyjętymi zasadami bezpieczeństwa przechowywania recept w aptece."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W aptece będącej realizatorem pilotażu należy:"
+    },
+    {
+      "content_hash": "bcc5216597add9c10e2cfed0296aabf5ac4cbbbb3e24bbf7aa8d0a91f0517775",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ukończył studia podyplomowe w zakresie opieki farmaceutycznej lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "posiada co najmniej roczną praktykę wykonywania przeglądów lekowych w innym kraju potwierdzoną przetłumaczonym na język polski dokumentem wydanym w tym kraju, potwierdzającym kwalifikacje tego farmaceuty do prowadzenia przeglądów lekowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Przegląd lekowy w ramach pilotażu przeprowadza farmaceuta zatrudniony w aptece będącej realizatorem pilotażu, który:"
+    },
+    {
+      "content_hash": "009449f89d24e8287b4a052cddb009c7ba982ef72ec6ccfaa729764053236b5e",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pilotażem obejmuje się nie mniej niż 750 i nie więcej niż 1000 pacjentów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w wieku pomiędzy 18 a 60 rokiem życia, przyjmująca na stałe nie mniej niż 5 leków wydawanych z przepisu lekarza, w tym co najmniej 2 leki należące do kategorii C zgodnie z aktualną klasyfikacją anatomiczno-terapeutyczno-chemiczną produktów leczniczych (ATC) sporządzoną przez Centrum Współpracy nad Metodologią Statystyczną Leków, które podlega pod Światową Organizację Zdrowia, albo która ukończyła 60 rok życia, przyjmująca na stałe nie mniej niż 10 leków, w tym co najmniej 2 leki należące do kategorii C zgodnie z tą klasyfikacją; w przypadku gdy w skład leku wydawanego z przepisu lekarza wchodzi więcej niż jedna substancja czynna, każda z tych substancji liczona jest jako jeden lek;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "u której farmaceuta zidentyfikował nadmierną liczbę stosowanych jednocześnie leków;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "która wyraziła pisemną zgodę na objęcie jej pilotażem prowadzonym w danej aptece, w tym stosowanie się do ustalonych z farmaceutą zaleceń będących wynikiem dokonanego przez niego przeglądu lekowego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "która wyraziła gotowość osobistego kontaktowania się z farmaceutą w sprawach związanych z pilotażem, a w szczególnych przypadkach za pośrednictwem urządzeń do komunikacji na odległość;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "która wyraziła gotowość do współdziałania z farmaceutą i lekarzem podstawowej opieki zdrowotnej w zakresie dokonania optymalizacji farmakoterapii i suplementacji."
+            }
+          ],
+          "text": "Pilotażem może zostać objęta osoba:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kwalifikacji pacjenta do pilotażu obejmującej ustalenie spełniania przesłanek, o których mowa w ust. 2, dokonuje farmaceuta, o którym mowa w § 6. O zakwalifikowaniu pacjenta do pilotażu farmaceuta informuje niezwłocznie podmiot leczniczy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Formularz zgody, o której mowa w ust. 2 pkt 3, podlega zniszczeniu w aptece niezwłocznie po podjęciu przez nią działania, o którym mowa w § 11 ust. 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "fdac51e9873d606e2e76af25ef8e9a42a8808e42b9854604f9a0b9a1d0cdb5a0",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przegląd lekowy odbywa się w drodze analizy farmakoterapeutycznej, która polega na całościowym przeglądzie farmakoterapii pacjenta, uwzględniającym wszystkie stosowane leki i preparaty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rzeczywistych lub potencjalnych problemów pacjenta związanych ze stosowaniem leków i ich przyczyn, w tym związanych z przestrzeganiem przez pacjenta zaleceń dotyczących farmakoterapii oraz jego udziału w procesie farmakoterapii, oraz uszeregowanie tych problemów według ich ważności i poziomu ryzyka dla pacjenta,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "czynników mających wpływ na prawidłowość stosowanej farmakoterapii, w tym działań, o których mowa w art. 2 pkt 3a lub 3d ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne, mogących być wynikiem przyjmowanych leków lub interakcji spowodowanych ich przyjmowaniem;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "identyfikacja:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "właściwego sposobu stosowania leków,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "profilaktyki i zdrowego stylu życia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "przestrzegania zaleceń farmakoterapeutycznych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "prawa do uzyskania wyczerpującej informacji o stosowanej farmakoterapii podczas każdej wizyty u lekarza i podczas konsultacji farmaceutycznej."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "edukacja pacjenta w zakresie:"
+            }
+          ],
+          "text": "Celem przeglądu lekowego jest:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "indywidualnego planu opieki farmaceutycznej, zwanego dalej „IPOF”, w którym określa się algorytm działań farmaceuty w czasie służący uzyskaniu celu terapeutycznego, ekonomiczno-finansowego względem pacjenta lub poprawie jakości jego życia; plan ten opracowuje się w oparciu o model opieki farmaceutycznej Therapeutic Outcome Monitoring (TOM) i zasady medycyny opartej na faktach, koncentrujący się na nadzorze nad farmakoterapią osób przewlekle chorych wymagających długotrwałego stosowania leków, którzy potrzebują wsparcia merytorycznego i edukacyjnego w czasie farmakoterapii;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "planu rozwiązania wszystkich wykrytych rzeczywistych lub potencjalnych problemów pacjenta związanych ze stosowaniem leków według metody SOATP uwzględniającej dane subiektywne, dane obiektywne, ocenę przyczyn takich problemów, określenie zamierzonego efektu terapeutycznego oraz plan działania."
+            }
+          ],
+          "text": "Wynikiem przeglądu lekowego w ramach pilotażu jest opracowanie dla pacjenta:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "30299ed91912fd4cfe180cfdad069d0f66670269c6e2e2245a98e145c4f5d8c5",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "organizacji pilotażu, który trwa do 3 miesięcy od dnia wejścia w życie rozporządzenia i obejmuje dokonanie przez podmiot leczniczy wyboru realizatorów pilotażu oraz zawarcie przez podmiot leczniczy umów o realizację pilotażu z realizatorami;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "realizacji pilotażu, który trwa 6 miesięcy od dnia zakończenia etapu organizacji pilotażu i obejmuje kwalifikację pacjentów do pilotażu na zasadach określonych w § 7 oraz wykonywanie przeglądów lekowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ewaluacji pilotażu, który następuje po etapie realizacji pilotażu i kończy się nie później, niż z dniem upływu terminu realizacji pilotażu i obejmuje analizę danych z przeprowadzonych przeglądów lekowych, oraz przedstawienie na ich podstawie oraz na podstawie związanego z nimi pomiaru wskaźników, o którym mowa w § 13, wniosków w sprawach, o których mowa w § 3."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Pilotaż maksymalnie trwa 12 miesięcy i składa się z etapów:"
+    },
+    {
+      "content_hash": "04fa936ef450fad33d4636b2960d877155c4ce6da67a8feddce0b236b2138507",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Etap realizacji pilotażu, o którym mowa w § 9 pkt 2, odbywa się w ramach trzech kontaktów farmaceuty z pacjentem w sposób określony w § 7 ust. 2 pkt 4. Etap ten obejmuje również podjęcie działań określonych w § 8 ust. 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stosowanych przez pacjenta lekach lub preparatach, różnych postaciach i częstotliwości ich stosowania, ostatnich zmianach w zakresie stosowania leków przez pacjenta lub powodach zaprzestania przyjmowania przez niego leków;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zdiagnozowanych u pacjenta chorobach;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "obecnych objawach chorobowych lub dolegliwościach, które pacjent zgłasza lub których występowanie podejrzewa, w tym o podejrzeniach działań, o których mowa w art. 2 pkt 3a lub 3d ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "alergiach i nietolerancjach na leki lub preparaty lub innych problemach pacjenta związanych z ich stosowaniem."
+            }
+          ],
+          "text": "Pierwszy kontakt obejmuje szczegółowy wywiad farmaceutyczny przeprowadzany z pacjentem, który polega na zadaniu zestawu odpowiednio dobranych i sformułowanych pytań, mających na celu pozyskanie wiedzy w szczególności o:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku gdy wykryte w trakcie pierwszego kontaktu problemy pacjenta związane ze stosowaniem leków dotyczą leków o kategorii dostępności wydawane bez przepisu lekarza – OTC lub preparatów – polega na rozmowie informacyjno-edukacyjnej farmaceuty realizującego przegląd lekowy z pacjentem i wydaniu pisemnego zalecenia w celu optymalizacji farmakoterapii oraz uświadomienia pacjenta w zakresie niebezpieczeństw płynących z samoleczenia, a także edukacji w zakresie działań profilaktycznych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "podejrzewa albo stwierdza niepoprawną realizację zaleceń farmakoterapeutycznych – polega na przeprowadzeniu rozmowy informacyjno-edukacyjnej farmaceuty realizującego przegląd lekowy z pacjentem w celu poprawy podatności pacjenta na zalecenia lekarskie oraz uświadomienia pacjentowi konsekwencji zdrowotnych niestosowania się do zaleceń,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podejrzewa albo stwierdza niepoprawną farmakoterapię – polega na: – przeprowadzeniu rozmowy farmaceuty realizującego przegląd lekowy z pacjentem i wydaniu pacjentowi pisemnego zalecenia zawierającego informację merytoryczną kierowaną do lekarza opatrzoną danymi farmaceuty dokonującego przeglądu lekowego, w celu nawiązania kontaktu pacjenta z lekarzem i potwierdzenia prawidłowości albo skorygowania zaleceń farmakoterapeutycznych, – przeprowadzeniu rozmowy farmaceuty realizującego przegląd lekowy z lekarzem prowadzącym farmakoterapię pacjenta, w celu potwierdzenia prawidłowości dotychczasowych zaleceń farmakoterapeutycznych albo ich stosownego skorygowania."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku gdy wykryte w trakcie pierwszego kontaktu problemy pacjenta związane ze stosowaniem leków dotyczą leków innych niż określone w pkt 1 i farmaceuta realizujący przegląd lekowy:"
+            }
+          ],
+          "text": "Drugi kontakt odbywa się do 10 dni od dnia pierwszego kontaktu i obejmuje wdrożenie wobec pacjenta IPOF, który:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Trzeci kontakt odbywa się po upływie miesiąca od dnia drugiego kontaktu i obejmuje weryfikację prawidłowości zastosowania się pacjenta do wdrożonego IPOF oraz weryfikację działań lekarza, o którym mowa w ust. 3 pkt 2 lit. b, w tym wskazania, w jaki sposób lekarz odniósł się do rekomendacji farmaceuty oraz w jaki sposób pacjent zareagował na proces wdrażania IPOF.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 3 pkt 2 lit. a, farmaceuta może samodzielnie skonsultować prawidłowość zaleceń lub preskrypcji z lekarzem, który wystawił receptę albo na którego zlecenie taką receptę wystawiła pielęgniarka albo położna w ramach kontynuacji zlecenia lekarskiego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku stwierdzenia niepoprawności farmakoterapii, o którym mowa w ust. 3 pkt 2 lit. b, farmaceuta może – zamiast pacjenta, biorąc pod uwagę jego potrzeby i oczekiwania, samodzielnie ustalić z lekarzem prawidłowy schemat farmakoterapii.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W przypadku podejrzenia niepoprawności farmakoterapii, o którym mowa w ust. 3 pkt 2 lit. b, farmaceuta samodzielnie dokonuje w tym zakresie konsultacji z lekarzem, który wystawił receptę albo na którego zlecenie taką receptę wystawiła pielęgniarka albo położna w ramach kontynuacji zlecenia lekarskiego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "50ccdbeab643c8799b2a084620c12e909b30296b7c5e8870eee5678dcc880ea3",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumentację pacjenta objętego pilotażem stanowi karta IPOF, której wzór stanowi załącznik do rozporządzenia. Dane zawarte w karcie IPOF należy uzupełnić w sposób pozwalający na pomiar wskaźników, o którym mowa w § 14.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Karta IPOF jest przekazywana, w postaci papierowej, niezwłocznie po zakończeniu etapu realizacji pilotażu, o którym mowa w § 9 pkt 2, do podmiotu leczniczego, w celu dokonania – w ramach działań ewaluacyjnych określonych w § 9 pkt 3 – analizy danych zawartych w tych kartach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dokumentacja, o której mowa w ust. 2, podlega zniszczeniu przez podmiot leczniczy niezwłocznie po zakończeniu etapu ewaluacji pilotażu, o którym mowa w § 9 pkt 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e7617375b496ecd6ac8d18e409236a48e5ae53d570bc7d20c4e90c043f8f6029",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu zapewnienia koordynacji przebiegu pilotażu podmiot leczniczy wyznacza maksymalnie dwóch koordynatorów tego procesu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Koordynatorem może być farmaceuta posiadający co najmniej stopień naukowy doktora nauk farmaceutycznych lub nauk medycznych oraz umiejętności, doświadczenie praktyczne i naukowe w zakresie opieki farmaceutycznej, a także wiedzę i umiejętności praktyczne w zakresie wykonywania i nadzorowania przeglądów lekowych realizowanych w sposób przewidziany dla pilotażu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "udzielanie realizatorom pilotażu wsparcia i informacji o organizacji procesu przeprowadzania przeglądów lekowych, ich praktycznego wykonywania oraz dokonywania oceny ich przebiegu i efektów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewnienie współpracy i wymiany doświadczeń między realizatorami pilotażu."
+            }
+          ],
+          "text": "Do zadań koordynatora należy:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6549840d85c89d050c3a3c6831becb3d91cc170b138ffa7ea71e1d4090dc041d",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "łączna liczba pacjentów objętych pilotażem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "łączna liczba wykonanych przeglądów lekowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "spadek natężenia wielolekowości u pacjentów w wyniku objęcia ich przeglądem lekowym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "odsetek przypadków, w których w wyniku przeprowadzenia przeglądu lekowego nastąpiła poprawa subiektywnie ocenianego samopoczucia pacjenta mierzonego spadkiem liczby i natężenia zgłaszanych przez niego dolegliwości;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "odsetek przypadków, w których w wyniku dokonanego przeglądu lekowego nastąpiło u pacjentów zidentyfikowanie i wyeliminowanie istotnych klinicznie interakcji lek–lek lub lek–choroba;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "odsetek przypadków, w których w wyniku dokonanego przeglądu lekowego nastąpiło wyeliminowanie potencjalnie niepoprawnej farmakoterapii pacjentów;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "odsetek przypadków, w których w wyniku dokonanego przeglądu lekowego nastąpił znaczący spadek liczby problemów pacjenta związanych ze stosowaniem leków;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "liczba i odsetek przypadków, w których lekarze zaakceptowali rekomendacje farmaceuty wynikające z dokonanego u pacjenta przeglądu lekowego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "liczba i odsetek przypadków, w których pacjenci zaakceptowali rekomendacje farmaceuty wynikające z dokonanego u nich przeglądu lekowego;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "liczba i odsetek przypadków, w których pacjenci ocenili rekomendacje farmaceuty wynikające z dokonanego przeglądu lekowego jako zwiększające poziom ich wiedzy o przyjmowanych lekach lub zwiększające bezpieczeństwo przyjmowania tych leków;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "liczba i odsetek pacjentów, którzy rozpoczęli i nie ukończyli pilotażu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wskaźnikami realizacji pilotażu są:"
+    },
+    {
+      "content_hash": "bd4a0060db891fa53c641672b547b2c0ae885e489033f7ea017755cfeaaa4bf7",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pomiar wskaźników, o których mowa w § 13, jest dokonywany przez Fundusz na podstawie danych przekazywanych przez pomiot leczniczy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomiar, o którym mowa w ust. 1, polega na zliczeniu danych dotyczących poszczególnych wskaźników wymienionych w § 13 i wyrażeniu ich – w zależności od przypadku – w sposób liczbowy, procentowy albo łącznie liczbowy i procentowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b45e6c658c494de29eb2fe1e1578d039ebe21cacbbbbe4ad93ea0a9a5c8214d2",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pilotaż jest finansowany z budżetu państwa z części, której dysponentem jest minister właściwy do spraw zdrowia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Maksymalny koszt pilotażu wynosi 150 000 zł.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Koszt realizacji przez podmiot leczniczy zadań określonych w rozporządzeniu, w tym wynagrodzenia wskazanych przez ten podmiot koordynatorów, o których mowa w § 12, nie może przekroczyć 50 000 zł.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dla celów finansowania i rozliczania wykonanych w ramach pilotażu przeglądów lekowych stosuje się ryczałt, który stanowi iloczyn liczby pacjentów objętych pilotażem oraz stawki w wysokości 100 zł za pacjenta należnej farmaceucie, który przeprowadził przegląd lekowy zgodnie z wymaganiami określonymi w § 10, przekazywanej mu przez realizatora pilotażu, u którego ten farmaceuta jest zatrudniony, po otrzymaniu środków na ten cel zgodnie z ust. 5.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Po zakończeniu etapu organizacji pilotażu minister właściwy do spraw zdrowia przekazuje środki, o których mowa w ust. 2, z przeznaczeniem na sfinansowanie działań określonych w ust. 3 i 4, do Funduszu w ramach dotacji celowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Na podstawie umowy pomiędzy Funduszem a podmiotem leczniczym Fundusz przekazuje środki, o których mowa w ust. 5, do podmiotu leczniczego, który dzieli te środki pomiędzy realizatorów pilotażu. W umowie określa się wysokość kosztów podmiotu leczniczego z uwzględnieniem działań podejmowanych przez podmiot leczniczy w ramach pilotażu, w tym jego koordynacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b0f0b1e45d16d58d3f1b7669d643227aac5e68114671be242b37a395d67cabe8",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotem obowiązanym do wdrożenia, monitorowania i ewaluacji pilotażu jest Fundusz.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Fundusz przedstawia ministrowi właściwemu do spraw zdrowia raport zawierający wnioski wynikające z ewaluacji pilotażu, o których mowa w § 9 pkt 3, w terminie miesiąca od dnia jego zakończenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Raport, o którym mowa w ust. 2, jest publikowany w Biuletynie Informacji Publicznej na stronie podmiotowej Funduszu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1d259c4374dcd491ff1a98e571630816bb68d5d5d6d5b4e8a3a9c97fccdfc4f7",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Zdrowia: A. Niedzielski M … M W W"
+    }
+  ],
+  "content_hash": "5ff9d7837b7359930324c9c12e07d9db2313a6977c71b42af3e2dd27a585382f",
   "eli": "DU/2021/2342",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +957,7 @@
     "pos": 2342,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

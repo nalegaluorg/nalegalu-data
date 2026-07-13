@@ -1,7 +1,209 @@
 {
   "address": "WDU20130000955",
-  "articles": [],
-  "content_hash": "cc407e018ea12b0eaf469cb79172e341c34374d78a283e3b315a27cfc76233f0",
+  "articles": [
+    {
+      "content_hash": "fd6d8f20088507e728828eb7cfeed890d3c03be392f27a7dbec1642a0375427c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymogi techniczne, jakie musi spełniać aplikacja do przesyłania kart rejestracyjnych i zawiadomień za pośrednictwem systemu teleinformatycznego przez podmioty zobowiązane do ich dostarczania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tryb przyznawania, zmieniania i wycofywania oraz sposób weryfikacji podpisu elektronicznego do podpisywania kart rejestracyjnych i zawiadomień przesyłanych za pośrednictwem systemu teleinformatycznego."
+            }
+          ],
+          "text": "Rozporządzenie określa:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "system teleinformatyczny – system teleinformatyczny w rozumieniu art. 2 pkt 3 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. Nr 144, poz. 1204, z późn. zm. ), w którym prowadzony jest Krajowy Rejestr Karny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokument elektroniczny – dokument w rozumieniu art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2013 r. poz. 235);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Biuro Informacyjne – wchodzące w skład Ministerstwa Sprawiedliwości Biuro Informacyjne Krajowego Rejestru Karnego prowadzące Krajowy Rejestr Karny;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Moduł Udostępniania Danych KRKeksport – moduł w systemie teleinformatycznym Centralnej Bazie Danych Osób Pozbawionych Wolności wykorzystywany w Centralnym Zarządzie Służby Więziennej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "certyfikat – certyfikat w rozumieniu art. 3 pkt 10 ustawy z dnia 18 września 2001 r. o podpisie elektronicznym (Dz. U. z 2013 r. poz. 262);"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "bezpieczny podpis elektroniczny – podpis elektroniczny w rozumieniu art. 3 pkt 2 ustawy z dnia 18 września 2001 r. o podpisie elektronicznym;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "weryfikacja podpisu elektronicznego – weryfikacja w rozumieniu art. 3 pkt 22 ustawy z dnia 18 września 2001 r. o podpisie elektronicznym;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "Centrum Kompetencji i Informatyzacji Sądownictwa – podmiot, któremu Minister Sprawiedliwości powierzył wydawanie bezpiecznych podpisów elektronicznych na potrzeby sądów powszechnych i postępowania sądowego."
+            }
+          ],
+          "text": "Użyte w rozporządzeniu określenia oznaczają:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "82ab71eb78a1fcf6821e0e8ea26bde4b6a04ff1d00075097b1bdc47797cf687b",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Aplikacja do przesyłania kart rejestracyjnych i zawiadomień za pośrednictwem systemu teleinformatycznego wykorzystuje dokumenty elektroniczne w standardzie XML w wersji 1.0., zgodnie ze schematem XSD w wersji 1.0. (rekomendacja W3C – World Wide Web Consortium). Kodowanie dokumentu elektronicznego dokonuje się w standardzie UTF-8.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Aplikacja do przesyłania kart rejestracyjnych i zawiadomień zapewnia komunikację za pomocą interfejsu z zastosowaniem protokołu wywoływania zdalnego dostępu do obiektów (SOAP), opisanego językiem opisu usług sieciowych (WSDL), dostępnego przez protokół komunikacyjny sieci WWW (HTTPS).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Biuro Informacyjne udostępnia podmiotom zobowiązanym do przesyłania kart rejestracyjnych i zawiadomień strukturę dokumentu elektronicznego XML oraz schemat XSD na ich wniosek. Wniosek złożony drogą elektroniczną opatruje się bezpiecznym podpisem elektronicznym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "370842ef59d905651a9f74ae3542546d60249b90d37922debfd0d5e70978bc11",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyrektor Generalny Służby Więziennej przesyła zawiadomienia do systemu teleinformatycznego za pośrednictwem poczty elektronicznej lub przez transfer plików FTP generowanych przez Moduł Udostępniania Danych KRKeksport.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zawiadomienia, o których mowa w ust. 1, przesyłane są z zapewnieniem poufności, integralności, autentyczności i rozliczalności, z wykorzystaniem mechanizmów kryptograficznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f80988979f9422f9f0d5a849df2756e16344d5b4b7dcdd2616a073d03a1c648b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Certyfikaty do weryfikacji bezpiecznego podpisu elektronicznego uprawniającego do podpisywania kart rejestracyjnych i zawiadomień wydaje, zawiesza i unieważnia Centrum Kompetencji i Informatyzacji Sądownictwa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Bezpieczne podpisy elektroniczne i certyfikaty dla sędziów i pracowników sądu sporządzających karty rejestracyjne i zawiadomienia wydawane są odpowiednio na wniosek przewodniczącego wydziału lub kierownika sekretariatu skierowany do podmiotu, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Certyfikaty dla sędziów są zawieszane lub unieważniane na wniosek przewodniczącego wydziału lub prezesa sądu, certyfikaty dla pracowników sądu – także na wniosek kierownika sekretariatu. Wniosek kieruje się do podmiotu, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wniosek o wydanie bezpiecznych podpisów elektronicznych i certyfikatów, a także o zawieszenie i unieważnienie certyfikatów składa się w postaci elektronicznej przez stronę internetową podmiotu, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "462f4ac36ab2a43952c17f7c9a7da163760cdb1f1ad4712864eea5c608288d1d",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Biuro Informacyjne weryfikuje bezpieczny podpis elektroniczny, którym opatrzono kartę rejestracyjną lub zawiadomienie przesłane do systemu teleinformatycznego, wykorzystując dane udostępniane przez podmiot, o którym mowa w § 4 ust. 1."
+    },
+    {
+      "content_hash": "5248820aec074e951639bdf3ee142bf06cfaebce3d8959f6928bce31172bc9e5",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Sprawiedliwości: M. Biernacki"
+    }
+  ],
+  "content_hash": "deff343242b7932ebbfc16f812bf24584726a72c48623ef2368c988f9407d919",
   "eli": "DU/2013/955",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +219,7 @@
     "pos": 955,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

@@ -1,7 +1,136 @@
 {
   "address": "WDU20180001821",
-  "articles": [],
-  "content_hash": "c6b19231778b0a3c6fd4958c834c7612c42001442fc8bc88ad5c20914bdb1f54",
+  "articles": [
+    {
+      "content_hash": "5af48910d2f33f0c61014041dca5f619ca12d5aacb2fe8cb67e5401f436e2a4d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "minimalną funkcjonalność Zintegrowanego Systemu Monitorowania Obrotu Produktami Leczniczymi, zwanego dalej „systemem”;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "określonych w przepisach ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2017 r. poz. 2211, z późn. zm. ),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w zakresie obrotu produktami leczniczymi – przetwarzanych w Systemie Informacji Medycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zawartych w wykazach, rejestrach i ewidencjach obejmujących produkty lecznicze dopuszczone do obrotu na terytorium Rzeczypospolitej Polskiej – drogą elektroniczną."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "minimalne warunki organizacyjno-techniczne oraz strukturę dokumentów elektronicznych, umożliwiających przekazywanie danych:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "84b6566a476397e891f9d82ca3d8e8a513f85a07f6204d8082045d1d6fbbe91b",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przekazywania, przez obowiązane podmioty, za pośrednictwem środków komunikacji elektronicznej komunikatów zawierających dane określone w przepisach ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "gromadzenia danych przesyłanych w komunikatach, o których mowa w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "tworzenia raportów, analiz i statystyk na podstawie komunikatów, o których mowa w pkt 1."
+            }
+          ],
+          "text": "System w zakresie minimalnej funkcjonalności zapewnia usługi:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Komunikaty, o których mowa w ust. 1 pkt 1, przesyła się do systemu w postaci dokumentów elektronicznych w formacie XML z wykorzystaniem protokołów komunikacyjnych i szyfrujących, których zestawienie jest opublikowane w sposób zgodny z art. 13 ust. 2 pkt 2 lit. a ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2017 r. poz. 570 oraz z 2018 r. poz. 1000, 1544 i 1669).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dokumenty elektroniczne, o których mowa w ust. 2, opatruje się pieczęcią elektroniczną w rozumieniu art. 3 pkt 25 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 z dnia 23 lipca 2014 r. w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym oraz uchylającego dyrektywę 1999/93/WE (Dz. Urz. UE L 257 z 28.08.2014, str. 73) wydaną przez podmiot wpisany do Rejestru dostawców usług zaufania, o którym mowa w art. 3 ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. poz. 1579 oraz z 2018 r. poz. 650 i 1544), przyporządkowaną do konkretnego podmiotu odpowiedzialnego, podmiotu uprawnionego do importu równoległego, apteki, punktu aptecznego, działu farmacji szpitalnej lub hurtowni farmaceutycznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Apteka ogólnodostępna i punkt apteczny mogą opatrywać dokument elektroniczny, o którym mowa w ust. 2, certyfikatem do uwierzytelniania danych, o którym mowa w art. 2 pkt 3 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "69ccbdc6212247252b30413056552bc4902fc57d62b9b49868a6986b0d2eafdf",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Minimalne warunki organizacyjno-techniczne umożliwiające przekazywanie danych, o których mowa w § 2 ust. 1 pkt 1, przetwarzanych w systemie są zgodne z wymaganiami określonymi w przepisach wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne."
+    },
+    {
+      "content_hash": "e6cb7a81370db40750f95c4f915919b6edf63df700f23401f888e337e2b1eeaa",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "d13b44ef661acf18baf3738cbf1bee1711b879dd5c5b9f6f80e55ae7c1af1b8c",
   "eli": "DU/2018/1821",
   "metadata": {
     "act_type": "Rozporządzenie",

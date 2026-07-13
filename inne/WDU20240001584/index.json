@@ -1,7 +1,4941 @@
 {
   "address": "WDU20240001584",
-  "articles": [],
-  "content_hash": "f551afc1cdb778b6eb473ac9f095df7612499ea5dcd68c2bc3a65ce6ea6d56e2",
+  "articles": [
+    {
+      "content_hash": "50ce43cc41b5cc1d2539e38c705215ec89060a873866cdcaf0c8026d712b8474",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przekształcania numeracji ksiąg wieczystych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zamieszczania w księdze wieczystej wyniku sprawdzenia zgodności oznaczenia nieruchomości w księdze wieczystej z danymi zawartymi w bazie danych ewidencji gruntów i budynków;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "postępowania w razie wystąpienia przeszkód w migracji księgi wieczystej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa sposób przenoszenia treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym, a w szczególności sposób:"
+    },
+    {
+      "content_hash": "3fbfa32731faef841f5be2baff9345eefd5d073b2e32fc87862d9716d8a2ac43",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "EGiB – należy przez to rozumieć ewidencję gruntów i budynków;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "SWDE – należy przez to rozumieć standard wymiany danych ewidencyjnych, określony w załączniku nr 4 do rozporządzenia Ministra Rozwoju Regionalnego i Budownictwa z dnia 29 marca 2001 r. w sprawie ewidencji gruntów i budynków (Dz. U. z 2019 r. poz. 393) ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "RZHLZ – należy przez to rozumieć rejestr zabezpieczenia hipotecznych listów zastawnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "366edb144973f0399458201827e15f605d80cd09372f0aea04eb9ba4b4593db9",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Numer dotychczasowej księgi wieczystej przekształca się w ten sposób, że numer księgi wieczystej prowadzonej w systemie informatycznym tworzy się jako połączenie kolejno: czteroznakowego kodu wydziału ksiąg wieczystych sądu rejonowego, z którego księga wieczysta została przekazana do ośrodka migracyjnego, numeru dotychczasowej księgi wieczystej oraz cyfry kontrolnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Cyfrę kontrolną wylicza się na podstawie kodu wydziału ksiąg wieczystych sądu rejonowego i numeru dotychczasowej księgi wieczystej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "97e162ad6a2a372f4579104e76cd059874632242f1fba840537e6ace069482b2",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przeniesienia treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym dokonuje się wielkimi literami i przy użyciu dopuszczalnych znaków pisarskich w systemie informatycznym. Wykaz dopuszczalnych znaków pisarskich w systemie informatycznym określa załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przenoszoną treść dotychczasowej księgi wieczystej dostosowuje się do struktury księgi wieczystej prowadzonej w systemie informatycznym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane o podstawach wpisu wskazane w poszczególnych działach dotychczasowej księgi wieczystej przenosi się z zachowaniem chronologii ich naniesienia, bez wskazywania numeru bieżącego wpisu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy zachodzi konieczność przeniesienia z dotychczasowej księgi wieczystej w pojedyncze pole struktury księgi wieczystej prowadzonej w systemie informatycznym więcej niż jednego elementu wpisu lub adnotacji, pole to powtarza się w strukturze księgi wieczystej prowadzonej w systemie informatycznym tyle razy, ile jest elementów wpisu lub adnotacji, tak aby każdy z tych elementów został wpisany w osobnym polu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przepisu ust. 4 nie stosuje się w przypadku, gdy zachodzi potrzeba przeniesienia do struktury księgi wieczystej prowadzonej w systemie informatycznym więcej niż jednego elementu wpisu lub adnotacji, dla którego przewidziano w tej strukturze odrębne pole, rubrykę, podrubrykę, podpole.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Pola niewymagane dla przeniesienia wpisu lub adnotacji pozostawia się niewypełnione.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Przepisy ust. 4 i 6 stosuje się odpowiednio do rubryk, podrubryk i podpól, z tym że w przypadku działu III i IV w strukturze księgi wieczystej prowadzonej w systemie informatycznym powtarza się zestaw rubryk składających się na strukturę działu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "173ba85915c0c54ddba8465ac377bddfe748cbb3e98727e523d61e44d2174a9b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "W systemie informatycznym jednoznacznie identyfikuje się sędziego lub referendarza sądowego zatwierdzającego prawidłowość przeniesienia treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym."
+    },
+    {
+      "content_hash": "e13e1c7637b31a30acb9fb106586cea6acc833c544030674eaaa4626365daf07",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Po przeniesieniu treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym, w ośrodku migracyjnym ksiąg wieczystych, na pierwszej stronie dotychczasowej księgi wieczystej zamieszcza się napis „Księga zapisana w centralnej bazie danych ksiąg wieczystych”."
+    },
+    {
+      "content_hash": "30c11745bf9992faa7d83d9a099e286c66de765cab913f9e5aa0934058b87a94",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryki 0.1 „informacje podstawowe” odpowiednio do pól:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "0",
+          "label": "0.",
+          "points": [],
+          "text": "1.0.1 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "0",
+          "label": "0.",
+          "points": [],
+          "text": "1.0.2 „oznaczenie wydziału” odpowiednio do podpól: – A „nazwa sądu”, – B „siedziba sądu”, – C „kod wydziału”, – D „numer wydziału”, – E „nazwa wydziału”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "0",
+          "label": "0.",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rubryki 0.2 „dane o założeniu księgi wieczystej” odpowiednio do pola:"
+            }
+          ],
+          "text": "1.0.3 „typ księgi”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "0",
+          "label": "0.",
+          "points": [],
+          "text": "2.0.4 „data założenia dotychczasowej księgi wieczystej”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Przenoszenie treści okładki i pierwszej strony dotychczasowej księgi wieczystej"
+      ],
+      "text": "Dane ujawnione na okładce i pierwszej stronie dotychczasowej księgi wieczystej przenosi się do:"
+    },
+    {
+      "content_hash": "16dc1d6d703b75daf16e048c1f5c698b069eb718c7643ba531a7a0c5dfa4e6e2",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Przenoszenie treści okładki i pierwszej strony dotychczasowej księgi wieczystej"
+      ],
+      "text": "Pole 0.2.0.2 „chwila zapisania księgi” w rubryce 0.2 „dane o założeniu księgi wieczystej” wypełniane jest automatycznie z chwilą pierwszego zapisu księgi wieczystej w urządzeniach centralnej bazy danych ksiąg wieczystych."
+    },
+    {
+      "content_hash": "6248504fad3e677fedce0d54b05b19ea3b12cefb8db878381c5d84531bde6c76",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w rubryce 0.2 „dane o założeniu księgi wieczystej”:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "0",
+          "label": "0.",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w rubryce 0.3 „dane o zamknięciu księgi wieczystej”:"
+            }
+          ],
+          "text": "2.0.3 „chwila ujawnienia księgi”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "0",
+          "label": "0.",
+          "points": [],
+          "text": "3.0.1 „chwila zamknięcia księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "0",
+          "label": "0.",
+          "points": [
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w rubryce 0.4 „podstawa zmiany”:"
+            }
+          ],
+          "text": "3.0.2 „podstawa zamknięcia księgi”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "0",
+          "label": "0.",
+          "points": [],
+          "text": "4.0.1 „podstawa zmiany”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Przenoszenie treści okładki i pierwszej strony dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie wypełnia się następujących pól:"
+    },
+    {
+      "content_hash": "1c8a8dffd6e1d88971360efb4e1b8673b44b51bfc3b2b6d89cabe96650f2a2d8",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Przenoszenie treści okładki i pierwszej strony dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie przenosi się danych ujawnionych na okładce lub pierwszej stronie dotychczasowej księgi wieczystej, których nie uwzględniono w strukturze księgi wieczystej prowadzonej w systemie informatycznym."
+    },
+    {
+      "content_hash": "20cb2621db2d5fb2a41e049360600e3a72331416bd5728383f5d6164085c9677",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w rubryce 1.1 „wzmianka w księdze wieczystej”:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "1.0.3 „chwila wykreślenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w podrubryce 1.4.1 „działka ewidencyjna”:"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w rubryce 1.4 „oznaczenie”:"
+            }
+          ],
+          "text": "1.0.4 „omówienie wykreślenia”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "w podrubryce 1.4.2 „budynek”:"
+            }
+          ],
+          "text": "4.1.7 „odłączenie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "w podrubryce 1.4.3 „urządzenie”:"
+            }
+          ],
+          "text": "4.2.12 „odłączenie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.3.4 „odłączenie”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie wypełnia się następujących pól:"
+    },
+    {
+      "content_hash": "bd8af00a4ff2855fd9eecce302915abbcdf4c0aca1f14288837eaa3800169eb6",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Numer bieżący nieruchomości przenosi się zgodnie z numeracją w dotychczasowej księdze wieczystej."
+    },
+    {
+      "content_hash": "c00dfcf170eb6901a584bc3042ebde8706af2503ee460398eb6319f4dab8e20a",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Dane opisujące grunt lub parcelę przenosi się do rubryki 1.9 „komentarz” pola 1.9.0.1 „komentarz do migracji”."
+    },
+    {
+      "content_hash": "b202ccb222446816f5b7c75df01244492fb549448f6c306e4db1cb36fcc0c08c",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Dla ksiąg wieczystych, w których ujawniono więcej niż jedną działkę ewidencyjną lub więcej niż jeden sposób korzystania, dane dotyczące sposobu korzystania przenosi się do rubryki 1.9 „komentarz” pola 1.9.0.1 „komentarz do migracji” podpola A, chyba że z treści dotychczasowej księgi wieczystej jednoznacznie wynika sposób korzystania dla poszczególnych działek ewidencyjnych."
+    },
+    {
+      "content_hash": "30eda230f68beb82554da66492d8054fd3a6577114b7c6893413c82c28853a29",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Dla ksiąg wieczystych, w których ujawniono więcej niż jeden termin użytkowania, dane dotyczące terminu użytkowania przenosi się do rubryki 1.14 „komentarz” pola 1.14.0.1 „komentarz do migracji” podpola A."
+    },
+    {
+      "content_hash": "97553ce9ff4082a287e954d3f84eef1a1f3ed91bd9f7d79da2f9b88d3d0870d3",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Obszar nieruchomości gruntowej przelicza się i przenosi do rubryki 1.5 „obszar” pola 1.5.0.1 „obszar”, z zastosowaniem jednostki określonej w § 62 rozporządzenia Ministra Rozwoju Regionalnego i Budownictwa z dnia 29 marca 2001 r. w sprawie ewidencji gruntów i budynków ."
+    },
+    {
+      "content_hash": "6591e5ba294d19e2c64edc2cf3795bade7f8c24d5bc5e45d02b53d1a68a1cb92",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Do liczby określającej piętro dodaje się „1” i tak otrzymaną wartość przenosi się do rubryki 1.4 „oznaczenie” podrubryki 1.4.4 „lokal” pola 1.4.4.8 „kondygnacja”."
+    },
+    {
+      "content_hash": "1154b5ba832a24b9f58182a3b1bf4ab6a810f94f4d2042b10052e61c3575e8b5",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "W rubryce 1.4 „oznaczenie” w podrubryce 1.4.2 „budynek” pole 1.4.2.15 „części wspólne po wyodrębnieniu lokali” wypełnia się w przypadku, gdy w dotychczasowej księdze wieczystej były ujawnione części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali."
+    },
+    {
+      "content_hash": "05c256011eff4bb180ab12905fbf05a7c80ea6c35d87502a163c6a37f0d536a7",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Jeżeli w dziale I -O w łamie 8 wskazano jako podstawy oznaczenia (sprostowania) nieruchomości dokumenty inne niż wydane przez organ prowadzący ewidencję gruntów i budynków (np. akty notarialne, zaświadczenia spółdzielni, decyzje administracyjne), opisy tych dokumentów przenosi się do rubryki 1.9 „komentarz” pola 1.9.0.1 „komentarz do migracji” podpola A."
+    },
+    {
+      "content_hash": "91fec7e70288d819fe2b8fd296b786660a392ad2ce2765759d705ba3c8d24a97",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 1 „Wzmianka o wniosku” przenosi się do rubryki 1.1 „wzmianka w księdze wieczystej” odpowiednio do pól: 1.1.0.1 „wzmianka”, 1.1.0.2 „chwila zamieszczenia”."
+    },
+    {
+      "content_hash": "629034789331c2f31581a7a9cf45d748db97ae84b2d80e949f7c4cf236a36c76",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 2 „Numer nieruchomości” przenosi się do rubryki 1.2 „numer nieruchomości” do pola: 1.2.0.1 „numer bieżący nieruchomości”."
+    },
+    {
+      "content_hash": "c7b11d5bd37afce15ebfa8777d5ddce01ddde5456e06a1c07ace99749dd7b843",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "W księdze wieczystej prowadzonej w systemie informatycznym wprowadza się numer położenia nieruchomości w rubryce 1.3 „położenie” w polu 1.3.0.1 „numer porządkowy”."
+    },
+    {
+      "content_hash": "97d722bb17d02027a059695b1272269e051b61bb61d2f4e242c594a7ba961514",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryki 1.3 „położenie” odpowiednio do pól:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "3.0.2 „województwo”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "3.0.3 „powiat”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "3.0.4 „gmina”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "3.0.5 „miejscowość”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla nieruchomości gruntowej do podrubryki 1.4.1 „działka ewidencyjna” odpowiednio do pól:"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rubryki 1.4 „oznaczenie” odpowiednio:"
+            }
+          ],
+          "text": "3.0.6 „dzielnica”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla nieruchomości budynkowej lub prawa do domu jednorodzinnego w spółdzielni mieszkaniowej do podrubryki"
+            }
+          ],
+          "text": "4.1.5 „ulica”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2 „budynek” odpowiednio do pól:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla nieruchomości lokalowej, własnościowego spółdzielczego prawa do lokalu mieszkalnego, spółdzielczego prawa do lokalu użytkowego do podrubryki 1.4.4 „lokal” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.2.4 „dane adresowe” odpowiednio do podpól: – A „ulica (aleja, plac)”, – B „numer budynku”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.4.2 „ulica”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.4.3 „numer budynku”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 3 „Położenie” przenosi się do:"
+    },
+    {
+      "content_hash": "5ed9b31b10400eed2de2de6f317eebe0e44e21f04179cbdca5c7eac3f582a2fe",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "W księdze wieczystej prowadzonej w systemie informatycznym wprowadza się w rubryce 1.4 „oznaczenie” w podrubryce: 1.4.1 „działka ewidencyjna”, 1.4.2 „budynek”, 1.4.3 „urządzenie” w polu 1.4.1.4, 1.4.2.3, 1.4.3.2 „położenie” – numer porządkowy położenia zapisanego w rubryce 1.3 „położenie” w polu 1.3.0.1 „numer porządkowy”."
+    },
+    {
+      "content_hash": "69d119a44933c4626375ba434b31acbd052d523f57874af9898c3ed172355f51",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla nieruchomości gruntowej do podrubryki 1.4.1 „działka ewidencyjna” odpowiednio do pól:"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryki 1.4 „oznaczenie” odpowiednio:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.1.1 „identyfikator działki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.1.2 „numer działki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla nieruchomości budynkowej lub prawa do domu jednorodzinnego w spółdzielni mieszkaniowej do podrubryki"
+            }
+          ],
+          "text": "4.1.3 „obręb ewidencyjny” odpowiednio do podpól: – A „numer obrębu”, – B „nazwa obrębu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2 „budynek” odpowiednio do pól:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.1 „identyfikator budynku”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.2 „identyfikator działki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.5 „liczba kondygnacji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.6 „liczba samodzielnych lokali”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.7 „powierzchnia użytkowa budynku”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.10 „nieruchomość, na której usytuowany jest budynek”, odpowiednio do podpól: – A „numer księgi wieczystej”, – B „numer obrębu ewidencyjnego”, – C „numer działki ewidencyjnej”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla nieruchomości lokalowej, własnościowego spółdzielczego prawa do lokalu mieszkalnego lub spółdzielczego prawa do lokalu użytkowego do podrubryki 1.4.4 „lokal” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.2.11 „odrębność”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.4.1 „identyfikator lokalu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.4.4 „numer lokalu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.4.6 „opis lokalu” odpowiednio do podpól: – A „rodzaj izby”, – B „liczba izb”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.4.7 „opis pomieszczeń przynależnych” odpowiednio do podpól: – A „rodzaj pomieszczenia”, – B „liczba pomieszczeń”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.4.8 „kondygnacja”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.4.10 „nieruchomość zabudowana budynkiem” odpowiednio do podpól: – A „numer księgi wieczystej”, – B „numer obrębu”, – C „numer działki ewidencyjnej”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rubryki 1.7 „podstawa oznaczenia (sprostowania)” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.4.11 „odrębność”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.1 „podstawa oznaczenia (sprostowania)”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.6 „numer księgi”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 4 „Mapa i opis” przenosi się do:"
+    },
+    {
+      "content_hash": "1c900f8f5ff650c8596f5783a2223c718cc26d63166b5cbc0d708d989419efd1",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla działki ewidencyjnej do podrubryki 1.4.1 „działka ewidencyjna” odpowiednio do pola:"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryki 1.4 „oznaczenie” odpowiednio:"
+            }
+          ],
+          "text": "Dla nieruchomości gruntowej wpisy z łamu 5 „Sposób korzystania” przenosi się do:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla budynku do podrubryki 1.4.2 „budynek” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.1.6 „sposób korzystania”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.1 „identyfikator budynku”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.2 „identyfikator działki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.4 „dane adresowe” odpowiednio do podpól: – A „ulica (aleja, plac)”, – B „numer budynku”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.5 „liczba kondygnacji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.6 „liczba samodzielnych lokali”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.7 „powierzchnia użytkowa budynku”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.8 „przeznaczenie budynku”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.10 „dalszy opis budynku”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.11 „odrębność”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla urządzenia do podrubryki 1.4.3 „urządzenie” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.2.15 „części wspólne po wyodrębnieniu lokali”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.3.1 „identyfikator działki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla budynków i urządzeń do rubryki 1.7 „podstawa oznaczenia (sprostowania)” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.3.3 „opis”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.1 „podstawa oznaczenia (sprostowania)”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dla gruntu oddanego w użytkowanie wieczyste do rubryki 1.11 „spis praw” odpowiednio do podrubryki 1.11.2 „prawo użytkowania wieczystego” do pól:"
+            }
+          ],
+          "text": "7.0.6 „numer księgi”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "11.2.1 „okres użytkowania”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "11.2.2 „sposób korzystania”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dla nieruchomości budynkowej lub prawa do domu jednorodzinnego w spółdzielni mieszkaniowej wpisy z łamu 5 „Sposób korzystania” przenosi się do rubryki 1.4 „oznaczenie” podrubryki 1.4.2 „budynek” pola 1.4.2.8 „przeznaczenie budynku”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dla nieruchomości lokalowej, własnościowego spółdzielczego prawa do lokalu mieszkalnego lub spółdzielczego prawa do lokalu użytkowego wpisy z łamu 5 „Sposób korzystania” przenosi się do rubryki 1.4 „oznaczenie” odpowiednio do podrubryki 1.4.4 „lokal” odpowiednio do pola 1.4.4.5 „przeznaczenie lokalu”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "360126d2f3161393ab8d7899deb0c7e48af66feefcb20899ce66c6a2c57a2f81",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 6 „Obszar” przenosi się do rubryki 1.5 „obszar” do pola 1.5.0.1 „obszar”."
+    },
+    {
+      "content_hash": "362c0308608f4e6df934c962f4b932c81b7cb99fb8ec50594ac8491de54363aa",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie przenosi się wpisów z łamu 7 „Do bieżącego numeru nieruchomości”."
+    },
+    {
+      "content_hash": "9e2258318909c83a5e9b7fee1398f221f54779fb7779a0d133c655105bb180c9",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryki 0.2 „dane o założeniu księgi wieczystej” odpowiednio do pola:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "0",
+          "label": "0.",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rubryki 1.7 „podstawa oznaczenia (sprostowania)” odpowiednio do pól:"
+            }
+          ],
+          "text": "2.0.1 „stan w czasie założenia”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.1 „podstawa oznaczenia (sprostowania)”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.2 „data sporządzenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.3 „nazwa organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.4 „siedziba organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "7.0.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do podrubryki 1.8.1 „dane o wniosku” odpowiednio do pól:"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rubryki 1.8 „dane o wniosku i chwili wpisu” odpowiednio:"
+            }
+          ],
+          "text": "7.0.6 „numer księgi”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "8.1.1 „chwila wpływu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "8.1.2 „rodzaj dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "8.1.3 „numer dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "8.1.4 „czy z urzędu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "8.1.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "do podrubryki 1.8.2 „chwila wpisu” do pola:"
+            }
+          ],
+          "text": "8.1.6 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla wpisu, który dotyczy działki ewidencyjnej przyłączonej do nieruchomości, do podrubryki 1.4.1 „działka ewidencyjna” odpowiednio do pola 1.4.1.8 „przyłączenie” odpowiednio do podpól: – A „numer księgi wieczystej”, – B „obszar”,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dla wpisu, który wskazuje księgę zaginioną, zniszczoną, dawną lub zbiór dokumentów, do podrubryki 1.4.1 „działka ewidencyjna” odpowiednio do pola 1.4.1.9 „numer księgi zaginionej, zniszczonej, dawnej, zbioru dokumentów” odpowiednio do podpól: – A „numer księgi zaginionej”, – B „numer księgi zniszczonej”, – C „numer księgi dawnej”, – D „oznaczenie zbioru dokumentów”,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dla wpisu, który dotyczy budynku przyłączonego do nieruchomości, dodatkowo do podrubryki 1.4.2 „budynek” odpowiednio do pola:"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rubryki 1.4 „oznaczenie” odpowiednio:"
+            }
+          ],
+          "text": "8.2.1 „chwila wpisu”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla wpisu, który dotyczy lokalu wyodrębnionego z budynku, do podrubryki 1.4.2 „budynek” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.2.13 „przyłączenie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.2.14 „informacja o wyodrębnionych lokalach” odpowiednio do podpól: – A „numer lokalu”, – B „numer księgi wieczystej”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "dla wpisu, który dotyczy urządzenia przyłączonego do nieruchomości, do podrubryki 1.4.3 „urządzenie” odpowiednio do pola:"
+            }
+          ],
+          "text": "4.2.15 „części wspólne po wyodrębnieniu lokali”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": "dla wpisu, który dotyczy lokalu przyłączonego do nieruchomości, dodatkowo do podrubryki 1.4.4 „lokal” odpowiednio do pola:"
+            }
+          ],
+          "text": "4.3.5 „przyłączenie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4.4.9 „przyłączenie”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 8 „Stan w czasie założenia księgi wieczystej, przyłączenia i odłączenia” przenosi się do:"
+    },
+    {
+      "content_hash": "bf20ed13191b2c878dc682e96700efc62809effc0b4228cc0a9348b5047a292a",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w polu: 1.6.0.1 „zgodność” – znacznik weryfikacji danych wpisanych w dziale I- O księgi wieczystej z danymi zawartymi w ewidencji gruntów i budynków (Z – zgodny, N – niezgodny, B – brak możliwości sprawdzenia zgodności), według stanu na ostatni dzień minionego kwartału, dostępnych w formacie SWDE;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w polu 1.6.0.2 „chwila sprawdzenia” – data, godzina i minuta sprawdzenia zgodności danych zawartych w księdze wieczystej z danymi ewidencji gruntów i budynków;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w polu 1.6.0.3 „wersja bazy EGiB” – data ostatniej aktualizacji stanu bazy danych EGiB, z którą dokonywana jest weryfikacja danych wpisanych w dziale I- O."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "W rubryce 1.6 „zgodność z danymi ewidencji gruntów i budynków” wpisuje się:"
+    },
+    {
+      "content_hash": "7f84e75bd2161bffde0a08312416a013e623dcc9456fbc2cfa8566d909e07881",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy lub części wpisów, ujawnione w dziale I- O dotychczasowej księgi wieczystej, które zawierają treść nieobjętą strukturą księgi wieczystej, a także projekty wpisów ujawnione w tym dziale przenosi się do rubryki 1.9 „komentarz”, pola 1.9.0.1 „komentarz do migracji”, podpola A."
+    },
+    {
+      "content_hash": "2447247d0c7012964a4e3688910d03a64f9e189c1e74baa20cc439adb72b1c41",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Ostatni numer bieżący nieruchomości, przeniesiony do rubryki 1.2 „numer nieruchomości”, pola 1.2.0.1 „numer bieżący nieruchomości” przenosi się dodatkowo do rubryki 1.9 „komentarz”, pola 1.9.0.1 „komentarz do migracji”, podpola B."
+    },
+    {
+      "content_hash": "c06ced69fa2c36048a610498c9ded5c4ce1648cf9d0c2832b47d28b4b9b878fd",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w rubryce 1.10 „wzmianka w księdze wieczystej”:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "10.0.3 „chwila wykreślenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w rubryce 1.11 „spis praw”:"
+            }
+          ],
+          "text": "10.0.4 „omówienie wykreślenia”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "11.1.7 „rodzaj zmiany”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie wypełnia się następujących pól:"
+    },
+    {
+      "content_hash": "4fb79e282dd131859af299ebb55215d50cf8a7bd2a045d811791b67611369dcf",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Numer bieżący wpisu przenosi się zgodnie z numeracją w dotychczasowej księdze wieczystej."
+    },
+    {
+      "content_hash": "7a85d92ed27b7e48444d3ab27c8bef04e8917e30237cc5cb0f5e6e34b35fcd7b",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Pole 1.11.1.2 „napis” w rubryce 1.11 „spis praw” wypełnia się w przypadku, gdy w dziale I -O ujawniono oddanie gruntu w użytkowanie wieczyste, ujawniono na takim gruncie budynek stanowiący odrębny od gruntu przedmiot własności lub urządzenie stanowiące odrębny przedmiot własności."
+    },
+    {
+      "content_hash": "4b6aad9d3c12e1e888b20b562bc608ec528482d718321cbc6656d667ceb61323",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 1 „Wzmianka o wniosku” przenosi się do rubryki 1.10 „wzmianka w księdze wieczystej” odpowiednio do pól: 1.10.0.1 „wzmianka”, 1.10.0.2 „chwila zamieszczenia”."
+    },
+    {
+      "content_hash": "0969cb171846be1734bfd75cc5c90136df377ad203c270aafaea64fd51712f66",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 2 „Numer bieżący wpisu” przenosi się do rubryki 1.11 „spis praw” podrubryki 1.11.1 „spis praw związanych z własnością” odpowiednio do pola: 1.11.1.1 „numer prawa”."
+    },
+    {
+      "content_hash": "92df7afccaf77f1bb91cc20214dcc4eb64e977fcc201314e7d296fb60e9d9891",
+      "key": "38",
+      "label": "§ 38.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do podrubryki 1.11.1 „spis praw związanych z własnością” odpowiednio do pól:"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryki 1.11 „spis praw” odpowiednio:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "11.1.2 „napis”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "11.1.3 „rodzaj prawa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "11.1.4 „treść prawa” – dla prawa związanego z własnością nieruchomości, prawem użytkowania wieczystego lub własnościowym spółdzielczym prawem do lokalu mieszkalnego, spółdzielczym prawem do lokalu użytkowego lub prawem do domu jednorodzinnego w spółdzielni mieszkaniowej,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "11.1.5 „księga powiązana” – dla prawa związanego z własnością nieruchomości ujawnionej w innej księdze wieczystej odpowiednio do podpól: – A „numer księgi wieczystej”, – B „numer wpisu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla własnościowego spółdzielczego prawa do lokalu mieszkalnego, spółdzielczego prawa do lokalu użytkowego lub prawa do domu jednorodzinnego w spółdzielni mieszkaniowej do podrubryki 1.11.3 „opisanie spółdzielni mieszkaniowej” odpowiednio do pól:"
+            }
+          ],
+          "text": "11.1.6 „udział związany” – dla udziału właściciela lokalu w nieruchomości wspólnej odpowiednio do podpól: – A „wielkość udziału w nieruchomości wspólnej, którą stanowi grunt oraz części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali”, – B „ wielkość udziału w nieruchomości wspólnej, którą stanowi prawo użytkowania wieczystego oraz części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali”, – C „numer księgi wieczystej”, – D „numer udziału w prawie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "11.3.1 „nazwa spółdzielni mieszkaniowej”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "11.3.2 „siedziba spółdzielni mieszkaniowej”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla prawa do domu jednorodzinnego w spółdzielni mieszkaniowej dodatkowo do podrubryki 1.4.2 „budynek” odpowiednio do pola:"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rubryki 1.4 „oznaczenie” odpowiednio:"
+            }
+          ],
+          "text": "11.3.3 „REGON spółdzielni mieszkaniowej”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla własnościowego spółdzielczego prawa do lokalu mieszkalnego lub spółdzielczego prawa do lokalu użytkowego dodatkowo do podrubryki 1.4.4 „lokal” odpowiednio do pola:"
+            }
+          ],
+          "text": "4.2.4 „dane adresowe” odpowiednio do podpola: – B „numer budynku”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla aktu notarialnego, który stanowi podstawę wpisu, do podrubryki 1.12.1 „akt notarialny” odpowiednio do pól:"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rubryki 1.12 „podstawa wpisu” odpowiednio do podrubryk:"
+            }
+          ],
+          "text": "4.4.4 „numer lokalu”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.1.1 „tytuł aktu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.1.2 „numer rep A”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.1.3 „data sporządzenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.1.4 „imię pierwsze”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.1.5 „imię drugie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.1.6 „nazwisko/pierwszy człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.1.7 „drugi człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.1.8 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.1.9 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla decyzji administracyjnej, która stanowi podstawę wpisu, do podrubryki 1.12.2 „decyzja administracyjna” odpowiednio do pól:"
+            }
+          ],
+          "text": "12.1.10 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.2.1 „przedmiot decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.2.2 „numer decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.2.3 „data wydania decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.2.4 „oznaczenie organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.2.5 „siedziba organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.2.6 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla orzeczenia sądu, które stanowi podstawę wpisu, do podrubryki 1.12.3 „orzeczenie sądu” odpowiednio do pól:"
+            }
+          ],
+          "text": "12.2.7 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.3.1 „rodzaj i przedmiot orzeczenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.3.2 „sygnatura akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.3.3 „data wydania orzeczenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.3.4 „nazwa sądu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.3.5 „siedziba sądu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.3.6 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla innej podstawy wpisu do podrubryki 1.12.4 „inna podstawa” odpowiednio do pól:"
+            }
+          ],
+          "text": "12.3.7 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.4.1 „wskazanie podstawy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.4.2 „sygnatura”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.4.3 „data wydania”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.4.4 „wystawca”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "12.4.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do podrubryki 1.13.1 „dane o wniosku” odpowiednio do pól:"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rubryki 1.13 „dane o wniosku i chwili wpisu” odpowiednio:"
+            }
+          ],
+          "text": "12.4.6 „numer księgi”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "13.1.1 „chwila wpływu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "13.1.2 „rodzaj dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "13.1.3 „numer dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "13.1.4 „czy z urzędu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "13.1.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "do podrubryki 1.13.2 „chwila wpisu” odpowiednio do pól:"
+            }
+          ],
+          "text": "13.1.6 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "13.2.1 „chwila wpisu”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 3 „Oznaczenie prawa” i łamu 4 „Zmiany” przenosi się do:"
+    },
+    {
+      "content_hash": "635ca1c872c825c6d5edd603104c9a03ea257e0808574a1c10adb71dc3f194b9",
+      "key": "39",
+      "label": "§ 39.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie przenosi się wpisów z łamu 5 „Wykreślenia”."
+    },
+    {
+      "content_hash": "7cb6b931ae395ba15dea476a7790bfa2f0f838d8bffc0b038286f80c9e7e288f",
+      "key": "40",
+      "label": "§ 40.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy lub części wpisów, ujawnione w dziale I- Sp dotychczasowej księgi wieczystej, które zawierają treść nieobjętą strukturą księgi wieczystej, prowadzonej w systemie informatycznym, a także projekty wpisów zamieszczone w tym dziale, przenosi się do rubryki 1.14 „komentarz”, pola 1.14.0.1 „komentarz do migracji”, podpola A."
+    },
+    {
+      "content_hash": "3edbc0dfcd61b0df330ad134a48ed35d6b8b35cb2ac3307bf389604750f5ca4c",
+      "key": "41",
+      "label": "§ 41.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Ostatni numer bieżący wpisu ujawnionego w dotychczasowej księdze wieczystej przenosi się do rubryki 1.14 „komentarz”, pola 1.14.0.1 „komentarz do migracji”, podpola B również w przypadku, gdy jest to numer wykreślonego prawa."
+    },
+    {
+      "content_hash": "3a4f6a1a70d697743ce417352a21a4ec1e51ffacf482467e90292953c35445f3",
+      "key": "42",
+      "label": "§ 42.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przenoszenie treści działu I dotychczasowej księgi wieczystej"
+      ],
+      "text": "Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 1.9 „komentarz”, pola 1.9.0.1 „komentarz do migracji”, podpola A lub do rubryki 1.14 „komentarz”, pola 1.14.0.1 „komentarz do migracji”, podpola A."
+    },
+    {
+      "content_hash": "8c13c73553448defa90b54b54c1ee8aac0378b54d12b14ded36fbabba4a88738",
+      "key": "43",
+      "label": "§ 43.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie wypełnia się następujących pól w rubryce 2.1 „wzmianka w księdze wieczystej”: 2.1.0.3 „chwila wykreślenia”, 2.1.0.4 „omówienie wykreślenia”."
+    },
+    {
+      "content_hash": "c393fb7974e3f98a998f1c21f9e03f8d265e9f2923e8f401997bbd7d62ce291f",
+      "key": "44",
+      "label": "§ 44.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Pola: 2.3.0.2 i 2.4.1.1 „napis” odpowiednio w rubryce: 2.3 „właściciel wyodrębnionego lokalu” i 2.4 „użytkownik wieczysty” w podrubryce 2.4.1 „napis” wypełnia się tylko w przypadku, gdy w dotychczasowej księdze wieczystej, w dziale I -O, ujawniono oddanie gruntu w użytkowanie wieczyste, ujawniono na takim gruncie budynek stanowiący odrębny od gruntu przedmiot własności lub urządzenie stanowiące odrębny przedmiot własności."
+    },
+    {
+      "content_hash": "94996d1310345954d6d925c50d95d98feebdfa1f057091314a98214af05d4020",
+      "key": "45",
+      "label": "§ 45.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wielkości udziałów we współwłasności, współużytkowaniu wieczystym lub współuprawnieniu oznaczone ułamkiem dziesiętnym przelicza się i wyraża ułamkiem zwykłym."
+    },
+    {
+      "content_hash": "0ea86657c1dfb643c13667bdefe8d9fa32e0fbd06cd9ab0ce9389a634120ce56",
+      "key": "46",
+      "label": "§ 46.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wielkość udziałów w prawie przelicza się przez sprowadzenie do wspólnego mianownika."
+    },
+    {
+      "content_hash": "ccd37faad5c54c055c596c8c7d23ae527a6dfa8ee651428734fe91104c0739ad",
+      "key": "47",
+      "label": "§ 47.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 1 „Wzmianka o wniosku” przenosi się do rubryki 2.1 „wzmianka w księdze wieczystej” odpowiednio do pól: 2.1.0.1 „wzmianka”, 2.1.0.2 „chwila zamieszczenia”."
+    },
+    {
+      "content_hash": "7d17bb5ada7a77578f8f9cd2d9403d30d07dd274366847734b481f70da3f43c9",
+      "key": "48",
+      "label": "§ 48.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie przenosi się wpisów z łamu 2 „Numer bieżący wpisu”."
+    },
+    {
+      "content_hash": "404b36a0ae7829a17be450fdf000814127a728ec85cd4c08ba6d2153226844dc",
+      "key": "49",
+      "label": "§ 49.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "2.2 „właściciel”, odpowiednio w podrubryce: 2.2.2 „Skarb Państwa”, 2.2.3 „jednostka samorządu terytorialnego (związek międzygminny)”, 2.2.4 „inna osoba prawna”, 2.2.5 „osoba fizyczna”, w polach: 2.2.2.1, 2.2.3.1, 2.2.4.1,"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "2.4 „użytkownik wieczysty”, odpowiednio w podrubryce: 2.4.3 „Skarb Państwa”, 2.4.4 „jednostka samorządu terytorialnego (związek międzygminny)”, 2.4.5 „inna osoba prawna”, 2.4.6 „osoba fizyczna”, w polu: 2.4.3.1, 2.4.4.1,"
+            }
+          ],
+          "text": "2.5.1 „udział w prawie”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "2.5 „uprawniony”, odpowiednio w podrubryce: 2.5.2 „Skarb Państwa”, 2.5.3 „jednostka samorządu terytorialnego (związek międzygminny)”, 2.5.4 „inna osoba prawna”, 2.5.5 „osoba fizyczna”, w polu: 2.5.2.1, 2.5.3.1, 2.5.4.1,"
+            }
+          ],
+          "text": "4.5.1, 2.4.6.1 „udział w prawie”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.5.1 „udział w prawie”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "W księdze wieczystej wprowadza się wskazanie na numer udziału w prawie w rubrykach:"
+    },
+    {
+      "content_hash": "3ba057d0350161f6b86cff2203eb73f4b9f23dbfdcff3cd8bf8b1d0c45c05bde",
+      "key": "50",
+      "label": "§ 50.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "2.2 „właściciel”, 2.4 „użytkownik wieczysty”, 2.5 „uprawniony”, odpowiednio w podrubryce: 2.2.1, 2.4.2, 2.5.1 „udział”, odpowiednio w polu: 2.2.1.1, 2.4.2.1, 2.5.1.1 „numer udziału w prawie”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "2.3 „właściciel wyodrębnionego lokalu”, w polu: 2.3.0.1 „numer udziału w prawie”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "W księdze wieczystej wprowadza się numer udziału w prawie w rubrykach:"
+    },
+    {
+      "content_hash": "7a5d4592f8a0396720ab87b23ff3e423af2aa574c1fbce8ebb85987943d56d92",
+      "key": "51",
+      "label": "§ 51.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do podrubryki 2.2.1 „udział” odpowiednio do pól:"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla prawa własności lub współwłasności do rubryki 2.2 „właściciel” odpowiednio:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.1.2 „wielkość udziału”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla Skarbu Państwa jako właściciela lub współwłaściciela nieruchomości gruntowej, budynkowej lub lokalowej do podrubryki 2.2.2 „Skarb Państwa” odpowiednio do pól:"
+            }
+          ],
+          "text": "2.1.3 „rodzaj wspólności”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.2.2 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.2.3 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.2.4 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla jednostki samorządu terytorialnego (związku międzygminnego) jako właściciela lub współwłaściciela nieruchomości gruntowej, budynkowej lub lokalowej do podrubryki 2.2.3 „jednostka samorządu terytorialnego (związek międzygminny)” odpowiednio do pól:"
+            }
+          ],
+          "text": "2.2.5 „rola instytucji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.3.2 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.3.3 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.3.4 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.3.5 „nazwa uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.3.6 „siedziba uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla innej osoby prawnej lub jednostki organizacyjnej niebędącej osobą prawną, której ustawa przyznaje zdolność prawną, jako właściciela lub współwłaściciela nieruchomości gruntowej, budynkowej lub lokalowej do podrubryki 2.2.4 „inna osoba prawna” odpowiednio do pól:"
+            }
+          ],
+          "text": "2.3.7 „REGON uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.4.2 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.4.3 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.4.4 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "dla osoby fizycznej jako właściciela lub współwłaściciela nieruchomości gruntowej, budynkowej lub lokalowej do podrubryki 2.2.5 „osoba fizyczna” odpowiednio do pól:"
+            }
+          ],
+          "text": "2.4.5 „stan przejściowy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.5.2 „imię pierwsze”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.5.3 „imię drugie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.5.4 „nazwisko/pierwszy człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.5.5 „drugi człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.5.6 „imię ojca”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "2.5.7 „imię matki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do podrubryki 2.4.2 „udział” odpowiednio do pól:"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla prawa użytkowania wieczystego lub współużytkowania wieczystego do rubryki 2.4 „użytkownik wieczysty” odpowiednio:"
+            }
+          ],
+          "text": "2.5.8 „PESEL”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.2.2 „wielkość udziału”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "do podrubryki 2.4.1 „napis” do pola:"
+            }
+          ],
+          "text": "4.2.3 „rodzaj wspólności”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla Skarbu Państwa jako użytkownika wieczystego lub współużytkownika wieczystego do podrubryki 2.4.3 „Skarb Państwa” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.1.1 „napis”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.3.2 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.3.3 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.3.4 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla jednostki samorządu terytorialnego (związku międzygminnego) jako użytkownika wieczystego lub współużytkownika wieczystego do podrubryki 2.4.4 „jednostka samorządu terytorialnego (związek międzygminny)” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.3.5 „rola instytucji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.4.2 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.4.3 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.4.4 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.4.5 „nazwa uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.4.6 „siedziba uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "dla innej osoby prawnej lub jednostki organizacyjnej niebędącej osobą prawną, której ustawa przyznaje zdolność prawną, jako użytkownika wieczystego lub współużytkownika wieczystego, do podrubryki 2.4.5 „inna osoba prawna” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.4.7 „REGON uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.5.2 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.5.3 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.5.4 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": "dla osoby fizycznej jako użytkownika wieczystego lub współużytkownika wieczystego do podrubryki 2.4.6 „osoba fizyczna” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.5.5 „stan przejściowy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.6.2 „imię pierwsze”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.6.3 „imię drugie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.6.4 „nazwisko/pierwszy człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.6.5 „drugi człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.6.6 „imię ojca”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4.6.7 „imię matki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do podrubryki 2.5.1 „udział” odpowiednio do pól:"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dla własnościowego spółdzielczego prawa do lokalu mieszkalnego, spółdzielczego prawa do lokalu użytkowego lub prawa do domu jednorodzinnego w spółdzielni mieszkaniowej do rubryki 2.5 „uprawniony” odpowiednio:"
+            }
+          ],
+          "text": "4.6.8 „PESEL”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.1.2 „wielkość udziału”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla Skarbu Państwa jako uprawnionego lub współuprawnionego z tytułu własnościowego spółdzielczego prawa do lokalu mieszkalnego, spółdzielczego prawa do lokalu użytkowego lub prawa do domu jednorodzinnego w spółdzielni mieszkaniowej do podrubryki 2.5.2 „Skarb Państwa” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.1.3 „rodzaj wspólności”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.2.2 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.2.3 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.2.4 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla jednostki samorządu terytorialnego (związku międzygminnego) jako uprawnionego lub współuprawnionego z tytułu własnościowego spółdzielczego prawa do lokalu mieszkalnego, spółdzielczego prawa do lokalu użytkowego lub prawa do domu jednorodzinnego w spółdzielni mieszkaniowej do podrubryki 2.5.3 „jednostka samorządu terytorialnego (związek międzygminny)” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.2.5 „rola instytucji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.3.2 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.3.3 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla innej osoby prawnej lub jednostki organizacyjnej niebędącej osobą prawną, której ustawa przyznaje zdolność prawną, jako uprawnionego lub współuprawnionego z tytułu własnościowego spółdzielczego prawa do lokalu mieszkalnego, spółdzielczego prawa do lokalu użytkowego lub prawa do domu jednorodzinnego w spółdzielni mieszkaniowej, do podrubryki 2.5.4 „inna osoba prawna” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.3.4 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.4.2 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.4.3 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.4.4 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "dla osoby fizycznej jako uprawnionego lub współuprawnionego z tytułu własnościowego spółdzielczego prawa do lokalu mieszkalnego, spółdzielczego prawa do lokalu użytkowego lub prawa do domu jednorodzinnego w spółdzielni mieszkaniowej do podrubryki 2.5.5 „osoba fizyczna” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.4.5 „stan przejściowy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.5.2 „imię pierwsze”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.5.3 „imię drugie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.5.4 „nazwisko/pierwszy człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.5.5 „drugi człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.5.6 „imię ojca”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5.5.7 „imię matki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dla udziału właściciela wyodrębnionego lokalu do rubryki 2.3 „właściciel wyodrębnionego lokalu” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.5.8 „PESEL”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "3.0.2 „napis”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "3.0.3 „wielkość udziału” odpowiednio do podpól: – A „wielkość udziału w nieruchomości wspólnej, którą stanowi grunt oraz części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali”, – B „wielkość udziału w nieruchomości wspólnej, którą stanowi prawo użytkowania wieczystego oraz części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "3.0.4 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "3.0.5 „numer lokalu”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 3 „Właściciel” przenosi się:"
+    },
+    {
+      "content_hash": "db379c9668f3330853de9bb09c3ff162bbd42fe818eb83c68746d7d4baa049ba",
+      "key": "52",
+      "label": "§ 52.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie przenosi się wpisów z łamu 4 „Numer bieżący nieruchomości”."
+    },
+    {
+      "content_hash": "3bd2811e368d21f5e3e3711c10993b2545365036f5f90585b3f8cc5479682b9a",
+      "key": "53",
+      "label": "§ 53.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla aktu notarialnego, który stanowi podstawę nabycia, do podrubryki 2.6.1 „akt notarialny” odpowiednio do pól:"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryki 2.6 „podstawa nabycia” odpowiednio:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.1.1 „tytuł aktu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.1.2 „numer rep A”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.1.3 „data sporządzenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.1.4 „imię pierwsze”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.1.5 „imię drugie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.1.6 „nazwisko/pierwszy człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.1.7 „drugi człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.1.8 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.1.9 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla decyzji administracyjnej, która stanowi podstawę nabycia, do podrubryki 2.6.2 „decyzja administracyjna” odpowiednio do pól:"
+            }
+          ],
+          "text": "6.1.10 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.2.1 „przedmiot decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.2.2 „numer decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.2.3 „data wydania decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.2.4 „oznaczenie organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.2.5 „siedziba organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.2.6 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla orzeczenia sądu, które stanowi podstawę nabycia, do podrubryki 2.6.3 „orzeczenie sądu” odpowiednio do pól:"
+            }
+          ],
+          "text": "6.2.7 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.3.1 „rodzaj i przedmiot orzeczenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.3.2 „sygnatura akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.3.3 „data wydania orzeczenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.3.4 „nazwa sądu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.3.5 „siedziba sądu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.3.6 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla innej podstawy nabycia do podrubryki 2.6.4 „inna podstawa” odpowiednio do pól:"
+            }
+          ],
+          "text": "6.3.7 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.4.1 „wskazanie podstawy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.4.2 „sygnatura”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.4.3 „data wydania”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.4.4 „wystawca”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6.4.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do podrubryki 2.7.1 „dane o wniosku” odpowiednio do pól:"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rubryki 2.7 „dane o wniosku i chwili wpisu” odpowiednio:"
+            }
+          ],
+          "text": "6.4.6 „numer księgi”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "7.1.1 „chwila wpływu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "7.1.2 „rodzaj dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "7.1.3 „numer dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "7.1.4 „czy z urzędu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "7.1.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "do podrubryki 2.7.2 „chwila wpisu” do pola:"
+            }
+          ],
+          "text": "7.1.6 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "7.2.1 „chwila wpisu”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 5 „Podstawa nabycia” przenosi się do:"
+    },
+    {
+      "content_hash": "bf03af88ed6b3fd3680721c8493d712f4ffaf8f28e4f9ad5de7646e47d0303b3",
+      "key": "54",
+      "label": "§ 54.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy lub części wpisów, ujawnione w dziale II dotychczasowej księgi wieczystej, które zawierają treść nieobjętą strukturą księgi wieczystej, a także projekty wpisów zamieszczone w tym dziale przenosi się do rubryki 2.8 „komentarz”, pola 2.8.0.1 „komentarz do migracji”, podpola A."
+    },
+    {
+      "content_hash": "d300fd225a6ae95fad10ec3aa4e11eb153e05ac3edc547fda7067d619b0152d9",
+      "key": "55",
+      "label": "§ 55.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przenoszenie treści działu II dotychczasowej księgi wieczystej"
+      ],
+      "text": "Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 2.8 „komentarz”, pola 2.8.0.1 „komentarz do migracji”, podpola A."
+    },
+    {
+      "content_hash": "a30772ca63aa9866e7844ff5c4fda4266a484b1a630f555902108ea28e327ef6",
+      "key": "56",
+      "label": "§ 56.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w rubryce 3.1 „wzmianka w księdze wieczystej”:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "1.0.3 „chwila wykreślenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w rubryce 3.4 „treść wpisu”: w podrubryce 3.4.1 „treść prawa, roszczenia, ograniczenia, ostrzeżenia”:"
+            }
+          ],
+          "text": "1.0.4 „omówienie wykreślenia”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.1.7 „rodzaj zmiany”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie wypełnia się następujących pól:"
+    },
+    {
+      "content_hash": "53a7618718644b0172bed13ed11ea85736dd8b875efbc2a6dd18c03ffc03a9a5",
+      "key": "57",
+      "label": "§ 57.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Numer bieżący wpisu przenosi się zgodnie z numeracją w dotychczasowej księdze wieczystej do pola 3.2.0.1 „numer wpisu” w rubryce 3.2 „numer wpisu”."
+    },
+    {
+      "content_hash": "ba545ab98ae6a3f0b49627cad5a8c74ebc0b5e9e24c5df99b2dfbe2b299eba7e",
+      "key": "58",
+      "label": "§ 58.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Pole 3.3.0.1 „napis” w rubryce 3.3 „napis” wypełnia się w przypadku, gdy w dotychczasowej księdze wieczystej, w dziale I- O, ujawniono oddanie gruntu w użytkowanie wieczyste, ujawniono na takim gruncie budynek stanowiący odrębny od gruntu przedmiot własności lub urządzenie stanowiące odrębny przedmiot własności albo w dziale III ujawniono informację o tym, że wszelkie prawa, roszczenia lub ograniczenia ciążące na lokalach wyodrębnionych z nieruchomości ujawnionej w dziale I- O ciążą na przynależnych do nich udziałach we współwłasności lub współużytkowaniu wieczystym."
+    },
+    {
+      "content_hash": "88ea45aad083ca8466e526dfafc3133dd62a3dae7c3ca7bd4b54b27f46b7dd1f",
+      "key": "59",
+      "label": "§ 59.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Jeżeli w dotychczasowej księdze wieczystej pod jednym numerem bieżącym wpisu ujawniono kilka praw, roszczeń, ograniczeń lub ostrzeżeń, każdemu z tych praw, roszczeń, ograniczeń lub ostrzeżeń nadaje się odrębny numer wpisu."
+    },
+    {
+      "content_hash": "9bd8990d54d3a88a90cef773b520d821361678ea8321d41395e063e17d02c2a9",
+      "key": "60",
+      "label": "§ 60.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 1 „Wzmianka o wniosku” przenosi się do rubryki 3.1 „wzmianka w księdze wieczystej” odpowiednio do pól: 3.1.0.1 „wzmianka”, 3.1.0.2 „chwila zamieszczenia”."
+    },
+    {
+      "content_hash": "8963a91ddd2162b1aeb5bc757ab8c32ec09c7de3d90110228e9649d2bd161685",
+      "key": "61",
+      "label": "§ 61.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 2 „Numer bieżący wpisu” przenosi się do rubryki 3.2 „numer wpisu” do pola: 3.2.0.1 „numer wpisu”."
+    },
+    {
+      "content_hash": "30bbb6d6489a085f36443560ce4c1d9136c704b8c6ad84b65276cf5cee1f641d",
+      "key": "62",
+      "label": "§ 62.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryki 3.3 „napis” odpowiednio do pola:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla prawa, roszczenia, ograniczenia lub ostrzeżenia, które nie współobciąża innej nieruchomości, do podrubryki"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rubryki 3.4 „treść wpisu” odpowiednio:"
+            }
+          ],
+          "text": "3.0.1 „napis”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.1 „treść prawa, roszczenia, ograniczenia, ostrzeżenia” odpowiednio do pól:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.1.1 „rodzaj wpisu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.1.2 „treść wpisu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.1.3 „przedmiot wykonywania”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.1.4 „pierwszeństwo”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla prawa, roszczenia, ograniczenia lub ostrzeżenia, które nie współobciąża innej nieruchomości na rzecz Skarbu Państwa, do podrubryki 3.4.2 „Skarb Państwa” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.1.5 „prawo lub roszczenie uprawnione z pierwszeństwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.2.1 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.2.2 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.2.3 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla prawa, roszczenia, ograniczenia lub ostrzeżenia, które nie współobciąża innej nieruchomości na rzecz jednostki samorządu terytorialnego (związku międzygminnego), do podrubryki 3.4.3 „jednostka samorządu terytorialnego (związek międzygminny)”, odpowiednio do pól:"
+            }
+          ],
+          "text": "4.2.4 „rola instytucji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.3.1 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.3.2 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.3.3 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.3.4 „nazwa uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.3.5 „siedziba uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla prawa, roszczenia, ograniczenia lub ostrzeżenia, które nie współobciąża innej nieruchomości na rzecz innej osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej, której ustawa przyznaje zdolność prawną, do podrubryki 3.4.4 „inna osoba prawna” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.3.6 „REGON uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.4.1 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.4.2 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.4.3 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "dla prawa, roszczenia, ograniczenia lub ostrzeżenia, które nie współobciąża innej nieruchomości na rzecz osoby fizycznej, do podrubryki 3.4.5 „osoba fizyczna” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.4.4 „stan przejściowy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.5.1 „imię pierwsze”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.5.2 „imię drugie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.5.3 „nazwisko/pierwszy człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.5.4 „drugi człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.5.5 „imię ojca”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.5.6 „imię matki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": "dla prawa, roszczenia, ograniczenia lub ostrzeżenia, które nie współobciąża innej nieruchomości na rzecz każdoczesnego właściciela innej nieruchomości do podrubryki 3.4.6 „wskazanie innej nieruchomości” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.5.7 „PESEL”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4.6.1 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "g",
+              "kind": "litera",
+              "label": "g)",
+              "text": "dla prawa, roszczenia, ograniczenia lub ostrzeżenia, które współobciąża inną nieruchomość, dodatkowo do podrubryki 3.4.1 „treść prawa, roszczenia, ograniczenia, ostrzeżenia” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.6.2 „inne informacje”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla aktu notarialnego, który stanowi podstawę wpisu, do podrubryki 3.5.1 „akt notarialny” odpowiednio do pól:"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rubryki 3.5 „podstawa wpisu” odpowiednio:"
+            }
+          ],
+          "text": "4.1.6 „nieruchomość współobciążona” odpowiednio do podpól: – A „numer księgi wieczystej”, – B „numer wpisu”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.1.1 „tytuł aktu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.1.2 „numer rep A”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.1.3 „data sporządzenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.1.4 „imię pierwsze”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.1.5 „imię drugie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.1.6 „nazwisko / pierwszy człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.1.7 „drugi człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.1.8 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.1.9 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla decyzji administracyjnej, która stanowi podstawę wpisu, do podrubryki 3.5.2 „decyzja administracyjna” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.1.10 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.2.1 „przedmiot decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.2.2 „numer decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.2.3 „data wydania decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.2.4 „oznaczenie organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.2.5 „siedziba organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.2.6 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla orzeczenia sądu, które stanowi podstawę wpisu, do podrubryki 3.5.3 „orzeczenie sądu” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.2.7 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.3.1 „rodzaj i przedmiot orzeczenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.3.2 „sygnatura akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.3.3 „data wydania orzeczenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.3.4 „nazwa sądu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.3.5 „siedziba sądu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.3.6 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla innej podstawy wpisu do podrubryki 3.5.4 „inna podstawa” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.3.7 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.4.1 „wskazanie podstawy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.4.2 „sygnatura”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.4.3 „data wydania”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.4.4 „wystawca”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5.4.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do podrubryki 3.6.1 „dane o wniosku” odpowiednio do pól:"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rubryki 3.6 „dane o wniosku i chwili wpisu” odpowiednio:"
+            }
+          ],
+          "text": "5.4.6 „numer księgi”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "6.1.1 „chwila wpływu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "6.1.2 „rodzaj dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "6.1.3 „numer dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "6.1.4 „czy z urzędu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "6.1.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "do podrubryki 3.6.2 „chwila wpisu” odpowiednio do pól:"
+            }
+          ],
+          "text": "6.1.6 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "6.2.1 „chwila wpisu”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 3 „Prawa, roszczenia, ciężary i ograniczenia” i łamu 5 „Wpis” przenosi się do:"
+    },
+    {
+      "content_hash": "d34cabdd94a00be75dac51b71fb0bc70a08f9ca6261c3e3191d8047364a96491",
+      "key": "63",
+      "label": "§ 63.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie przenosi się wpisów z łamów: 4 „Do numeru bieżącego wpisu”, 6 „Wykreślenie”, 7 „Do numeru bieżącego wpisu” i 8."
+    },
+    {
+      "content_hash": "9ce76d873c6d0efde58700f54154f7c29a27b882fffb0726a87936d238e39f90",
+      "key": "64",
+      "label": "§ 64.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy lub części wpisów, ujawnione w dziale III dotychczasowej księgi wieczystej, które zawierają treść nieobjętą strukturą księgi wieczystej, a także projekty wpisów zamieszczone w tym dziale przenosi się do rubryki 3.7 „komentarz”, pola 3.7.0.1 „komentarz do migracji”, podpola A."
+    },
+    {
+      "content_hash": "c4dd2aaa0e652a629a2b0743ed8f677c3add819b3392c9e19029d4a117d0359c",
+      "key": "65",
+      "label": "§ 65.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Ostatni numer bieżący wpisu ujawnionego w dotychczasowej księdze wieczystej, nawet jeśli jest to numer wykreślonego prawa, roszczenia, ograniczenia lub ostrzeżenia, przenosi się do rubryki 3.7 „komentarz”, pola 3.7.0.1 „komentarz do migracji”, podpola B."
+    },
+    {
+      "content_hash": "e3ddb419f5d2a9e536a1faf5dd793b8757848643f627794fd7f5edda5a3d533e",
+      "key": "66",
+      "label": "§ 66.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przenoszenie treści działu III dotychczasowej księgi wieczystej"
+      ],
+      "text": "Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 3.7 „komentarz”, pola 3.7.0.1 „komentarz do migracji”, podpola A."
+    },
+    {
+      "content_hash": "b39673155180fd6420145a223499c0e90982decdc512d512af186c6961a2ed09",
+      "key": "67",
+      "label": "§ 67.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w rubryce 4.1 „wzmianka w księdze wieczystej”:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "1.0.3 „chwila wykreślenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w rubryce 4.4 „treść wpisu”: w podrubryce 4.4.1 „treść hipoteki (roszczenia)”:"
+            }
+          ],
+          "text": "1.0.4 „omówienie wykreślenia”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.15 „rodzaj zmiany”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie wypełnia się następujących pól:"
+    },
+    {
+      "content_hash": "62ca7bc41eccf5a89f53ac7696768bafcbfe2f9bb09efd88a81a1e4ed6b6ee32",
+      "key": "68",
+      "label": "§ 68.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Numer bieżący wpisu przenosi się zgodnie z numeracją w dotychczasowej księdze wieczystej do pola 4.2.0.1 „numer hipoteki (roszczenia)” w rubryce 4.2 „numer hipoteki (roszczenia)”."
+    },
+    {
+      "content_hash": "6baa06f168d3207f2e7aebb1a2aa45e8af01c32b923609dce85962fc82bf38e9",
+      "key": "69",
+      "label": "§ 69.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Jeżeli w dotychczasowej księdze wieczystej pod jednym numerem bieżącym wpisu ujawnionych jest kilka hipotek lub roszczeń o ustanowienie hipotek, każdej z hipotek (roszczeniu o ustanowienie hipoteki) nadaje się odrębny numer hipoteki (roszczenia)."
+    },
+    {
+      "content_hash": "e838f8ad0c375d4b1571cbd82fd634e4a542e92c222b2f2791262cb339530864",
+      "key": "70",
+      "label": "§ 70.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Rodzaj pieniądza określającego sumę hipoteki wyraża się skrótem przyjętym w tabeli kursów Narodowego Banku Polskiego."
+    },
+    {
+      "content_hash": "fca75c90c32acc57add7ec22807da48376a6c93c26582c4286282be52125574c",
+      "key": "71",
+      "label": "§ 71.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "W przypadku hipoteki zabezpieczającej wierzytelność banku, w polu 4.4.4.1 „nazwa” wpisuje się firmę banku i jego oddział, o ile został wskazany w dotychczasowej księdze wieczystej."
+    },
+    {
+      "content_hash": "2708921082cd4eba856f6e836f290beb9b69189f2f12a2715bc46fe0b9a2814c",
+      "key": "72",
+      "label": "§ 72.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Pole 4.3.0.1 „napis” w rubryce 4.3 „napis” wypełnia się w przypadku, gdy w dotychczasowej księdze wieczystej, w dziale I -O, ujawniono oddanie gruntu w użytkowanie wieczyste, ujawniono na takim gruncie budynek stanowiący odrębny od gruntu przedmiot własności lub urządzenie stanowiące odrębny przedmiot własności lub w dziale IV ujawniono informację o tym, iż wszelkie prawa, roszczenia lub ograniczenia ciążące na lokalach wyodrębnionych z nieruchomości ujawnionej w dziale I- O ciążą na przynależnych do nich udziałach we współwłasności lub współużytkowaniu wieczystym."
+    },
+    {
+      "content_hash": "87cdd9902a7ac578537c3789794e2015aaf2bf58de2f1fc66280bbaf2705c8a5",
+      "key": "73",
+      "label": "§ 73.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 1 „Wzmianka o wniosku” przenosi się do rubryki 4.1 „wzmianka w księdze wieczystej” odpowiednio do pól: 4.1.0.1 „wzmianka”, 4.1.0.2 „chwila zamieszczenia”."
+    },
+    {
+      "content_hash": "e2445b98b7464bb8163507ebd2b00f4f4a7ebfdec41a0995028f75c9bc3a45b4",
+      "key": "74",
+      "label": "§ 74.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 2 „Numer bieżący wpisu” przenosi się do rubryki 4.2 „numer hipoteki (roszczenia)” odpowiednio do pól: 4.2.0.1 „numer hipoteki (roszczenia)”."
+    },
+    {
+      "content_hash": "ea8760f4f8e83384f1692190b143254a5c190b491913f66360d16603af918ccf",
+      "key": "75",
+      "label": "§ 75.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 3 „Suma” i łamu 6 „Suma” przenosi się do rubryki 4.4 „treść wpisu” odpowiednio do pól: 4.4.1.2 „suma”."
+    },
+    {
+      "content_hash": "afe26b47c01abac5d5605a508ccab4f4d44ff1b604ebac8b9c7d5488a59c4d57",
+      "key": "76",
+      "label": "§ 76.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryki 4.3 „napis” odpowiednio do pól:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla hipoteki (roszczenia o ustanowienie hipoteki) niewspółobciążającej innej nieruchomości do podrubryki"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rubryki 4.4 „treść wpisu” odpowiednio:"
+            }
+          ],
+          "text": "3.0.1 „napis”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1 „treść hipoteki (roszczenia)” odpowiednio do pól:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.1 „rodzaj hipoteki (roszczenia)”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.3 „suma słownie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.4 „waluta sumy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.5 „odsetki” odpowiednio do podpól: – A „rodzaj odsetek”, – B „wysokość odsetek”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.6 „udział”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.7 „hipoteka na wierzytelności hipotecznej”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.8 „rodzaj zabezpieczonej wierzytelności”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.9 „termin zapłaty”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.10 „pierwszeństwo”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.11 „hipoteka lub roszczenie uprawnione z pierwszeństwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.13 „inne informacje”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla hipoteki (roszczenia o ustanowienie hipoteki) niewspółobciążającej innej nieruchomości na rzecz Skarbu Państwa do podrubryki 4.4.2 „Skarb Państwa” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.1.14 „numer hipoteki w RZHLZ”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.2.1 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.2.2 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.2.3 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla hipoteki (roszczenia o ustanowienie hipoteki) niewspółobciążającej innej nieruchomości na rzecz jednostki samorządu terytorialnego (związku międzygminnego) do podrubryki 4.4.3 „jednostka samorządu terytorialnego (związek międzygminny)” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.2.4 „rola instytucji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.3.1 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.3.2 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.3.3 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.3.4 „nazwa uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.3.5 „siedziba uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla hipoteki (roszczenia o ustanowienie hipoteki) niewspółobciążającej innej nieruchomości na rzecz innej osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej, której ustawa przyznaje zdolność prawną, do podrubryki 4.4.4 „inna osoba prawna” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.3.6 „REGON uprawnionego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.4.1 „nazwa”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.4.2 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.4.3 „REGON”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "dla hipoteki (roszczenia o ustanowienie hipoteki) niewspółobciążającej innej nieruchomości na rzecz osoby fizycznej do podrubryki 4.4.5 „osoba fizyczna” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.4.4 „stan przejściowy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.5.1 „imię pierwsze”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.5.2 „imię drugie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.5.3 „nazwisko/pierwszy człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.5.4 „drugi człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.5.5 „imię ojca”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.5.6 „imię matki”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": "dla hipoteki łącznej do podrubryki 4.4.1 „treść hipoteki (roszczenia)” odpowiednio do pól:"
+            }
+          ],
+          "text": "4.5.7 „PESEL”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "4.1.12 „księga współobciążona” odpowiednio do podpól: – A „numer księgi wieczystej”, – B „numer hipoteki (roszczenia)”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla aktu notarialnego, który stanowi podstawę wpisu, do podrubryki 4.5.1 „akt notarialny” odpowiednio do pól:"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rubryki 4.5 „podstawa wpisu” odpowiednio:"
+            }
+          ],
+          "text": "4.1.13 „inne informacje”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.1.1 „tytuł aktu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.1.2 „numer rep A”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.1.3 „data sporządzenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.1.4 „imię pierwsze”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.1.5 „imię drugie”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.1.6 „nazwisko/pierwszy człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.1.7 „drugi człon nazwiska złożonego”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.1.8 „siedziba”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.1.9 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dla decyzji administracyjnej, która stanowi podstawę wpisu, do podrubryki 4.5.2 „decyzja administracyjna” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.1.10 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.2.1 „przedmiot decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.2.2 „numer decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.2.3 „data wydania decyzji”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.2.4 „oznaczenie organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.2.5 „siedziba organu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.2.6 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "dla orzeczenia sądu, które stanowi podstawę wpisu, do podrubryki 4.5.3 „orzeczenie sądu” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.2.7 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.3.1 „rodzaj i przedmiot orzeczenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.3.2 „sygnatura akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.3.3 „data wydania orzeczenia”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.3.4 „nazwa sądu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.3.5 „siedziba sądu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.3.6 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "dla innej podstawy wpisu do podrubryki 4.5.4 „inna podstawa” odpowiednio do pól:"
+            }
+          ],
+          "text": "5.3.7 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.4.1 „wskazanie podstawy”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.4.2 „sygnatura”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.4.3 „data wydania”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.4.4 „wystawca”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "5.4.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do podrubryki 4.6.1 „dane o wniosku” odpowiednio do pól:"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rubryki 4.6 „dane o wniosku i chwili wpisu” odpowiednio:"
+            }
+          ],
+          "text": "5.4.6 „numer księgi”;",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "6.1.1 „chwila wpływu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "6.1.2 „rodzaj dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "6.1.3 „numer dziennika”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "6.1.4 „czy z urzędu”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "6.1.5 „numer karty akt”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "do podrubryki 4.6.2 „chwila wpisu” do pola:"
+            }
+          ],
+          "text": "6.1.6 „numer księgi”,",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "6.2.1 „chwila wpisu”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy z łamu 4 „Hipoteka” i łamu 7 „Wpis” przenosi się do:"
+    },
+    {
+      "content_hash": "9b2cedd746512b6cffb147a67a058c8835e1503887f91301503164604619c0a3",
+      "key": "77",
+      "label": "§ 77.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Nie przenosi się wpisów z łamów: 5 „Do bieżącego numeru wpisu”, 8 „Wykreślenie”, 9 „Do bieżącego numeru wpisu”, 10 „Suma” i 11."
+    },
+    {
+      "content_hash": "ba4329ab81f0b75983468d88f63798bb1e94a2a96dbb16ee82d042ab148d89d6",
+      "key": "78",
+      "label": "§ 78.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Wpisy lub części wpisów, ujawnione w dziale IV dotychczasowej księgi wieczystej, które zawierają treść nieobjętą strukturą księgi wieczystej, a także projekty wpisów zamieszczone w tym dziale przenosi się do rubryki 4.7 „komentarz”, pola 4.7.0.1 „komentarz do migracji”, podpola A."
+    },
+    {
+      "content_hash": "47e7bd4c4941bccf01216331a2fbecc0ef6ac2d519ac5d8da187bb4eeb2f216a",
+      "key": "79",
+      "label": "§ 79.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Ostatni numer bieżący wpisu ujawnionego w dotychczasowej księdze wieczystej, nawet jeśli jest to numer wykreślonej hipoteki (roszczenia), przenosi się do rubryki 4.7 „komentarz”, pola 4.7.0.1 „komentarz do migracji”, podpola B."
+    },
+    {
+      "content_hash": "de95b7c52240a283c49bc74114177a2a2bdd1390f137562858e870792d30d2b9",
+      "key": "80",
+      "label": "§ 80.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przenoszenie treści działu IV dotychczasowej księgi wieczystej"
+      ],
+      "text": "Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 4.7 „komentarz”, pola 4.7.0.1 „komentarz do migracji”, podpola A."
+    },
+    {
+      "content_hash": "9028b933edd6ff4921a17c0d4be96e5ee4968c83dc62295fed9b7b14d6269577",
+      "key": "81",
+      "label": "§ 81.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku stwierdzenia, że dla tej samej nieruchomości albo tego samego ograniczonego prawa rzeczowego prowadzi się dwie lub więcej ksiąg wieczystych o różnych numerach, nie wstrzymuje się migracji tych ksiąg.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przy zwrocie ksiąg wieczystych, o których mowa w ust. 1, sędzia lub referendarz sądowy sporządza protokół, w którym zamieszcza informację o prowadzeniu dwóch albo więcej ksiąg wieczystych dla tej samej nieruchomości albo tego samego prawa.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Postępowanie w razie przeszkód w migracji księgi wieczystej"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "1c53075d4452708739c4b24f6b60983ea4b62567d9ec2af7d8172112679ab1e2",
+      "key": "82",
+      "label": "§ 82.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku stwierdzenia, że w wydziale ksiąg wieczystych prowadzone są co najmniej dwie księgi wieczyste o tym samym numerze, z których jedna już została przeniesiona do struktury księgi wieczystej prowadzonej w systemie informatycznym, pozostałe księgi zwraca się do sądu rejonowego bez zakończenia migracji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przy zwrocie ksiąg wieczystych, o których mowa w ust. 1, sędzia lub referendarz sądowy sporządza protokół, w którym zamieszcza informację, że w wydziale ksiąg wieczystych prowadzone są co najmniej dwie księgi wieczyste o tym samym numerze, oraz wskazuje datę założenia dotychczasowej księgi wieczystej, która została przeniesiona do struktury księgi wieczystej prowadzonej w systemie informatycznym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Postępowanie w razie przeszkód w migracji księgi wieczystej"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "77f9e2523a5204187e72b13a4751c66a09d8d9c1eefb9bfff4e4fda4f943767b",
+      "key": "83",
+      "label": "§ 83.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku nieczytelności treści dotychczasowej księgi wieczystej sędzia lub referendarz sądowy, w ramach czynności wyjaśniających, zwraca się do wydziału ksiąg wieczystych o nadesłanie kopii właściwego dokumentu znajdującego się w aktach księgi wieczystej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wskazanie treści dotychczasowej księgi wieczystej odczytanej w toku czynności wyjaśniających następuje w formie protokołu sporządzonego przez sędziego lub referendarza sądowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli w ramach czynności wyjaśniających nie jest możliwe odczytanie treści dotychczasowej księgi wieczystej, sędzia lub referendarz sądowy sporządza protokół, w którym wskazuje zakres i miejsce nieczytelności. Protokół ten wraz z dotychczasową księgą wieczystą ośrodek migracyjny ksiąg wieczystych zwraca do sądu rejonowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Postępowanie w razie przeszkód w migracji księgi wieczystej"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bc49c2a21a9ec7b9bbe2c847abce0c90ff8904e21395dba65fca4be932d9b3cb",
+      "key": "84",
+      "label": "§ 84.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Postępowanie w razie przeszkód w migracji księgi wieczystej"
+      ],
+      "text": "Brak prawomocności wpisów w księdze wieczystej nie stanowi przeszkody w migracji księgi wieczystej."
+    },
+    {
+      "content_hash": "ed5dcff2145ee17e44ae99932cb3fd4b85e440e16c69a66d829c9ca0d64724b8",
+      "key": "85",
+      "label": "§ 85.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 października 2003 r. (uchylony) WYKAZ WYKAZ DOPUSZCZALNYCH DOPUSZCZALNYCH ZNAKÓW ZNAKÓW PISARSKICH PISARSKICH W W SYSTEMIE SYSTEMIE INFORMATYCZNYM INFORMATYCZNYM Zasady wpisu danych w razie wystąpienia znaku pisarskiego niewystępującego w powyższej tablicy W przypadku wystąpienia w danych podlegających wpisowi do systemu informatycznego znaku pisarskiego niewystępującego w powyższej tablicy stosuje się następujące zasady: 1. Pomija się wszystkie znaki diakrytyczne występujące w danym znaku, z wyjątkiem liter ze znakami diakrytycznymi wymienionymi w powyższej tabeli. 2. W przypadku dyftongów wpisujemy pierwszą literę tworzącą dyftong (np. AE = A). 3. W przypadku wystąpienia innego znaku, nienależącego do grupy znaków, o których mowa w pkt 1 i 2, w miejsce tego znaku wpisuje się znak *. 4. Apostrof w nazwiskach osób fizycznych i nazwach innych niż osoby fizyczne podmiotów piszemy zgodnie z pisownią oryginału, z zastosowaniem dostępnego znaku z tablicy zawartej w niniejszym załączniku. 5. W przypadku wystąpienia cudzysłowów: – cudzysłów otwierający („) zamienia się na cudzysłów zamykający (”), – cudzysłów («) oraz (») zastępuje się cudzysłowem zamykającym (”). 6. W przypadku wystąpienia znaku pisarskiego przesuniętego w stosunku do linii tekstu (indeks górny lub dolny) sprowadza się ten znak do linii tekstu (np. m = m2, x = x3). W przypadku równoczesnego wystąpienia obu indeksów indeks górny poprzedza indeks dolny przy wpisie danych do księgi wieczystej prowadzonej w systemie informatycznym."
+    }
+  ],
+  "content_hash": "1524214bc1d750b00c31100df0d745b162a9d2eb7ee935ec88027a2494068321",
   "eli": "DU/2024/1584",
   "metadata": {
     "act_type": "Obwieszczenie",

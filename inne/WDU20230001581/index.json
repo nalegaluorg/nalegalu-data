@@ -1,7 +1,363 @@
 {
   "address": "WDU20230001581",
-  "articles": [],
-  "content_hash": "3d28446fc96a0aef0e979def248e55ab436a24ef6c7905bfccd7b881d9a043ce",
+  "articles": [
+    {
+      "content_hash": "57c98cbef3628211bf936e2d2283f8a8cbb7387c2e2cb279c1c213f94c7184b7",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obowiązkowy zakres,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób sporządzania,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "tryb przekazywania – informacji dotyczących stanu oszczędności zgromadzonych na rachunkach oszczędnościowo-kredytowych, wysokości udzielonych kredytów kontraktowych i terminowości ich spłaty oraz przychodów i kosztów banku z tytułu prowadzenia kas mieszkaniowych, zwanych dalej „informacjami”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "8908db33ba13c3a88c2a7acbb2cce56b217150ced89ade64ad10900411649f53",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Obowiązkowy zakres informacji i układ, w jakim są sporządzane, określa załącznik do rozporządzenia."
+    },
+    {
+      "content_hash": "afc41ac2ade2d7a1a5e4adf4c1eacb21fbb9585055a9d8a2a3e608d55345bcea",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Informacje są sporządzane w formie sprawozdania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sprawozdanie, o którym mowa w ust. 1, jest przekazywane w postaci elektronicznej za pośrednictwem systemu teleinformatycznego udostępnionego nieodpłatnie przez Urząd Komisji Nadzoru Finansowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7a020bcb22ea79559bf35de7b4af1adabf4bb494357dbde740049738fc3bf7bd",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kasa"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rachunek bieżący II. Lokaty w bankach III. Kredyty kontraktowe w tym należności ze stwierdzoną utratą wartości (Faza 3)/należności zagrożone IV. Odsetki"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odsetki od środków i lokat"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odsetki od kredytów V. Papiery wartościowe"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "emitowane przez NBP – bony pieniężne – obligacje wyrażone w walutach obcych – pozostałe obligacje"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "emitowane przez Skarb Państwa – bony skarbowe – obligacje skarbowe wyrażone w walutach obcych – pozostałe obligacje"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "papiery emitowane przez inne podmioty niż Skarb Państwa lub NBP"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "handlowe"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "emitowane przez NBP – bony pieniężne – obligacje wyrażone w walutach obcych"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "emitowane przez Skarb Państwa – bony skarbowe – obligacje skarbowe wyrażone w walutach obcych – pozostałe obligacje"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "papiery emitowane przez inne podmioty niż Skarb Państwa lub NBP VI. Pozostałe aktywa, w tym koszty do rozliczenia SUMA AKTYWÓW PASYWA I. Depozyty osób prywatnych II. Pożyczki III. Odsetki do zapłacenia"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "lokacyjne"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od depozytów"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od pożyczek IV. Pozostałe pasywa w tym przychody do rozliczenia V. Rezerwa (zysk/strata z lat ubiegłych) VI. Wynik (zysk/strata) roku bieżącego SUMA PASYWÓW B. INFORMACJE O NALEŻNOŚCIACH I ZOBOWIĄZANIACH WYNIKAJĄCYCH Z DZIAŁALNOŚCI BANKU Z TYTUŁU PROWADZENIA KAS MIESZKANIOWYCH I. Należności (bez odsetek), w tym kredyty"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "do 1 miesiąca (włącznie)"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "powyżej 1 do 3 miesięcy (włącznie)"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "powyżej 3 do 6 miesięcy (włącznie)"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "powyżej 6 miesięcy do 1 roku (włącznie)"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "powyżej 1 roku do 2 lat (włącznie)"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "powyżej 2 do 5 lat (włącznie)"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "powyżej 5 lat"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "dla których termin zapadalności upłynął II. Zobowiązania (bez odsetek)"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zobowiązania bieżące"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do 1 miesiąca (włącznie)"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "powyżej 1 do 3 miesięcy (włącznie)"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "powyżej 3 do 6 miesięcy (włącznie)"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "powyżej 6 miesięcy do 1 roku (włącznie)"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "powyżej 1 roku do 3 lat (włącznie)"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "powyżej 3 do 5 lat (włącznie)"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "powyżej 5 lat III. Wysokość udzielonych kredytów kontraktowych i terminowość ich spłaty C. PRZYCHODY I KOSZTY BANKU Z TYTUŁU PROWADZENIA KAS MIESZKANIOWYCH I. Przychody"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zobowiązania terminowe z terminem wymagalności:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odsetki od udzielonych kredytów kontraktowych"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odsetki od lokat w innych bankach"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "odsetki od obligacji"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dyskonto II. Koszty"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odsetki od gromadzonych oszczędności"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odsetki od pożyczek"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "premie III. Wynik z tytułu odsetek IV. Przychody z tytułu prowizji i opłat V. Koszty z tytułu prowizji i opłat VI. Wynik z tytułu prowizji VII. Przychody z tytułu operacji papierami wartościowymi VIII. Koszty z tytułu operacji papierami wartościowymi IX. Wynik z tytułu operacji papierami wartościowymi X. Koszty działania kasy XI. Odpisy na rezerwy i aktualizację wartości XII. Rozwiązanie rezerwy XIII. Różnica wartości rezerw i aktualizacji XIV. Wynik z działalności kasy mieszkaniowej"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Finansów: M. Rzeczkowska OBOWIĄZKOWY ZAKRES INFORMACJI DOTYCZĄCYCH STANU OSZCZĘDNOŚCI ZGROMADZONYCH NA RACHUNKACH OSZCZĘDNOŚCIOWO-KREDYTOWYCH, WYSOKOŚCI UDZIELONYCH KREDYTÓW KONTRAKTOWYCH I TERMINOWOŚCI ICH SPŁATY ORAZ PRZYCHODÓW I KOSZTÓW BANKU Z TYTUŁU PROWADZENIA KAS MIESZKANIOWYCH I UKŁAD, W JAKIM SĄ SPORZĄDZANE A. INFORMACJE O AKTYWACH I PASYWACH BANKU Z TYTUŁU PROWADZENIA KAS MIESZKANIOWYCH AKTYWA I. Środki banku z tytułu prowadzenia kas mieszkaniowych"
+    }
+  ],
+  "content_hash": "c04a8ff27105a30e737056ddd39b6e39adb7c6083f0f696ee62bf20a3ee5b79a",
   "eli": "DU/2023/1581",
   "metadata": {
     "act_type": "Rozporządzenie",

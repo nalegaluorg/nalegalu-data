@@ -1,7 +1,617 @@
 {
   "address": "WDU20210001341",
-  "articles": [],
-  "content_hash": "9819de8b1d8cbab616d819040ea483daa9ac6d4b88dcf9dd776c9a0383cac4ab",
+  "articles": [
+    {
+      "content_hash": "771a99bbdbd60878d8ed3dfff4dd8f43b2f9df28a6cf649524da1cd14fb9c496",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "organizację, tryb i standardy techniczne zakładania i utrzymywania podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz szczegółowych osnów geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szczegółowy zakres informacji gromadzonych w bazie danych państwowego rejestru podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz w bazie danych szczegółowych osnów geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "standardy techniczne dotyczące tworzenia, aktualizacji i udostępniania baz, o których mowa w pkt 2."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "5a165bc02aa7ccf7debe0b14ce601a459aa3489fc5018c52aadd7600ad6e3e0b",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaju osnowy – rozumie się przez to wynik podziału osnów ze względu na ich funkcjonalność;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "klasie osnowy – rozumie się przez to wspólną cechę, wyróżniającą punkty osnowy ze względu na dokładność ustalania położenia lub wielkości fizycznej charakterystycznej dla określonego rodzaju osnowy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "punkcie osnowy – rozumie się przez to punkt w terenie, oznaczony odpowiednim znakiem, dla którego wyznaczono współrzędne w państwowym systemie odniesień przestrzennych lub wielkość fizyczną charakterystyczną dla określonego rodzaju osnowy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wysokości normalnej – rozumie się przez to iloraz liczby geopotencjalnej przez przeciętną wartość przyspieszenia normalnego wzdłuż linii pionu pola normalnego siły ciężkości;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wysokości elipsoidalnej – rozumie się przez to odległość od powierzchni elipsoidy odniesienia, mierzoną wzdłuż normalnej do tej elipsoidy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "2cd46a3e30b7b08a6c3dde24785a99185f3beff557e11168b2f853df94736302",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 przepisy ogólne"
+      ],
+      "text": "Prace geodezyjne dotyczące zakładania lub utrzymywania podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz szczegółowych osnów geodezyjnych realizuje się pod kierownictwem osób posiadających uprawnienia zawodowe w zakresie, o którym mowa w art. 43 pkt 3 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne."
+    },
+    {
+      "content_hash": "c54169cdfb04e26bcd111805291a87c79fa751e16430c32a8e7dd3dfea70a384",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 przepisy ogólne"
+      ],
+      "text": "Geodezyjną dokumentację techniczną sporządzoną w związku z zakładaniem lub utrzymywaniem podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz szczegółowych osnów geodezyjnych przekazuje się do właściwego organu Służby Geodezyjnej i Kartograficznej."
+    },
+    {
+      "content_hash": "264f133d1f434589cf3d8c7ea2f9977c107dddb7454c1757d02faf95b799c461",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Punkty osnów stabilizuje się w terenie znakami w sposób zapewniający ich wieloletnią trwałość oraz możliwość wykorzystywania do pomiarów. Znak może pełnić funkcję punktu osnowy dla więcej niż jednego rodzaju osnowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Punkt osnowy może mieć trwale stabilizowane punkty ekscentryczne, zabezpieczające funkcjonowanie tego punktu, które zalicza się do tej samej klasy osnowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4d78bcae5744c45a629910ff187a10f06773f745bb40c4f827b18104e2672158",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 przepisy ogólne"
+      ],
+      "text": "Standardy techniczne zakładania i utrzymywania podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz szczegółowych osnów geodezyjnych określa załącznik nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "60c7e69b8d9b0fa455cb5ddff199f2edbd5bce247fd5661dee6e113ba2cda902",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podstawową osnowę geodezyjną poziomą;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podstawową osnowę geodezyjną wysokościową;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "osnowę grawimetryczną;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "osnowę magnetyczną."
+            }
+          ],
+          "text": "Podstawowe osnowy geodezyjne, grawimetryczne i magnetyczne klasyfikuje się zgodnie z rodzajami osnów jako:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "fundamentalną;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "bazową."
+            }
+          ],
+          "text": "Osnowy, o których mowa w ust. 1, ze względu na ich dokładność dzielą się na klasy:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 organizacja zakładania i utrzymywania podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8b942108b2aa33e911d06937302fab221db9e9b0250f2b9294f10f938f4d93c0",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Punkty osnów fundamentalnych, o których mowa w § 7 ust. 2 pkt 1, przenoszą na obszar Rzeczypospolitej Polskiej europejski układ odniesienia odpowiedni dla danego rodzaju osnowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Punkty osnów bazowych, o których mowa w § 7 ust. 2 pkt 2, rozmieszczone równomiernie na obszarze Rzeczypospolitej Polskiej, realizują układy odniesienia odpowiednie dla danego rodzaju osnowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 organizacja zakładania i utrzymywania podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "76b76913fe8a3dd30dfd10ed2172cb368606d7ce87b7d1588260fec023ffeb37",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 organizacja zakładania i utrzymywania podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych"
+      ],
+      "text": "Podstawowe osnowy geodezyjne, grawimetryczne i magnetyczne zakłada się i utrzymuje, zapewniając zagęszczenie punktów określone zgodnie z załącznikiem nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "c17cced1bc20ab554f4cbf83f9793d123eebbae5e68145f5f56d425c0844236d",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Utrzymywanie podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych polega na przeprowadzaniu okresowych przeglądów osnów, a w razie potrzeby – ich uzupełnieniu i pomiarze.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Terminy dokonywania przeglądów podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych określa się zgodnie z załącznikiem nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 organizacja zakładania i utrzymywania podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3fee7fc5ca5e3dec8034948c1ce7a0a872c7894c4716899b09bd03a0b5299062",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 organizacja zakładania i utrzymywania szczegółowych osnów geodezyjnych"
+      ],
+      "text": "Szczegółową osnowę geodezyjną stanowią punkty nawiązane do podstawowej osnowy geodezyjnej."
+    },
+    {
+      "content_hash": "8084ee6c437ba071d170bb3634745b182d4f93605d8cd8063cfacbfecd1a5321",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szczegółową osnowę geodezyjną poziomą;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szczegółową osnowę geodezyjną wysokościową."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 organizacja zakładania i utrzymywania szczegółowych osnów geodezyjnych"
+      ],
+      "text": "W ramach szczegółowej osnowy geodezyjnej wyróżnia się:"
+    },
+    {
+      "content_hash": "b9989cd6deee86c02bc72395ccadd2cf36b7309516d47cb9a212c67d3b65d318",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 organizacja zakładania i utrzymywania szczegółowych osnów geodezyjnych"
+      ],
+      "text": "Zagęszczenie punktów szczegółowej osnowy geodezyjnej jest uzależnione od potrzeb wynikających z rozwoju gospodarczego obszaru, przy czym nie powinno być mniejsze niż określone w załączniku nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "1db6b75c61d8255836ae75a4d27939f0a0b85ee7e9aecc9c8fe44b544e758e17",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Utrzymywanie szczegółowych osnów geodezyjnych polega na przeprowadzaniu okresowych przeglądów tych osnów, a w razie potrzeby ich uzupełnieniu i pomiarze.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przegląd szczegółowej osnowy geodezyjnej przeprowadza się w miarę potrzeb wynikających z lokalnego rozwoju gospodarczego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 organizacja zakładania i utrzymywania szczegółowych osnów geodezyjnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "60e85c07b7b334ed969006e399688ba4634a93e6914848186f4da8dcb3d058af",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W bazie danych państwowego rejestru podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych gromadzi się dane dotyczące punktów odpowiednich osnów oraz zbiory obserwacji wykonanych w celu wyznaczenia wartości charakterystycznych dla tych punktów wraz z wynikami ich opracowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W bazie danych szczegółowych osnów geodezyjnych gromadzi się dane dotyczące punktów tych osnów oraz zbiory obserwacji wykonanych w celu wyznaczenia współrzędnych punktów wraz z wynikami ich opracowania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 szczegółowy zakres informacji gromadzonych w bazie danych państwowego rejestru podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz w bazie danych szczegółowych osnów geodezyjnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e29e7a519e15fada4c5b3e80c4e91a021d8fc00c371772b88ee4e99e9b96633b",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "współrzędne geodezyjne (φ i λ) w układzie PL-ETRF2000-GRS80h oraz wysokość elipsoidalną (h), jeżeli została wyznaczona;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "współrzędne płaskie prostokątne (x, y) w układzie PL-ETRF2000-1992 oraz wysokość normalną (H) z podaniem oznaczenia układu wysokościowego, jeżeli została wyznaczona;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "opisy topograficzne;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "typ stabilizacji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "stan znaku;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "błędy średnie współrzędnych płaskich prostokątnych po wyrównaniu – w przypadku osnowy geodezyjnej poziomej;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "błędy średnie wysokości po wyrównaniu – w przypadku osnowy geodezyjnej wysokościowej;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wartość przyspieszenia siły ciężkości – w przypadku osnowy grawimetrycznej;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "wartości elementów pola magnetycznego Ziemi – w przypadku osnowy magnetycznej."
+            }
+          ],
+          "text": "Dane dotyczące punktów osnów gromadzone w bazie danych, o której mowa w § 15 ust. 1, obejmują co najmniej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "współrzędne płaskie prostokątne (x, y) w układzie PL-2000 z podaniem oznaczenia układu odniesienia oraz wysokość normalną (H) z podaniem oznaczenia układu wysokościowego, jeżeli została wyznaczona;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opisy topograficzne;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "typ stabilizacji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "stan znaku;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "błędy średnie współrzędnych płaskich prostokątnych po wyrównaniu – w przypadku osnowy poziomej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "błędy średnie wysokości po wyrównaniu – w przypadku osnowy wysokościowej."
+            }
+          ],
+          "text": "Dane dotyczące punktów osnów gromadzone w bazie danych, o której mowa w § 15 ust. 2, obejmują co najmniej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Typy stabilizacji, o których mowa w ust. 1 pkt 5 i ust. 2 pkt 4, a także oznaczenia stanu znaku, o których mowa w ust. 1 pkt 6 i ust. 2 pkt 5, określa się zgodnie z załącznikiem nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 szczegółowy zakres informacji gromadzonych w bazie danych państwowego rejestru podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz w bazie danych szczegółowych osnów geodezyjnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5386164ce220e2c9933ece05e84fcdff3ab07a25275abc8bc7e9c002351731c7",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 standardy techniczne tworzenia, aktualizacji i udostępniania bazy danych państwowego rejestru podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz bazy danych szczegółowych osnów geodezyjnych"
+      ],
+      "text": "Tworzenie i aktualizację baz danych, o których mowa w § 15 ust. 1 i 2, realizuje się na podstawie geodezyjnej dokumentacji technicznej, o której mowa w § 4, a także dokumentacji geodezyjnej będącej w posiadaniu właściwego organu Służby Geodezyjnej i Kartograficznej. Aktualizacja może być realizowana także na podstawie informacji o stanie znaku geodezyjnego, grawimetrycznego lub magnetycznego sprawdzonej przez właściwy organ Służby Geodezyjnej i Kartograficznej."
+    },
+    {
+      "content_hash": "c463debd09cd7d21a506b44a39dfee62b0640eb3dec7ca51838d9137d3d6bddc",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 standardy techniczne tworzenia, aktualizacji i udostępniania bazy danych państwowego rejestru podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz bazy danych szczegółowych osnów geodezyjnych"
+      ],
+      "text": "Udostępnianie informacji lub danych z baz danych, o których mowa w § 15 ust. 1 i 2, odbywa się z wykorzystaniem usług sieciowych i portali internetowych."
+    },
+    {
+      "content_hash": "6b60eff5d431674f9538c33a92cf6e8fe60e6934b35602f06248164873f45cd5",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 standardy techniczne tworzenia, aktualizacji i udostępniania bazy danych państwowego rejestru podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz bazy danych szczegółowych osnów geodezyjnych"
+      ],
+      "text": "Standardy techniczne udostępniania informacji lub danych z baz danych, o których mowa w § 15 ust. 1 i 2, z wykorzystaniem usług sieciowych, o których mowa w § 18, określa załącznik nr 2 do rozporządzenia."
+    },
+    {
+      "content_hash": "4f7cf4d963611a49daa4154f71aa7d771df07250e9ab3f5629d99561833f397b",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Baza danych państwowego rejestru podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych utworzona na podstawie dotychczasowych przepisów staje się bazą danych, o której mowa w § 15 ust. 1, z zachowaniem dotychczasowej numeracji punktów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Bazy danych szczegółowych osnów geodezyjnych utworzone na podstawie dotychczasowych przepisów stają się bazami danych, o których mowa w § 15 ust. 2, z zachowaniem dotychczasowej numeracji punktów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 przepisy przejściowe i końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9566f73cee38367d7cdbd9e47137f7ade65e452699415ca65938c84c185cf717",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 przepisy przejściowe i końcowe"
+      ],
+      "text": "Właściwy organ Służby Geodezyjnej i Kartograficznej w ciągu 3 miesięcy od dnia wejścia w życie rozporządzenia dostosowuje dane w zakresie typu stabilizacji do wymagań określonych w załączniku nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "5055622187e4fedd51f16263af8f819f91548573810e5dd36ca8e44afb5df4e4",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 31 lipca 2021 r. Minister Rozwoju, Pracy i Technologii: J. Gowin STANDARDy TECHNICZNE ZAKłADANIA I UTRZyMyWANIA PODSTAWOWyCH OSNóW GEODEZyjNyCH, GRAWIMETRyCZNyCH I MAGNETyCZNyCH ORAZ SZCZEGółOWyCH OSNóW GEODEZyjNyCH"
+    }
+  ],
+  "content_hash": "2ffa3f6e8ee112908afb9d69c8123a4498d0ca45cb3775e6a9b07c3d573be4a4",
   "eli": "DU/2021/1341",
   "metadata": {
     "act_type": "Rozporządzenie",

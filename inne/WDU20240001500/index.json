@@ -1,7 +1,209 @@
 {
   "address": "WDU20240001500",
-  "articles": [],
-  "content_hash": "e53ea756a5d99bb9d029a2158e15a8023bc372f5683c6eb7f309ba639d7879fa",
+  "articles": [
+    {
+      "content_hash": "673941eca62e91a298812d3c715fdd728dcd405bd4627fc46358c9203f38ea59",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymogi techniczne, jakie musi spełniać aplikacja do przesyłania kart rejestracyjnych i zawiadomień za pośrednictwem systemu teleinformatycznego przez podmioty zobowiązane do ich dostarczania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tryb przyznawania, zmieniania i wycofywania oraz sposób weryfikacji podpisu elektronicznego do podpisywania kart rejestracyjnych i zawiadomień przesyłanych za pośrednictwem systemu teleinformatycznego."
+            }
+          ],
+          "text": "Rozporządzenie określa:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Moduł Udostępniania Danych KRKeksport – moduł w systemie teleinformatycznym Centralnej Bazie Danych Osób Pozbawionych Wolności wykorzystywany w Centralnym Zarządzie Służby Więziennej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "Centrum Kompetencji i Informatyzacji Sądownictwa – podmiot, któremu Minister Sprawiedliwości powierzył wydawanie bezpiecznych podpisów elektronicznych na potrzeby sądów powszechnych i postępowania sądowego."
+            }
+          ],
+          "text": "Użyte w rozporządzeniu określenia oznaczają:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "59b5ccd041c4e488886d5d14b670a1d446c570f416a083cbe06d548ebefb6fa6",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Aplikacja do przesyłania kart rejestracyjnych i zawiadomień za pośrednictwem systemu teleinformatycznego wykorzystuje dokumenty elektroniczne w standardzie XML w wersji 1.0., zgodnie ze schematem XSD w wersji 1.0. (rekomendacja W3C – World Wide Web Consortium). Kodowanie dokumentu elektronicznego dokonuje się w standardzie UTF-8.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Aplikacja do przesyłania kart rejestracyjnych i zawiadomień zapewnia komunikację za pomocą interfejsu z zastosowaniem protokołu wywoływania zdalnego dostępu do obiektów (SOAP), opisanego językiem opisu usług sieciowych (WSDL), dostępnego przez protokół komunikacyjny sieci WWW (HTTPS).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Biuro Informacyjne Krajowego Rejestru Karnego udostępnia podmiotom zobowiązanym do przesyłania kart rejestracyjnych i zawiadomień strukturę dokumentu elektronicznego XML oraz schemat XSD na ich wniosek. Wniosek złożony drogą elektroniczną opatruje się kwalifikowanym podpisem elektronicznym albo podpisem potwierdzonym profilem zaufanym ePUAP .",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "370842ef59d905651a9f74ae3542546d60249b90d37922debfd0d5e70978bc11",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyrektor Generalny Służby Więziennej przesyła zawiadomienia do systemu teleinformatycznego za pośrednictwem poczty elektronicznej lub przez transfer plików FTP generowanych przez Moduł Udostępniania Danych KRKeksport.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zawiadomienia, o których mowa w ust. 1, przesyłane są z zapewnieniem poufności, integralności, autentyczności i rozliczalności, z wykorzystaniem mechanizmów kryptograficznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5ea7011a9a4461993e4f64ad50655a5bc156d2c88e499269131c45204c938c77",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Certyfikaty do weryfikacji zaawansowanego podpisu elektronicznego uprawniającego do podpisywania kart rejestracyjnych i zawiadomień wydaje, zawiesza i unieważnia Centrum Kompetencji i Informatyzacji Sądownictwa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zaawansowane podpisy elektroniczne i certyfikaty dla sędziów i pracowników sądu sporządzających karty rejestracyjne i zawiadomienia są wydawane odpowiednio na wniosek przewodniczącego wydziału lub kierownika sekretariatu skierowany do podmiotu, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Certyfikaty dla sędziów są zawieszane lub unieważniane na wniosek przewodniczącego wydziału lub prezesa sądu, certyfikaty dla pracowników sądu – także na wniosek kierownika sekretariatu. Wniosek kieruje się do podmiotu, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wniosek o wydanie zaawansowanych podpisów elektronicznych i certyfikatów, a także o zawieszenie i unieważnienie certyfikatów składa się w postaci elektronicznej przez stronę internetową podmiotu, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "115a4ce7f5a7c4695fae81096a858fe5d752aa8869f2e1f6e007a170d9d098a4",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Biuro Informacyjne Krajowego Rejestru Karnego weryfikuje zaawansowany podpis elektroniczny, którym opatrzono kartę rejestracyjną lub zawiadomienie przesłane do systemu teleinformatycznego, wykorzystując dane udostępniane przez podmiot, o którym mowa w § 4 ust. 1."
+    },
+    {
+      "content_hash": "2130b0c9d3d4ef2eab7b4c3b0ea7a4279f678877992417ce5e193aa8119e0415",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia ."
+    }
+  ],
+  "content_hash": "d6d4afbf0bc25334561fcbdbb50d33b6f1062a030cdf364aa1c58fd3668848b1",
   "eli": "DU/2024/1500",
   "metadata": {
     "act_type": "Obwieszczenie",

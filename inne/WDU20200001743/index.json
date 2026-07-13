@@ -1,7 +1,927 @@
 {
   "address": "WDU20200001743",
-  "articles": [],
-  "content_hash": "d8d786421acbe9eb3ad96f14df689039983f9ddea0c5a5d26601b427d6e8f36c",
+  "articles": [
+    {
+      "content_hash": "52e4a638692786e0a8e7459f07165ba5c3983b006740086c4baecc0169ea4afc",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowe informacje gromadzone w ewidencji obrotu towarami o znaczeniu strategicznym, zwanej dalej „ewidencją”, oraz sposób jej prowadzenia."
+    },
+    {
+      "content_hash": "c8e6f46989529e5658dd24591def45818b7248e2efb2e8e3a90a4a8c9c152dc0",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wywóz;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "transfer wewnątrzunijny;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "usługę pośrednictwa;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pomoc techniczną;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przywóz;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "tranzyt."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ewidencję prowadzi się w podziale na formy obrotu:"
+    },
+    {
+      "content_hash": "104bfb9ce98454e0613e168d62646e03c887b2cf44fcebc8b4d460cac39aca43",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ewidencja jest prowadzona w postaci papierowej lub elektronicznej."
+    },
+    {
+      "content_hash": "10e94a40dbc5f553f9012aafe06b0082e532dd80c4fad02577483b4739ea88f5",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ewidencję w postaci papierowej prowadzi się w siedzibie podmiotu dokonującego obrotu towarami o znaczeniu strategicznym lub w miejscu wykonywania działalności gospodarczej przez ten podmiot.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane ewidencji prowadzonej w postaci elektronicznej przechowuje się w siedzibie podmiotu dokonującego obrotu towarami o znaczeniu strategicznym lub miejscu wykonywania działalności gospodarczej przez ten podmiot.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cb6be196dda07f000aaabe8b1b31f710e824adaa345a78e9c78ac9473b967e43",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ewidencja prowadzona w postaci papierowej jest prowadzona w formie księgi zawierającej ponumerowane i przeszyte karty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wpisy do ewidencji prowadzonej w postaci papierowej są dokonywane pismem ręcznym w sposób trwały i czytelny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zmian w ewidencji prowadzonej w postaci papierowej dokonuje się przez przekreślenie wpisu w księdze, z zachowaniem możliwości jego odczytania oraz dodanie kolorem czerwonym nowego wpisu z podaniem daty i podpisem osoby upoważnionej do prowadzenia ewidencji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "08dc8a967121cfd0936ecc40110996dc3a2d09e2e6324003ac3ff8708d6f80b2",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ewidencja prowadzona w postaci elektronicznej posiada rozwiązania systemowe umożliwiające rejestrację i przechowywanie wpisów wraz z kopią zapasową oraz pozwalające na weryfikację wpisów na podstawie dokumentów przechowywanych przez podmiot, o których mowa w § 7 ust. 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "trwałą rejestrację wpisu z zachowaniem jego wcześniejszej wersji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikację osoby dokonującej wpisu lub jego zmiany;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rejestrację daty wpisu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dokonanie zmiany wpisu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rejestrację daty zmiany wpisu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sporządzanie wydruku z ewidencji."
+            }
+          ],
+          "text": "Ewidencja prowadzona w postaci elektronicznej posiada rozwiązania systemowe zapewniające:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d32aa420044546e3169b7eabbd081b1a24fe2b7d8fcc308de7bd59dc22f33d4b",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "utratą;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uszkodzeniem lub zniszczeniem;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kradzieżą;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dostępem osób nieuprawnionych."
+            }
+          ],
+          "text": "Ewidencję chroni się przed:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wpisu do ewidencji dokonuje się niezwłocznie po dokonaniu obrotu towarami o znaczeniu strategicznym. W przypadku gdy obrót polega na dokonaniu więcej niż jednej wysyłki, należy dokonać wpisu każdej wysyłki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oświadczenia końcowego użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "certyfikatu importowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zezwolenia na obrót towarami o znaczeniu strategicznym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dokumentu, na podstawie którego dokonano obrotu, w szczególności umowy dotyczącej obrotu, listu przewozowego lub faktury;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numeru zgłoszenia celnego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zgłoszenia zamiaru dokonania przywozu lub transferu wewnątrzunijnego produktów podwójnego zastosowania wykorzystywanych w telekomunikacji lub do ochrony informacji."
+            }
+          ],
+          "text": "Wpisu do ewidencji dokonuje podmiot dokonujący obrotu towarami o znaczeniu strategicznym lub osoba upoważniona przez niego na piśmie. Wpisy do ewidencji dokonywane są na podstawie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dokument będący podstawą dokonania wpisu lub jego odpis przechowuje się w miejscu prowadzenia ewidencji. Jeśli podstawą wpisów do ewidencji jest dokument elektroniczny, przechowuje się go w siedzibie podmiotu dokonującego obrotu towarami o znaczeniu strategicznym lub w miejscu wykonywania działalności gospodarczej przez ten podmiot.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a22c9e731696dd0d091ce15cf0cfca4e65d9d4632cac91a169385f566dde26a0",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę, numer i datę założenia ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę wpisu oraz imię i nazwisko osoby dokonującej wpisu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opis towaru oraz jego oznaczenie, takie jak nazwa, typ, marka, rodzaj, nr fabryczny, oznaczenie numeryczne przypisane substancji chemicznej CAS;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numer kontrolny towaru o znaczeniu strategicznym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ilość i wartość towaru określoną w walucie, w jakiej dokonano wywozu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "daty obrotu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "końcowe przeznaczenie towaru;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "nazwę i adres końcowego użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "nazwę i adres eksportera;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "nazwę i adres importera zagranicznego;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "nazwę i adres pośrednika, w przypadku wywozu uzbrojenia;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "oznaczenie dokumentu, na podstawie którego dokonano wywozu;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "dowód, że informacja na temat ograniczeń eksportowych związanych z zezwoleniem na transfer została przekazana zagranicznemu importerowi towarów o znaczeniu strategicznym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ewidencja w zakresie, w jakim dotyczy wywozu towarów o znaczeniu strategicznym, zawiera:"
+    },
+    {
+      "content_hash": "dc2bd45c0615f444bf034dbea033fe24510d7cf405b01a5efc3a617258c3cedb",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę, numer i datę założenia ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę wpisu oraz imię i nazwisko osoby dokonującej wpisu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opis towaru oraz jego oznaczenie, takie jak nazwa, typ, marka, rodzaj, nr fabryczny, oznaczenie numeryczne przypisane substancji chemicznej CAS;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numer kontrolny towaru o znaczeniu strategicznym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ilość i wartość towaru określoną w walucie, w jakiej dokonano transferu wewnątrzunijnego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "daty obrotu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "końcowe przeznaczenie towaru;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "nazwę i adres końcowego użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "nazwę i adres dostawcy lub zagranicznego dostawcy;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "nazwę i adres krajowego odbiorcy lub odbiorcy w innym państwie członkowskim;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "nazwę i adres pośrednika, w przypadku transferu wewnątrzunijnego uzbrojenia;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "oznaczenie dokumentu, na podstawie którego dokonano transferu wewnątrzunijnego;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "dowód, że informacja na temat ograniczeń w dysponowaniu towarem została przekazana odbiorcy i końcowemu użytkownikowi."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ewidencja w zakresie, w jakim dotyczy transferu wewnątrzunijnego, zawiera:"
+    },
+    {
+      "content_hash": "34c9e6550b6e2eaef0a0991c0365b8ad81325d84cfd9d1749bb20d0e2aa64004",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę, numer i datę założenia ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę wpisu oraz imię i nazwisko osoby dokonującej wpisu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opis towaru oraz jego oznaczenie, takie jak nazwa, typ, marka, rodzaj, nr fabryczny, oznaczenie numeryczne przypisane substancji chemicznej CAS;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numer kontrolny towaru o znaczeniu strategicznym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ilość i wartość towaru określoną w walucie, w jakiej dokonano przywozu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "daty obrotu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "końcowe przeznaczenie towaru;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "nazwę i adres zagranicznego eksportera;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "nazwę i adres końcowego użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "nazwę i adres importera;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "nazwę i adres pośrednika;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "oznaczenie dokumentu, na podstawie którego dokonano przywozu;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "dowód, że informacja na temat ograniczeń w dysponowaniu towarem została przekazana końcowemu użytkownikowi."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ewidencja w zakresie, w jakim dotyczy przywozu, zawiera:"
+    },
+    {
+      "content_hash": "8c5958a4d2e6aa4f0abc75e17823a3590ec8c30664c3c393ee22103607986992",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę, numer i datę założenia ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę wpisu oraz imię i nazwisko osoby dokonującej wpisu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opis towaru oraz jego oznaczenie, takie jak nazwa, typ, marka, rodzaj, nr fabryczny, oznaczenie numeryczne przypisane substancji chemicznej CAS;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numer kontrolny towaru o znaczeniu strategicznym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ilość i wartość towaru określoną w walucie, w jakiej dokonano tranzytu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "daty obrotu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "nazwę i adres zagranicznego eksportera lub nazwę i adres zagranicznego dostawcy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "nazwę i adres zagranicznego importera lub zagranicznego odbiorcy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "nazwę i adres pośrednika;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "końcowe przeznaczenie towaru;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "oznaczenie dokumentu, na podstawie którego dokonano tranzytu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ewidencja w zakresie, w jakim dotyczy tranzytu, zawiera:"
+    },
+    {
+      "content_hash": "848cf521a728ab1ef8eb7d8c546f4c4801ab07e839a6b517b705053357166437",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę, numer i datę założenia ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę wpisu oraz imię i nazwisko osoby dokonującej wpisu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzaj i opis usługi pośrednictwa;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wartość usługi pośrednictwa i walutę, w której dokonano usługi;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "określenie krajów, których dotyczy usługa pośrednictwa;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "opis towaru oraz jego oznaczenie, takie jak nazwa, typ, marka, rodzaj, nr fabryczny, oznaczenie numeryczne przypisane substancji chemicznej CAS;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "numer kontrolny towaru o znaczeniu strategicznym, którego dotyczy usługa pośrednictwa;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "nazwę i adres zagranicznego eksportera lub zagranicznego dostawcy towaru;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "nazwę i adres zagranicznego importera lub zagranicznego odbiorcy towaru;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "nazwę i adres końcowego użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "oznaczenie dokumentu, na podstawie którego wykonano usługę."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ewidencja w zakresie, w jakim dotyczy usługi pośrednictwa, zawiera:"
+    },
+    {
+      "content_hash": "02e480fbd0f1bcc048548a53c74c0eb7569090b13f2eaeec9341b5dcfeeddd93",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę, numer i datę założenia ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę wpisu oraz imię i nazwisko osoby dokonującej wpisu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzaj i opis pomocy technicznej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "opis towaru oraz jego oznaczenie, takie jak nazwa, typ, marka, rodzaj, nr fabryczny, oznaczenie numeryczne przypisane substancji chemicznej CAS;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer kontrolny towaru o znaczeniu strategicznym, którego dotyczy pomoc techniczna;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "nazwę i adres wykonawcy pomocy technicznej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "nazwę i adres zagranicznego odbiorcy lub zagranicznego importera;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "oznaczenie i adres zagranicznego końcowego użytkownika, na rzecz którego wykonywana jest pomoc techniczna;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "oznaczenie dokumentu, na podstawie którego udzielono pomocy technicznej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ewidencja w zakresie, w jakim dotyczy pomocy technicznej, zawiera:"
+    },
+    {
+      "content_hash": "1932f63736791bed535cf7936b6e541a5f1e31d25a7f5e4e10851034760b9b82",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ewidencję prowadzoną na podstawie dotychczasowych przepisów zamyka się z dniem 1 stycznia 2021 r. według stanu na dzień 31 grudnia 2020 r."
+    },
+    {
+      "content_hash": "efb5f458254642f17c4c3f59ec337454ab5daca45904e32f56cf7b0a563c0b93",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Gospodarki z dnia 10 maja 2013 r. w sprawie ewidencji obrotu towarami o znaczeniu strategicznym (Dz. U. poz. 619)."
+    },
+    {
+      "content_hash": "826e41ca6e0088771a29770fe3dd6e918ab096214f69346a731de93b16d644af",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2021 r. Minister Rozwoju: J. Emilewicz"
+    }
+  ],
+  "content_hash": "9ea4e3e7feb01646945b87e93b9fc6c6030607e1264fc56cc643f075b951ff4b",
   "eli": "DU/2020/1743",
   "metadata": {
     "act_type": "Rozporządzenie",

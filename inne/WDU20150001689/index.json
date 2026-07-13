@@ -1,7 +1,481 @@
 {
   "address": "WDU20150001689",
-  "articles": [],
-  "content_hash": "c489d12d24b6e4f5c78d0296b84bc7981b12c9c673d830b3d7ecbf51548dfcf6",
+  "articles": [
+    {
+      "content_hash": "f4ca83d1d85ba2497637c315f7ca95895ef487085ce3ccd0b73d453c613847c8",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób i warunki zapewniania służby informacji lotniczej, zwanej dalej „AIS”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wymagania, którym powinny odpowiadać mapy lotnicze i inne wydawnictwa AIS;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób i warunki udostępniania przez organy AIS wydawnictw, o których mowa w pkt 2, oraz rozpowszechniania przez nią innych informacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zasady współdziałania AIS z zarządzającymi lotniskami."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "46748a15cbb4dd6c9d264e3bb70bc24810e1c64cd2e64560a93a7f936ed15faf",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przepływu danych i informacji lotniczych – określają przepisy załącznika II część A i część B pkt 7, załącznika III i załącznika IV do rozporządzenia (WE) nr 552/2004 Parlamentu Europejskiego i Rady z dnia 10 marca 2004 r. w sprawie interoperacyjności Europejskiej Sieci Zarządzania Ruchem Lotniczym (Rozporządzenie w sprawie interoperacyjności) (Dz. Urz. UE L 96 z 31.03.2004, str. 26, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 7, t. 8, str. 46);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "normy i zalecane metody postępowania zawarte w Załączniku 15 do Konwencji o międzynarodowym lotnictwie cywilnym, sporządzonej w Chicago dnia 7 grudnia 1944 r. (Dz. U. z 1959 r. Nr 35, poz. 212 i 214, z późn. zm. ), zwanej dalej „Konwencją”, ogłoszonym w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego, zgodnie z art. 23 ust. 2 pkt 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze, zwanej dalej „ustawą”, z wyłączeniem pkt 1.2.2.2, 4.3.7, 4.4.6 i 5.2.13.3,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przepisy art. 3–12 oraz art. 14 ust. 2 rozporządzenia Komisji (UE) nr 73/2010 z dnia 26 stycznia 2010 r. ustanawiającego wymagania dotyczące jakości danych i informacji lotniczych dla jednolitej europejskiej przestrzeni powietrznej (Dz. Urz. UE L 23 z 27.01.2010, str. 6, z późn. zm.), zwanego dalej „rozporządzeniem nr 73/2010”,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "załącznik nr 1 do rozporządzenia określający sposób publikacji danych i informacji lotniczych w Zintegrowanym Pakiecie Informacji Lotniczych;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "publikacji Zintegrowanego Pakietu Informacji Lotniczych oraz wymagania dla tego wydawnictwa – określają:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "udostępniania map lotniczych oraz wymagania dla tych map – określają normy i zalecane metody postępowania zawarte w Załączniku 4 do Konwencji, ogłoszonym w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego, zgodnie z art. 23 ust. 2 pkt 1 ustawy, z wyłączeniem pkt 2.1.7, 2.1.8, 4.2.1, 8.7, 11.4, 16.2.1, 17.4.4, 18.2, 19.2 i 20.1;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "udostępniania elektronicznych danych o terenie i przeszkodach – określają normy i zalecane metody postępowania zawarte w rozdziale 10 Załącznika 15 do Konwencji, z wyłączeniem pkt 10.1.3."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Sposób i warunki zapewniania AIS w zakresie:"
+    },
+    {
+      "content_hash": "02c3e08d5bdd65ef0634e5e36b7ada7fcce189a738e361632be384f5867e9c43",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "Prezesa Urzędu Lotnictwa Cywilnego, zwanego dalej „Prezesem Urzędu”,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "instytucję zapewniającą służby ruchu lotniczego certyfikowaną zgodnie z art. 7 rozporządzenia (WE) nr 550/2004 Parlamentu Europejskiego i Rady z dnia 10 marca 2004 r. w sprawie zapewniania służb żeglugi powietrznej w Jednolitej Europejskiej Przestrzeni Powietrznej (Rozporządzenie w sprawie zapewniania służb) (Dz. Urz. UE L 96 z 31.03.2004, str. 10, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 7, t. 8, str. 31), zwanego dalej „rozporządzeniem nr 550/2004” – w przypadku, o którym mowa w pkt 2.17.1, 2.17.3 i 11.10.5,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "podmiot opracowujący daną mapę lotniczą – w przypadku, o którym mowa w pkt 1.3.2, 1.3.2.1, 1.3.3, 2.4.4, 2.4.5 i 2.17.2;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "map lotniczych w Załączniku 4 do Konwencji jest mowa o „władzy” lub „państwie”, rozumie się przez to:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "„państwie” – rozumie się przez to Prezesa Urzędu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "„władzy lotniczej” lub „agencji, której przekazano uprawnienia do zapewniania służb” oraz „cywilnej władzy lotniczej” – rozumie się przez to instytucję zapewniającą AIS certyfikowaną zgodnie z art. 7 rozporządzenia nr 550/2004,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "„władzy meteorologicznej” – rozumie się przez to instytucję zapewniającą służbę meteorologiczną certyfikowaną zgodnie z art. 7 rozporządzenia nr 550/2004."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wydawnictw AIS innych niż mapy lotnicze w Załączniku 15 do Konwencji jest mowa o:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wymagania, którym powinny odpowiadać mapy lotnicze, są określone w Załączniku 4 do Konwencji, a wymagania, którym powinny odpowiadać wydawnictwa AIS inne niż mapy lotnicze, są określone w Załączniku 15 do Konwencji, z tym że ilekroć w zakresie wymagań dotyczących:"
+    },
+    {
+      "content_hash": "09aabc59ad52ce444186c116496ddbe3458ed58a85a2eb2fde7e48ae412fe467",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "publikacja danych i informacji lotniczych w Zintegrowanym Pakiecie Informacji Lotniczych w języku polskim i angielskim;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "międzynarodowe rozpowszechnianie informacji NOTAM (Notice To Airmen), o których mowa w rozdziale 5 Załącznika 15 do Konwencji, zwanych dalej „NOTAM”;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "udostępnienie załogom statków powietrznych Biuletynów Informacji Przed Lotem (PIB – Pre-flight Information Bulletin), o których mowa w pkt 8.1.3 Załącznika 15 do Konwencji."
+            }
+          ],
+          "text": "Sposobem udostępniania wydawnictw i rozpowszechniania informacji lotniczych przez organy AIS jest:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "poziomym układem odniesienia według układu współrzędnych Światowego Systemu Geodezyjnego 1984 (WGS–84) oraz układem wysokości Kronsztad–86, o których mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2015 r. poz. 520, z późn. zm. ),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "normami i zalecanymi metodami postępowania określonymi w Załączniku 5 do Konwencji, ogłoszonym w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego, zgodnie z art. 23 ust. 2 pkt 1 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "niemetrycznymi jednostkami miar określającymi wysokość (stopa [ft] – 1 ft = 0,3048 m), odległość (mila morska [NM] – 1 NM = 1852 m), prędkość lotu (węzeł [kt] – 1 kt = 0,514444 m/s) i gradient zniżania albo wznoszenia (stopa na minutę [ft/min] – 100 ft/min = 0,5080 m/s);"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgodność map lotniczych oraz danych i informacji lotniczych przekazywanych do Zintegrowanego Pakietu Informacji Lotniczych z:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "udostępnienie Prezesowi Urzędu zmian do Zbioru Informacji Lotniczych (AIP Polska) na co najmniej 56 dni przed dniem ich wejścia w życie;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "z normami i zalecanymi metodami postępowania określonymi w Załączniku 15 do Konwencji, z wyłączeniem pkt 1.2.2.2, 4.3.7, 4.4.6 i 5.2.13.3,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "z rejestrem lotniczych urządzeń naziemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "z instrukcją operacyjną lotniska,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "z rejestrem lotnisk cywilnych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "z taryfą opłat lotniskowych, ogłaszaną w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego, zgodnie z art. 77h ust. 1 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "z opłatami nawigacyjnymi, ogłaszanymi w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego, zgodnie z art. 130 ust. 10 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "ze zmianami w systemach funkcjonalnych, zatwierdzonymi przez Prezesa Urzędu zgodnie z art. 10 ust. 3 rozporządzenia wykonawczego Komisji (UE) nr 1034/2011 z dnia 17 października 2011 r. w sprawie nadzoru nad bezpieczeństwem w zarządzaniu ruchem lotniczym i służbach żeglugi powietrznej oraz zmieniającego rozporządzenie (UE) nr 691/2010 (Dz. Urz. UE L 271 z 18.10.2011, str. 15);"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opracowanie i stosowanie procedury weryfikacji danych i informacji lotniczych przekazywanych do publikacji w Zintegrowanym Pakiecie Informacji Lotniczych, zapewniającej zgodność odpowiednich danych i informacji:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "stosowanie wymagań dotyczących jakości danych lotniczych określonych w załączniku nr 2 do rozporządzenia."
+            }
+          ],
+          "text": "Warunkiem udostępniania wydawnictw i rozpowszechniania informacji lotniczych przez organy AIS jest:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "078c33b34cdcaecd12cc40f58adad95be24892141481efffff7da28dac79a15b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymianę danych i informacji lotniczych na podstawie ustaleń formalnych, o których mowa w art. 6 ust. 3 rozporządzenia nr 73/2010;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przekazywanie danych i informacji lotniczych o lotniskach za pomocą bezpośredniego połączenia elektronicznego, o którym mowa w art. 5 ust. 1 rozporządzenia nr 73/2010;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "organizację, w razie potrzeby, wspólnych szkoleń;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wymianę doświadczeń, w szczególności w zakresie doskonalenia metod opracowywania danych i informacji lotniczych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "udzielanie informacji i wyjaśnień niezbędnych do prawidłowego wykonywania zadań w zakresie spraw objętych współdziałaniem."
+            }
+          ],
+          "text": "Współdziałanie pomiędzy AIS a zarządzającym lotniskiem obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane niezbędne do publikacji informacji o lotnisku, o których mowa w Dodatku 1 do Załącznika 15 do Konwencji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacje operacyjne dotyczące lotniska niezbędne do wydawania NOTAM;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "papierowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "elektronicznej – wektorowej, zapewniającej dane geometryczne wraz z opisującymi je atrybutami, w formacie uzgodnionym z AIS,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "elektronicznej – rastrowej z referencją przestrzenną, jako nieskompresowane pliki w formacie GeoTiff, o minimalnej rozdzielczości rastra wynoszącej 400 dpi;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "mapy lotnicze zawierające dane o lotnisku, o których mowa w pkt 4.1.3 lit. a–c i lit. e Załącznika 15 do Konwencji, w postaciach:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dane o terenie i przeszkodach dotyczące lotnisk posiadających drogi startowe z podejściem precyzyjnym kategorii II lub III w zakresie strefy 4, o których mowa w rozdziale 10 Załącznika 15 do Konwencji – w postaci elektronicznej."
+            }
+          ],
+          "text": "W ramach współdziałania, o którym mowa w ust. 1, są opracowywane, na bieżąco aktualizowane i przekazywane do AIS:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane, informacje i mapy lotnicze, o których mowa w ust. 2, są potwierdzane przez osobę posiadającą uprawnienia zawodowe, o których mowa w art. 43 pkt 1 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, jeżeli ich uzyskanie wymagało pomiarów geodezyjnych w terenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dane, informacje i mapy lotnicze, o których mowa w ust. 2, są przekazywane w terminie uzgodnionym z AIS.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "411f98354a60cd9881e68f0625a38a00a44129d5bfbcea15ee55f3664c5c43ee",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Infrastruktury z dnia 26 marca 2009 r. w sprawie służby informacji lotniczej (Dz. U. Nr 58, poz. 478)."
+    },
+    {
+      "content_hash": "bcdcd35ab28c0029db49068ba143d683e68f6ef3e9202b96b61251107a73bac3",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 30 dni od dnia ogłoszenia. Minister Infrastruktury i Rozwoju: M. Wasiak Ministra Infrastruktury i Rozwoju z dnia 25 września 2015 r. (Dz. U. poz. …) Załącznik nr 1 SPOSóB PUBLIKACJI DANyCh I INfORMACJI LOTNICZyCh Sposób publikacji W ZINTEGROWANyM danych i informacji PAKIECIE lotniczych INfORMACJI w LOTNICZyCh Zintegrowanym Pakiecie Informacji Lotniczych"
+    }
+  ],
+  "content_hash": "e2e7b1394e792b20262ee74a1843096358b4dea54d341ea655423f7d764c4fa0",
   "eli": "DU/2015/1689",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +491,7 @@
     "pos": 1689,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "eli-html",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

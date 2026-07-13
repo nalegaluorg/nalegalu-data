@@ -1,7 +1,383 @@
 {
   "address": "WDU20240001020",
-  "articles": [],
-  "content_hash": "6d067903853fb622cc438bed065eec168a7df8d0d22434fb2f3da4f175895d9c",
+  "articles": [
+    {
+      "content_hash": "06bc29ee54e1438cda0fcc998e3003c1b475430ddc0ebc81fafa9dae2be19961",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowy zakres danych udostępnianych właścicielowi budynku lub lokalu z centralnej ewidencji emisyjności budynków, o której mowa w art. 27a ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków, zwanej dalej „ewidencją”, oraz informacje, których podanie przez właściciela budynku lub lokalu jest wymagane w celu uzyskania dostępu do tych danych."
+    },
+    {
+      "content_hash": "2af4d711f0d660d0ee37853bc1a867199df51161f3a7cf9078ae214bd8c450ba",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "unikalnego identyfikatora dokumentu zawartego w elektronicznym formularzu inwentaryzacyjnym, o którym mowa w art. 27c ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków, oraz"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "adresu poczty elektronicznej podanego w celu przesyłania danych, albo"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w systemie teleinformatycznym obsługującym ewidencję:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 422)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Udostępnienie właścicielowi danych dotyczących jego budynku lub lokalu następuje po podaniu przez właściciela w procesie uwierzytelnienia:"
+    },
+    {
+      "content_hash": "294c14b8614577adcd0dc20069bbc0421098ca91a1c6df0ce4692d7fdf1fbeab",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "adres,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "liczbę kondygnacji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "obwód budynku,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "funkcję ogólną,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "rok budowy,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wysokość kondygnacji ogrzewanych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "powierzchnię pomieszczeń ogrzewanych,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "stopień ocieplenia ścian zewnętrznych,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "obliczony współczynnik przenikania ciepła U,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "średnią temperaturę pomieszczeń ogrzewanych w sezonie grzewczym,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "grubość ocieplenia podłogi na gruncie lub stropu nad piwnicą lub garażem,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "grubość ocieplenia stropodachu,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "grubość ocieplenia dachu,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "grubość ocieplenia ścian zewnętrznych,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "kształt budynku,"
+                },
+                {
+                  "children": [],
+                  "key": "p",
+                  "kind": "litera",
+                  "label": "p)",
+                  "text": "liczbę lokali,"
+                },
+                {
+                  "children": [],
+                  "key": "q",
+                  "kind": "litera",
+                  "label": "q)",
+                  "text": "typ budynku,"
+                },
+                {
+                  "children": [],
+                  "key": "r",
+                  "kind": "litera",
+                  "label": "r)",
+                  "text": "informację o ociepleniu stropów,"
+                },
+                {
+                  "children": [],
+                  "key": "s",
+                  "kind": "litera",
+                  "label": "s)",
+                  "text": "stan instalacji centralnego ogrzewania oraz ciepłej wody użytkowej,"
+                },
+                {
+                  "children": [],
+                  "key": "t",
+                  "kind": "litera",
+                  "label": "t)",
+                  "text": "stan stolarki okiennej,"
+                },
+                {
+                  "children": [],
+                  "key": "u",
+                  "kind": "litera",
+                  "label": "u)",
+                  "text": "rodzaj stolarki okiennej,"
+                },
+                {
+                  "children": [],
+                  "key": "w",
+                  "kind": "litera",
+                  "label": "w)",
+                  "text": "stan stolarki drzwi zewnętrznych,"
+                },
+                {
+                  "children": [],
+                  "key": "v",
+                  "kind": "litera",
+                  "label": "v)",
+                  "text": "informację o wymaganej termomodernizacji budynku,"
+                },
+                {
+                  "children": [],
+                  "key": "x",
+                  "kind": "litera",
+                  "label": "x)",
+                  "text": "rodzaj wentylacji;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane techniczne budynku lub lokalu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rodzaj,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "moc nominalną,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "rodzaj paliwa i jego roczne zużycie,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "rok montażu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "rok produkcji,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "przeznaczenie (charakter produkowanego ciepła),"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "potwierdzenie spełnienia wymagań standardów niskoemisyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "klasę kotła na paliwo stałe lub innego urządzenia grzewczego,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "sposób podawania paliwa w kotle na paliwo stałe,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "sprawność przy mocy nominalnej kotła na paliwo stałe lub innego urządzenia grzewczego,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "bufor ciepła lub ciepłej wody użytkowej,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "urządzenie odpylające i jego sprawność w kotle na paliwo stałe lub w innym urządzeniu grzewczym,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "zbiornik akumulacyjny i jego pojemność,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "źródło danych (tabliczka znamionowa, dokumentacja techniczno-ruchowa lub inne),"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "informację o planowanej wymianie źródła ciepła lub źródła spalania paliw;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacje o źródłach ciepła, źródłach energii elektrycznej oraz źródłach spalania paliw wykorzystywanych w budynku lub lokalu:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane w zakresie przeprowadzonych kontroli lub czynności, o których mowa w art. 27a ust. 2 pkt 1 lit. d ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków, i osobie wprowadzającej te dane i informacje do ewidencji oraz datę wprowadzenia tych danych do ewidencji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Po uwierzytelnieniu się zgodnie z § 2 właścicielowi budynku lub lokalu udostępnia się zgromadzone w ewidencji:"
+    },
+    {
+      "content_hash": "f0f2107205aee97d1d1e5193c942dcb8694bc79c43fead1a2736f8b6a7b6f0f0",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Rozwoju i Technologii: K. Paszyk"
+    }
+  ],
+  "content_hash": "d0eaf2db3826ec5271b298cafe1b59a5b1784a236eaed66c7607c712fd12f065",
   "eli": "DU/2024/1020",
   "metadata": {
     "act_type": "Rozporządzenie",

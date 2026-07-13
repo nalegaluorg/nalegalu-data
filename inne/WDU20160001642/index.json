@@ -1,7 +1,302 @@
 {
   "address": "WDU20160001642",
-  "articles": [],
-  "content_hash": "d2ca8235cd930723b45f0870acb576184a74176134c7326eaf8ff900a1a9e3e3",
+  "articles": [
+    {
+      "content_hash": "aac03cb867bef87bbdc9a698da127d57db5620d987515f83e30c9516b6b19452",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "minimalne wymogi, jakie powinien spełniać system wyliczania, o którym mowa w art. 28 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szczegółowy zakres i strukturę danych zawartych w systemie wyliczania, a także standard techniczny ich przygotowania i zapisu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "format i tryb przekazywania danych do Bankowego Funduszu Gwarancyjnego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób oznaczenia środków gwarantowanych, których dotyczy postępowanie w sprawach określonych w art. 165a lub art. 299 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2016 r. poz. 1137);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "tryb i sposób kontroli prawidłowości danych zawartych w systemie wyliczania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "e87f615d8e067ac9cf35018bd3d25850f02e3527b255ca3705698a3b6515c9d1",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minimalne wymogi, jakie powinien spełniać system wyliczania, określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "art. 2 pkt 41 lit. a i b ustawy, określa załącznik nr 2 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "art. 2 pkt 41 lit. c ustawy, określa załącznik nr 3 do rozporządzenia."
+            }
+          ],
+          "text": "Szczegółowy zakres i strukturę danych zawartych w systemie wyliczania podmiotu objętego systemem gwarantowania, zwanego dalej „podmiotem”, o którym mowa w:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "03980252b9d42af9112b0f6e4254ca1127c5fa7a0d4c28a1e0e3a98aacd65d7e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane przygotowane w systemie wyliczania są zapisywane w dokumencie elektronicznym w formacie XML w wersji 1.0. Kodowania pliku dokonuje się w standardzie UTF-8.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokument elektroniczny, o którym mowa w ust. 1, jest zgodny ze schematem XSD, który Bankowy Fundusz Gwarancyjny udostępnia podmiotowi w wersji elektronicznej na stronie internetowej Bankowego Funduszu Gwarancyjnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wartości danych słownikowych oraz ich aktualizację Bankowy Fundusz Gwarancyjny udostępnia w wersji elektronicznej na stronie internetowej Bankowego Funduszu Gwarancyjnego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3c2e118b1b4440dd19673dea1aecb82c72a6731fbae0f490a4d806491e248107",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty elektroniczne zawierające dane przygotowane w systemie wyliczania są opatrzone kwalifikowanym podpisem elektronicznym, przez osoby uprawnione do reprezentowania podmiotu. Minister Finansów kieruje działem administracji rządowej – instytucje finansowe, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 1900).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podpisy osób uprawnionych, o których mowa w ust. 1, stanowią również potwierdzenie rzetelności i prawidłowości przekazywanych danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W celu przekazywania dokumentów elektronicznych Bankowy Fundusz Gwarancyjny udostępnia w sieci Internet aplikację, zwaną dalej „portalem internetowym”, umożliwiającą przesyłanie plików kanałem wykorzystującym protokół SSL.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Podmiot zgłasza do Bankowego Funduszu Gwarancyjnego dane osób uprawnionych do reprezentowania podmiotu, wyposażonych w kwalifikowane certyfikaty podpisu elektronicznego, oraz osób obsługujących komunikację z Bankowym Funduszem Gwarancyjnym, wyposażonych w certyfikaty do uwierzytelnienia użytkownika w systemach teleinformatycznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dokumenty elektroniczne, przed wysłaniem, kompresuje się do formatu archiwum RAR lub ZIP oraz szyfruje się udostępnionym w tym celu kluczem publicznym Bankowego Funduszu Gwarancyjnego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f31b1efb02610c73b5aa9be40f73a58ff8dcd993afb59e04abd5d62f0e134303",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane zawarte w systemie wyliczania są przekazywane na żądanie, o którym mowa w art. 32 ust. 2 ustawy, do Bankowego Funduszu Gwarancyjnego w terminie określonym w żądaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przekazywanie danych następuje za pośrednictwem portalu internetowego. Szczegółowe informacje umożliwiające przekazywanie danych są publikowane na stronie internetowej Bankowego Funduszu Gwarancyjnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W uzasadnionych przypadkach, za zgodą Bankowego Funduszu Gwarancyjnego, dane mogą być przekazywane na informatycznym nośniku danych jednokrotnego zapisu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f7313746e9839b73f9c79511e58b987d69940b66f331bc2185d28cd72129f411",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kontrola, o której mowa w art. 32 ust. 1 pkt 1 ustawy, jest przeprowadzana w siedzibie Bankowego Funduszu Gwarancyjnego i obejmuje dokonywaną przez Bankowy Fundusz Gwarancyjny ocenę poprawności i kompletności danych niezbędnych do identyfikacji deponentów oraz należnych im kwot środków gwarantowanych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podmiot udziela niezwłocznie Bankowemu Funduszowi Gwarancyjnemu wyjaśnień na temat przekazanych danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Bankowy Fundusz Gwarancyjny przekazuje niezwłocznie podmiotowi pisemną informację o wynikach z przeprowadzonej kontroli.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e20080cbbe6132ad144f5eeee607926e9e218a1d433b960bf2d563e7a3cc6473",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "danych zawartych w systemie wyliczania na podstawie dokumentów źródłowych znajdujących się w posiadaniu tego podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stosowania przez ten podmiot definicji deponenta i środków gwarantowanych, określonych w ustawie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Kontrola, o której mowa w art. 32 ust. 1 pkt 2 ustawy, jest przeprowadzana w siedzibie podmiotu i obejmuje w szczególności sprawdzenie poprawności:"
+    },
+    {
+      "content_hash": "f56dd92af3bfaa17b72393a1b3da32b9920e4fe5c1c9d95b0871f5b7849860fb",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Z przeprowadzonej przez Bankowy Fundusz Gwarancyjny kontroli określonej w § 7 jest sporządzany protokół.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Protokół podpisują osoby uprawnione do reprezentowania podmiotu w terminie 7 dni od dnia przedstawienia go do podpisu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0f43cb2d455e92b515077e53bf43b6e744c37faecd03d259d905131ba73e72e6",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmiot, w terminie 14 dni od dnia otrzymania informacji, o której mowa w § 6 ust. 3, albo od dnia podpisania protokołu, o którym mowa w § 8 ust. 1, informuje w formie pisemnej Bankowy Fundusz Gwarancyjny o podjętych działaniach mających na celu usunięcie nieprawidłowości wskazanych przez Bankowy Fundusz Gwarancyjny."
+    },
+    {
+      "content_hash": "84ffd50c131cb5ed29467623a82ebe8e0082ce513b3a262c78a0d231610424de",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 9 października 2016 r. Minister Finansów: P. Szałamacha Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Finansów z dnia 27 stycznia 2011 r. w sprawie wymogów dla systemów wyliczania utrzymywanych w podmiotach objętych obowiązkowym systemem gwarantowania (Dz. U. z 2013 r. poz. 1469) oraz rozporządzeniem Ministra Finansów z dnia 26 września 2013 r. w sprawie wymogów dla systemów wyliczania utrzymywanych w spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. poz. 1198), które tracą moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 386 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. poz. 996)."
+    }
+  ],
+  "content_hash": "88732f8536de085356e6aa9d30f16c3ce8b66d9806fd911226661a79f8947791",
   "eli": "DU/2016/1642",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +312,7 @@
     "pos": 1642,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

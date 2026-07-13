@@ -1,7 +1,173 @@
 {
   "address": "WDU20200001295",
-  "articles": [],
-  "content_hash": "9b7ca74176f114c8ed11c46c7973fa4556286a75eee15b64925f1cbf5986a9e6",
+  "articles": [
+    {
+      "content_hash": "87b297bb3481f500b4bc94738e67f67f0fa16d8a3b6102b206478f41585b8d6e",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Warunki i sposób działania telekomunikacji lotniczej określają normy i zalecane metody postępowania zawarte w tomach I–V Załącznika 10 do Konwencji o międzynarodowym lotnictwie cywilnym, podpisanej w Chicago dnia 7 grudnia 1944 r. (Dz. U. z 1959 r. poz. 212 i 214, z późn. zm. ), zwanej dalej „Konwencją”."
+    },
+    {
+      "content_hash": "7381c516e96ec0c63ce5606b4ba1ebfd9c827ac74967c6e63020f088b8a5f4f5",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kompetencje i obowiązki „właściwej władzy”, „władzy kontrolującej”, „władzy rejestrującej” oraz „władzy narodowej”, o której mowa w Załączniku 10 do Konwencji, pełni Prezes Urzędu Lotnictwa Cywilnego, zwany dalej „Prezesem Urzędu”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kompetencje i obowiązki „władzy” w rozumieniu pkt 2.4.1 tomu II Załącznika 10 do Konwencji, pełni Prezes Urzędu w porozumieniu z Prezesem Urzędu Komunikacji Elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kompetencje i obowiązki „kompetentnej władzy” oraz „władzy dysponującej danymi”, o których mowa w Załączniku 10 do Konwencji, pełni instytucja zapewniająca służby łączności, nawigacji i dozorowania, certyfikowana na podstawie odrębnych przepisów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Kompetencje i obowiązki „władzy służb ruchu lotniczego” oraz „władzy ATS”, o których mowa w Załączniku 10 do Konwencji, wykonuje instytucja zapewniająca służby ruchu lotniczego, wyznaczona na podstawie odrębnych przepisów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f4835ab00005f41a1ff303dedcb0371fcbd3dd2faf692046cd38d3610c901cbe",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Prezes Urzędu zawiadamia Organizację Międzynarodowego Lotnictwa Cywilnego (ICAO) o różnicach w rozumieniu art. 38 Konwencji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Różnice, o których mowa w ust. 1, są ogłaszane w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego oraz w Zintegrowanym Pakiecie Informacji Lotniczych, w Zbiorze Informacji Lotniczych Polska (AIP Polska).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f9aebb2ad78f7d631ac9650544d4057c12f20c66febef5ed025e51de1fdca4d6",
+      "key": "3a",
+      "label": "§ 3a.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stałej służby lotniczej (Aeronautical fixed service), zwanej dalej „AFS”,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stałej telekomunikacyjnej sieci lotniczej (Aeronautical fixed telecommunication network), zwanej dalej „AFTN” – o których mowa w pkt 1.1 tomu II Załącznika 10 do Konwencji."
+            }
+          ],
+          "text": "Prezes Urzędu na wniosek instytucji zapewniającej służby żeglugi powietrznej, zakładającego lotnisko albo zarządzającego lotniskiem, albo zgłaszającego lądowisko do ewidencji lądowisk albo posiadacza nieruchomości, na której znajduje się lądowisko, nadaje oznaczenie lokalizacji, o którym mowa w pkt 1.9 tomu II Załącznika 10 do Konwencji, pozwalające na identyfikację stacji:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "AFS składa się z grupy liter „EP” i następującego po nim dwuliterowego niepowtarzalnego wyróżnika miejscowości i kończy się znakiem „*”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "AFTN składa się z grupy liter „EP” i następującego po nim dwuliterowego niepowtarzalnego wyróżnika miejscowości."
+            }
+          ],
+          "text": "Oznaczenie lokalizacji dla stacji:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Prezes Urzędu wykreśla z urzędu oznaczenie lokalizacji, jeżeli stacja AFS albo stacja AFTN nie są wykorzystywane do zapewniania służb żeglugi powietrznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oznaczenie lokalizacji albo wykreślenie oznaczenia lokalizacji, wraz z nazwą lotniska albo lądowiska, do którego odnosi się to oznaczenie lokalizacji, są ogłaszane w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego oraz w AIP Polska.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4a",
+          "label": "4a.",
+          "points": [],
+          "text": "W przypadku zmiany nazwy lotniska albo lądowiska ogłoszeniu w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego oraz w AIP Polska podlega oznaczenie lokalizacji wraz ze zmienioną nazwą lotniska albo lądowiska.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Prezes Urzędu zawiadamia ICAO o nadaniu lub wykreśleniu oznaczenia lokalizacji lub o zmianie nazwy lotniska albo lądowiska, do którego odnosi się oznaczenie lokalizacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bb4df69119786638ef05c9d704deeb558b882e9764f005e0cf6aa10deaaf30ad",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dokumenty (Doc) opublikowane przez Organizację Międzynarodowego Lotnictwa Cywilnego (ICAO), o których mowa w Załączniku 10 do Konwencji, stosuje się od dnia wejścia w życie rozporządzenia wydanego na podstawie art. 3 ust. 4 pkt 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze, wprowadzającego do stosowania poszczególne dokumenty, do których odwołuje się Załącznik 10 do Konwencji."
+    },
+    {
+      "content_hash": "9675abb242a3bad5429c27019dc551a2796107fd0e5b3f24005b18ae15602759",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia ."
+    }
+  ],
+  "content_hash": "88a0f7c341283e41735612849a9147cc4d2746c17954c080b06a9f5b68ffe533",
   "eli": "DU/2020/1295",
   "metadata": {
     "act_type": "Obwieszczenie",

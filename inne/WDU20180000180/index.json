@@ -1,7 +1,1495 @@
 {
   "address": "WDU20180000180",
-  "articles": [],
-  "content_hash": "533685941655ef2f0c095663e46dbbcd27e75664707d9db29554707c3f3c9ebe",
+  "articles": [
+    {
+      "content_hash": "468842eb7540bb096379f922e378c95ddea093e546c81a6414d8f08515c2acdd",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, w tym reguły tworzenia elektronicznej skrzynki podawczej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "formę urzędowego poświadczania odbioru dokumentów elektronicznych przez adresatów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób sporządzania i doręczania dokumentów elektronicznych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "8f90522e755f5d4a16a1797a78c0f3b954dfb914465145b83ea55f4d2b13346c",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ePUAP – elektroniczną platformę usług administracji publicznej w rozumieniu art. 3 pkt 13 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "format danych – szczegółowo określony sposób zapisania informacji przeznaczonej do przechowywania w pliku komputerowym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator wzoru – identyfikator jednoznacznie wyróżniający wzór dokumentu elektronicznego spośród innych wzorów dokumentów elektronicznych znajdujących się w centralnym repozytorium, o którym mowa w art. 19b ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kopia dokumentu elektronicznego – każde, niezależnie od sposobu utrwalenia, powielenie całości treści dokumentu elektronicznego niezapewniające integralności (niezmienności) z pierwowzorem;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "minister – ministra właściwego do spraw informatyzacji;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "pismo – pismo w formie dokumentu elektronicznego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "ustawa – ustawę z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wizualizacja – prezentację treści dokumentu elektronicznego w formie czytelnej dla człowieka, umożliwiającej zapoznanie się z tą treścią i jej zrozumienie. W szczególności wizualizacja może odbywać się przez wyświetlenie na monitorze ekranowym lub za pomocą wydruku;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "wzór nieelektroniczny – wzór określający wygląd dokumentu w postaci przeznaczonej do utrwalenia i podpisania na papierze, ustalający jego zawartość i układ graficzny;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "(uchylony)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "7b6323e6e5c3c683a8d5edaf74ea362783a445a68fe75732c515654467dca302",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "udostępnionym adresie elektronicznej skrzynki podawczej, podanym w formie identyfikatora URI;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "maksymalnym rozmiarze dokumentu elektronicznego wraz z załącznikami, wyrażonym w megabajtach, możliwym do doręczenia za pomocą elektronicznej skrzynki podawczej, nie mniejszym niż 5 megabajtów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zakresach użytkowych dokumentów elektronicznych tworzonych na podstawie wzorów umieszczonych przez te podmioty w centralnym repozytorium lub repozytorium wzorów dokumentów elektronicznych, o którym mowa w art. 19b ust. 5 ustawy, zwanym dalej „lokalnym repozytorium”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rodzajach informatycznych nośników danych, na których może zostać im doręczony dokument elektroniczny;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzajach informatycznych nośników danych, na których może zostać zapisane urzędowe poświadczenie odbioru;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "innych wymaganiach określonych przepisami prawa dotyczących doręczania dokumentów elektronicznych."
+            }
+          ],
+          "text": "Podmioty publiczne informują na swoich stronach podmiotowych Biuletynu Informacji Publicznej, zwanego dalej „BIP”, o:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Elektroniczne skrzynki podawcze, których adresy zostały udostępnione w BIP, umożliwiają bezpośrednie doręczanie dokumentów elektronicznych zgodnych ze wzorami, o których mowa w § 19 oraz w art. 16a i art. 16b ustawy, bez potrzeby korzystania z formularzy elektronicznych powiązanych z tymi skrzynkami.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Elektroniczna skrzynka podawcza może przed doręczeniem zapewniać sprawdzenie zgodności dokumentu elektronicznego z formalnymi warunkami przewidzianymi w przepisach prawa, na podstawie których został wydany odpowiedni wzór dokumentu elektronicznego. W przypadku stwierdzenia takich niezgodności nadawca otrzymuje informacje o występujących niezgodnościach.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a519781dc208eee484b4159f8ebd81d1f0361071ca3a12efe740fbd6e0d76ef7",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do całego procesu obsługi doręczeń organy administracji publicznej wykorzystują bezpieczny kanał komunikacji zgodny z aktualną technologią stosowaną w Internecie, określoną przez normy, standardy lub rekomendacje ustanowione przez krajową jednostkę normalizacyjną lub jednostkę normalizacyjną Unii Europejskiej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Internet Engineering Task Force (IETF) i publikowane w postaci Request For Comments (RFC),"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "World Wide Web Consortium (W3C) i publikowane w postaci W3C Recommendation (REC) – adekwatnie do potrzeb wynikających z realizowanych zadań oraz aktualnie stosowanych technologii informatycznych."
+            }
+          ],
+          "text": "W przypadku gdy w danej sprawie brak jest norm lub standardów, o których mowa w ust. 1, stosuje się standardy uznane na poziomie międzynarodowym, w szczególności opracowane przez:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "871a4d8acb9a865334f7a30f7cfb10870757db9305c960024e13d02db7d3e031",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zapewnienia generowania i przechowywania materiału kryptograficznego służącego do oznaczania danymi stwierdzającymi ważność podpisów elektronicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ochrony przed nieuprawnionym dostępem,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zabezpieczenia przed nieuprawnioną ingerencją przez zniszczenie materiału kryptograficznego w przypadku wykrycia takiej ingerencji;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wykorzystywać moduły kryptograficzne spełniające wymagania zaleceń CEN-CWA 14167-2 lub nowsze, w celu:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykorzystywać urządzenia udostępniające urzędowy koordynowany czas UTC(PL) zgodnie z rozporządzeniem Ministra Gospodarki, Pracy i Polityki Społecznej z dnia 19 marca 2004 r. w sprawie sposobów rozpowszechniania sygnałów czasu urzędowego i uniwersalnego czasu koordynowanego UTC(PL) (Dz. U. poz. 548);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stosować techniki kryptograficzne zgodnie z udokumentowaną analizą ryzyka."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": "System teleinformatyczny służący do obsługi doręczeń zapewnia oznaczanie doręczonych dokumentów elektronicznych danymi stwierdzającymi ważność podpisów elektronicznych w momencie ich złożenia i czas ich weryfikacji. Przy dokonywaniu oznaczeń za pomocą systemu teleinformatycznego należy:"
+    },
+    {
+      "content_hash": "2fbf1b1fd76131d4ed35611dd5b143eab450b1c30027dc29497925d0cb4186ac",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": "System teleinformatyczny służący do obsługi doręczeń automatycznie generuje informację wskazującą, że nie wpłynęło w terminie potwierdzone urzędowe poświadczenie odbioru, o którym mowa w art. 46 § 4 pkt 3 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2017 r. poz. 1257 oraz z 2018 r. poz. 149) i w art. 152a § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201, z późn. zm. ), zwane dalej „poświadczeniem doręczenia”."
+    },
+    {
+      "content_hash": "208980176b602b0307e841d0e5050588edd7251f3275b94c46942aa1b9fbeae8",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": "Dane elektroniczne powiązane z dokumentem elektronicznym doręczonym podmiotowi publicznemu w sposób zapewniający rozpoznawalność późniejszych zmian dokonanych w tych danych, zwane dalej „poświadczeniem przedłożenia”, oraz potwierdzone i niepotwierdzone poświadczenia doręczeń organ administracji publicznej przechowuje przez co najmniej taki okres, przez jaki jest obowiązany przechowywać pisma, których dotyczą te poświadczenia."
+    },
+    {
+      "content_hash": "234b7b7873b7210943bdb2ceaf4bc66278f4d10836ac56bc21362fcf499ff905",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister umożliwia podmiotom publicznym tworzenie elektronicznych skrzynek podawczych na ePUAP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Utworzenie elektronicznej skrzynki podawczej na ePUAP oznacza upoważnienie ministra do obsługi doręczeń za pomocą ePUAP do podmiotów, o których mowa w ust. 1, i doręczeń realizowanych przez te podmioty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Doręczenia dokonywane za pomocą ePUAP uważa się za dokonane przez podmiot publiczny lub do podmiotu publicznego, który utworzył na ePUAP elektroniczną skrzynkę podawczą. Za pomocą ePUAP możliwe jest przekazywanie doręczanych podmiotowi publicznemu dokumentów elektronicznych do jego systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "93601a9bdeda7534309d5a150ae63fe9938838316f06caa16f704104a1e76a39",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pisma skierowane na adres poczty elektronicznej podmiotu publicznego traktuje się jako przesyłki złożone w trybie niewymagającym potwierdzenia wniesienia podania, w szczególności takiego, o którym mowa w art. 63 § 4 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego lub w art. 168 § 4 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przepisach prawa został określony wzór pisma lub wzór nieelektroniczny,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w centralnym lub lokalnym repozytorium został umieszczony wzór pisma przeznaczony do załatwiania danej sprawy – inny niż ogólny, o którym mowa w § 19 – przesyłki złożone w sposób, o którym mowa w ust. 1, uważa się za wniesione nieskutecznie."
+            }
+          ],
+          "text": "W przypadku gdy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmioty publiczne informują w BIP o maksymalnym rozmiarze dokumentu elektronicznego wraz z załącznikami, wyrażonym w megabajtach, możliwym do przesłania za pomocą poczty elektronicznej oraz o adresie poczty elektronicznej, jeżeli taki sposób przesyłania pism został udostępniony.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4ac8dc442614d8eddf298f0d68d14a236fcc1c88f587ac6bf068083807d10852",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": "Dokument elektroniczny doręczany na informatycznym nośniku danych jest przekazywany odbiorcy wraz z tym nośnikiem."
+    },
+    {
+      "content_hash": "e701bbc5c9535ebe347e375f14dbd73a9919a8544b9af581c2a103c6f329daf6",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "poświadczeniem przedłożenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokumentem w postaci papierowej sporządzonym przez adresata."
+            }
+          ],
+          "text": "Doręczenie dokumentu elektronicznego na informatycznym nośniku danych może być potwierdzone:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokument elektroniczny powinien być podpisany kwalifikowanym podpisem elektronicznym albo podpisem potwierdzonym profilem zaufanym ePUAP, albo opatrzony kwalifikowaną pieczęcią elektroniczną;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "poświadczenie przedłożenia jest przesyłane na adres poczty elektronicznej wskazany przez doręczającego lub – jeżeli adresat ma takie możliwości techniczne – zapisywane na dodatkowym informatycznym nośniku danych dostarczonym przez doręczającego wraz z nośnikiem, na którym znajduje się doręczany dokument."
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1 pkt 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informatyczny nośnik danych powinien być trwale oznakowany w sposób pozwalający na jego jednoznaczną identyfikację;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jeżeli zachodzi potrzeba przekazania więcej niż jednego pliku, pliki umieszcza się spakowane w jednym pliku;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę doręczenia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "informację o oznakowaniu, o którym mowa w pkt 1,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "sumę kontrolną dokumentu elektronicznego zapisanego na załączonym nośniku,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "informację o zastosowanym algorytmie do obliczenia sumy kontrolnej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "imię, nazwisko i adres wnoszącego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "nazwę i adres adresata,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "podpis osoby reprezentującej adresata."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dokument w postaci papierowej potwierdzający doręczenie zawiera:"
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1 pkt 2:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a5f0305e77ad3f2e7de544213e9e139e94bf5df266e425e07c4bab11e70dbb55",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zasad tworzenia i oznaczania metadanych opisujących wzór, o których mowa w § 18 pkt 3;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "trybu przekazywania wzorów dokumentów elektronicznych do centralnego repozytorium;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposobu oznaczania w pismach w postaci elektronicznej niezbędnych elementów struktury określonych w przepisach wydanych na podstawie art. 5 ust. 2a ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2016 r. poz. 1506 i 1948 oraz z 2017 r. poz. 1086), zwanych dalej „NES”, w taki sposób, aby te elementy struktury dawały się automatycznie wyodrębnić."
+            }
+          ],
+          "text": "Minister udostępnia na stronie podmiotowej BIP opis:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zmiany opisu sposobu oznaczania elementów, o których mowa w ust. 1 pkt 3, dotychczasowe wzory dokumentów mogą być stosowane nie dłużej niż przez 6 miesięcy od tej zmiany.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ed98b8900e65a7852b83d9e2f0838f09c03916ffaf116dbdf02d63699c773379",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku odebrania dokumentu elektronicznego przez elektroniczną skrzynkę podawczą podmiotu publicznego poświadczenie przedłożenia jest automatycznie tworzone i udostępniane nadawcy tego dokumentu przez system teleinformatyczny służący do obsługi doręczeń.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Za udostępnienie nadawcy poświadczenia przedłożenia uważa się w szczególności jego przekazanie do pozostającej w dyspozycji odbiorcy poświadczenia skrytki w ramach systemu teleinformatycznego podmiotu publicznego służącego do obsługi doręczeń.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "adres poczty elektronicznej albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "inny adres elektroniczny, pod warunkiem że jest obsługiwany przez system teleinformatyczny służący do obsługi doręczeń."
+            }
+          ],
+          "text": "Jeżeli nie jest możliwe udostępnienie automatycznie wytworzonego poświadczenia przedłożenia w sposób, o którym mowa w ust. 2, poświadczenie to wysyłane jest na adres elektroniczny wskazany przez wnoszącego, z tym że może to być:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bcd75b2a5b57be402fc8e59dc9c55de22394d4bf9cff9ec48c3870d96f0ca3e9",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pełną nazwę podmiotu publicznego, który doręcza dokument elektroniczny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pełną nazwę podmiotu, któremu podmiot publiczny doręcza dokument elektroniczny;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "oznaczenie sprawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "jednoznaczne oznaczenie pisma, którego dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "w przypadku podpisania poświadczenia doręczenia – datę i czas podpisania rozumiane jako data i czas doręczenia dokumentu elektronicznego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": "Poświadczenie doręczenia jest udostępniane przez system teleinformatyczny podmiotu publicznego w celu umożliwienia podpisania tego poświadczenia przez adresata dokumentu elektronicznego i zawiera:"
+    },
+    {
+      "content_hash": "7cb35073b4e0bb8e8791310578c9343184e0a8e72f7c8bb117d7e0af57bb7583",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": "Adresat dokumentu elektronicznego potwierdza jego odebranie przez podpisanie poświadczenia doręczenia kwalifikowanym podpisem elektronicznym albo podpisem potwierdzonym profilem zaufanym ePUAP, albo przez zapewnienie możliwości potwierdzenia pochodzenia oraz integralności danych zawartych w tym poświadczeniu przy użyciu technologii, o których mowa w art. 20a ust. 2 ustawy."
+    },
+    {
+      "content_hash": "5d6f833540b8af8df75d5e6f8fd6128a8a7bca8b0074f662108e362d486ebfbd",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "udostępnia adresatowi do pobrania doręczany dokument elektroniczny wraz z podpisanym przez niego poświadczeniem doręczenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "udostępnia organowi doręczającemu podpisane poświadczenie doręczenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, sposób doręczania pism, reguły tworzenia elektronicznej skrzynki podawczej i formy poświadczania odbioru dokumentów elektronicznych przez adresatów"
+      ],
+      "text": "Po opatrzeniu poświadczenia doręczenia podpisem elektronicznym system teleinformatyczny służący do obsługi doręczeń bezpośrednio po zakończeniu procesu weryfikacji podpisu elektronicznego adresata:"
+    },
+    {
+      "content_hash": "377414b757a373ab9bdb21f7ac0c2017976ad03dd34bbce25d81f0b573a89456",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pisma wnoszone za pomocą elektronicznej skrzynki podawczej sporządza się w formacie danych XML na podstawie wzorów dokumentów elektronicznych umieszczonych w centralnym repozytorium lub lokalnym repozytorium.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Załączniki dodawane do pism zapisuje się w formatach danych i w sposób uwzględniający przepisy wydane na podstawie art. 18 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "We wzorach dokumentów elektronicznych jest określony zakres użytkowy i sposób wizualizacji dokumentów elektronicznych tworzonych na ich podstawie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób sporządzania dokumentów elektronicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "042b51f174b10044a64fba7654348e1d613687f1f84b2bda3415aa4f7c3fd173",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określenie struktury pism tworzonych na podstawie tego wzoru zdefiniowane w formacie danych XSD;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ustalenie sposobu wizualizacji pism tworzonych na podstawie tego wzoru zdefiniowane w formacie danych XSL;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "twórcę wzoru – rozumianego jako podmiot odpowiedzialny za ten wzór, w tym zgodność wzoru z przepisami prawa,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podstawę prawną – w przypadku gdy istnieje przepis prawa wymagający złożenia pisma w określonej formie lub według określonego wzoru,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "tytuł wzoru – wskazujący w sposób zwięzły zakres użytkowy dokumentów, które mają być tworzone na podstawie wzoru,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "opis – wskazujący zakres stosowania wzoru – określone w formacie danych XML."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "metadane opisujące wzór dokumentu elektronicznego określające w szczególności:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób sporządzania dokumentów elektronicznych"
+      ],
+      "text": "Wzór dokumentu elektronicznego przekazywany do centralnego repozytorium zawiera:"
+    },
+    {
+      "content_hash": "7e74863fdbbed80ff454be60e364bf0e21898f2f7414c5bd3ed25e2335a299da",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "organ administracji publicznej nie określił wzoru dokumentu elektronicznego umożliwiającego załatwienie danej sprawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przepisy prawa nie wskazują jednoznacznie, że jedynym skutecznym sposobem przekazania informacji jest jej doręczenie w postaci papierowej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób sporządzania dokumentów elektronicznych"
+      ],
+      "text": "Minister zamieszcza w centralnym repozytorium ogólny wzór elektroniczny przeznaczony do tworzenia pism w postaci elektronicznej wnoszonych za pomocą elektronicznej skrzynki podawczej lub doręczanych przez podmioty publiczne za poświadczeniem doręczenia, w przypadkach gdy łącznie spełnione są następujące warunki:"
+    },
+    {
+      "content_hash": "80d3b5ce51612772dd72be893d62aaf2fb6c6c60e43dc145c6185d8be72b8bbb",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaj pisma w zależności od potrzeb, w tym: wniosek, zawiadomienie, decyzja, postanowienie, skarga, stanowiącego dookreślenie typu dokumentu elektronicznego, o którym mowa w NES;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tytuł odnoszący się do treści pisma, o którym mowa w rozporządzeniu Ministra Spraw Wewnętrznych i Administracji z dnia 30 października 2006 r. w sprawie niezbędnych elementów struktury dokumentów elektronicznych (Dz. U. poz. 1517);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwa oraz numer REGON podmiotu niebędącego osobą fizyczną, jeżeli odbiorcą nie jest osoba fizyczna,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwisko i imiona oraz numer PESEL osoby fizycznej, jeżeli odbiorcą jest osoba fizyczna,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "adres podmiotu, o którym mowa w lit. a lub b, w tym: – kod pocztowy, – miejscowość, – ulicę, – budynek, – lokal;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "odbiorca lub odbiorcy pisma – w sposób umożliwiający automatyczne wyodrębnienie następujących cech informacyjnych, jeżeli zostały one podane:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "twórca lub twórcy pisma – podmiot odpowiedzialny za treść pisma – w sposób umożliwiający automatyczne wyodrębnienie cech informacyjnych, o których mowa w pkt 3, jeżeli zostały one podane."
+            }
+          ],
+          "text": "W ogólnym wzorze elektronicznym, o którym mowa w § 19, w szczególności są wyodrębnione następujące elementy struktury pisma:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Ogólny wzór elektroniczny umożliwia formatowanie tekstu pisma, w tym co najmniej wstawianie nowych akapitów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób sporządzania dokumentów elektronicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0d6ba31135670f31760cc6d583cd33b00255c6af632cfe919f96b6881122d19e",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jednoznacznie oznaczone niezbędne elementy struktury dokumentów elektronicznych, o których mowa w NES;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "niepowtarzalny identyfikator wzoru, na podstawie którego zostały stworzone."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób sporządzania dokumentów elektronicznych"
+      ],
+      "text": "Ustalona struktura pisma, o której mowa w § 18 pkt 1, zapewnia, że pisma powstałe na podstawie danego wzoru zawierają:"
+    },
+    {
+      "content_hash": "8f07d57969d9cc882176765c27fc084c55909253f001c93de65b266a21c1a873",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku gdy podpisany i doręczony do podmiotu publicznego lub przez podmiot publiczny dokument elektroniczny jest pismem przeznaczonym do przeczytania przez człowieka, dokument ten powinien być możliwy do zwizualizowania bez potrzeby korzystania z centralnego repozytorium lub lokalnego repozytorium.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wizualizacja nie musi być identyczna ze wzorem nieelektronicznym, ale musi zawierać dane w układzie niepozostawiającym wątpliwości co do treści i kontekstu zapisanych informacji, w sposób zgodny z tym wzorem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób sporządzania dokumentów elektronicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0b73b21ad5c3bb3cc9abaa953e7776a9440df4910d49c00dcb0e305bad9bef57",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "weryfikację zgodności pisma wnoszonego do tego podmiotu lub przez ten podmiot doręczanego, ze wzorem dokumentu elektronicznego oraz weryfikację podpisu osoby, która podpisała pismo;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "weryfikację autentyczności urzędowych poświadczeń odbioru i prezentację czasu ich podpisania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób sporządzania dokumentów elektronicznych"
+      ],
+      "text": "Podmiot publiczny umożliwia nieodpłatnie:"
+    },
+    {
+      "content_hash": "543c0f62235ed2db80df20f6a9a610802f5666fdf96260b66f17285dd049663a",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób sporządzania dokumentów elektronicznych"
+      ],
+      "text": "Formularz elektroniczny wpisuje do każdego dokumentu elektronicznego niepowtarzalny identyfikator wzoru, na podstawie którego dokument został stworzony."
+    },
+    {
+      "content_hash": "eb3a9067fb926ccce88ce238ded62803be1fc7951c98dd3a51f456196fd5b49f",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "2fa56437669612187378c8a1364ef6f0321638497d2d9cc45534f842a3481638",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "Lokalne repozytoria zawierają wyłącznie wzory dokumentów elektronicznych, które uprzednio zostały umieszczone w centralnym repozytorium."
+    },
+    {
+      "content_hash": "23ffbbd090312c625d685b68fbf521b01e596561010cbd7ae11f87d92147a955",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "739e8fd15cf2060c640cb1b4e285cffbfa9fb06c262087c36a6e421a706a3c4c",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "Umieszczenie wzoru dokumentu elektronicznego w BIP na podstawie art. 19b ust. 3 ustawy polega na umieszczeniu na stronie podmiotowej BIP odwołania (hiperłącza), w formie identyfikatora URI, do wzoru umieszczonego w centralnym repozytorium lub lokalnym repozytorium."
+    },
+    {
+      "content_hash": "aacb9da460ea0590b9307033ee027f62fd1745070c86d2cc22c34ad79f602d58",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wzór dokumentu elektronicznego umieszcza się w centralnym repozytorium na wniosek przedstawiciela podmiotu odpowiedzialnego za wzór i jego zgodność z przepisami prawa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek, o którym mowa w ust. 1, podpisuje się kwalifikowanym podpisem elektronicznym albo podpisem potwierdzonym profilem zaufanym ePUAP.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "acc3b71d1cfb095fe769e547a7b662c1011ae091033a1ed9afa29144da48d560",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister określa i umieszcza w centralnym repozytorium wzór dokumentu elektronicznego wniosku, o którym mowa § 29.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minister udostępnia na ePUAP formularz elektroniczny umożliwiający złożenie tego wniosku za pomocą środków komunikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Minister umieszcza w BIP odwołanie do formularza elektronicznego, o którym mowa w ust. 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ea8a6f291b2da234dbc2bb406d2cd89bea2f653434d5decaeabb43fef017bc4a",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgodny ze wzorem,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podpisany kwalifikowanym podpisem elektronicznym albo podpisem potwierdzonym profilem zaufanym ePUAP – wzór dokumentu elektronicznego umieszcza się w centralnym repozytorium, z zastrzeżeniem § 33."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "Jeżeli wniosek o umieszczenie wzoru dokumentu elektronicznego jest:"
+    },
+    {
+      "content_hash": "7bd2eff767d6decb40089d3e1f87f2c554488289cb1cde7e3d2a773d4998e7bf",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Umieszczenie wzoru dokumentu elektronicznego w centralnym repozytorium jest czynnością materialno-techniczną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Centralne repozytorium automatycznie nadaje niepowtarzalny identyfikator wzoru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "niepowtarzalny identyfikator wzoru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę umieszczenia wzoru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane umożliwiające weryfikację integralności i autentyczności wzoru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informację o aktualności wniosku (aktualny czy nieaktualny);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "podpisany wniosek, o którym mowa w § 29."
+            }
+          ],
+          "text": "Opublikowany w centralnym repozytorium wzór dokumentu elektronicznego zawiera, oprócz elementów określonych w § 18:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0c7f8e9e8a96e57c76f52a16cc08894213f2609eb73e4234e99dbf989d3e94ac",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "został przekazany do publikacji przez podmiot nieuprawniony;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nie spełnia wymagań określonych w § 18;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawiera odwołania inne niż do centralnego repozytorium, z wyłączeniem odwołań do schematów ogłoszonych przez World Wide Web Consortium (W3C)."
+            }
+          ],
+          "text": "Minister nie publikuje wzoru dokumentu elektronicznego w centralnym repozytorium, jeżeli wzór:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minister niezwłocznie przekazuje informacje wnioskodawcy o przyczynach nieopublikowania wzoru.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9c782e95c41dd0742893496351b8fcc66556ff19cf7ff5a8c210ee16ca7246b9",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W centralnym repozytorium są przechowywane i udostępniane wzory dokumentów elektronicznych obecnie obowiązujące oraz wzory, które przestały obowiązywać.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W centralnym repozytorium można umieszczać także wzory, które zaczną obowiązywać po upływie vacatio legis, jakie określono w akcie normatywnym stanowiącym podstawę do określenia wzoru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Centralne repozytorium zapewnia możliwość poprawnej obsługi przechowywanych wzorów, w tym w sytuacji gdy World Wide Web Consortium przestanie udostępniać schematy, na których opierają się te wzory.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "deb0766273975c44610069f5b5a40a8599b8de50ba6776907b8faf5d0850d3e5",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "System teleinformatyczny centralnego repozytorium zapewnia integralność, autentyczność i stały dostęp do opublikowanych w nim wzorów dokumentów elektronicznych."
+    },
+    {
+      "content_hash": "c3ecc107097df4dee2ecbf720645d128f85ff7120535230d0dec49557737611e",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty elektroniczne udostępnia się z zachowaniem ich integralności, o ile zostały podpisane podpisem elektronicznym, którego ważność w chwili złożenia podpisu może być zweryfikowana przez odbiorcę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli nie jest możliwe sprawdzenie przez odbiorcę ważności podpisu w chwili jego złożenia, w celu udostępnienia dokumentu elektronicznego sporządza się jego kopię podpisaną kwalifikowanym podpisem elektronicznym albo podpisem potwierdzonym profilem zaufanym ePUAP, albo opatrzoną kwalifikowaną pieczęcią elektroniczną, albo zapewnia się możliwość potwierdzenia pochodzenia oraz integralności tego dokumentu elektronicznego przy użyciu technologii, o których mowa w art. 20a ust. 2 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kopia, o której mowa w ust. 2, składa się z treści udostępnianego dokumentu elektronicznego i elementów informacyjnych określających co najmniej sporządzającego i podpisującego kopię, datę jej sporządzenia oraz nazwę i adres podmiotu, w którym kopia została sporządzona.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "83ed6f34c6dcd8bebccb1fb6cc287df8c7c6ebaf530f21e1573be726cda6afeb",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jednoznaczny identyfikator tego dokumentu umożliwiający w razie potrzeby odnalezienie pierwowzoru w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę wykonania wydruku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "Kopia dokumentu elektronicznego może być sporządzona w postaci uwierzytelnionego wydruku zwizualizowanego pisma, zawierającego w szczególności:"
+    },
+    {
+      "content_hash": "c273e20ec60902be516829e179c0a982a51a8a20de942e719a64bcdf7287705e",
+      "key": "38",
+      "label": "§ 38.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "Organy władzy publicznej wskazują, w zakresie swojej właściwości rzeczowej, miejsce udostępnienia formularzy elektronicznych w BIP."
+    },
+    {
+      "content_hash": "71b370a8578a61bb76c749f815e319096a7225358909b5e1905fc3d05e9973cc",
+      "key": "39",
+      "label": "§ 39.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "System teleinformatyczny centralnego repozytorium jest chroniony przez rozwiązania techniczne i organizacyjne uniemożliwiające zniszczenie lub modyfikację informacji zawartych w centralnym repozytorium przez osoby nieuprawnione."
+    },
+    {
+      "content_hash": "fbf66de3940d689f141b67185fd703aac0ef9091a1c7fff7962614f8f3f19c66",
+      "key": "40",
+      "label": "§ 40.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów"
+      ],
+      "text": "Wzory pism i innych dokumentów elektronicznych znajdujące się w centralnym repozytorium oraz formularze elektroniczne, o których mowa w § 38, przechowuje się wieczyście."
+    },
+    {
+      "content_hash": "ea322880331adee36b4fcb7f8c61cc5346627c7beb30d62a201192c2bc41b64f",
+      "key": "41",
+      "label": "§ 41.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Wzory opublikowane w lokalnych repozytoriach przed dniem wejścia w życie rozporządzenia udostępnia się w tych repozytoriach do czasu umieszczenia ich w centralnym repozytorium, nie dłużej jednak niż przez okres 5 lat od dnia wejścia w życie rozporządzenia."
+    },
+    {
+      "content_hash": "e894cbb5960e064cb5b666a324d1472b10e783177d025f4fb5c0f06f13a62acc",
+      "key": "42",
+      "label": "§ 42.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepisy przejściowe i końcowe"
+      ],
+      "text": "(pominięty)."
+    },
+    {
+      "content_hash": "c8835e82251b087363a5d11926029201725f70c6da92205eae234975dbcd8a2b",
+      "key": "43",
+      "label": "§ 43.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Do czasu wejścia w życie przepisów wydanych na podstawie art. 18 ustawy, o których mowa w § 17 ust. 2, do zapisywania załączników dodawanych do pism stosuje się formaty danych określone w załączniku do rozporządzenia."
+    },
+    {
+      "content_hash": "77c40c7717e68ca9cac1605b8875612fbdae764360d92738846f7cad05899afa",
+      "key": "44",
+      "label": "§ 44.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie po upływie 30 dni od dnia ogłoszenia . FORMATY DANYCH, W JAKICH ZAPISUJE SIĘ ZAŁĄCZNIKI DODAWANE DO PISM Format danych Zastosowanie formatu Organizacja ustalająca format Norma .doc sformatowany tekst lub Microsoft Corporation sformatowany tekst z grafiką .docx sformatowany tekst lub Microsoft Corporation sformatowany tekst z grafiką .gif grafika rastrowa CompuServe .jpg (.jpeg) grafika rastrowa Joint Photographic Experts Group ISO/IEC 10918 .ods arkusz kalkulacyjny Organization for the Advancement of ISO 26300 Structured Information Standards (OASIS) .odt sformatowany tekst lub Organization for the Advancement of ISO 26300 sformatowany tekst z grafiką Structured Information Standards (OASIS) .pdf sformatowany tekst lub Adobe Systems Incorporated ISO/IEC 32000 sformatowany tekst z grafiką .png grafika rastrowa ISO/IEC 15948 .rtf sformatowany tekst Microsoft Corporation .svg grafika wektorowa W3C .tif(.tiff) grafika rastrowa Adobe Systems Incorporated .txt niesformatowany tekst ISO/IEC 10646 .xls arkusz kalkulacyjny Microsoft Corporation .xlsx arkusz kalkulacyjny Microsoft Corporation .xml sformatowany tekst W3C"
+    }
+  ],
+  "content_hash": "998a325ce0b2e0b68b49ab3ea848284ae17712840e003d0ab9cbbaf7faae8548",
   "eli": "DU/2018/180",
   "metadata": {
     "act_type": "Obwieszczenie",

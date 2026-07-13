@@ -1,7 +1,920 @@
 {
   "address": "WDU20230002469",
-  "articles": [],
-  "content_hash": "34516ba1960f27497c5d898a5ec8db5fede3f371628fbf3ff917ad5f25d81993",
+  "articles": [
+    {
+      "content_hash": "187122825c0490eb9a45120e9f3b76d311ad7ff8a60bbd576a207e5546d0642b",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób zakładania konta użytkownika i konta instytucjonalnego oraz sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na zapytanie lub wniosek za pośrednictwem systemu teleinformatycznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na żądanie za pośrednictwem systemu teleinformatycznego, w tym dane, jakie należy wskazać w żądaniu udzielania informacji o osobie lub o podmiocie zbiorowym, a także zakres informacji o osobie lub o podmiocie zbiorowym udzielonej w ten sposób."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "8281ba7d00b297208e9623303ce16e9719c026a144b903d7f2f5661ed50db56f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacji z Rejestru – należy przez to rozumieć informację o osobie i informację o podmiocie zbiorowym, udzielane na podstawie danych zgromadzonych w Krajowym Rejestrze Karnym, zwanym dalej „Rejestrem”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacji z rejestru karnego państwa obcego – należy przez to rozumieć informację o osobie udzielaną przez Rejestr, uzyskaną od właściwego organu państwa obcego, o którym mowa w art. 1a ust. 1 pkt 2 ustawy z dnia 24 maja 2000 r. o Krajowym Rejestrze Karnym, zwanej dalej „ustawą”, w celu realizacji zapytania lub wniosku;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "właścicielu konta – należy przez to rozumieć podmiot, dla którego założono konto użytkownika albo konto instytucjonalne w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "użytkowniku konta – należy przez to rozumieć osobę fizyczną, dla której założono konto użytkownika w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "nazwie użytkownika – należy przez to rozumieć niepowtarzalny identyfikator użytkownika konta w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zarządzaniu kontem – należy przez to rozumieć wprowadzanie do systemu teleinformatycznego i zmianę w tym systemie konfigurowalnych danych, w szczególności wskazywanie uprawnień poszczególnych użytkowników kont, adresu poczty elektronicznej do powiadomień oraz aktualizacji danych podmiotu niebędącego osobą fizyczną;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "administratorze konta – należy przez to rozumieć użytkownika konta, który posiada uprawnienie do zarządzania kontem na koncie własnym lub koncie innego właściciela konta;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "uprawnionym użytkowniku – należy przez to rozumieć użytkownika konta, który posiada uprawnienie do wykonywania czynności innych niż zarządzanie kontem na koncie własnym lub koncie innego właściciela konta;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "aktywacji profilu KRK – należy przez to rozumieć przyznanie w systemie teleinformatycznym uprawnień umożliwiających składanie zapytań lub wniosków, odbiór informacji z Rejestru i informacji z rejestru karnego państwa obcego, a także składanie oraz odbiór innych pism w postępowaniach toczących się na podstawie zapytań lub wniosków;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "uprawnionym użytkowniku profilu KRK – należy przez to rozumieć użytkownika konta, który posiada uprawnienie do składania w imieniu właściciela konta zapytań lub wniosków, odbioru informacji z Rejestru i informacji z rejestru karnego państwa obcego, a także składania oraz odbioru innych pism w postępowaniach toczących się na podstawie zapytań lub wniosków;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "osobisty krajowy numer identyfikacyjny – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "identyfikator podatkowy – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer osobistego dokumentu identyfikacyjnego – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "inny identyfikator odczytany z kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli jest zgodny z normą ETSI TS 119 412-1;"
+                }
+              ],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "identyfikatorze osoby fizycznej – należy przez to rozumieć jeden z poniższych identyfikatorów:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer w Krajowym Rejestrze Sądowym,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "NIP,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "inny niż polski identyfikator podatku od wartości dodanej – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "inny niż polski identyfikator krajowego rejestru handlowego – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer autoryzacji dostawcy usług płatniczych zgodnie z dyrektywą Parlamentu Europejskiego i Rady (UE) 2015/2366 z dnia 25 listopada 2015 r. w sprawie usług płatniczych w ramach rynku wewnętrznego, zmieniającą dyrektywy 2002/65/WE, 2009/110/WE, 2013/36/UE i rozporządzenie (UE) nr 1093/2010 oraz uchylającą dyrektywę 2007/64/WE (Dz. Urz. UE L 337 z 23.12.2015, str. 35, z późn. zm. ) – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "globalny identyfikator podmiotu prawnego według ISO 17442 – oznaczenie kraju według ISO 3166 równe XG, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "inny identyfikator odczytany z kwalifikowanego certyfikatu pieczęci elektronicznej, jeżeli jest zgodny z normą ETSI TS 119 412-1;"
+                }
+              ],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "identyfikatorze podmiotu niebędącego osobą fizyczną – należy przez to rozumieć jeden z poniższych identyfikatorów:"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "identyfikatorze konta – należy przez to rozumieć niepowtarzalny identyfikator przypisany do konta użytkownika oraz konta instytucjonalnego podczas jego zakładania w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "podmiocie uprawnionym – należy przez to rozumieć podmiot uprawniony do uzyskania informacji z Rejestru na żądanie, o którym mowa w art. 6 ust. 1 pkt 4–7 i 8 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "uwierzytelnieniu – należy przez to rozumieć proces elektroniczny, który umożliwia identyfikację elektroniczną użytkownika konta w systemie teleinformatycznym."
+            }
+          ],
+          "text": "Ilekroć w rozporządzeniu jest mowa o:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przez osobisty krajowy numer identyfikacyjny, identyfikator podatkowy oraz osobisty dokument identyfikacyjny, o których mowa w ust. 1 pkt 11 lit. a–c, rozumie się w szczególności odpowiednio numer PESEL, numer identyfikacji podatkowej (NIP), serię i numer dowodu osobistego albo paszportu albo numer karty pobytu w Rzeczypospolitej Polskiej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "1e94e8f3164ecfa9c5f4448f6bae9bf506dd671ccb8c77516fe2880fb3a6c3db",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konto użytkownika zakłada się w systemie teleinformatycznym po określeniu nazwy użytkownika, adresu poczty elektronicznej do powiadomień, hasła oraz złożeniu podpisu zaufanego, kwalifikowanego podpisu elektronicznego, podpisu osobistego albo uwierzytelnieniu przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Identyfikator osoby fizycznej, imię lub imiona i nazwisko są ustalane na podstawie danych odpowiednio z kwalifikowanego podpisu elektronicznego, podpisu osobistego lub podpisu zaufanego albo na podstawie danych identyfikujących osobę fizyczną przekazanych za pomocą środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej i zapisywane na koncie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Konto użytkownika zakłada się w systemie teleinformatycznym także po złożeniu wniosku z konta osoby fizycznej, które przed wejściem w życie niniejszego rozporządzenia zostało utworzone na podstawie przepisów wydanych na podstawie art. 53d ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2023 r. poz. 217, z późn. zm. ).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Z chwilą założenia konta użytkownika osoba fizyczna, która je założyła, staje się administratorem konta i uprawnionym użytkownikiem oraz uzyskuje uprawnienie do składania wniosków, odbioru informacji z Rejestru i informacji z rejestru karnego państwa obcego, a także składania oraz odbioru innych pism w postępowaniach toczących się na podstawie wniosków, w zakresie określonym w art. 7 ust. 1 i 1a ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Zmiana hasła lub nazwy użytkownika wymaga potwierdzenia przez użytkownika konta podpisem zaufanym, kwalifikowanym podpisem elektronicznym, podpisem osobistym albo uwierzytelnienia przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Zmiana lub dodanie imienia lub nazwiska lub dodanie identyfikatora osoby fizycznej wymaga ponownego potwierdzenia podpisem zaufanym, kwalifikowanym podpisem elektronicznym, podpisem osobistym albo uwierzytelnienia przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Dodanie lub zmiana identyfikatora osoby fizycznej wymaga potwierdzenia, o którym mowa w ust. 5, umożliwiającego zweryfikowanie zgodności imienia i nazwiska z imieniem i nazwiskiem zapisanym na koncie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Zmiana imienia lub nazwiska wymaga potwierdzenia, o którym mowa w ust. 5, umożliwiającego zweryfikowanie zgodności identyfikatora osoby fizycznej z identyfikatorem zapisanym na koncie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "W przypadku potrzeby dokonania zmiany, o której mowa w ust. 5, i braku możliwości jej potwierdzenia w sposób, o którym mowa w ust. 6 i 7, osoba fizyczna może zwrócić się z wnioskiem do Ministra Sprawiedliwości, który po pozytywnej weryfikacji wniosku dokonuje zmian na koncie osoby fizycznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Sposób zakładania konta użytkownika oraz konta użytkownika instytucjonalnego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d9abaeb0cc264418d1ac1910234333b7fd88699549cc3306a05b0b9311b1e069",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przez wpisanie nazwy użytkownika i hasła;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przez użycie danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, który zawiera identyfikator zapisany na koncie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej."
+            }
+          ],
+          "text": "Osoba fizyczna może zostać uwierzytelniona w jeden z następujących sposobów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po uwierzytelnieniu osobie fizycznej udostępnia się konta, w odniesieniu do których jest właścicielem konta, administratorem konta, uprawnionym użytkownikiem i uprawnionym użytkownikiem profilu KRK.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Sposób zakładania konta użytkownika oraz konta użytkownika instytucjonalnego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9bc77fe393ca5a708f051ab95c63ebc2566b8947b1e5c0ab982521c8e072fa78",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konto instytucjonalne zakłada w systemie teleinformatycznym Minister Sprawiedliwości po zgłoszeniu za pośrednictwem systemu teleinformatycznego potrzeby posiadania konta wraz z jednoczesnym zgłoszeniem administratora lub administratorów konta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do zgłoszenia, o którym mowa w ust. 1, dołącza się dokumenty potwierdzające umocowanie do działania w imieniu podmiotu niebędącego osobą fizyczną, chyba że stwierdzenie umocowania jest możliwe na podstawie wykazu lub innego rejestru, do którego Minister Sprawiedliwości ma dostęp drogą elektroniczną; okoliczność tę należy wskazać w treści zgłoszenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę lub firmę, pod którą podmiot działa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oznaczenie formy prawnej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "siedzibę i adres;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numer w Krajowym Rejestrze Sądowym lub NIP, a w przypadku ich braku – inny identyfikator podmiotu niebędącego osobą fizyczną;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "imię lub imiona i nazwisko administratora konta oraz identyfikator jego konta w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wskazanie potrzeby aktywacji profilu KRK."
+            }
+          ],
+          "text": "Zgłoszenie zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "negatywnej weryfikacji danych identyfikujących podmiot na podstawie danych zawartych we właściwych rejestrach lub ewidencjach;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ustalenia, że istnieje w systemie teleinformatycznym konto instytucjonalne tego podmiotu lub konto utworzone dla tego podmiotu na podstawie przepisów wydanych na podstawie art. 53d ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ustalenia, że nie istnieje konto użytkownika i konto osoby fizycznej utworzone na podstawie przepisów wydanych na podstawie art. 53d ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych osoby wskazanej jako administrator konta instytucjonalnego tego podmiotu."
+            }
+          ],
+          "text": "Konta instytucjonalnego nie zakłada się w przypadku:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Sposób zakładania konta użytkownika oraz konta użytkownika instytucjonalnego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7f56c46c06b23bd5858ab6165b207554ad2319deff2c1794344b01626945abd4",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Sposób zakładania konta użytkownika oraz konta użytkownika instytucjonalnego"
+      ],
+      "text": "Minister Sprawiedliwości zakłada w systemie teleinformatycznym konto instytucjonalne także po zgłoszeniu za pośrednictwem systemu teleinformatycznego potrzeby aktywacji profilu KRK z konta podmiotu niebędącego osobą fizyczną, które utworzono na podstawie przepisów wydanych na podstawie art. 53d ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych."
+    },
+    {
+      "content_hash": "8f59ae6ae4dc53e67a4d2144074a16296d54c590b06d36cc8b57b695ef3b5780",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dopuszczalne jest wyznaczenie więcej niż jednego administratora konta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Właściciel konta instytucjonalnego może wyznaczyć nowego administratora konta lub odwołać dotychczasowego administratora przez zgłoszenie złożone za pośrednictwem systemu teleinformatycznego do Ministra Sprawiedliwości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Osoby działające jako administratorzy konta, uprawnieni użytkownicy i uprawnieni użytkownicy profilu KRK działają w imieniu i na rzecz właściciela konta.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Sposób zakładania konta użytkownika oraz konta użytkownika instytucjonalnego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4f2a09314eb6a595311f708da659bfb0f9309e49e055de4e5dce6050b07be0d0",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Aktywacji profilu KRK dokonuje Minister Sprawiedliwości po zgłoszeniu za pośrednictwem systemu teleinformatycznego potrzeby aktywacji tego profilu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do zgłoszenia, o którym mowa w ust. 1, stosuje się odpowiednio przepis § 5 ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Administrator konta instytucjonalnego oraz administrator konta użytkownika, na którym dokonano aktywacji profilu KRK, jest uprawniony do wskazywania w systemie teleinformatycznym uprawnionych użytkowników profilu KRK, jeżeli właścicielem konta jest podmiot, o którym mowa w art. 6 ust. 1 pkt 1–10a ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Sposób zakładania konta użytkownika oraz konta użytkownika instytucjonalnego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9c7263f1fdefad859475edbbe88d532f2cd5b3ee95c93c0a0d5d0dc67eacc2e2",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Sposób zakładania konta użytkownika oraz konta użytkownika instytucjonalnego"
+      ],
+      "text": "Z chwilą aktywacji profilu KRK właściciel konta użytkownika uzyskuje uprawnienie do składania z tego konta zapytań lub wniosków, odbioru informacji z Rejestru i informacji z rejestru karnego państwa obcego, a także składania oraz odbioru innych pism w postępowaniach toczących się na podstawie zapytań lub wniosków, w odniesieniu do danych innych podmiotów niż właściciel konta."
+    },
+    {
+      "content_hash": "a4292d38f304ae891b43e4862d8bc1de9b657372663edf9d47b86546f3417505",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na zapytanie lub wniosek za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": "Informacji z Rejestru oraz informacji z rejestru karnego państwa obcego udziela się za pośrednictwem konta użytkownika albo konta instytucjonalnego po uwierzytelnieniu właściciela konta użytkownika lub uprawnionego użytkownika profilu KRK w systemie teleinformatycznym oraz złożeniu zapytania lub wniosku."
+    },
+    {
+      "content_hash": "ddfbf63996638c7b22d0350ea5d49b20076dec38959de5d5526a10dfcf16e885",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wprowadzenia treści zapytania lub wniosku,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dołączenia załączników, o ile są niezbędne, w szczególności potwierdzających uprawnienie do uzyskania informacji z Rejestru i informacji z rejestru karnego państwa obcego,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opatrzenia zapytania lub wniosku kwalifikowanym podpisem elektronicznym, podpisem osobistym lub podpisem zaufanym,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "uiszczenia opłaty za pomocą udostępnianego przez system teleinformatyczny mechanizmu gwarantującego nieodwracalne zainicjowanie procedury opłacenia zapytania i identyfikację wnoszącego opłatę, jeżeli do uzyskania informacji na podstawie danego zapytania jest wymagane uiszczenie opłaty,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wysłania zapytania lub wniosku do Biura Informacyjnego Krajowego Rejestru Karnego, zwanego dalej „biurem informacyjnym” – przez właściciela konta użytkownika albo uprawnionego użytkownika profilu KRK."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na zapytanie lub wniosek za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": "Złożenie zapytania lub wniosku za pośrednictwem konta użytkownika albo konta instytucjonalnego w systemie teleinformatycznym wymaga:"
+    },
+    {
+      "content_hash": "1a69de0fc4bd8ec5e15a706427ec4443e8994d6c626becf6c08b65e4cdd7ff9d",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na zapytanie lub wniosek za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": "Niezwłocznie po złożeniu zapytania lub wniosku, na koncie użytkownika albo koncie instytucjonalnym, z którego wysłano zapytanie lub wniosek, jest umieszczane elektroniczne potwierdzenie złożenia zapytania lub wniosku zawierające zestaw danych wskazujący zapytanie lub wniosek, datę złożenia zapytania lub wniosku, właściciela konta, z którego konta zapytanie lub wniosek zostały złożone, a w przypadku gdy składającym zapytanie lub wniosek jest uprawniony użytkownik profilu KRK – także dane tego użytkownika."
+    },
+    {
+      "content_hash": "c6e2d3d2a4ecf16ec68617b8b05ceb899bbf927c1e561a77a8dc9f2817c5da25",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na zapytanie lub wniosek za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": "Informację z Rejestru i informację z rejestru karnego państwa obcego doręcza się za pośrednictwem systemu teleinformatycznego w taki sposób, że umieszcza się je na koncie użytkownika albo koncie instytucjonalnym, z którego zapytanie lub wniosek zostały złożone."
+    },
+    {
+      "content_hash": "e04d81fdf00eccd414225f08ec473f0b3d751d634fab33330e55be14de1dfbe9",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na zapytanie lub wniosek za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": "W przypadku stwierdzenia rozbieżności między danymi osobowymi zgromadzonymi w Rejestrze a danymi osobowymi zawartymi w zapytaniu lub we wniosku albo stwierdzenia rozbieżności między danymi o podmiocie zbiorowym zgromadzonymi w Rejestrze a danymi zawartymi w zapytaniu lub we wniosku, jeżeli nie budzą one wątpliwości co do tożsamości osoby lub oznaczenia podmiotu, informacja z Rejestru zawiera wykaz tych rozbieżności."
+    },
+    {
+      "content_hash": "115f63313ebd0ab52af4e88dc0a28e05cea3fb6dcaed3f69371fa8ae5c35b528",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nie są zgromadzone w Rejestrze,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "są zgromadzone w Rejestrze z zastrzeżeniem, o którym mowa w art. 14a lub art. 20 ust. 1c ustawy, przy czym skazania objęte zastrzeżeniem są jedynymi skazaniami osoby, której dotyczy zapytanie lub wniosek – wydaje się informację zawierającą treść złożonego zapytania lub wniosku z adnotacją „NIE FIGURUJE”."
+            }
+          ],
+          "text": "Jeżeli dane osobowe osoby, której dotyczy zapytanie lub wniosek:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli dane o podmiocie zbiorowym, którego dotyczy zapytanie lub wniosek, nie są zgromadzone w Rejestrze, wydaje się informację zawierającą treść złożonego zapytania lub wniosku z adnotacją „NIE FIGURUJE”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na zapytanie lub wniosek za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6f8fbd12db9540412a6b84f245f32bdafaa5e3b336a9a87311086ac3b22b21a1",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli dane osobowe osoby, której dotyczy zapytanie lub wniosek, są zgromadzone w Rejestrze, wydaje się informację zawierającą treść złożonego zapytania lub wniosku oraz dane w zakresie objętym zapytaniem lub wnioskiem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli dane o podmiocie zbiorowym, którego dotyczy zapytanie lub wniosek, są zgromadzone w Rejestrze, wydaje się informację zawierającą treść złożonego zapytania lub wniosku oraz dane w zakresie objętym zapytaniem lub wnioskiem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na zapytanie lub wniosek za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "de5f52b426e5213724292a0746a7537121230e0ba10c545ebea6153795ccc481",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Informacja z rejestru karnego państwa obcego udzielona na zapytanie lub wniosek jest dołączana do informacji, o której mowa w § 15 ust. 1 oraz w § 16 ust. 1, lub jest przekazywana jako załącznik do pisma sporządzonego w systemie teleinformatycznym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy rejestr karny państwa obcego odmówił udzielenia informacji, przepis ust. 1 stosuje się odpowiednio do przekazania informacji o takiej odmowie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na zapytanie lub wniosek za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ca54e6f59abe686045a1d71cdd6caf640dd8cfd1b47cbbfbec9983d3644bf77f",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na żądanie za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": "Informacji z Rejestru na żądanie udziela się przy użyciu usługi sieciowej za pomocą aplikacji dostępowej podmiotu uprawnionego."
+    },
+    {
+      "content_hash": "cecbaed53daf7b2efe4cea1dfbb1ebb404587fc083a7930d7763703a8713627b",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot uprawniony wskazuje w żądaniu o udzielenie informacji dotyczącej osoby numer PESEL osoby, której dotyczy żądanie, a także zadanie lub postępowanie, w związku z którym zachodzi potrzeba uzyskania informacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pierwsze imię;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwisko;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "imię matki lub imię ojca;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę urodzenia."
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1, można wskazać ponadto inne dane osoby, której dotyczy żądanie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy osobie, której dotyczy żądanie, nie został nadany numer PESEL, podmiot uprawniony wskazuje w żądaniu o udzielenie informacji dotyczącej osoby dane, o których mowa w ust. 2, a także zadanie lub postępowanie, w związku z którym zachodzi potrzeba uzyskania informacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na żądanie za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0e70c829c73cc75a29074198a2e77deef782dc886d821f291ef68170716d3602",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer w Krajowym Rejestrze Sądowym podmiotu zbiorowego, którego dotyczy żądanie, lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer w innym właściwym rejestrze dotyczący podmiotu zbiorowego, którego dotyczy żądanie – a także postępowanie lub zadanie, w związku z którym zachodzi potrzeba uzyskania informacji."
+            }
+          ],
+          "text": "Podmiot uprawniony wskazuje w żądaniu o udzielenie informacji dotyczącej podmiotu zbiorowego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli podmiotowi zbiorowemu, którego dotyczy żądanie, nie został nadany numer w Krajowym Rejestrze Sądowym lub w innym właściwym rejestrze, podmiot uprawniony wskazuje w żądaniu o udzielenie informacji nazwę podmiotu zbiorowego, którego dotyczy żądanie, a także postępowanie lub zadanie, w związku z którym zachodzi potrzeba uzyskania informacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na żądanie za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "628bfe5b1c31bdeefa38dc57b12fafd8ee78f1910d1009f22bb0f1ea3548488b",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na żądanie za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": "Jeżeli dane wskazane w żądaniu o udzielenie informacji odpowiadają danym zgromadzonym w Rejestrze, podmiot uprawniony uzyskuje informację obejmującą wszystkie dane tych osób lub podmiotów zbiorowych zgromadzone w Rejestrze wraz z danymi wskazanymi w żądaniu, z zastrzeżeniem art. 14a lub art. 20 ust. 1c ustawy."
+    },
+    {
+      "content_hash": "92c8b87e66c3824fdf73980de0c0e842d3a689b7c3981cd93428413c3f95e7ce",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób i tryb udzielania informacji o osobach i informacji o podmiotach zbiorowych, udzielanych na żądanie za pośrednictwem systemu teleinformatycznego"
+      ],
+      "text": "Jeżeli dane wskazane w żądaniu o udzielenie informacji o osobie lub o podmiocie zbiorowym nie odpowiadają danym zgromadzonym w Rejestrze, uprawniony podmiot uzyskuje informację o treści „W Rejestrze nie znaleziono danych odpowiadających danym wskazanym w żądaniu” wraz z danymi wskazanymi w żądaniu."
+    },
+    {
+      "content_hash": "19a38d199d687743f399fc1651ac1bc688b8824a783811513040dae25d2909f8",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli zapytanie lub wniosek o informację z Rejestru lub informację z rejestru karnego państwa obcego zostały złożone za pośrednictwem systemu teleinformatycznego przed dniem wejścia w życie niniejszego rozporządzenia, informacji udziela się zgodnie z przepisami dotychczasowymi na konto użytkownika albo konto instytucjonalne, za pośrednictwem którego złożono zapytanie lub wniosek.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Konta użytkownika oraz konta instytucjonalne założone w systemie teleinformatycznym zgodnie z przepisami dotychczasowymi będą dostępne dla użytkowników kont przez 6 miesięcy od dnia wejścia w życie niniejszego rozporządzenia, z wyłączeniem możliwości przesyłania nowych zapytań i wniosków.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Przepisy przejściowe i końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "40f329dcf3b52026feae4a2b9a89d36857db18be2bb66f1d695e85bc1be33318",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Traci moc rozporządzenie Ministra Sprawiedliwości z dnia 12 kwietnia 2021 r. w sprawie sposobu i trybu udzielania informacji o osobach oraz o podmiotach zbiorowych z Krajowego Rejestru Karnego, udzielanych za pośrednictwem systemu teleinformatycznego, sposobu zakładania konta użytkownika i konta instytucjonalnego dla informacji udzielanych na zapytanie lub wniosek oraz zakresu informacji o osobie lub o podmiocie zbiorowym udzielanej na żądanie (Dz. U. poz. 728)."
+    },
+    {
+      "content_hash": "683bad71b4b9af0372e43dac92c5267fd50672241d966cb0ba39b915f74e982b",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 marca 2024 r. Minister Sprawiedliwości: Z. Ziobro"
+    }
+  ],
+  "content_hash": "d65538d9bd42499302b312fe94ec01f689890703495227938d3a1d0c97b65a77",
   "eli": "DU/2023/2469",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +930,7 @@
     "pos": 2469,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

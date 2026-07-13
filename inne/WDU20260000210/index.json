@@ -1,7 +1,627 @@
 {
   "address": "WDU20260000210",
-  "articles": [],
-  "content_hash": "d998a56af14bb171d99e9b2228ae59332ccec2edee74557adfcc4de61a06d866",
+  "articles": [
+    {
+      "content_hash": "0c41a685ca542ce442f903161d383cf7f89a482a5711ad2380b3bb81ba6cc651",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stanu zabezpieczenia statku, obiektu portowego lub portu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawności sprzętu służącego do ochrony statku, obiektu portowego lub portu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wiedzy załogi statku lub personelu obiektu portowego lub portu w zakresie ochrony odpowiednio statku, obiektu portowego lub portu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zgodności stanu ochrony statku, obiektu portowego lub portu odpowiednio z planem ochrony statku, planem ochrony obiektu portowego lub planem ochrony portu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Weryfikacja w zakresie ochrony żeglugi i portów obejmuje sprawdzenie:"
+    },
+    {
+      "content_hash": "da65afd8bf0ddd90b5bdafe09a33f66c0956d0f9527a0031dd0710859f5e8b9f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Weryfikację statku przeprowadza się z uwzględnieniem szczegółowych zagadnień z zakresu ochrony statku określonych w załączniku nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Weryfikację obiektu portowego przeprowadza się na podstawie listy kontrolnej uwzględniającej szczegółowe zagadnienia z zakresu ochrony obiektu portowego określone w załączniku nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Weryfikację portu przeprowadza się na podstawie scenariusza działań określającego zakres weryfikacji, kolejność i harmonogram działań, uwzględniającego szczegółowe zagadnienia z zakresu ochrony portu określone w załączniku nr 2 do ustawy z dnia 4 września 2008 r. o ochronie żeglugi i portów morskich.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ebe2f1fc6d8d564908db610892dcef7c2d3148fe31cde6566ccdb95722f12a36",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Próba efektywności w zakresie ochrony statku, obiektu portowego lub portu jest przeprowadzana w sposób bezpieczny i niezagrażający bezpieczeństwu osób ją przeprowadzających oraz – w odniesieniu do obiektu portowego lub portu – uwzględniający zagrożenia ujęte odpowiednio w ocenie stanu ochrony obiektu portowego lub ocenie stanu ochrony portu."
+    },
+    {
+      "content_hash": "69c80085e1634d663a1ed729cc0cf6a916a336c1cac002d6d6bc296e23e507b3",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Weryfikacje i próby efektywności w zakresie ochrony statku, obiektu portowego lub portu przeprowadza się, w miarę możliwości, w sposób niezakłócający normalnej eksploatacji statku, obiektu portowego lub portu."
+    },
+    {
+      "content_hash": "726abc415bf8f40f2ba31ddcfc982f743f3865dc2c5ca5d45562870d426c85f8",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sekcja 7.2 części A Kodeksu ISPS – kontrola punktów dostępu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sekcja 7.6 części A Kodeksu ISPS – podniesienie poziomu bezpieczeństwa w porcie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sekcja 8.4 części A Kodeksu ISPS – ocena stanu ochrony statku;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sekcja 9.4 części A Kodeksu ISPS – plan ochrony statku;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sekcja 9.6 części A Kodeksu ISPS – zabezpieczenie planu ochrony statku;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sekcja 9.7 części A Kodeksu ISPS – ochrona dostępu do planu ochrony statku;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sekcja 10 części A Kodeksu ISPS – zapisy, dokumentacja i archiwizacja;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "sekcja 13.2 części A Kodeksu ISPS – kompetencje oficera ochrony statku;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "sekcja 13.3 części A Kodeksu ISPS – kompetencje załogi statku;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "sekcja 13.4 części A Kodeksu ISPS – ćwiczenia załogi statku;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "sekcja 8.5 części B Kodeksu ISPS – informacje dotyczące bezpieczeństwa;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "sekcja 9.9 części B Kodeksu ISPS – ochrona środków dostępu na statek;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "sekcja 9.11 części B Kodeksu ISPS – środki identyfikacji osób;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "sekcja 9.14 części B Kodeksu ISPS – ochrona punktów dostępu;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "sekcja 9.15 części B Kodeksu ISPS – kontrola osób wchodzących na statek;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "sekcja 9.16 części B Kodeksu ISPS – wzmocnienie ochrony na poziomie 2;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "sekcja 9.17 części B Kodeksu ISPS – wzmocnienie ochrony na poziomie 3;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "sekcja 9.20 części B Kodeksu ISPS – oznakowanie obszarów o ograniczonym dostępie;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "sekcja 9.21 części B Kodeksu ISPS – określenie obszarów o ograniczonym dostępie;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "sekcja 9.22 części B Kodeksu ISPS – obszary o ograniczonym dostępie na poziomie 1;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "sekcja 9.23 części B Kodeksu ISPS – obszary o ograniczonym dostępie na poziomie 2;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "sekcja 9.24 części B Kodeksu ISPS – obszary o ograniczonym dostępie na poziomie 3;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "sekcja 9.33 części B Kodeksu ISPS – środki ochrony podczas dostaw zapasów statkowych;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "sekcja 9.35 części B Kodeksu ISPS – przyjmowanie zapasów przez statek na poziomie 1;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "sekcja 9.38 i 9.39 części B Kodeksu ISPS – załadunek bagażu bez nadzoru;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "sekcja 9.42 części B Kodeksu ISPS – ogólne zasady monitorowania statku;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "sekcja 9.45 części B Kodeksu ISPS – monitorowanie statku na poziomie 1;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "sekcja 9.46 części B Kodeksu ISPS – oświetlenie statku;"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "sekcja 13.1 części B Kodeksu ISPS – kompetencje oficera ochrony armatora;"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "sekcja 13.2 części B Kodeksu ISPS – kompetencje oficera ochrony statku;"
+            },
+            {
+              "children": [],
+              "key": "31",
+              "kind": "punkt",
+              "label": "31)",
+              "text": "sekcja 13.3 części B Kodeksu ISPS – kompetencje załogi pokładowej;"
+            },
+            {
+              "children": [],
+              "key": "32",
+              "kind": "punkt",
+              "label": "32)",
+              "text": "sekcja 13.4 części B Kodeksu ISPS – kompetencje pozostałych członków załogi;"
+            },
+            {
+              "children": [],
+              "key": "33",
+              "kind": "punkt",
+              "label": "33)",
+              "text": "sekcja 13.5 części B Kodeksu ISPS – ćwiczenia załogi statku;"
+            },
+            {
+              "children": [],
+              "key": "34",
+              "kind": "punkt",
+              "label": "34)",
+              "text": "sekcja 13.6 części B Kodeksu ISPS – alarmy próbne;"
+            },
+            {
+              "children": [],
+              "key": "35",
+              "kind": "punkt",
+              "label": "35)",
+              "text": "sekcja 13.7 części B Kodeksu ISPS – wspólne ćwiczenia administracji morskiej, oficerów ochrony armatora (CSO), oficerów ochrony statku (SSO) i oficerów ochrony obiektów portowych (PFSO);"
+            },
+            {
+              "children": [],
+              "key": "36",
+              "kind": "punkt",
+              "label": "36)",
+              "text": "zagrożenia i zdarzenia naruszające ochronę przedstawione w ocenie stanu ochrony i planie ochrony statku;"
+            },
+            {
+              "children": [],
+              "key": "37",
+              "kind": "punkt",
+              "label": "37)",
+              "text": "nowe zagrożenia, które pojawiają się wraz z rozwojem techniki i gospodarki światowej;"
+            },
+            {
+              "children": [],
+              "key": "38",
+              "kind": "punkt",
+              "label": "38)",
+              "text": "inne zagadnienia z zakresu ochrony uznane za stosowne i uwarunkowane panującymi okolicznościami. SZCZEGÓŁOWE ZAGADNIENIA Z ZAKRESU OCHRONY OBIEKTU PORTOWEGO, KTÓRE UWZGLĘDNIA SIĘ PODCZAS PRZEPROWADZANIA WERYFIKACJI OBIEKTU PORTOWEGO Podczas przeprowadzania weryfikacji obiektu portowego uwzględnia się następujące zagadnienia, w dowolnej konfiguracji:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sekcja 14.1 części A Kodeksu ISPS – środki i procedury ochrony;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sekcja 14.6 części A Kodeksu ISPS – różnice w poziomach ochrony pomiędzy statkiem a obiektem portowym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sekcja 15.5 części A Kodeksu ISPS – ocena stanu ochrony obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sekcja 16.3 części A Kodeksu ISPS – plan ochrony obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sekcja 16.7 części A Kodeksu ISPS – zabezpieczenie planu ochrony obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sekcja 16.8 części A Kodeksu ISPS – ochrona dostępu do planu ochrony obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sekcja 18.2 części A Kodeksu ISPS – kompetencje personelu ochrony obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "sekcja 18.3 części A Kodeksu ISPS – ćwiczenia personelu ochrony obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "sekcja 15.7 części B Kodeksu ISPS – infrastruktura obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "sekcja 15.12 części B Kodeksu ISPS – obiekty przyległe do obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "sekcja 16.12 części B Kodeksu ISPS – środki identyfikacji osób;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "sekcja 16.17 części B Kodeksu ISPS – ochrona punktów dostępu;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "sekcja 16.18 części B Kodeksu ISPS – kontrola osób wchodzących na teren obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "sekcja 16.19 części B Kodeksu ISPS – wzmocnienie ochrony na poziomie 2;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "sekcja 16.20 części B Kodeksu ISPS – wzmocnienie ochrony na poziomie 3;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "sekcja 16.23 części B Kodeksu ISPS – oznakowanie obszarów o ograniczonym dostępie;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "sekcja 16.24 części B Kodeksu ISPS – systemy alarmowe wykrywające wtargnięcie;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "sekcja 16.25 części B Kodeksu ISPS – określenie obszarów o ograniczonym dostępie;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "sekcja 16.27 części B Kodeksu ISPS – obszary o ograniczonym dostępie na poziomie 1;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "sekcja 16.28 części B Kodeksu ISPS – obszary o ograniczonym dostępie na poziomie 2;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "sekcja 16.29 części B Kodeksu ISPS – obszary o ograniczonym dostępie na poziomie 3;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "sekcja 16.30 części B Kodeksu ISPS – środki ochrony podczas przeładunku towarów;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "sekcja 16.32 części B Kodeksu ISPS – kontrola przeładowywanych towarów;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "sekcja 16.38 części B Kodeksu ISPS – środki ochrony podczas dostaw zapasów statkowych;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "sekcja 16.40 części B Kodeksu ISPS – kontrola dostaw zapasów statkowych;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "sekcja 16.49 części B Kodeksu ISPS – ogólne zasady monitorowania obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "sekcja 16.52 części B Kodeksu ISPS – monitorowanie obiektu portowego na poziomie 1;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "sekcja 18.1 części B Kodeksu ISPS – kompetencje oficera ochrony obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "sekcja 18.2 części B Kodeksu ISPS – kompetencje personelu obiektu portowego posiadającego konkretne zadania w zakresie ochrony;"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "sekcja 18.3 części B Kodeksu ISPS – kompetencje pozostałego personelu obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "31",
+              "kind": "punkt",
+              "label": "31)",
+              "text": "sekcja 18.5 części B Kodeksu ISPS – treningi personelu obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "32",
+              "kind": "punkt",
+              "label": "32)",
+              "text": "sekcja 18.6 części B Kodeksu ISPS – wspólne ćwiczenia administracji morskiej, oficerów ochrony armatora (CSO), oficerów ochrony statku (SSO) i oficerów ochrony obiektów portowych (PFSO);"
+            },
+            {
+              "children": [],
+              "key": "33",
+              "kind": "punkt",
+              "label": "33)",
+              "text": "zagrożenia i zdarzenia naruszające ochronę przedstawione w ocenie stanu ochrony i planie ochrony obiektu portowego;"
+            },
+            {
+              "children": [],
+              "key": "34",
+              "kind": "punkt",
+              "label": "34)",
+              "text": "nowe zagrożenia, które pojawiają się wraz z rozwojem techniki i gospodarki światowej;"
+            },
+            {
+              "children": [],
+              "key": "35",
+              "kind": "punkt",
+              "label": "35)",
+              "text": "inne zagadnienia z zakresu ochrony uznane za stosowne i uwarunkowane panującymi okolicznościami."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Infrastruktury: wz. A. Marchewka SZCZEGÓŁOWE ZAGADNIENIA Z ZAKRESU OCHRONY STATKU, KTÓRE UWZGLĘDNIA SIĘ PODCZAS PRZEPROWADZANIA WERYFIKACJI STATKU Podczas przeprowadzania weryfikacji statku uwzględnia się następujące zagadnienia, w dowolnej konfiguracji:"
+    }
+  ],
+  "content_hash": "efd9ee4a5a8aed0a8fbdac09676c20d6ce2630d3f3be7b28e41eebd84e8f6c5f",
   "eli": "DU/2026/210",
   "metadata": {
     "act_type": "Rozporządzenie",

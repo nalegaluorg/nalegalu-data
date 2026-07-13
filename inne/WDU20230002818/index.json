@@ -1,7 +1,88 @@
 {
   "address": "WDU20230002818",
-  "articles": [],
-  "content_hash": "32b4189f5d93c4e44c2d036de31d0c8e4056b8aec20ff4bb2d9a219841441577",
+  "articles": [
+    {
+      "amendments": [
+        {
+          "formula": "1) pkt 4 „Przypisanie kasie całkowitej wagi ryzyka (ARW)” otrzymuje brzmienie",
+          "parent_marker": "1)",
+          "quote_style": "polish",
+          "raw_text": "„4. Przypisanie kasie całkowitej wagi ryzyka (ARW) Fundusz przypisuje kasom ich całkowite wagi ryzyka (ARW) na podstawie ich całkowitych ocen punktowych ryzyka (ARS) przy użyciu metody skali ruchomej. W metodzie skali ruchomej ARS jest przeliczana na całkowitą wagę ryzyka (ARW ) w oparciu o wzór funkcji wykładniczej.\nARW związana z ARS ma charakter wykładniczy, z górną i dolną granicą 150% i 75%.\nPrzeliczenie ARS na ARW metodą funkcji wykładniczej jest dokonywane według wzoru: 𝐴𝑅𝑊 =75%×( ) ”;",
+          "seen_articles": [],
+          "target_articles": []
+        },
+        {
+          "formula": "a) ppkt 1 otrzymuje brzmienie",
+          "parent_marker": "a)",
+          "quote_style": "polish",
+          "raw_text": "„1) Składki na fundusz przymusowej restrukturyzacji kas wnoszone przez poszczególne kasy są obliczane według wzoru: C = CR × ARW × B × μ gdzie: C – składka kasy „i”, CR – stawka (taka sama dla wszystkich kas), ARW – całkowita waga ryzyka dla kasy „i”, B – wysokość podstawy wyznaczania składki w kasie „i” wyznaczana jako wartość pasywów zgromadzonych w kasie „i” pomniejszona o kwotę funduszy własnych zgromadzonych w kasie „i” oraz o kwotę środków gwarantowanych zgromadzonych w kasie „i”, μ – współczynnik korekty (taki sam dla wszystkich kas).”,",
+          "seen_articles": [],
+          "target_articles": []
+        },
+        {
+          "formula": "b) ppkt 3 otrzymuje brzmienie",
+          "parent_marker": "b)",
+          "quote_style": "polish",
+          "raw_text": "„3) Współczynnik korekty (μ) jest wyznaczany według wzoru: μ= ”.",
+          "seen_articles": [],
+          "target_articles": []
+        }
+      ],
+      "content_hash": "ed77a1fe22a55ccc20125c7140f5ce11522a1a4f401cc72e1977df0f8ad343a7",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 4 „Przypisanie kasie całkowitej wagi ryzyka (ARW)” otrzymuje brzmienie: „4. Przypisanie kasie całkowitej wagi ryzyka (ARW) Fundusz przypisuje kasom ich całkowite wagi ryzyka (ARW) na podstawie ich całkowitych ocen punktowych ryzyka (ARS) przy użyciu metody skali ruchomej. W metodzie skali ruchomej ARS jest przeliczana na całkowitą wagę ryzyka (ARW ) w oparciu o wzór funkcji wykładniczej. ARW związana z ARS ma charakter wykładniczy, z górną i dolną granicą 150% i 75%. Przeliczenie ARS na ARW metodą funkcji wykładniczej jest dokonywane według wzoru: 𝐴𝑅𝑊 =75%×( ) ”;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ppkt 1 otrzymuje brzmienie: „1) Składki na fundusz przymusowej restrukturyzacji kas wnoszone przez poszczególne kasy są obliczane według wzoru: C = CR × ARW × B × μ gdzie: C – składka kasy „i”, CR – stawka (taka sama dla wszystkich kas), ARW – całkowita waga ryzyka dla kasy „i”, B – wysokość podstawy wyznaczania składki w kasie „i” wyznaczana jako wartość pasywów zgromadzonych w kasie „i” pomniejszona o kwotę funduszy własnych zgromadzonych w kasie „i” oraz o kwotę środków gwarantowanych zgromadzonych w kasie „i”, μ – współczynnik korekty (taki sam dla wszystkich kas).”,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ppkt 3 otrzymuje brzmienie: „3) Współczynnik korekty (μ) jest wyznaczany według wzoru: μ= ”."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w pkt 5 „Obliczanie składek uzależnionych od ryzyka”:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rozporządzeniu Ministra Rozwoju i Finansów z dnia 15 lutego 2017 r. w sprawie szczegółowych zasad wyznaczania składek na finansowanie przymusowej restrukturyzacji kas w oparciu o ryzyko (Dz. U. z 2020 r. poz. 1727) w załączniku:"
+    },
+    {
+      "content_hash": "b87b10654013ce620dcaead401e165e71f5623ef52a13d3100ecaeec14a1e4e9",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2024 r. Minister Finansów: A. Domański"
+    }
+  ],
+  "content_hash": "1c88aedbae46a63157af31c865d348aa8d6433d69fe312223d27b6c726902f40",
   "eli": "DU/2023/2818",
   "metadata": {
     "act_type": "Rozporządzenie",

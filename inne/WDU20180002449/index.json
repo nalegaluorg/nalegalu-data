@@ -1,7 +1,361 @@
 {
   "address": "WDU20180002449",
-  "articles": [],
-  "content_hash": "7d775d6f5df9c6f5185b3f04925fd4fef08ccd016708e701a797b91fa50cd3ee",
+  "articles": [
+    {
+      "content_hash": "80779873227d40dac127aa200444de30571a8e4060de65a7724d9b142d79cbd4",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaje urządzeń i środków technicznych służących do utrwalania obrazu i dźwięku z przebiegu czynności komornika sądowego, zwanego dalej „komornikiem”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób przechowywania, odtwarzania i kopiowania zapisów obrazu i dźwięku, zwanych dalej „zapisem”, z przebiegu czynności komornika;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób zapoznania się z zapisem."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "08b15d7278a5b11292bbb29456f29006e196bb54867d2ed28922513a0ce46cad",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zapis sporządza się za pomocą przenośnych urządzeń i środków technicznych wykorzystujących technikę cyfrową, które pozwalają na utrwalenie tego zapisu na informatycznym nośniku danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "możliwość kopiowania zapisu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zabezpieczenie zapisu, w szczególności przed przypadkową utratą lub nieuzasadnioną zmianą;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "odtworzenie zapisu i jego udostępnianie."
+            }
+          ],
+          "text": "Urządzenia, środki techniczne i informatyczne nośniki danych zapewniają:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2f30446766c0af0c4481b1f892d4bc6e0c7d9a7f0e25284b152408df594512e3",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "identyfikator – jednoznaczny znacznik zapisu, który umożliwia jego identyfikację, wyrażony za pomocą dowolnego ciągu znaków alfanumerycznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "twórcę – imię i nazwisko komornika dokonującego czynności oraz wskazanie sądu rejonowego, przy którym działa komornik;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "tytuł – nazwę nadaną zapisowi, obejmującą zwięzłe oznaczenie czynności;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "YYYY to 4 cyfry roku,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "MM to 2 cyfry miesiąca (np. kwiecień to 04),"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "DD to 2 cyfry dnia (np. 01),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "hh to 2 cyfry godziny (00 do 23),"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "mm to 2 cyfry minut,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "ss to 2 cyfry sekund;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę – datę i czas rozpoczęcia zapisu, wyrażone w formacie YYYY-MM-DDhh:mm:ss, gdzie:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "hh to 2 cyfry godziny (00 do 23),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "mm to 2 cyfry minut,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ss to 2 cyfry sekund;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "czas trwania – czas trwania zapisu wyrażony w formacie mm:ss lub hh:mm:ss, gdzie:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "grupowanie – wskazanie przynależności zapisu do akt sprawy, określone sygnaturą tych akt;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wersję – wskazanie numeru wersji zapisu w przypadku, o którym mowa w § 5, wyrażone za pomocą liczby naturalnej, gdzie 0 oznacza wersję pierwotną, a kolejne liczby – kolejne zmienione wersje."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do każdego zapisu przyporządkowuje się następujące metadane:"
+    },
+    {
+      "content_hash": "c392070d656e699946a9e3ae2e43daf0920f709db0859e2048cc2b2f69a06dc2",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "utrwalenie metadanych, o których mowa w § 3 pkt 1, 4 i 5, chyba że jest możliwe ich późniejsze podanie lub uzupełnienie; w takim przypadku komornik podaje lub uzupełnia metadane niezwłocznie po zakończeniu czynności;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jakość zapisu obrazu z rozdzielczością nie mniejszą niż 1280 x 720 pikseli i liczbą klatek na sekundę nie mniejszą niż 24;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "standard kodowania danych MPEG-4 lub MPEG-4 AVC."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Zapis jest sporządzany za pomocą urządzenia zapewniającego:"
+    },
+    {
+      "content_hash": "11dbf3b57fb9effee1282503b3ff875dcca26224c7510d807f9b92927dbb1280",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Komornik sporządza kopię zapisu na informatycznym nośniku danych. Nośnik ten przechowuje się oddzielnie w kancelarii komorniczej w sposób, który zapewnia integralność zapisu oraz ochronę przed utratą lub zniszczeniem danych lub nieuprawnionym dostępem do tych danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W razie potrzeby udostępnienia zapisu stronom, uczestnikom postępowania oraz innym osobom uprawnionym mogą być tworzone kolejne kopie zapisu na informatycznych nośnikach danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8455fc59496e951b14750d8318fe85db17f9db6622e6f1e2d06c8cbb757c8b7f",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zapis wraz z metadanymi przechowuje się w systemie teleinformatycznym, w którym są prowadzone akta sprawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zapis, który znajduje się w systemie teleinformatycznym, jest częścią akt sprawy i jest przechowywany tak długo jak akta sprawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8c210339c5c93581c2d33022e15a86d146bb9f560a5375be17a0d21f69f41c0d",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wraz z aktami sprawy przekazanymi Krajowej Radzie Komorniczej w celu ich dalszego przechowywania komornik przekazuje także zapis przechowywany w systemie teleinformatycznym, w którym są prowadzone akta. Po przekazaniu akt sprawy wraz z zapisem kopia zapisu jest usuwana z nośnika danych przechowywanego osobno w kancelarii komorniczej."
+    },
+    {
+      "content_hash": "a5695c86cd0c5a5a48efb368ba5156fbfcfb786f0b6ec63c27a3bf402db886dc",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Zapis udostępnia się stronom i uczestnikom postępowania wyłącznie przez jego prezentację na urządzeniach odtwarzających obraz i dźwięk, które należą do komornika. W razie zapoznawania się z aktami sprawy w sądzie zapis udostępnia się wyłącznie w budynku sądu przez jego prezentację na urządzeniach odtwarzających obraz i dźwięk, które stanowią wyposażenie sądu."
+    },
+    {
+      "content_hash": "d872bfb698addf7948541bfb5c0f215e57c7be0cae4456ca62e0f98677929173",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Udostępnienie zapisu organom nadzoru judykacyjnego lub administracyjnego oraz innym uprawnionym organom odbywa się za pośrednictwem konta w systemie teleinformatycznym, w którym są prowadzone akta sprawy, albo na informatycznym nośniku danych."
+    },
+    {
+      "content_hash": "a33c70360a7cc36a4934256fb62a98e91ddfc2069c0721c9ec1bef5f3f2e85c5",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W okresie do dnia 31 grudnia 2020 r. w sprawach, w których akta nie są prowadzone w postaci elektronicznej, komornik sporządza dwie kopie zapisu utrwalone na oddzielnych informatycznych nośnikach danych. Jeden nośnik przechowuje się stosownie do § 5 ust. 1. Drugi nośnik umieszcza się w kopercie w aktach prowadzonych w postaci dotychczasowej. Dopuszczalne jest utrwalenie na informatycznym nośniku danych zamieszczonym w aktach w postaci dotychczasowej kopii zapisów z przebiegu dwóch lub więcej czynności. Na protokole czynności odnotowuje się numer karty, na której znajduje się koperta z nośnikiem danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W razie prowadzenia akt w postaci dotychczasowej komornik udostępnia zapis organom nadzoru judykacyjnego lub administracyjnego oraz innym uprawnionym organom wraz z udostępnieniem akt sprawy albo na informatycznym nośniku danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "20af4ac31a0672b5be84980b032856ddc9b149d30626fd6e890cca0285ccf514",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2019 r. Minister Sprawiedliwości: Z. Ziobro"
+    }
+  ],
+  "content_hash": "0328fe49db7a29c9d799578c2cbb89f8be3eebe0a39c4060e25fa449e34b81fa",
   "eli": "DU/2018/2449",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,55 @@
 {
   "address": "WDU20170001900",
-  "articles": [],
-  "content_hash": "24e2acf60f21163a7ae8e366f5e94ee9842d0a399eed67129a74fdb06f43c25c",
+  "articles": [
+    {
+      "content_hash": "8c404abc2d77becc4d323006f4c79c536c39afd14c3d46bb267cee79b736059d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przyjmowania wniosków o przyznanie lub przedłużenie ważności Karty Polaka;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wydawania decyzji w sprawach, o których mowa w pkt 1."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wyznacza się wojewodę podlaskiego jako organ właściwy w zakresie:"
+    },
+    {
+      "content_hash": "ba642518f36a2af33d21c03e2b380bc9cc3f1efcfe599eb15cd6ff5b9b7faa80",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Z właściwości wojewody podlaskiego w sprawach, o których mowa w § 1, mogą skorzystać obywatele Republiki Białorusi albo osoby posiadające w tym państwie status bezpaństwowca."
+    },
+    {
+      "content_hash": "2fdec456a9054616db2bc7cc0d2afd7fe49c4c58c1f2d1f24968c67092b13caa",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia."
+    }
+  ],
+  "content_hash": "359904e810061f035148eca73be2ab0e175195f9fdf32c966d9ec34a450ca27d",
   "eli": "DU/2017/1900",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +65,7 @@
     "pos": 1900,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

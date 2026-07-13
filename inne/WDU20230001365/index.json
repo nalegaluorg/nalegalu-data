@@ -1,7 +1,557 @@
 {
   "address": "WDU20230001365",
-  "articles": [],
-  "content_hash": "e278970ef6411c836d31c02eab1ae08c5c27fae463e68c7ff5fe456e704887b4",
+  "articles": [
+    {
+      "content_hash": "e7d0ed1145deb35c5ab4ed0ad18964974c4b37088e12df42bb750c017d17c9f6",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szczegółowe zasady kalkulacji kosztu netto obowiązku świadczenia usług powszechnych, zwanego dalej „kosztem netto”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zakres projektu opisu kalkulacji kosztu netto;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "tryb i terminy uzgadniania i zatwierdzania przez Prezesa Urzędu Komunikacji Elektronicznej, zwanego dalej „Prezesem UKE”, projektu opisu kalkulacji kosztu netto, opracowanego przez operatora wyznaczonego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "korzyści pośrednie operatora wyznaczonego wynikające ze świadczenia usług powszechnych, zwane dalej „korzyściami pośrednimi”, oraz sposób ich liczenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "korzyści wynikające z przyznanych operatorowi wyznaczonemu praw specjalnych lub wyłącznych oraz sposób ich liczenia;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "tryb wypłaty finansowania kosztu netto."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "4d3801115e308c340da76be446513414e0e000acbaaf17f5cbc2d3250165104c",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w sposób wykluczający możliwość podwójnego naliczenia jakiegokolwiek kosztu związanego z realizacją obowiązku świadczenia usług powszechnych, przychodu z realizacji tego obowiązku, korzyści pośrednich oraz korzyści wynikających z przyznanych operatorowi wyznaczonemu praw specjalnych lub wyłącznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "na dzień kończący rok obrotowy, w którym wystąpiła strata, rozumiana jako ujemny wynik na sprzedaży usług powszechnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Całkowity koszt netto, o którym mowa w art. 106 ust. 1 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe, zwanej dalej „ustawą”, kalkuluje się:"
+    },
+    {
+      "content_hash": "8178c92a891322bcaa8b1a3477196e6c8a2754710619bc127b0d5851f72f1a54",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Koszt netto dla składowej obowiązku świadczenia usługi powszechnej, zwanej dalej „składową obowiązku”, kalkuluje się dla każdej składowej obowiązku, o której mowa w art. 106 ust. 3 ustawy, jeżeli operator wyznaczony uzasadni, że jest ona realizowana ze stratą."
+    },
+    {
+      "content_hash": "e78b6bcb0e4f2ebe9b41cdae66c3fc3664f7521208a363a8ddc5fabac4a7beb7",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Koszt netto dla składowej obowiązku stanowi różnicę między uzasadnionym kosztem netto operatora wyznaczonego objętego obowiązkiem świadczenia usług powszechnych, kalkulowanym zgodnie z ust. 2, a kosztem netto tego operatora objętego obowiązkiem nieuwzględniającym tej składowej obowiązku, kalkulowanym zgodnie z ust. 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Koszt netto operatora wyznaczonego objętego obowiązkiem świadczenia usług powszechnych stanowi różnicę między uzasadnionymi kosztami całej działalności tego operatora a przychodami z tej działalności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "koszty działalności oblicza się jako różnicę między tymi kosztami u operatora wyznaczonego objętego obowiązkiem świadczenia usług powszechnych a kosztami, których ten operator nie poniósłby, gdyby obowiązek świadczenia usług powszechnych nie obejmował tej składowej obowiązku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przychody z działalności oblicza się jako różnicę między tymi przychodami u operatora wyznaczonego objętego obowiązkiem świadczenia usług powszechnych a przychodami, których ten operator nie osiągnąłby, gdyby obowiązek świadczenia usług powszechnych nie obejmował tej składowej obowiązku, a następnie powiększa się o przychody utracone z tytułu ustalenia opłat za usługi powszechne w obowiązującym cenniku usług powszechnych."
+            }
+          ],
+          "text": "Koszt netto operatora wyznaczonego objętego obowiązkiem świadczenia usług powszechnych nieuwzględniającym tej składowej obowiązku stanowi różnicę między uzasadnionymi kosztami całej działalności tego operatora a przychodami z tej działalności, przy czym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Powiększenia przychodów, o którym mowa w ust. 3 pkt 2, dokonuje się jednorazowo, w całości, przy kalkulacji kosztu netto dla tej ze składowych, która będzie miała najwyższą stratę, biorąc pod uwagę zasadę określoną w § 2 pkt 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Do kalkulacji kosztów i przychodów, o których mowa w ust. 2 i 3, przyjmuje się wartości wykazane w księgach rachunkowych operatora wyznaczonego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Koszty i przychody, o których mowa w ust. 2 i 3, określa się zgodnie z przepisami wydanymi na podstawie art. 104 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ujęciem kosztów u operatora wyznaczonego objętego obowiązkiem świadczenia usług powszechnych i kosztów, których ten operator wyznaczony nie poniósłby, gdyby obowiązek świadczenia usług powszechnych nie obejmował tej składowej obowiązku, a"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ujęciem przychodów u operatora wyznaczonego objętego obowiązkiem świadczenia usług powszechnych i przychodów, których ten operator wyznaczony nie osiągnąłby, gdyby obowiązek świadczenia usług powszechnych nie obejmował tej składowej obowiązku;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zasadą spójności między:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zasadą bezstronności – koszty, których operator wyznaczony nie poniósłby, gdyby obowiązek świadczenia usług powszechnych nie obejmował tej składowej obowiązku, oraz przychody, których operator wyznaczony nie osiągnąłby, gdyby obowiązek świadczenia usług powszechnych nie obejmował tej składowej obowiązku, powinny być ustalone w sposób obiektywny;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zasadą jasności – koszty, których operator wyznaczony nie poniósłby, gdyby obowiązek świadczenia usług powszechnych nie obejmował tej składowej obowiązku, oraz przychody, których operator wyznaczony nie osiągnąłby, gdyby obowiązek świadczenia usług powszechnych nie obejmował tej składowej obowiązku, powinny być ustalone w sposób przejrzysty i niebudzący wątpliwości."
+            }
+          ],
+          "text": "Koszt netto operatora wyznaczonego, o którym mowa w ust. 3, kalkuluje się zgodnie z:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "W kalkulacji kosztu netto dla składowej obowiązku w warunkach działania operatora wyznaczonego objętego obowiązkiem świadczenia usług powszechnych uwzględnia się korektę z tytułu nieefektywności operatora wyznaczonego, rozumianą jako nieefektywne wykorzystanie zasobów i struktury niezbędnych do realizacji obowiązku świadczenia usług powszechnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "W kalkulacji kosztu netto uwzględnia się placówki pocztowe operatora wyznaczonego rentowne i o najniższej nierentowności w łącznej liczbie nieprzekraczającej minimalnej liczby placówek wynikającej ze sposobu ich rozmieszczenia określonego w przepisach wydanych na podstawie art. 47 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wyniku ilorazu wartości przychodów placówki z usług podlegających doręczaniu i przychodów całkowitych z usług podlegających doręczaniu oraz"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kosztów doręczania;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przychody placówki są to przychody bezpośrednio ewidencjonowane na poziomie placówki oraz przychody, które są generowane przez tę placówkę, lecz ewidencjonowane przez inne jednostki organizacyjne operatora wyznaczonego, i które mogą zostać utracone w przypadku likwidacji placówki, pomniejszone o wartość przychodów niezbędnych na pokrycie kosztów doręczania ustaloną jako iloczyn:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "koszty placówki są to koszty bezpośrednio ewidencjonowane na poziomie placówki oraz koszty, które są generowane przez tę placówkę, lecz ewidencjonowane przez inne jednostki organizacyjne operatora wyznaczonego, i które są możliwe do uniknięcia w przypadku likwidacji placówki, z wyłączeniem kosztów doręczania."
+            }
+          ],
+          "text": "Rentowność placówki pocztowej operatora wyznaczonego liczona jest jako różnica między przychodami a kosztami placówki, przy czym:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "35a8f62f9f29045eb247267b104d8ca8d88846df313df9c84213fab3d98f906a",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do kalkulacji przychodów operatora wyznaczonego, których operator ten nie osiągnąłby, gdyby nie był objęty obowiązkiem świadczenia usług powszechnych, oraz korzyści wynikających z przyznanych operatorowi wyznaczonemu praw specjalnych lub wyłącznych przyjmuje się wartość wskaźnika elastyczności cenowej popytu wynoszącą −0,49."
+    },
+    {
+      "content_hash": "cf4b3a2bdb9849a6751919b43d43d1b4112af0709d02767c14de62b3468ae912",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskazanie i charakterystykę składowych obowiązku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "definicję i założenia scenariusza działania operatora wyznaczonego objętego obowiązkiem świadczenia usług powszechnych i scenariusza działania tego samego operatora nieobjętego obowiązkiem świadczenia usług powszechnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób kalkulacji kosztu netto dla poszczególnych składowych obowiązku;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób kalkulacji korekty z tytułu nieefektywności operatora wyznaczonego, o której mowa w § 4 ust. 8;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wskazanie i charakterystykę korzyści pośrednich oraz korzyści wynikających z praw specjalnych lub wyłącznych przyznanych operatorowi wyznaczonemu, a także sposób ich kalkulacji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wartość wskaźnika elastyczności cenowej popytu, o której mowa w § 5."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Projekt opisu kalkulacji kosztu netto zawiera:"
+    },
+    {
+      "content_hash": "0ab17b946a3570bfdc3e2d8ad373f3db71bb9d59e0f0169c8838b7d4c64c6cff",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli operator wyznaczony zamierza ubiegać się o finansowanie kosztu netto za rok obrotowy, w którym prognozowana jest strata na usługach powszechnych, rozumiana jako ujemny wynik na ich sprzedaży, przedkłada Prezesowi UKE projekt opisu kalkulacji kosztu netto za ten rok, nie później niż w terminie miesiąca od zakończenia roku obrotowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Prezes UKE, w terminie 3 miesięcy od dnia otrzymania projektu opisu kalkulacji kosztu netto, uzgadnia z operatorem wyznaczonym przedłożony projekt opisu kalkulacji kosztu netto.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w terminie 2 miesięcy od dnia otrzymania projektu opisu kalkulacji kosztu netto wezwać operatora wyznaczonego do dokonania w nim zmian;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wezwać operatora wyznaczonego do uzupełnienia informacji zawartych w projekcie opisu kalkulacji kosztu netto lub do przedłożenia wyjaśnień."
+            }
+          ],
+          "text": "Prezes UKE może:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Operator wyznaczony dokonuje zmian w projekcie opisu kalkulacji kosztu netto w terminie miesiąca od dnia otrzymania wezwania, o którym mowa w ust. 3 pkt 1, albo dokonuje uzupełnień lub przedkłada wyjaśnienia w terminie określonym w wezwaniu, o którym mowa w ust. 3 pkt 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Prezes UKE zatwierdza opis kalkulacji kosztu netto lub odmawia jego zatwierdzenia w terminie 5 miesięcy od dnia jego otrzymania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2b84e4b3c838012b9088d01b9dd2f3552f3da1a18cbfc59738b68e6948ee0fe9",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Korzyści pośrednie oraz korzyści wynikające z przyznanych operatorowi wyznaczonemu praw specjalnych lub wyłącznych ustala się, obliczając wartość tych korzyści osiągniętych w związku z realizacją obowiązku świadczenia usług powszechnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rozpoznawalność operatora wyznaczonego na rynku pocztowym, mierzoną wartością przychodów generowanych przez nadawców wybierających usługi operatora wyznaczonego ze względu na fakt realizowania przez tego operatora obowiązku świadczenia usług powszechnych, które zostałyby utracone w wyniku zniesienia obowiązku świadczenia usług powszechnych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "innych podmiotów niż operator wyznaczony w placówkach operatora wyznaczonego, których utrzymanie wynika z obowiązku świadczenia usług powszechnych, mierzone przychodami z: – nośników reklamowych znajdujących się w nierentownych placówkach, które byłyby przeznaczone do likwidacji w sytuacji, gdyby operator wyznaczony nie miał obowiązku świadczenia usług powszechnych, oraz – ogólnokrajowych kampanii reklamowych – które zostałyby utracone w wyniku zniesienia obowiązku świadczenia usług powszechnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "własnej w placówkach operatora wyznaczonego, których utrzymanie wynika z obowiązku świadczenia usług powszechnych, mierzone dodatkowymi kosztami reklamy własnej operatora wyznaczonego, które byłyby poniesione, gdyby operator wyznaczony chciał uzyskać porównywalny do istniejącego stopień znajomości świadczonych usług wśród nadawców korzystających z nierentownych placówek, które byłyby przeznaczone do likwidacji w sytuacji, gdyby operator wyznaczony nie był objęty obowiązkiem świadczenia usług powszechnych."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dodatkowe możliwości w zakresie reklamy:"
+            }
+          ],
+          "text": "Do korzyści pośrednich zalicza się w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zwolnienie od podatku od towarów i usług, mierzone różnicą między przychodami utraconymi a kosztami, które nie zostałyby poniesione w sytuacji braku zwolnienia z podatku od towarów i usług;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "moc dokumentu urzędowego, jaką otrzymuje potwierdzenie nadania przesyłki rejestrowanej, z chwilą wydania przez placówkę operatora wyznaczonego, mierzoną marżą na przesyłkach poleconych, które operator wyznaczony utraciłby, gdyby moc dokumentu urzędowego była przyznana potwierdzeniom nadania przesyłki rejestrowanej wydanym przez wszystkich operatorów pocztowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "popyt na usługi towarzyszące usługom powszechnym, mierzony marżą na usłudze potwierdzenia odbioru, którą operator wyznaczony utraciłby, gdyby moc dokumentu urzędowego, jaką otrzymuje potwierdzenie nadania przesyłki rejestrowanej, z chwilą wydania przez placówkę operatora wyznaczonego, była przyznana potwierdzeniom nadania przesyłki rejestrowanej wydanym przez wszystkich operatorów pocztowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przyjmowanie przekazów pocztowych ze świadczeniami z ubezpieczeń społecznych, w tym emerytalnymi i rentowymi, świadczeniami z pomocy społecznej, a także przekazów pocztowych na tereny wiejskie, mierzone marżą na usłudze przekazu pocztowego, którą operator wyznaczony utraciłby, gdyby wszyscy operatorzy pocztowi byli uprawnieni do przyjmowania tych przekazów pocztowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "świadczenie publicznej usługi rejestrowanego doręczenia elektronicznego oraz publicznej usługi hybrydowej, o których mowa w ustawie z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2023 r. poz. 285)."
+            }
+          ],
+          "text": "Do korzyści wynikających z przyznanych operatorowi wyznaczonemu praw specjalnych lub wyłącznych zalicza się w szczególności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5e2350b485428044c9a49d387c681889c8e8788fb793e3d5e2a0630f4dc94bbe",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W terminie 14 dni od dnia uprawomocnienia się decyzji Prezesa UKE, o której mowa w art. 112 ust. 5 ustawy, operator wyznaczony składa do ministra właściwego do spraw łączności, zwanego dalej „ministrem”, wniosek o wypłatę finansowania kosztu netto, podpisany zgodnie z zasadami reprezentacji przedsiębiorcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "We wniosku o wypłatę finansowania kosztu netto operator wyznaczony wskazuje kwotę wypłaty oraz numer rachunku bankowego, na który mają zostać wypłacone środki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wskazana we wniosku kwota wypłaty jest równa kwocie finansowania kosztu netto ustalonej przez Prezesa UKE w decyzji, o której mowa w art. 112 ust. 5 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ef173109f678269a1006612e86d315c337375f31bae32a386ba7f7c4bf9e2d60",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister zatwierdza wniosek, o którym mowa w § 9, w terminie 14 dni od dnia jego otrzymania, po zweryfikowaniu zgodności wniosku z decyzją Prezesa UKE, o której mowa w art. 112 ust. 5 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku konieczności uzupełnienia lub poprawienia wniosku minister wzywa operatora wyznaczonego do jego uzupełnienia lub poprawienia w terminie 7 dni od dnia doręczenia wezwania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Terminu przewidzianego na uzupełnienie lub poprawienie wniosku przez operatora wyznaczonego nie wlicza się do terminu, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b63027056a1d0c52074c568a008e6c452ed6750d61f0731edb99599bd67f7975",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Minister dokonuje wypłaty finansowania kosztu netto w terminie 30 dni od dnia zatwierdzenia wniosku, o którym"
+    }
+  ],
+  "content_hash": "4b98c501e2e94f32d2d1463a874c0fe1025a0634723dc00341616c01f11fa0c3",
   "eli": "DU/2023/1365",
   "metadata": {
     "act_type": "Rozporządzenie",

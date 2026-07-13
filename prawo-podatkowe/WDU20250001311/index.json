@@ -1,7 +1,325 @@
 {
   "address": "WDU20250001311",
-  "articles": [],
-  "content_hash": "9f3268c37794ac649b79daa03cff359f7f52980f839d6bc6cc9d6a69cbac6f4b",
+  "articles": [
+    {
+      "content_hash": "4c00396cbdde69070e4c91b11f31ecef5756194d16075685961cd6cfbd99030d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa zakres dodatkowych danych, o które należy uzupełnić prowadzone księgi rachunkowe, zwane dalej „księgami”, i ewidencję środków trwałych oraz wartości niematerialnych i prawnych podlegające przekazaniu na podstawie art. 24a ust. 1e ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą o podatku dochodowym”, oraz sposób ich wykazywania w księgach i tej ewidencji."
+    },
+    {
+      "content_hash": "365a9c844e231b1999b3f2375ebf532fb019a9a3e12a763978320d4fe22ce122",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer identyfikacji podatkowej kontrahenta, o ile został nadany;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer identyfikujący fakturę w Krajowym Systemie e-Faktur, jeżeli jest to faktura wystawiona przy użyciu Krajowego Systemu e-Faktur – w przypadku faktury wystawionej przez podmiot prowadzący te księgi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "znaczniki identyfikujące konta ksiąg wykazywane według słownika znaczników identyfikujących konta ksiąg określonego w załączniku do rozporządzenia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer identyfikujący fakturę w Krajowym Systemie e-Faktur, jeżeli jest to faktura wystawiona przy użyciu Krajowego Systemu e-Faktur – w przypadku faktury dotyczącej zbycia środka trwałego lub wartości niematerialnej i prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer dokumentu, na podstawie którego przyjęto do używania lub wykreślono z tej ewidencji środek trwały lub wartość niematerialną i prawną,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "rodzaj dokumentu stwierdzającego nabycie lub wytworzenie środka trwałego lub wartości niematerialnej i prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "data nabycia, wytworzenia, przyjęcia do używania lub wykreślenia z tej ewidencji,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer inwentarzowy nadawany przez jednostkę;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dane dotyczące nabycia, wytworzenia, przyjęcia do używania lub wykreślenia z ewidencji środków trwałych oraz wartości niematerialnych i prawnych, o której mowa w art. 22n ust. 1 ustawy o podatku dochodowym, środka trwałego lub wartości niematerialnej i prawnej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wysokość przychodów zwolnionych z opodatkowania – wykazuje się trwałe różnice pomiędzy zyskiem (stratą) dla celów rachunkowych a dochodem (stratą) dla celów podatkowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wysokość przychodów niepodlegających opodatkowaniu w bieżącym roku,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wysokość przychodów podlegających opodatkowaniu w bieżącym roku, ujętych w księgach lat ubiegłych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "wysokość przychodów podlegających opodatkowaniu, niepodlegających ujęciu w księgach,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wysokość kosztów nieuznawanych za koszty uzyskania przychodów – wykazuje się trwałe różnice pomiędzy zyskiem (stratą) dla celów rachunkowych a dochodem (stratą) dla celów podatkowych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wysokość kosztów nieuznawanych za koszty uzyskania przychodów w bieżącym roku,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "wysokość kosztów uznawanych za koszty uzyskania przychodów w bieżącym roku, ujętych w księgach lat ubiegłych,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "wysokość kosztów uznawanych za koszty uzyskania przychodów, niepodlegających ujęciu w księgach."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wysokość różnicy pomiędzy wynikiem finansowym ustalonym na podstawie przepisów o rachunkowości a dochodem (stratą) z pozarolniczej działalności gospodarczej lub działów specjalnych produkcji rolnej ustalonym na podstawie przepisów o podatku dochodowym od osób fizycznych w podziale na:"
+            }
+          ],
+          "text": "Dodatkowymi danymi, o które należy uzupełnić księgi, są:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dodatkowe dane, o których mowa w ust. 1 pkt 1 i 2, wykazuje się, w postaci zapisu, w odniesieniu do poszczególnych zdarzeń ujętych w księgach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dodatkowe dane, o których mowa w ust. 1 pkt 3, przyporządkowuje się w oparciu o kryteria klasyfikacyjne przyjęte dla zapisów zdarzeń w księgach, wynikające z przepisów o rachunkowości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dodatkowe dane, o których mowa w ust. 1 pkt 4, wykazuje się w odniesieniu do danego środka trwałego lub danej wartości niematerialnej i prawnej wprowadzonych do ewidencji środków trwałych oraz wartości niematerialnych i prawnych, o której mowa w art. 22n ust. 1 ustawy o podatku dochodowym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d254f02a153c7fb07bfecc74acbf4d9a7667e361f86cf5a906e456a04bb7d86a",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer identyfikujący fakturę w Krajowym Systemie e-Faktur, jeżeli jest to faktura wystawiona przy użyciu Krajowego Systemu e-Faktur – w przypadku faktury dotyczącej zbycia środka trwałego lub wartości niematerialnej i prawnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer dokumentu, na podstawie którego przyjęto do używania lub wykreślono z tej ewidencji środek trwały lub wartość niematerialną i prawną;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzaj dokumentu stwierdzającego nabycie lub wytworzenie środka trwałego lub wartości niematerialnej i prawnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "data wytworzenia."
+            }
+          ],
+          "text": "Dodatkowymi danymi, o które należy uzupełnić ewidencję środków trwałych oraz wartości niematerialnych i prawnych, o której mowa w art. 22n ust. 2 ustawy o podatku dochodowym, są dane dotyczące nabycia, wytworzenia, przyjęcia do używania lub wykreślenia z tej ewidencji środka trwałego lub wartości niematerialnej i prawnej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dodatkowe dane, o których mowa w ust. 1, wykazuje się w odniesieniu do danego środka trwałego lub danej wartości niematerialnej i prawnej wprowadzonych do ewidencji środków trwałych oraz wartości niematerialnych i prawnych, o której mowa w art. 22n ust. 2 ustawy o podatku dochodowym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7da45aee0eaaa169864f16bbb18fa5a5da773ec832bc39adf1122008e806ee0a",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "lit. b – w zakresie numeru dokumentu, na podstawie którego przyjęto do używania,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "lit. c,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "lit. d – w zakresie daty nabycia, wytworzenia lub przyjęcia do używania,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "lit. e – dotyczące środków trwałych lub wartości niematerialnych i prawnych wprowadzonych do ewidencji środków trwałych oraz wartości niematerialnych i prawnych, o której mowa w art. 22n ust. 1 ustawy o podatku dochodowym, przed dniem 1 stycznia 2026 r."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Księgi mogą nie być uzupełniane o dodatkowe dane, o których mowa w § 2 ust. 1 pkt 4:"
+    },
+    {
+      "content_hash": "03fb3d88ec0d6938db03485bd983b69fc555d7a8c0dca8f1c7f876d7f5f32aba",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 2 – w zakresie numeru dokumentu, na podstawie którego przyjęto do używania,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 3 – w zakresie rodzaju dokumentu stwierdzającego wytworzenie,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pkt 4 – dotyczące środków trwałych lub wartości niematerialnych i prawnych wprowadzonych do tej ewidencji przed dniem 1 stycznia 2026 r."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ewidencja środków trwałych oraz wartości niematerialnych i prawnych, o której mowa w art. 22n ust. 2 ustawy o podatku dochodowym, może nie być uzupełniana o dodatkowe dane, o których mowa w § 3 ust. 1:"
+    },
+    {
+      "content_hash": "d1d2b347aa9b1f5a8d99ae832830e0c1dab547e45761a880ff83b45706b61a1e",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2026 r. Minister Finansów i Gospodarki: A. Domański W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W W"
+    }
+  ],
+  "content_hash": "adb8755f71a4d3c22aeed56fafb5cca1d0c3089634465aa80feb4524cdcb9967",
   "eli": "DU/2025/1311",
   "metadata": {
     "act_type": "Rozporządzenie",

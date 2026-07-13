@@ -1,7 +1,931 @@
 {
   "address": "WDU20250000235",
-  "articles": [],
-  "content_hash": "37b5c74ff0f0d831328273d63bffa095be2fdea3356973a68189fd0d40136e81",
+  "articles": [
+    {
+      "content_hash": "50838e0aef0ea82bfaec922bf383ffd193c3c1c39b92935b74c6dd632d18588b",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa kryteria uznawania obiektów budowlanych albo ich części – które w okresie przed dniem wejścia w życie ustawy z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej, zwanej dalej „ustawą”, pełniły funkcję budowli ochronnych, zwanych dalej „dotychczasowymi budowlami ochronnymi” – za budowle ochronne w rozumieniu ustawy."
+    },
+    {
+      "content_hash": "ac6c33662250436903c9248455864c836a8e9a477972ef9238b01d48a594595d",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dotychczasowa budowla ochronna może być uznana za budowlę ochronną w rozumieniu ustawy, jeżeli zapewnia albo po przebudowie lub dostosowaniu będzie zapewniać spełnienie określonych funkcji ochronnych w zakresie ochrony osób przed zagrożeniami powstałymi w wyniku klęsk żywiołowych, zdarzeń o charakterze terrorystycznym lub działań wojennych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "skutkami klęsk żywiołowych wywołanymi przez silne wiatry, w tym wichury, orkany i trąby powietrzne,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odłamkami amunicji, w tym bomb, pocisków i granatów, oraz przed ostrzałem z broni małokalibrowej,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "obciążeniami spowodowanymi zagruzowaniem oraz spadającymi elementami konstrukcji i wyposażenia obiektu budowlanego,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "promieniowaniem przenikliwym gamma z opadu promieniotwórczego,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "długotrwałym oddziaływaniem zewnętrznym pożaru na budowlę ochronną,"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "skutkami fali uderzeniowej wybuchu,"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "skażeniem środowiska wewnętrznego w budowli na skutek działania środków chemicznych, biologicznych lub promieniotwórczych,"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "wstrząsem oddziałującym na konstrukcję oraz wyposażenie budowli ochronnej – w zakresie przewidzianym dla danej kategorii odporności budowli ochronnej, o której mowa w § 13."
+            }
+          ],
+          "text": "Uznaje się, że dotychczasowa budowla ochronna spełnia funkcje ochronne, jeżeli zabezpiecza przed:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0519337450f9b05d3e66f73593e54bc65cec2466fe17ea9ac8e9674dd5657d65",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Funkcję ochronną przed skutkami klęsk żywiołowych wywołanymi przez silne wiatry uznaje się za spełnioną, gdy konstrukcja budowli ochronnej i zastosowane w niej zabezpieczenia otworów zapewniają ochronę przed obciążeniem wiatrem o wartości ciśnienia wywieranego na zewnętrzne powierzchnie tej budowli co najmniej 2 kPa."
+    },
+    {
+      "content_hash": "c6e76b7bc0101cd4c3743bb2a531ed2a2da87a2c763d5d626fb6d869f86969eb",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "z żelbetu lub betonu klasy C20/25 – o grubości co najmniej 25 cm, lub"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ze stali o grubości co najmniej 3 cm, lub"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "z muru z cegły pełnej na zaprawie cementowej lub cementowo-wapiennej – o grubości co najmniej 38 cm, lub"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "z muru z bloczków silikatowych pełnych na zaprawie cementowej lub cementowo-wapiennej – o grubości co najmniej 36 cm, lub"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zewnętrzne elementy konstrukcji budowli ochronnej mają warstwę ochronną zabezpieczającą przed przebiciem wykonaną:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "konstrukcja budowli ochronnej jest usytuowana poniżej poziomu terenu."
+            }
+          ],
+          "text": "Funkcję ochronną przed działaniem odłamków amunicji oraz przed ostrzałem z broni małokalibrowej uznaje się za spełnioną, gdy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy zewnętrzne elementy konstrukcji budowli ochronnej mają więcej niż jedną warstwę ochronną, to łącznie wszystkie warstwy ochronne powinny spełniać warunek grubości ekwiwalentnej h ≥ 25 cm, którą oblicza się według wzoru: ℎ =∑(ℎ ×𝑅 ) gdzie: ℎ – oznacza grubość i-tej warstwy ochronnej o wartości minimalnej nie mniejszej niż h , 𝑅 – oznacza współczynnik redukcyjny i-tej warstwy ochronnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Współczynniki redukcyjne R oraz wartości minimalne grubości h określa tabela: Współczynnik Minimalna grubość Lp. Rodzaj materiału lub konstrukcji redukcyjny R warstwy ochronnej h [cm] 1 2 3 4 1 C16/20 0,917 2 C20/25 0,943 3 C25/30 1 żelbet lub beton o wytrzymałości odpowiadającej klasie 4 C30/37 1,032 12 5 C35/40 1,1 6 C40/50 1,138 mur z cegły pełnej lub z bloczków silikatowych 7 pełnych, na zaprawie cementowej 0,703 lub cementowo-wapiennej 8 stal 3,667 0,6 9 piasek lub glina piaszczysta 0,267 10 piasek gliniasty 0,228 50 11 grunt o nieznanych parametrach 0,189",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "712d0b438ce89b56721e4a9975adb8dc8e203cd0c2e12ee594e5159eecd0d228",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Funkcję ochronną przed obciążeniami spowodowanymi zagruzowaniem oraz spadającymi elementami konstrukcji i wyposażenia obiektu budowlanego uznaje się za spełnioną, gdy konstrukcja budowli ochronnej zapewnia zachowanie stanu granicznego nośności we wszystkich elementach konstrukcyjnych pod działaniem tych obciążeń.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do dwóch kondygnacji nadziemnych włącznie – co najmniej 10 kN/m ,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "mających więcej niż dwie kondygnacje nadziemne – co najmniej 10 kN/m powiększone o wartość 2,5 kN/m na każdą kondygnację powyżej drugiej kondygnacji nadziemnej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku budynków o konstrukcji szkieletowej lub w technologii wielkiej płyty:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do dwóch kondygnacji nadziemnych włącznie – co najmniej 10 kN/m ,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "mających więcej niż dwie kondygnacje nadziemne – co najmniej 10 kN/m powiększone o wartość co najmniej 5 kN/m na każdą kondygnację powyżej drugiej kondygnacji nadziemnej."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku budynków o konstrukcji innej niż w pkt 1:"
+            }
+          ],
+          "text": "Funkcję ochronną, o której mowa w ust. 1, uznaje się za spełnioną, gdy konstrukcja budowli ochronnej wraz z warstwami ochronnymi ma nośność zapewniającą przeniesienie równoważnych obciążeń od zagruzowania, wynoszących:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Funkcję ochronną, o której mowa w ust. 1, uznaje się za spełnioną również, gdy budowla ochronna ma odporność na obciążenia, o których mowa w § 8, jeżeli wartości tych obciążeń są większe od obciążeń wynikających z ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przy ustalaniu kategorii odporności budowli ochronnej usytuowanej poza strefą prognozowanego zagruzowania funkcji ochronnej, o której mowa w ust. 1, nie rozpatruje się.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f2ffe8659266de60d396ed82ef04616b4e2ec8bce1d4066d38a0855c7987c6bb",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Funkcję ochronną przed promieniowaniem przenikliwym gamma z opadu promieniotwórczego uznaje się za spełnioną, gdy konstrukcja budowli oraz uwarunkowania lokalne wynikające z jej usytuowania zapewniają co najmniej 100-krotne osłabienie promieniowania przenikliwego gamma.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "z gruntu naturalnego lub nasypowego – o gęstości co najmniej 1600 kg/m i grubości co najmniej 60 cm,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "z muru z cegły pełnej – o grubości co najmniej 51 cm,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "z muru z bloczków silikatowych pełnych – o grubości co najmniej 48 cm,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "z betonu lub żelbetu – o grubości co najmniej 40 cm,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "ze stali – o grubości co najmniej 12 cm,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "z ołowiu – o grubości co najmniej 5,2 cm – lub z kombinacji materiałów wymienionych w lit. a–f lub innych materiałów, pod warunkiem, że kombinacja ta zapewni osłabienie określone w ust. 1;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "warstwy ochronne budowli ochronnej są wykonane z jednego z następujących materiałów:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "co najmniej dwa załamania pod kątem prostym drogi rozchodzenia się promieniowania przenikliwego na drodze prowadzącej do strefy ochronnej – przy założeniu, że każde załamanie drogi promieniowania przenikliwego pod kątem prostym osłabia promieniowanie dziesięciokrotnie, jeżeli masa powierzchniowa warstw ochronnych na załamaniu drogi jest nie mniejsza niż 500 kg/m , lub"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "co najmniej jedno załamanie pod kątem prostym drogi rozchodzenia się promieniowania przenikliwego na drodze prowadzącej do strefy ochronnej oraz dodatkowe osłony, w tym drzwi lub wyłazy – przy założeniu, że dziesięciokrotne osłabienie tego promieniowania zapewnia osłona o grubości stanowiącej połowę grubości podanej w pkt 1."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wejścia, wyjścia zapasowe i inne otwory w warstwach ochronnych budowli ochronnej są wykonane w taki sposób, że występują:"
+            }
+          ],
+          "text": "Wymagane osłabienie promieniowania gamma jest zapewnione, gdy:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "68f429cf66ba9a748f0769a67354bfe9071cf86e4a548f47ab41f2a22680f99d",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "mają odporność ogniową zabezpieczającą przed skutkami oddziaływania pożaru przez czas co najmniej 120 min, przy oddziaływaniu pożaru określonym w odniesieniu do krzywej pożaru standardowego, oraz ograniczają rozprzestrzenianie się zadymienia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zabezpieczają wnętrze budowli ochronnej przed wystąpieniem warunków środowiskowych zagrażających zdrowiu i życiu ludzi przez czas co najmniej 360 min, przy oddziaływaniu pożaru zewnętrznego o stałej temperaturze 400 ºC, w tym przy której izolacyjność termiczna elementów konstrukcji zapewnia nieprzekroczenie temperatury 30 ºC na powierzchniach wewnątrz strefy ochronnej."
+            }
+          ],
+          "text": "Funkcję ochronną przed długotrwałym oddziaływaniem zewnętrznym pożaru na budowlę ochronną uznaje się za spełnioną, gdy zewnętrzne elementy konstrukcji budowli oraz występujące w niej zamknięcia i inne zabezpieczenia otworów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przedsionek ma drzwi zewnętrzne ochronne lub ochronno-hermetyczne oraz drzwi wewnętrzne hermetyczne lub ochronno-hermetyczne, wykonane z blachy stalowej o grubości co najmniej 6 mm, a odległość między drzwiami jest nie mniejsza niż 1 m, z wyjątkiem przypadku drzwi zlokalizowanych w ścianach naprzeciwko siebie, w którym odległość jest nie mniejsza niż 2 m;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w strefie ochronnej będzie zapewnione utrzymanie w warunkach pożarowych nadciśnienia o wartości co najmniej 25 Pa przez czas co najmniej 120 min;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "klapy odcinające, nadciśnieniowe lub wywiewne, zawory przeciwwybuchowe, zasuwy oraz uszczelnienia przepustów instalacyjnych zapobiegają przeniesieniu się ognia na stronę nienagrzewaną w wyniku przeniknięcia znacznych ilości płomieni lub gorących gazów wydobywających się z pożaru i tym samym zapaleniu się albo powierzchni nienagrzewanej, albo jakiegokolwiek materiału będącego w sąsiedztwie tej powierzchni, przez czas co najmniej 120 min."
+            }
+          ],
+          "text": "Zamknięcia i inne zabezpieczenia otworów nieoznaczone jako mające klasę odporności ogniowej co najmniej EI 120 oraz klasę dymoszczelności uznaje się za spełniające wymaganie, o którym mowa w ust. 1 pkt 1, gdy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "betonu lub żelbetu o grubości co najmniej 40 cm;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "muru z cegły pełnej na zaprawie cementowej lub cementowo-wapiennej – o grubości co najmniej 32 cm;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "muru z bloczków silikatowych pełnych na zaprawie cementowej lub cementowo-wapiennej – o grubości co najmniej 35 cm;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "piasku, piasku gliniastego, gliny piaszczystej lub ze żwiru – o grubości co najmniej 35 cm."
+            }
+          ],
+          "text": "Zewnętrzne elementy konstrukcji budowli ochronnej zapewniają wymaganą izolacyjność termiczną, o której mowa w ust. 1 pkt 2, jeżeli mają warstwę ochronną wykonaną z:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy zewnętrzne elementy konstrukcji budowli ochronnej mają warstwę ochronną o grubości mniejszej niż określona w ust. 3 pkt 1–3, to funkcję ochronną, o której mowa w ust. 1 pkt 2, zapewnia element z dodatkową warstwą piasku, piasku gliniastego, gliny piaszczystej lub żwiru o grubości h określonej w tabeli: Grubość warstwy Grubość warstwy ochronnej Rodzaj materiału lub konstrukcji, z której jest z piasku, piasku gliniastego, Lp. wykonana warstwa ochronna ochronnej elementu gliny piaszczystej lub ze żwiru [cm] h [cm] 1 2 3 4 20 35 25 25 1 beton lub żelbet 30 20 35 15 mur z cegły pełnej lub z bloczków silikatowych 2 pełnych, na zaprawie cementowej 24 15 lub cementowo-wapiennej",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d7cca8811e703e29df5b81789408ecee22351fbe957d2dbfc2cacda3ce8cfbe2",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku konstrukcji (ścian zewnętrznych i stropów) stanowiących płaszczyzny ochronne – o wartości co najmniej 60 kN/m ;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku zamknięć otworów komunikacyjnych w płaszczyznach ochronnych, takich jak drzwi (bramy) ochronne lub ochronno-hermetyczne oraz wyłazy – o wartości co najmniej 120 kN/m ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w przypadku zamknięć otworów instalacyjnych w płaszczyznach ochronnych, takich jak klapy odcinające, nadciśnieniowe lub wywiewne, zawory przeciwwybuchowe, zasuwy oraz uszczelnienia przepustów instalacyjnych – o wartości co najmniej 180 kN/m ."
+            }
+          ],
+          "text": "Funkcję ochronną przed skutkami oddziaływania fali uderzeniowej wybuchu uznaje się za spełnioną, gdy konstrukcja budowli ochronnej wraz z zamknięciami i zabezpieczeniami otworów komunikacyjnych oraz zabezpieczeniami otworów instalacyjnych zapewnia ochronę przed oddziaływaniem quasi-statycznym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "budowla ochronna jest odporna na oddziaływania dynamiczne fali uderzeniowej wybuchu o wartości nadciśnienia co najmniej 0,03 MPa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stropy budowli ochronnej są wykonane jako stropy żelbetowe monolityczne o grubości co najmniej 0,4 m;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "otwory komunikacyjne w warstwach ochronnych budowli ochronnej mają zamknięcia o odporności na nadciśnienie co najmniej 0,12 MPa od fali uderzeniowej wybuchu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "otwory instalacyjne w warstwach ochronnych budowli ochronnej mają zamknięcia o odporności na nadciśnienie co najmniej 0,12 MPa od fali uderzeniowej wybuchu."
+            }
+          ],
+          "text": "Funkcję ochronną, o której mowa w ust. 1, uznaje się za spełnioną również, gdy:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "731fc21e22c6b382a1f5720b19559ee147a42f96b143ede1e86963b3549ec8fe",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ma konstrukcję zamkniętą i hermetyczną w stopniu zabezpieczającym przed przenikaniem do jej wnętrza substancji niebezpiecznych, przy nadciśnieniu w strefie ochronnej co najmniej 25 Pa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jest wyposażona w urządzenia filtrowentylacyjne zapobiegające zanieczyszczeniu powietrza wewnątrz strefy ochronnej przeznaczonej dla ochrony założonej liczby osób przez określony czas nie krótszy niż 48 godzin;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "jest wyposażona w urządzenia do oczyszczania i wzbogacania powietrza umożliwiające ochronę osób przez określony czas nie krótszy niż 48 godzin – w przypadku budowli ochronnej przeznaczonej do ochrony osób w warunkach pełnej izolacji od skażonej atmosfery zewnętrznej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Funkcję ochronną przed skażeniem środowiska wewnętrznego w budowli ochronnej na skutek działania środków chemicznych, biologicznych lub promieniotwórczych uznaje się za spełnioną, gdy budowla ochronna:"
+    },
+    {
+      "content_hash": "ce59cfd5d3bb1de2c68c0ceb9576a1057a3887baf7272e0cd094e1e1851df8fc",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Funkcję ochronną przed wstrząsem oddziałującym na konstrukcję i wyposażenie budowli ochronnej uznaje się za spełnioną, gdy wyposażenie wewnętrzne oraz inne elementy wewnętrzne o masie powyżej 10 kg są zamocowane do elementów konstrukcyjnych budowli łącznikami o nośności odpowiadającej zastępczemu obciążeniu statycznemu o wartości iloczynu masy zabezpieczanego elementu i przyspieszenia o wartości co najmniej 125 m/s ."
+    },
+    {
+      "content_hash": "7b0be050cc698a3faff6cd504df0d7b8629df75b0fa4b75466564f820d92c095",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "możliwość ewakuacji osób z budowli ochronnej lub ich uratowania w inny sposób;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ograniczenie rozprzestrzeniania się ognia i dymu wewnątrz budowli ochronnej."
+            }
+          ],
+          "text": "Dotychczasowa budowla ochronna może być przeznaczona do pełnienia funkcji ochronnej dla ludzi, jeżeli poza wymaganiami, o których mowa w § 3–10, ma zapewnione rozwiązania z zakresu ochrony przeciwpożarowej ograniczające możliwość powstania pożaru wewnątrz budowli ochronnej, a w razie jego wystąpienia zapewniające:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "większej niż 10 osób, jeżeli ma zapewnione co najmniej jedno wyjście zapasowe, zlokalizowane poza strefą prognozowanego zagruzowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "większej niż 50 osób, jeżeli ma zapewnione co najmniej dwa wyjścia umożliwiające ewakuację na zewnątrz, w tym co najmniej jedno wyjście zapasowe, zlokalizowane poza strefą prognozowanego zagruzowania."
+            }
+          ],
+          "text": "Dotychczasowa budowla ochronna może być przeznaczona do pełnienia funkcji ochronnej dla pojemności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wysokość ściany zewnętrznej budynku nie przekracza 16 m;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dolna krawędź otworu w szybie wyjścia zapasowego jest wyniesiona co najmniej do maksymalnej wysokości gruzowiska, którą przyjmuje się jako co najmniej 1/4 wysokości budynku."
+            }
+          ],
+          "text": "W przypadku dotychczasowej budowli ochronnej o pojemności do 50 osób dopuszcza się, aby wyjście zapasowe było zlokalizowane w strefie prognozowanego zagruzowania, jeżeli są spełnione łącznie następujące warunki:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku budynków o konstrukcji murowanej – co najmniej 1/3 wysokości budynku, albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku budynków o konstrukcji szkieletowej lub monolitycznej – co najmniej 1/4 wysokości budynku."
+            }
+          ],
+          "text": "Strefę prognozowanego zagruzowania przyjmuje się jako teren znajdujący się w odległości od ściany zewnętrznej budynku wynoszącej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Wysokość budynku, o której mowa w ust. 3 i 4, mierzy się od uśrednionego poziomu terenu przy ścianie zewnętrznej budynku do górnej powierzchni najwyżej położonego stropu lub najwyżej położonego punktu stropodachu lub konstrukcji przekrycia budynku, przy czym do wysokości nie wlicza się poddaszy o konstrukcji drewnianej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "123ef30b47980511e66efef12f6d238b600f8c4e00c20f13dbd5bc92812be28b",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jest usytuowana na obszarze zagrożonym osunięciem ziemi lub skał oraz lawinami błotnymi lub śnieżnymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nie jest zabezpieczona przed zalaniem wodą w strefach możliwych podtopień lub powodzi, w tym powstałych na skutek zniszczenia lub uszkodzenia urządzeń hydrotechnicznych piętrzących wodę;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ma zlokalizowane instalacje i urządzenia niezwiązane z funkcją ochronną obiektu, które mogą stanowić zagrożenie dla chronionych w niej osób."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Funkcje ochronne dotychczasowej budowli ochronnej mogą podlegać ograniczeniu, jeżeli budowla ochronna:"
+    },
+    {
+      "content_hash": "b235a01546e2933b1af3584453c2c25a71767ba3bd3c8f013bea454f36066a73",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "S-0 – schron posiadający funkcje ochronne określone w § 2 ust. 2 i § 11, który zabezpiecza przed oddziaływaniem fali uderzeniowej wywołującej obciążenie quasi-statyczne o wartości co najmniej 60 kN/m albo nadciśnienie o wartości co najmniej 0,03 MPa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "S-1– schron posiadający funkcje ochronne określone w § 2 ust. 2 i § 11, który zabezpiecza przed oddziaływaniem fali uderzeniowej wywołującej obciążenie quasi-statyczne o wartości co najmniej 100 kN/m albo nadciśnienie o wartości co najmniej 0,1 MPa;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "S-2 – schron posiadający funkcje ochronne określone w § 2 ust. 2 i § 11, który zabezpiecza przed oddziaływaniem fali uderzeniowej wywołującej obciążenie quasi-statyczne o wartości co najmniej 200 kN/m albo nadciśnienie o wartości co najmniej 0,2 MPa;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "S-3 – schron posiadający funkcje ochronne określone w § 2 ust. 2 i § 11, który zabezpiecza przed oddziaływaniem fali uderzeniowej wywołującej obciążenie quasi-statyczne o wartości co najmniej 300 kN/m albo nadciśnienie o wartości co najmniej 0,3 MPa;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "U-1 – ukrycie posiadające funkcje ochronne określone w § 2 ust. 2 pkt 1–3 i § 11;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "U-2 – ukrycie posiadające funkcje ochronne określone w § 2 ust. 2 pkt 1–5 i § 11;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "U-3 – ukrycie posiadające funkcje ochronne określone w § 2 ust. 2 pkt 1–6 i § 11."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dotychczasowej budowli ochronnej nadaje się kategorię odporności:"
+    },
+    {
+      "content_hash": "8cdff6bffa8af3a58f0641d586eb4b0ba8b5a1c1f54345f4b4be5801975b2ef3",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stropu przelotni – 1,7;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ścian nieosłoniętych gruntem o grubości warstwy co najmniej 0,6 m – 2,4;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "klap odcinających, nadciśnieniowych lub wywiewnych, zaworów przeciwwybuchowych, zasuw oraz przepustów instalacyjnych – 3,0;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "elementów przelotni osłoniętych gruntem o grubości warstwy co najmniej 0,6 m – 0,7;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "drzwi (bram) lub wyłazów – 2,0."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku ustalania kategorii odporności dotychczasowej budowli ochronnej na podstawie obliczeń wytrzymałościowych wartość obliczeniową oddziaływania quasi-statycznego dla stropu przelotni, ścian nieosłoniętych gruntem o grubości warstwy co najmniej 0,6 m, przepustów i zaworów przeciwwybuchowych, elementów przelotni osłoniętych gruntem oraz drzwi (bram) lub wyłazów stanowi wartość obciążenia określona w § 13 pomnożona przez współczynnik wynoszący w przypadku:"
+    },
+    {
+      "content_hash": "3f7d2ddbfa7ca85a22a81ee59184c1f76eb4d197d9da7bde5d0725c6569510d5",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku dotychczasowej budowli ochronnej zaliczonej do kategorii odporności S-0 – na oddziaływanie nadciśnienia fali uderzeniowej wybuchu co najmniej 0,12 MPa,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku dotychczasowej budowli ochronnej zaliczonej do kategorii odporności S-1 – na oddziaływanie nadciśnienia fali uderzeniowej wybuchu co najmniej 0,4 MPa – mogą być uznane za zapewniające wymagane funkcje ochronne, jeżeli ich konstrukcja nie jest uszkodzona lub po dokonaniu napraw oraz po przeprowadzeniu czynności konserwacyjnych będą one posiadały odpowiednią wytrzymałość mechaniczną oraz sprawność techniczną i funkcjonalną."
+            }
+          ],
+          "text": "Istniejące drzwi (bramy) ochronne lub ochronno-hermetyczne o odporności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku dotychczasowej budowli ochronnej zaliczonej do kategorii odporności S-0 – na oddziaływanie nadciśnienia fali uderzeniowej wybuchu co najmniej 0,12 MPa,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku dotychczasowej budowli ochronnej zaliczonej do kategorii odporności S-1 – na oddziaływanie nadciśnienia fali uderzeniowej wybuchu co najmniej 0,4 MPa – mogą być uznane za zapewniające wymagane funkcje ochronne, jeżeli ich konstrukcja nie jest uszkodzona i po przeprowadzeniu czynności konserwacyjnych będą one posiadały odpowiednią sprawność techniczną i funkcjonalną."
+            }
+          ],
+          "text": "Istniejące automatyczne zawory przeciwwybuchowe o odporności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "578defbc95bf0d5758d71b2773103a4fdc46a1859fa367740fd600ca408520fe",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kategorii odporności S-0 – w przypadku schronów kategorii P, jeżeli zamknięcia otworów komunikacyjnych mają odporność, o której mowa w § 15 ust. 1 pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kategorii odporności S-1 – w przypadku schronów kategorii A."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dotychczasowe budowle ochronne spełniające wymagania odporności mechanicznej dla schronów kategorii P albo A, które były określone w dokumentach wydanych na podstawie art. 17 ust. 5 ustawy z dnia 21 listopada 1967 r. o powszechnym obowiązku obrony Rzeczypospolitej Polskiej (Dz. U. z 2021 r. poz. 372 i 1728), według stanu prawnego na dzień 22 kwietnia 2022 r., uznaje się za budowle ochronne:"
+    },
+    {
+      "content_hash": "5b383e6cd9d72e4680c85912c218b5bbfbb8cb4e8c86895aebe4c300997d592c",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Spraw Wewnętrznych i Administracji: wz. W. Leśniakiewicz"
+    }
+  ],
+  "content_hash": "7a8f2b5769d6f2e6ff743902b6d513a054f717236c7068c7b733d31ef82c9b81",
   "eli": "DU/2025/235",
   "metadata": {
     "act_type": "Rozporządzenie",

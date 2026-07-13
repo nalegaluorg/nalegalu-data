@@ -1,7 +1,246 @@
 {
   "address": "WDU20160000063",
-  "articles": [],
-  "content_hash": "f6a4ad19d688a82d36ecc950075cb8051c26b4340d5f16f0d1771720b5b6117c",
+  "articles": [
+    {
+      "content_hash": "5aa78991c510e931436d12b053ba104a48c76e9219bb457c46dc3597378628c0",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "warunki, formę i tryb przekazywania Prezesowi Urzędu Transportu Kolejowego, zwanemu dalej „Prezesem UTK”, przez zarządców infrastruktury i użytkowników bocznic kolejowych danych podlegających publikacji w krajowym rejestrze infrastruktury kolejowej, zwanym dalej „rejestrem RINF”;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "sposób wprowadzania danych rejestrowych, zmian danych rejestrowych oraz ich wykreślania z rejestru RINF,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "częstotliwość aktualizacji danych rejestrowych w rejestrze RINF;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób prowadzenia rejestru RINF, w tym:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wzór rejestru RINF, szczegółowy zakres danych rejestrowych w nim ujętych oraz jego opis funkcjonalny i techniczny, w tym opis formatu danych rejestrowych oraz wymagania w zakresie jego funkcjonowania."
+            }
+          ],
+          "text": "Rozporządzenie określa:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisów rozporządzenia nie stosuje się do infrastruktury kolejowej oraz bocznic kolejowych będących we władaniu Sił Zbrojnych Rzeczypospolitej Polskiej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "23a8b4972997ef8dea98781268efd930774221ddd7635d9e8bde2509ad8411dd",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rejestr RINF prowadzony jest z wykorzystaniem dedykowanego narzędzia informatycznego, zwanego dalej „aplikacją RINF-PL”."
+    },
+    {
+      "content_hash": "c919b9880ed3b49487b10aba548e51f3e3925f12d0171c0ef53d25368f91a187",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wzór rejestru RINF oraz szczegółowy zakres danych rejestrowych w nim ujętych, w tym opis formatu danych rejestrowych określa tabela w pkt 3.3.3 załącznika do decyzji wykonawczej Komisji 2014/880/UE z dnia 26 listopada 2014 r. w sprawie wspólnych specyfikacji rejestru infrastruktury kolejowej i uchylającej decyzję wykonawczą 2011/633/UE (Dz. Urz. UE L 356 z 12.12.2014, str. 489).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Opis funkcjonalny i techniczny rejestru RINF oraz wymagania w zakresie jego funkcjonowania określają pkt 1–3.3.2 i 4 załącznika do decyzji wykonawczej Komisji, o której mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "735b0ce8ced6d5cb724932343a63158ede20c2fa810a15ae596868722547efc9",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zarządcy infrastruktury i użytkownicy bocznic kolejowych występują do Prezesa UTK o nadanie uprawnień dostępu do aplikacji RINF-PL przez złożenie pisemnego wniosku zawierającego imiona i nazwiska pracowników, którym mają zostać nadane uprawnienia dostępu do aplikacji RINF-PL.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Prezes UTK nadaje uprawnienia dostępu do aplikacji RINF-PL w terminie miesiąca od otrzymania danego wniosku, przesyłając wnioskodawcy w formie pisemnej dane dostępowe dla uprawnionych pracowników.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1fa71805756a398f4ca35b621d9d3f134798d0c685687db7a85797e86d9c967f",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zarządcy infrastruktury i użytkownicy bocznic kolejowych przekazują Prezesowi UTK dane rejestrowe podlegające publikacji w rejestrze RINF dotyczące danej infrastruktury lub bocznicy kolejowej w terminie miesiąca od jej dopuszczenia do eksploatacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zmiany danych rejestrowych dotyczących infrastruktury kolejowej lub bocznic kolejowych zarejestrowanych w rejestrze RINF zarządcy infrastruktury i użytkownicy bocznic kolejowych przekazują Prezesowi UTK informacje o zmianie danych rejestrowych w terminie miesiąca od zaistnienia danej zmiany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku likwidacji infrastruktury kolejowej lub bocznic kolejowych zarejestrowanych w rejestrze RINF zarządcy infrastruktury i użytkownicy bocznic kolejowych przekazują Prezesowi UTK informacje o likwidacji danej infrastruktury lub bocznicy kolejowej w terminie miesiąca od daty zakończenia jej fizycznej likwidacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c8db03b5059216345f04b8412fba3d72a81e55c27c65584d70aadb90278fdb12",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bezpośrednio w interfejsie aplikacji RINF-PL albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przez dostarczenie Prezesowi UTK za pomocą Elektronicznej Platformy Usług Administracji Publicznej pliku XML przygotowanego zgodnie ze specyfikacją struktury pliku do przesyłania danych „RINF xsd Schema” ."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wprowadzanie, zmiana lub usuwanie danych rejestrowych w rejestrze RINF następuje:"
+    },
+    {
+      "content_hash": "4dc26ffca4d6226a3ff6def6f7b1d4c9f99250f6e17e316855fc5b368df4358d",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Niezależnie od wykonywania czynności, o których mowa w § 5 i 6, zarządcy infrastruktury i użytkownicy bocznic kolejowych, co najmniej raz na trzy miesiące, przekazują Prezesowi UTK przez aplikację RINF-PL wygenerowany raport o zmianach wprowadzonych do rejestru RINF za dany okres."
+    },
+    {
+      "content_hash": "f61947a3e658b1e1fc12a4bb4e9a18fb64a597f784d836031fc34938f0a50bb2",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Prezes UTK, co najmniej raz na trzy miesiące, przy pomocy aplikacji RINF-PL przesyła całość zgromadzonych w rejestrze RINF danych rejestrowych do wspólnego interfejsu użytkownika, o którym mowa w art. 1 ust. 2 decyzji wykonawczej Komisji 2014/880/UE z dnia 26 listopada 2014 r. w sprawie wspólnych specyfikacji rejestru infrastruktury kolejowej i uchylającej decyzję wykonawczą 2011/633/UE."
+    },
+    {
+      "content_hash": "255100524b865c57a983b729f7c2774c863c30edcdbcd7fbd4dc7a30e6279e8d",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zarządcy infrastruktury występują do Prezesa UTK o nadanie uprawnień dostępu do aplikacji RINF-PL w terminie 6 miesięcy od dnia wejścia w życie rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Użytkownicy bocznic kolejowych występują do Prezesa UTK o nadanie uprawnień dostępu do aplikacji RINF-PL w terminie do dnia 16 marca 2018 r., lecz nie wcześniej niż 18 miesięcy od dnia wejścia w życie rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3b4b4a4916728bd19904cd7effc1336cc99bac7d254724eedf22d743e6926953",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Zarządcy infrastruktury i użytkownicy bocznic kolejowych do dnia nadania uprawnień dostępu do aplikacji RINF-PL przekazują Prezesowi UTK dane rejestrowe podlegające publikacji w rejestrze RINF-PL zgodnie z przepisami dotychczasowymi."
+    },
+    {
+      "content_hash": "fb878979dca354ee262a00a8c6cb7c1f452c66a69ad8495a4c8dfff8e921dfaf",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Infrastruktury i Rozwoju z dnia 28 lutego 2014 r. w sprawie krajowego rejestru infrastruktury kolejowej (Dz. U. poz. 286)."
+    },
+    {
+      "content_hash": "4b10a6748fec748a85e7edbd15116bebc711d5fdefaf238af63549e8249633ce",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Infrastruktury i Budownictwa: A. Adamczyk"
+    }
+  ],
+  "content_hash": "b4aae834d91362f8d97d336c3bfa8371010134378e9b98220b88e2cbf4036fef",
   "eli": "DU/2016/63",
   "metadata": {
     "act_type": "Rozporządzenie",

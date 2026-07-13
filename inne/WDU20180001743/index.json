@@ -1,7 +1,219 @@
 {
   "address": "WDU20180001743",
-  "articles": [],
-  "content_hash": "91840ab80dcd52a14dfa3d782196c07377cc533aa0ba896a997563a3e858bdbb",
+  "articles": [
+    {
+      "content_hash": "6076f0ba6512299a6e97219e3d75e611a7278701f0485f6b662680696372e075",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wyznacza się Instytut Łączności − Państwowy Instytut Badawczy z siedzibą w Warszawie do dokonywania analizy danych dotyczących przewozu towarów gromadzonych w rejestrze zgłoszeń."
+    },
+    {
+      "content_hash": "ce0c8b9b72b8d9c3cd29b85a1b855d4e3caa7ab29992df1f43a7ef8bbe868e3a",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer referencyjny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numery rejestracyjne środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzaj towaru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ilość, masa brutto, objętość towaru;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "współrzędne geograficzne dotyczące położenia środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "prędkość środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "data i godzina pozyskania danych, o których mowa w pkt 5;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "azymut środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "błąd przekazywania danych satelitarnych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "numer lokalizatora albo numer urządzenia przekazującego dane geolokalizacyjne środka transportu do zewnętrznego systemu lokalizacji używanego przez przewoźnika."
+            }
+          ],
+          "text": "Analizie podlegają następujące dane dotyczące przewozów realizowanych środkiem transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów, zwanym dalej „środkiem transportu”:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane adresowe miejsca załadunku towaru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane adresowe miejsca dostarczenia towaru albo miejsca zakończenia przewozu na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "data faktycznego rozpoczęcia przewozu towaru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "planowana data zakończenia przewozu towaru;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "informacja o odbiorze towaru."
+            }
+          ],
+          "text": "W przypadku realizowanego środkiem transportu przewozu towaru rozpoczynającego się na terytorium kraju analizie podlegają również:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "miejsce i data rozpoczęcia przewozu towaru na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane adresowe miejsca dostarczenia towaru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "planowana data zakończenia przewozu towaru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacja o odbiorze towaru."
+            }
+          ],
+          "text": "W przypadku realizowanego środkiem transportu przewozu towaru z terytorium państwa członkowskiego albo z terytorium państwa trzeciego na terytorium kraju analizie podlegają również:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "miejsce i data rozpoczęcia przewozu towaru na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "miejsce zakończenia przewozu towaru na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "planowana data zakończenia przewozu towaru na terytorium kraju."
+            }
+          ],
+          "text": "W przypadku realizowanego środkiem transportu przewozu towaru z terytorium jednego państwa członkowskiego na terytorium drugiego państwa członkowskiego albo państwa trzeciego analizie podlegają również:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5642f621aa87299c129dd23919390579dd8c281f1ffd28655a0a5c22d733b237",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem § 2 ust. 1 pkt 5–10, które wchodzą w życie z dniem 1 października 2018 r. Minister Finansów: T. Czerwińska"
+    }
+  ],
+  "content_hash": "c488d558e4a286d2f2b21ad10d15eb69ab82952b052ef8fca3a68f10b73edb69",
   "eli": "DU/2018/1743",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +229,7 @@
     "pos": 1743,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

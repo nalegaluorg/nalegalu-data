@@ -1,7 +1,358 @@
 {
   "address": "WDU20160002188",
-  "articles": [],
-  "content_hash": "adb2a3b4cff7edf2586a391ac90d0f9c402dd5ffecddfb6a94122d8685c39950",
+  "articles": [
+    {
+      "content_hash": "8eb6b1cee76baf7fd8f030bbbf56864110c0f7168edd0b4e5daba1bb57109151",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób prowadzenia rejestru funduszy inwestycyjnych, zwanego dalej „rejestrem”, wzór tego rejestru oraz szczegółowy tryb postępowania w sprawach o wpis do rejestru."
+    },
+    {
+      "content_hash": "0d6531233bdcd4a53e6632093ab552051e19274cc70600e2822400d5ff2a589d",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rejestr prowadzi się dla funduszy inwestycyjnych w rozumieniu ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi."
+    },
+    {
+      "content_hash": "5ed2306f59554be62a393371504d1c054380c8bb9863a4e51f4ab3451064a831",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Sąd rejestrowy prowadzi rejestr w systemie informatycznym. Dla każdego funduszu inwestycyjnego, zwanego dalej „funduszem”, prowadzi się oddzielną księgę rejestrową, dla której przyporządkowany jest odrębny numer."
+    },
+    {
+      "content_hash": "b7038373840b84a541f579d0874b83161c5de6db6530aeca0863a118acc25050",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rubryka pierwsza – numer kolejny wpisu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rubryka druga – nazwa, rodzaj, konstrukcja i typ funduszu, numer identyfikacyjny – REGON, a w przypadku: funduszu powiązanego – również nazwa, rodzaj i numer wpisu w rejestrze funduszu podstawowego; albo – gdy funduszem podstawowym jest fundusz zagraniczny – nazwa funduszu podstawowego wraz z informacją o wpisie funduszu podstawowego w odpowiednim rejestrze oraz nazwa spółki zarządzającej albo towarzystwa funduszy inwestycyjnych, wyznaczonych do zarządzania funduszem podstawowym; funduszu z wydzielonymi subfunduszami – nazwy utworzonych subfunduszy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rubryka trzecia – cel inwestycyjny i czas trwania funduszu, a w przypadku funduszu z wydzielonymi subfunduszami cel inwestycyjny odrębnie dla każdego subfunduszu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rubryka czwarta – firma, siedziba i adres towarzystwa funduszy inwestycyjnych, sposób jego reprezentowania, numer wpisu towarzystwa do rejestru przedsiębiorców wraz z oznaczeniem sądu prowadzącego rejestr oraz firma, siedziba i adres spółki zarządzającej albo zarządzającego z UE – w przypadku gdy towarzystwo zawarło umowę, o której mowa odpowiednio w art. 4 ust. 1a albo 1b ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rubryka piąta – informacja o rozpoczęciu, zawieszeniu lub wznowieniu działalności przez radę inwestorów oraz lista jej członków, wzmianka o działaniu w funduszu zgromadzenia inwestorów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "rubryka szósta – członkowie zarządu towarzystwa funduszy inwestycyjnych, prokurenci oraz pełnomocnicy, którym udzielono pełnomocnictwa ogólnego do reprezentowania funduszu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rubryka siódma – firma lub nazwa, siedziba i adres depozytariusza;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "rubryka ósma – wzmianka o statucie funduszu oraz jego zmianach, ze wskazaniem tych zmian;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "rubryka dziewiąta – liczba certyfikatów inwestycyjnych wszystkich emisji, nazwa serii oraz liczba certyfikatów inwestycyjnych danej serii (w przypadku funduszu inwestycyjnego zamkniętego);"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "rubryka dziesiąta – informacja o przejęciu zarządzania funduszem ze wskazaniem umowy przejęcia i daty przejęcia zarządzania, o przekształceniu funduszu albo połączeniu funduszu (subfunduszu) ze wskazaniem sposobu przekształcenia albo połączenia, danych funduszu przekształconego albo danych funduszu (subfunduszu) przejmującego lub podmiotu powstałego w wyniku połączenia lub przekształcenia funduszu (subfunduszu) wraz z informacją o decyzji Komisji Nadzoru Finansowego, jeżeli była wymagana, ewentualnie o podjętej uchwale właściwego organu funduszu w przedmiocie przekształcenia lub połączenia, wzmianka o otwarciu likwidacji funduszu, dane likwidatorów oraz sposób reprezentacji likwidatora w przypadku, gdy likwidatorem jest inny podmiot niż towarzystwo funduszy inwestycyjnych;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "rubryka jedenasta – wzmianka o złożonym rocznym sprawozdaniu finansowym funduszu;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "rubryka dwunasta – data dokonania wpisu oraz imię i nazwisko sekretarza sądu dokonującego wpisu w systemie, o którym mowa w § 3;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "rubryka trzynasta – data wykreślenia funduszu z rejestru;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "rubryka czternasta – uwagi."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Księga rejestrowa składa się z następujących rubryk:"
+    },
+    {
+      "content_hash": "160515ddf089d0df969b10353186f0df089699f0c02b8128e74c1f2d57d51416",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wzór księgi rejestrowej jest określony w załączniku do rozporządzenia."
+    },
+    {
+      "content_hash": "313d652d75744de690f11a93fd93c0ec402108323a49ca840fe871ade061cd95",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Niezależnie od księgi rejestrowej dla każdego funduszu prowadzi się akta rejestrowe obejmujące dokumenty stanowiące podstawę wpisu oraz dotyczące postępowania rejestrowego."
+    },
+    {
+      "content_hash": "2e0391b58a039ff1e5a634ca52d6b95a6285d1ae9d94d5723de16139fe2602f0",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane zgromadzone w systemie informatycznym podlegają ochronie na podstawie odrębnych przepisów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "System informatyczny posiada zabezpieczenia uniemożliwiające dostęp osobom nieuprawnionym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0f3fb3f2d544374bd5972c56cad42b161a3bf921fa7fa2f30270969eea56a828",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W postępowaniu w sprawach o wpis do rejestru stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2016 r. poz. 1822, 1823, 1860, 1948 i 2138) o postępowaniu nieprocesowym, chyba że przepisy poniższe stanowią inaczej."
+    },
+    {
+      "content_hash": "773fb0c7cb9978c8103e55069b0ac0b929348abdfb6ac94f527f47f007b658ef",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wniosek o wpis do rejestru zawiera dane potrzebne do wypełnienia poszczególnych rubryk rejestru."
+    },
+    {
+      "content_hash": "1fc56e9a4ecd2355f2aec9fdca51632388c180a3d81070baa2c874bb6a6d2db1",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Sąd rejestrowy bada, czy zgłoszony wniosek i dołączone do niego dokumenty zgadzają się pod względem formy i treści z obowiązującymi przepisami prawa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sąd bada, czy zgłoszone dane są zgodne z rzeczywistym stanem rzeczy, jeżeli ma w tym względzie uzasadnione wątpliwości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bc804ba34152c223f54c47601f0d259d27ae6b0b6af3def9e218fa84597a81dc",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wykreślenie funduszu (subfunduszu) w wyniku połączenia lub przekształcenia funduszu (subfunduszu) oraz rejestracja funduszu powstałego w wyniku połączenia lub przekształcenia następuje w tej samej dacie."
+    },
+    {
+      "content_hash": "33ff82cf3d143e837f6ceec7e7d764a08de7a2d7f09ab84d3fb1ee684786a8be",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W postanowieniu zarządzającym wpis sąd określa treść wpisu oraz rubrykę księgi rejestrowej, do której wpis ma być dokonany."
+    },
+    {
+      "content_hash": "a6c28ac64f90ba48977a83a17ba1feac5189bba8bc2f4048c992b219473673c2",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Sąd może w treści wpisu powołać się na dokument złożony do akt rejestrowych. Powołane dokumenty uważa się za objęte treścią wpisu."
+    },
+    {
+      "content_hash": "166273124c059855a96bd650f172fea5911505aba083d7a78779dac1d4a277b8",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Postanowienie zarządzające wpis uzasadnia się tylko na wniosek."
+    },
+    {
+      "content_hash": "8d6b5cc1f40c5a959472b1af222342d1f5e5e90d609e28f760310dbf9c94240b",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "O wniesieniu apelacji od postanowienia zarządzającego wpis wpisuje się z urzędu wzmiankę w rubryce czternastej rejestru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzmianka, o której mowa w ust. 1, ulega wykreśleniu po prawomocnym zakończeniu postępowania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "551349ee850173ef05eaff3791cb678296b9751b08c1c857ecf88fc3a0dd56a1",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku uchylenia postanowienia zarządzającego dokonanie wpisu sąd z urzędu zarządza jego wykreślenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zmiany postanowienia zarządzającego dokonanie wpisu sąd z urzędu zarządza odpowiednią zmianę tego wpisu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9761758fc66ce8678a878429189b9697321adc09b6efdc8feadbc6a63737e602",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Każdy może, pod nadzorem sekretarza sądowego, przeglądać rejestr oraz złożone do akt dokumenty stanowiące podstawę wpisu oraz otrzymywać zaświadczenia, odpisy i wyciągi z rejestru."
+    },
+    {
+      "content_hash": "21250f15288e586cdca1426bc1eb6a95f5921c2a662b3c469a3968ee4345a2cb",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W sprawach o wpis wszczętych i niezakończonych przed dniem wejścia w życie rozporządzenia stosuje się przepisy dotychczasowe."
+    },
+    {
+      "content_hash": "a9fb7f1849f70c4beebdbdab1e6de1cf15d0b758e4feee19414e982aaaf74b4b",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rejestr funduszy inwestycyjnych prowadzony na podstawie przepisów dotychczasowych przejmuje rejestr prowadzony na podstawie przepisów niniejszego rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Fundusze wpisane do rejestru na podstawie przepisów niniejszego rozporządzenia otrzymują kolejne numery wpisu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "46efd5e2bc68656139894135e03c8aa3e764a902d1cc05c840c6dc457190049a",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Sprawiedliwości z dnia 6 października 2004 r. w sprawie sposobu prowadzenia rejestru funduszy inwestycyjnych, wzoru tego rejestru oraz szczegółowego trybu postępowania w sprawach o wpis do rejestru funduszy (Dz. U. poz. 2294)."
+    },
+    {
+      "content_hash": "b15f783e238e87d17bae3068bcee2d404b80e19b7d6dd84697340eb0f6765087",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2017 r. Minister Sprawiedliwości: Z. Ziobro W"
+    }
+  ],
+  "content_hash": "9550f6ec95c20a4aaea4f3ac30ff100623be466c53c007069b9546d2b657295b",
   "eli": "DU/2016/2188",
   "metadata": {
     "act_type": "Rozporządzenie",

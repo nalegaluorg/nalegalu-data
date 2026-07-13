@@ -1,7 +1,1343 @@
 {
   "address": "WDU20230002494",
-  "articles": [],
-  "content_hash": "c5bfdb264746f17c89560fa730d345b52f5b452054dfe4b324f1c9b696068b19",
+  "articles": [
+    {
+      "content_hash": "8799331959da5a235b8d95164dba107bd02e59dc0796235aff3ce5f948b2e0a8",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "opis systemów teleinformatycznych stosowanych w jednostkach organizacyjnych pomocy społecznej, zawierający strukturę systemu, wymaganą minimalną funkcjonalność systemu oraz zakres komunikacji między elementami struktury systemu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wymagania standaryzujące w zakresie bezpieczeństwa, wydajności i rozwoju systemu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób postępowania w zakresie stwierdzania zgodności oprogramowania z opisem systemu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "7d18d20f3d4a98795b050c34a71a45f1f52a1d5c79606ef8134bef85c6d42a23",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokumentacji opisu systemu – oznacza to szczegółowy opis systemu teleinformatycznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ministrze – oznacza to ministra właściwego do spraw zabezpieczenia społecznego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "okresie przejściowym – oznacza to okres rozpoczynający się od dnia ogłoszenia obowiązującej wersji opisu systemu teleinformatycznego do dnia wskazanego w tym ogłoszeniu, w którym dopuszcza się użytkowanie systemów teleinformatycznych zgodnych z wersją opisu obowiązującą przed dniem ogłoszenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "opisie systemu – oznacza to opis systemu teleinformatycznego zawierający strukturę systemu, wymaganą minimalną funkcjonalność systemu oraz zakres komunikacji między elementami struktury systemu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "oprogramowaniu – oznacza to system teleinformatyczny wspierający wykonywanie zadań określonych ustawą w jednostkach organizacyjnych pomocy społecznej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "poziomie – oznacza to poziom, na który jest wydawane świadectwo zgodności;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "poziomie organizacyjnym – oznacza to odpowiednio: gminę, powiat, województwo, samorząd województwa oraz ministra;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "procedurze zgodności – oznacza to zespół działań zmierzających do ustalenia zgodności oprogramowania z opisem systemu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "producencie – oznacza to przedsiębiorcę, o którym mowa w art. 4 ust. 1 i 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641, 803, 1414 i 2029), lub obywatela Unii Europejskiej, Konfederacji Szwajcarskiej, państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, lub osobę prawną posiadającą siedzibę w jednym z tych państw, posiadającego autorskie prawa majątkowe do oprogramowania;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "rejestrze centralnym – oznacza to rejestr określony w art. 23 ust. 4a ustawy;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "scenariuszu testowym – oznacza to dokument opisujący podstawowe funkcje systemu, uwzględniający procedury ich obsługi, służący do weryfikacji realizacji minimalnych wymagań dla systemu teleinformatycznego, udostępniany razem z dokumentacją opisu systemu;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "systemie teleinformatycznym – oznacza to system teleinformatyczny w rozumieniu art. 2 pkt 3 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2020 r. poz. 344);"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "terminie dostosowawczym – oznacza to termin, do którego producenci są zobowiązani zgłosić fakt dostosowania oprogramowania do nowego opisu systemu;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "ustawie – oznacza to ustawę z dnia 12 marca 2004 r. o pomocy społecznej;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "wersji opisu systemu – oznacza to oznaczenie kolejnego ogłoszonego opisu systemu;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "zbiorze centralnym – oznacza to zestaw danych jednostkowych, którego zakres informacyjny obejmuje dane o realizacji świadczeń z obszaru pomocy społecznej, stanowiący Krajowy System Monitoringu Pomocy Społecznej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "3154a29afcd1852ad9fb8e2a667b3c5908aec925129290ee88f23c580a6be6c8",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obsługujący zadania realizowane na poziomie gminy w ośrodkach pomocy społecznej lub centrach usług społecznych i innych jednostkach organizacyjnych realizujących zadania pomocy społecznej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "realizujący funkcjonalność na poziomie powiatu w powiatowych centrach pomocy rodzinie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "będący połączeniem działań gminy i powiatu w miastach na prawach powiatu w miejskich ośrodkach pomocy społecznej, miejskich ośrodkach pomocy rodzinie lub centrach usług społecznych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "umożliwiający przetwarzanie danych pochodzących ze sprawozdań oraz z zakresu zbioru centralnego lub rejestru centralnego na każdym z poziomów organizacyjnych: gmina, powiat, województwo, samorząd województwa, minister, a także zapewniający taką możliwość wszystkim pozostałym jednostkom, które uzyskały prawo dostępu do tego elementu."
+            }
+          ],
+          "text": "Struktura systemu teleinformatycznego stosowanego w jednostkach organizacyjnych pomocy społecznej określa podział tego systemu na następujące elementy, uwzględniając ich hierarchię, organizację i komunikację:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "na poziomie gminy: zgodnie z katalogiem zadań określonych w art. 17 i art. 18 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "na poziomie powiatu: zgodnie z katalogiem zadań określonych w art. 19 i art. 20 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dla jednostek realizujących zadania gminy i powiatu: zgodnie z katalogiem zadań określonych w art. 17–20 ustawy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "związana z wykonaniem zadań wynikających z ustawy zapewnia: rejestrację zgłoszeń i wniosków o pomoc wraz z załącznikami, wprowadzenie niezbędnych danych o świadczeniobiorcach i członkach rodziny na podstawie przeprowadzonych rodzinnych wywiadów środowiskowych, zapisanie informacji o sposobie rozpatrzenia wniosków o świadczenia, rejestrację kontraktów, umów i porozumień, realizację świadczeń w formie zarówno pieniężnej, jak i niepieniężnej, rozliczenie świadczeń przez ustalenie odpłatności, spłat, zwrotów i potrąceń, generowanie wymaganych sprawozdań oraz danych do zbioru centralnego lub rejestru centralnego w formacie i strukturze określonych w dokumentacji opisu systemu, jak również monitorowanie każdego z etapów postępowania administracyjnego w następujący sposób:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dotycząca zastosowań statystycznych gwarantuje: wczytanie sprawozdań oraz danych z zakresu zbioru centralnego lub rejestru centralnego, weryfikację danych pod względem zgodności ze standardem transmisji danych oraz poprawności merytorycznej, scalenie danych według zadanych kryteriów, dostęp do danych zgodnie z nadanymi uprawnieniami dla poszczególnych poziomów organizacyjnych."
+            }
+          ],
+          "text": "Minimalna funkcjonalność systemu teleinformatycznego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przekazywanych przez gminę i powiat do województwa lub bezpośrednio wczytywanych do baz danych gromadzących dane zbioru centralnego lub rejestru centralnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przekazywanych przez filie i oddziały jednostek organizacyjnych pomocy społecznej do jednostek nadrzędnych, zgodnie ze strukturą terytorialną kraju, lub bezpośrednio wczytywanych do baz danych gromadzących dane zbioru centralnego lub rejestru centralnego."
+            }
+          ],
+          "text": "System teleinformatyczny umożliwia komunikację między elementami tego systemu przez zastosowanie jednolitych standardów transmisji danych dla sprawozdań oraz danych z zakresu zbioru centralnego i rejestru centralnego w formacie XML:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zestawienie struktur dokumentów elektronicznych w formacie XML, o którym mowa w ust. 3, wraz z formatami danych oraz protokołami komunikacyjnymi i szyfrującymi udostępnia się razem z dokumentacją opisu systemu na stronie internetowej, o której mowa w § 5 pkt 4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cf9b18222523d096184f7de969698ff890a5bf54820dc0a498c093c1a7a374ef",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymagania w zakresie bezpieczeństwa przetwarzania danych osobowych zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm. ) oraz wymagania stosowane do rodzaju przetwarzanych danych, o których mowa w art. 9 tego rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ochrona i kontrola dostępu do zasobów tego systemu – na poziomie bezpieczeństwa co najmniej podwyższonym, natomiast w przypadku danych udostępnianych w sieci publicznej oraz przesyłów danych między elementami tego systemu – na wysokim poziomie bezpieczeństwa;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "obowiązek posiadania przez każdego użytkownika systemu teleinformatycznego identyfikatora służącego do autoryzacji, wbudowanie mechanizmu monitoringu umożliwiającego rejestrację prób logowań do systemu oraz zdefiniowanie zestawu śledzonych czynności wykonywanych przez użytkowników;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "obowiązek posiadania wbudowanych funkcji umożliwiających okresowe automatyczne wykonywanie kopii bezpieczeństwa."
+            }
+          ],
+          "text": "System teleinformatyczny spełnia następujące wymagania standaryzujące w zakresie bezpieczeństwa:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "System teleinformatyczny umożliwia poprawną obsługę wszystkich procesów przy jednoczesnym zapewnieniu właściwych parametrów wydajnościowych wspieranych przez zastosowanie architektury wielowarstwowej, wysoki poziom niezawodności, stabilność pracy oraz skalowalność pozwalającą na rozbudowę systemu teleinformatycznego wraz ze wzrostem potrzeb.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Bieżące funkcjonowanie systemu teleinformatycznego uwzględnia ciągły rozwój tego systemu, odnoszący się zarówno do rozszerzania jego funkcjonalności zgodnie z oczekiwaniami użytkowników, jak również do sfery technologicznej, obejmującej dostosowanie systemu teleinformatycznego do zmieniających się uwarunkowań zewnętrznych i rozwoju w dziedzinie informatyki i telekomunikacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "103c13903d4c0d2a55d21806e1348f9c5a959b5b046c9497fbfde457a55f9d4d",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obowiązującej wersji opisu systemu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "terminie dostosowawczym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "okresie przejściowym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "adresie strony internetowej, pod którym udostępniono dokumentację obowiązującej wersji opisu systemu wraz z zestawem scenariuszy testowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Minister ogłasza w prasie o zasięgu ogólnokrajowym i w Biuletynie Informacji Publicznej urzędu obsługującego ministra informacje o:"
+    },
+    {
+      "content_hash": "616decd611f31dbe1b7b28b2c874f812d46ef667efb3b51f097d94343e96b2d1",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister stwierdza zgodność oprogramowania z obowiązującą wersją opisu systemu zawartą w dokumentacji opisu systemu na podstawie pozytywnego wyniku procedury zgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Stwierdzenie zgodności oprogramowania z obowiązującą wersją opisu systemu następuje w świadectwie zgodności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b24f54d4caba7856ef6718736889552e18cd8d901e3fb6bc55c5ac5f43aa0fa0",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Procedurą zgodności jest objęte oprogramowanie wytwarzane przez producentów, wspomagające realizację zadań pomocy społecznej określonych w ustawie."
+    },
+    {
+      "content_hash": "7ea4f052cd669c9e086a1abb49896b9da239a68fea1796accf8958330fd761d7",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zgłoszenie oprogramowania do procedury zgodności następuje na wniosek producenta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę producenta i adres jego siedziby;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "imię, nazwisko i stanowisko służbowe osoby wyznaczonej do kontaktów po stronie producenta w czasie trwania procedury zgodności;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "GMINA – w przypadku oprogramowania wspomagającego realizację zadań pomocy społecznej przez gminę,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "POWIAT – w przypadku oprogramowania wspomagającego realizację zadań pomocy społecznej przez powiat,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "STAT – w przypadku oprogramowania statystycznego wspomagającego realizację zadań pomocy społecznej;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "określenie poziomów, na które oprogramowanie zostało zgłoszone, oznaczanych w następujący sposób:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "oznaczenie nazwy i numeru wersji oprogramowania;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "określenie platformy sprzętowej i systemowej oprogramowania w przypadku platformy sprzętowej lub systemowej innej niż określona w opisie systemu, dla celów przeprowadzenia procedury zgodności."
+            }
+          ],
+          "text": "Wniosek, o którym mowa w ust. 1, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla poziomu GMINA jako numer w formacie „G-k-y-x”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla poziomu POWIAT jako numer w formacie „P-k-y-x”;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dla poziomu STAT jako numer w formacie „S-k-y-x”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przez „k” w pkt 1–3 rozumie się numer obowiązującej wersji opisu systemu, który spełnia dane oprogramowanie;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przez „y” w pkt 1–3 rozumie się numer wersji oprogramowania danego producenta;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "przez „x” w pkt 1–3 rozumie się numer kolejny aktualizacji wersji oprogramowania."
+            }
+          ],
+          "text": "Numer wersji oprogramowania, o którym mowa w ust. 2 pkt 4, producent tworzy w następujący sposób:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokumentację oprogramowania określoną w dokumentacji opisu systemu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "spełnianiu przez oprogramowanie wymagań określonych w obowiązującej wersji opisu systemu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "posiadaniu majątkowych praw autorskich do oprogramowania oraz braku toczącego się postępowania, którego przedmiotem jest to oprogramowanie,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wykonaniu z wynikiem pozytywnym testu oprogramowania, na podstawie udostępnionych scenariuszy testowych, wraz z opisem wyniku testu;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oświadczenie o:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "odpis lub wyciąg z rejestru przedsiębiorców lub zaświadczenie z ewidencji działalności gospodarczej – sporządzone nie wcześniej niż 6 miesięcy przed dniem złożenia wniosku."
+            }
+          ],
+          "text": "Do wniosku, o którym mowa w ust. 1, dołącza się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przepis ust. 4 pkt 3 nie dotyczy obywateli Unii Europejskiej, Konfederacji Szwajcarskiej, państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Dokumentację oprogramowania wnioskodawca składa w formie dokumentu elektronicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "spis aktualnie posiadanych instalacji oprogramowania zgłoszonego do procedury zgodności;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opis procedur postępowania związanych ze zmianą wersji zainstalowanego oprogramowania na wersję systemu informatycznego zgłoszonego do procedury zgodności."
+            }
+          ],
+          "text": "W przypadku posiadania zainstalowanej wersji oprogramowania wspierającego realizację zadań w zakresie pomocy społecznej, do wniosku dołącza się ponadto:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b4901f65c795d56aedfe9e13f6d908d8f7e4c055f737ce346dacb3d1c02e90a9",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Jeżeli złożony wniosek nie spełnia wymagań, o których mowa w § 8 ust. 2–6, wzywa się producenta do usunięcia braków. Nieusunięcie braków w terminie 7 dni od dnia otrzymania zawiadomienia skutkuje pozostawieniem wniosku bez rozpoznania."
+    },
+    {
+      "content_hash": "2bd8e774dc5efbb78c52fc85766d8b02bb0d35360ce563da123f0f7d4fe42146",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę producenta i adres jego siedziby;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę i wersję oprogramowania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opis przedmiotu sprawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Oświadczenia i zawiadomienia składane przez producentów w trakcie procedury zgodności zawierają co najmniej:"
+    },
+    {
+      "content_hash": "021557d98e818b0bd5c5830540ecc5c130d957835d62fa3ec36debb3133dcc0c",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Procedurę zgodności przeprowadza się w kolejności wpływu wniosków do urzędu obsługującego ministra.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pierwszeństwo w przeprowadzeniu procedury zgodności przysługuje producentom, którzy zgłaszają oprogramowanie do procedury zgodności w terminie dostosowawczym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Data złożenia wniosku w placówce operatora pocztowego albo w urzędzie konsularnym oznacza datę złożenia wniosku w urzędzie obsługującym ministra.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3d949c0b7eeddc0176bbfe68d0717b0ed54c8f26331512c65f480006c40da0a0",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu stwierdzenia zgodności oprogramowania z opisem systemu dokonuje się oceny kompletności dołączonej do wniosku dokumentacji oprogramowania oraz wykazu wykonanych scenariuszy testowych, będących udokumentowaniem poprawności działania oprogramowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po dokonaniu oceny, o której mowa w ust. 1, sporządza się raport, który niezwłocznie przekazuje się producentowi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Producent w terminie 7 dni od dnia otrzymania raportu może złożyć wyjaśnienia lub zgłosić umotywowane zastrzeżenia do wniosków w nim zawartych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Niezgłoszenie wyjaśnień lub zastrzeżeń w terminie, o którym mowa w ust. 3, stanowi potwierdzenie wniosków zawartych w raporcie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Jeżeli zastrzeżenia producenta nie zostaną uwzględnione, minister wzywa go do przedłożenia dokumentacji oprogramowania spełniającej wymagania określone w obowiązującej wersji opisu systemu w terminie 30 dni od dnia wezwania, informując jednocześnie, że w przypadku nieprzedłożenia dokumentacji w tym terminie, minister odmówi wydania świadectwa zgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W oparciu o wnioski zawarte w raporcie, o którym mowa w ust. 2, a także wniesione wyjaśnienia lub zgłoszone zastrzeżenia producenta minister wydaje świadectwo zgodności lub odmawia wydania świadectwa zgodności lub informuje producenta o zastosowaniu rozszerzonej procedury zgodności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2a93d6e7cced3e34f96afeffdc2b75c747bde42da82fd7e9050fca59e3d58fba",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu stwierdzenia zgodności oprogramowania z opisem systemu może być zastosowana rozszerzona procedura zgodności polegająca na przeglądzie dokumentacji oprogramowania lub testach oprogramowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po dokonaniu przeglądu dokumentacji oprogramowania, o której mowa w ust. 1, sporządza się raport z przeglądu, który niezwłocznie przekazuje się producentowi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przepisy § 12 ust. 3–6 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e58628fc9eb9cf133b532d52c49238dba37d3bb78229cc86a92109592bb2f06c",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "O planowanym przeprowadzeniu testów oprogramowania zawiadamia się producenta na piśmie na co najmniej 14 dni przed terminem, o którym mowa w ust. 2 pkt 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "termin i miejsce instalacji oprogramowania przez producenta w celu przeprowadzenia testu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "planowany termin zakończenia testów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zobowiązanie producenta do dostarczenia sprzętu i oprogramowania niezbędnych do przeprowadzenia testów, jeżeli oprogramowanie wymaga innej platformy sprzętowej, systemowej lub bazy danych niż określone w opisie systemu."
+            }
+          ],
+          "text": "Zawiadomienie, o którym mowa w ust. 1, określa:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "02b254712f115cc0698e02a4c594b5c57d9c5e7710a3ae0aadda40e425fbf19a",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W terminie, o którym mowa w § 14 ust. 2 pkt 1, producent dostarcza instalacyjną wersję oprogramowania wraz z instrukcją instalacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Instalacja oprogramowania odbywa się w miejscu wskazanym w zawiadomieniu, o którym mowa w § 14 ust. 2 pkt 1. Oprogramowanie jest instalowane z pustymi bazami danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Po dokonaniu instalacji producent wykonuje test poinstalacyjny, który sprawdza gotowość zainstalowanego oprogramowania do testów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Po instalacji i wykonaniu testu poinstalacyjnego oprogramowania producent dokonuje wstępnej prezentacji oprogramowania w zakresie sposobu jego obsługi.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3ff6aea660b4c2bd18130aefd6f6cc417cab11f95d71e5ca2c68451440952473",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Testy przeprowadza się z uwzględnieniem wybranych zestawów scenariuszy testowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W trakcie przeprowadzania testów jest wymagana obecność producenta albo jego uprawnionego przedstawiciela.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Producent albo jego uprawniony przedstawiciel, o których mowa w ust. 2, udzielają wszelkich informacji w trakcie przeprowadzania testów w sprawach związanych ze sposobem obsługi testowanego oprogramowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W trakcie przeprowadzania testów nie dopuszcza się wykonywania poprawek i aktualizacji testowanego oprogramowania w celu poprawy jego funkcjonalności lub usunięcia stwierdzonych w trakcie przeprowadzania testów problemów testowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Minister może przerwać na okres nie dłuższy niż 14 dni przeprowadzanie testów, jeżeli ich zakończenie w planowanym terminie nie jest możliwe ze względu na rodzaj stwierdzonych problemów, o czym zawiadamia producenta na piśmie, wyznaczając nowy termin zakończenia testów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Minister może zakończyć testy bez zastosowania ust. 5 i odmówić wydania świadectwa zgodności, jeżeli w trakcie przeprowadzania testów zostaną stwierdzone problemy kategorii 1 i 2k, o których mowa w § 17 ust. 2, świadczące o poważnych brakach funkcjonalnych w oprogramowaniu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "07cb8089c57a7df020083ab7b4577796d00e5b6d4ce8f6c59cf4cfc1d269c094",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Każdy problem testowy stwierdzony w trakcie przeprowadzania testów podlega zakwalifikowaniu do odpowiedniej kategorii.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kategorię „1” – do której zalicza się problemy funkcjonalne blokujące możliwość użycia oprogramowania, w szczególności powodujące zawieszenie jego pracy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "podkategorię „2k” – do której zalicza się problemy funkcjonalne powodujące, że nie jest możliwe poprawne wykonanie podstawowej funkcji merytorycznej oprogramowania, która zgodnie z dokumentacją oprogramowania i opisem systemu powinna być możliwa do zrealizowania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podkategorię „2n” – do której zalicza się problemy funkcjonalne powodujące, że wykonanie merytorycznej funkcji oprogramowania jest utrudnione, ale istnieje możliwość poprawnego wykonania danej funkcji w sposób inny, niż zdefiniowano to w dokumentacji oprogramowania lub w opisie systemu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "podkategorię „2r” – do której zalicza się pozostałe problemy kategorii 2;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kategorię „2” – do której zalicza się problemy funkcjonalne, nierokujące możliwości użycia oprogramowania albo stanowiące brak lub nieprawidłową implementację wymagań funkcjonalnych, i w której wyróżnia się podkategorie:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kategorię „3” – do której zalicza się problemy dotyczące komunikacji z użytkownikiem, w szczególności nieprzestrzeganie przyjętych przez producenta standardów komunikacji w zakresie: wizualizacji treści, w tym komunikatów i menu, użycia klawiszy funkcyjnych i przycisków, niesygnalizowania operacji wykonywanych dłużej niż 3 sekundy, czasu dostępu do danych wyszukiwanych na listach i w słownikach według zadanych kryteriów wyszukiwania, czasu wykonywania złożonych operacji na bazie, wymagań dotyczących formatu danych oraz funkcjonalności podpowiedzi wartości domyślnych i sygnalizowania wypełnienia pól obligatoryjnych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "kategorię „P” – do której zalicza się problemy w zakresie polonizacji treści komunikatów, podpowiedzi oraz opisów etykiet pól."
+            }
+          ],
+          "text": "Wyróżnia się następujące kategorie problemów testowych:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "521d58c038e6526020003dfe8a81240a47e64819489208c4729100d1548b5047",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po zakończeniu testów sporządza się raport z przebiegu testów, który przekazuje się niezwłocznie producentowi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisy § 12 ust. 3, 4 i 6 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0338197a5e0d72b9de4d8f9a0930c95d22cf1e3f5b7700bde8920eff3449d032",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Producent uzyskuje świadectwo zgodności, jeżeli podczas procedury zgodności zostanie stwierdzone, że oprogramowanie spełnia jej wymagania."
+    },
+    {
+      "content_hash": "7d70acaa0ad7a3cae63d1dbb59abca5c3c008ae008faa2a32e112cef4ffcd7c7",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na czas nieokreślony albo"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "warunkowe świadectwo zgodności,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przejściowe świadectwo zgodności."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "na czas określony, jako:"
+            }
+          ],
+          "text": "Świadectwo zgodności minister wydaje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "datę wydania i datę początku obowiązywania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer wersji opisu systemu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwę oprogramowania;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wersję oprogramowania;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "poziom, na jaki wydano świadectwo;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "nazwę producenta i adres jego siedziby;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "numer świadectwa zgodności;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "termin jego ważności – w przypadku wydania warunkowego lub przejściowego świadectwa zgodności."
+            }
+          ],
+          "text": "Świadectwo zgodności zawiera:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4a4e5734df3a6107d1cf4edf457348a4fbec158d02453b8f70d30acca03ddf51",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Warunkowe świadectwo zgodności może być wydane w przypadku stwierdzenia nieznacznych uchybień między funkcjonalnością oprogramowania a obowiązującą wersją opisu systemu, oznaczających brak wystąpienia problemów kategorii 1 i podkategorii 2k oraz nieliczne wystąpienie problemów pozostałych kategorii i podkategorii wymienionych w § 17 ust. 2 pkt 2 lit. b i c oraz pkt 3 i 4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Warunkowe świadectwo zgodności traci ważność z upływem terminu określonego w świadectwie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Producent, któremu wydano warunkowe świadectwo zgodności, usuwa uchybienia lub rozbieżności w funkcjonowaniu oprogramowania i nie później niż w terminie 30 dni przed upływem terminu ważności wskazanego w świadectwie zgodności przedstawia poprawione oprogramowanie do powtórnej procedury zgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przeprowadzając powtórną procedurę zgodności, w przypadku wydania warunkowego świadectwa zgodności, minister może ograniczyć zakres procedury do obszarów funkcjonalnych oprogramowania zakwestionowanych podczas poprzedniej procedury.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Do powtórnej procedury zgodności mają zastosowanie § 8–19 i § 20 ust. 1 pkt 1 oraz ust. 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "68de54e2da977db5f93defee26c09843b058333ac37d42a89b8cf08cfeb9f926",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przejściowe świadectwo zgodności może być wydane, jeżeli oprogramowanie zgłoszone do procedury zgodności nie spełnia wszystkich wymagań zawartych w opisie systemu na skutek zaprzestania przez producenta rozwoju oprogramowania i podjęcia prac dotyczących wytworzenia nowego oprogramowania w związku ze zmianą technologii informatycznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przejściowe świadectwo zgodności jest wydawane na oprogramowanie, które uzyskało wcześniej świadectwo zgodności lub warunkowe świadectwo zgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przejściowe świadectwo zgodności jest wydawane na okres do czasu wdrożenia przez producenta nowego oprogramowania, które uzyska świadectwo zgodności, nie dłużej jednak niż na okres 12 miesięcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przejściowe świadectwo zgodności jest wydawane w celu zapewnienia ciągłości użytkowania podczas zmiany oprogramowania, które posiada świadectwo zgodności, na nowo wytworzone oprogramowanie, polegającej między innymi na: instalacji nowego oprogramowania w dotychczasowych lokalizacjach, przeszkoleniu użytkowników w zakresie obsługi nowego oprogramowania, przeniesieniu danych do nowej bazy danych, weryfikacji jakości przeniesionych danych, przeprowadzeniu wdrożenia pilotażowego, rozpoczęciu pracy przez użytkowników końcowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Do czasu pełnego wdrożenia i przejścia na nowe oprogramowanie dopuszcza się użytkowanie obydwu oprogramowań w danej lokalizacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "db3ccf3cb30250a650ef5b29affc31d9c66ed3bc8d93df653fc363ff2b8b6f06",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Producent posiadający dla oprogramowania świadectwo zgodności wydane dla wersji opisu systemu bezpośrednio poprzedzającej obowiązującą wersję opisu systemu zgłasza dostosowane oprogramowanie do procedury zgodności w terminie dostosowawczym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku niezgłoszenia oprogramowania do procedury zgodności w terminie dostosowawczym minister z urzędu cofa, z dniem upływu okresu dostosowawczego, świadectwa zgodności dla oprogramowania wydane producentowi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Minister ogłasza w Biuletynie Informacji Publicznej urzędu obsługującego ministra informację o cofnięciu ważności świadectwa zgodności dla oprogramowania wydanego producentowi wraz z jego uzasadnieniem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Świadectwo zgodności wydane dla ostatniej wersji opisu systemu obowiązującej przed ogłoszeniem nowej wersji opisu systemu traci ważność z upływem okresu przejściowego określonego przy ogłoszeniu nowej wersji opisu systemu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W okresie od ogłoszenia nowej wersji opisu systemu do końca okresu przejściowego dopuszcza się użytkowanie oprogramowania, które posiada świadectwo zgodności dla wersji opisu systemu bezpośrednio poprzedzającej obowiązującą.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "18de209cd87b05ad8b60f5ca10a49109736f1e35d0f963c96f094ab03ceadd24",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Producent, którego oprogramowanie uzyskało świadectwo zgodności, przekazuje użytkownikom aktualizacje oprogramowania związane z jego utrzymaniem, usuwające stwierdzone w czasie eksploatacji nieprawidłowości, jak również, mając na względzie dbałość o rozwój oprogramowania, zawierające zmiany zapewniające poprawną obsługę zgodną z obowiązującym stanem prawnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minister może wezwać producenta, którego oprogramowanie uzyskało świadectwo zgodności, do okresowego przeglądu oprogramowania w celu potwierdzenia właściwego jego funkcjonowania i utrzymania, o których mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku stwierdzenia nieprzekazania aktualizacji, o której mowa w ust. 1, minister wzywa producenta do usunięcia tej nieprawidłowości w terminie 7 dni pod rygorem cofnięcia wydanego świadectwa zgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oprogramowanie, dla którego cofnięto świadectwo zgodności, o którym mowa w ust. 3 oraz w § 23 ust. 2, jak również oprogramowanie, dla którego odmówiono wydania świadectwa zgodności, może być zgłoszone ponownie do procedury zgodności nie wcześniej niż po upływie 6 miesięcy od dnia cofnięcia świadectwa zgodności lub odmowy wydania świadectwa zgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Producent, w ramach czynności, o których mowa w ust. 1, poddaje zaktualizowane oprogramowanie procedurze zgodności, nadając mu kolejny numer wersji, o której mowa w § 8 ust. 3, przez jednostkowe zwiększenie jej parametru „x”. Kolejne aktualizacje oprogramowania wykonywane w ramach danej wersji opisu systemu nie wymagają wydania nowego świadectwa zgodności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8a4f823b57b6e220050d77a7b40ff01712f13e96b8feaf7718679171bf758b63",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Świadectwa zgodności wydane na podstawie rozporządzenia Ministra Pracy i Polityki Społecznej z dnia 2 listopada 2007 r. w sprawie systemów teleinformatycznych stosowanych w jednostkach organizacyjnych pomocy społecznej (Dz. U. poz. 1609) zachowują ważność do czasu wydania świadectw zgodności na podstawie niniejszego rozporządzenia, z zastrzeżeniem § 23 ust. 2."
+    },
+    {
+      "content_hash": "3fe811ef48d3f20ea333f7d338518f01a9a6e2e49a4c1fae725611ca11a86477",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2024 r. Minister Rodziny i Polityki Społecznej: M. Maląg"
+    }
+  ],
+  "content_hash": "235478887b750b92a5455a773bf3f9219867b6cffa7e21918b749905fe101173",
   "eli": "DU/2023/2494",
   "metadata": {
     "act_type": "Rozporządzenie",

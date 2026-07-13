@@ -1,7 +1,482 @@
 {
   "address": "WDU20210001385",
-  "articles": [],
-  "content_hash": "38b9743b1d0985871ff36741c21f3c8e425b893e94717462cea909feea4daac1",
+  "articles": [
+    {
+      "content_hash": "2fce6f82f7fe15cc59e3d9938ed9714e9990e97b216309ceb49605ba07bdbc75",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zakres informacji gromadzonych w bazie danych obiektów topograficznych, o której mowa w art. 4 ust. 1a pkt ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, zwanej dalej „bazą BDOT500”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "organizację, tryb i standardy techniczne tworzenia, aktualizacji i udostępniania bazy BDOT500;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "organizację, tryb i standardy techniczne tworzenia mapy zasadniczej, o której mowa w art. 4 ust. 1e pkt 2 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, zwanej dalej „ustawą”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "42b21433235b06cb2bbcc056d868c5806dceedfb35256f3554fc60afe86f8ffe",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Lokalizację obiektów bazy BDOT500 określa się w układzie współrzędnych płaskich prostokątnych PL-2000, o którym mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wysokości charakterystycznych punktów obiektów bazy BDOT500 określa się w układzie wysokościowym PL-EVRF2007-NH, o którym mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Reprezentacją geometryczną obiektów bazy BDOT500 w zależności od ich rodzaju może być: punkt, zbiór punktów (multipunkt), linia łamana, zbiór linii łamanych (multilinia) wielokąt (poligon) oraz zbiór wielokątów (multipoligon).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a0754173560992c4938317f1ffb320e751e2a91720c21a5a43d72c51e4ba61da",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "budynków niewykazanych w ewidencji gruntów i budynków oraz obiektów budowlanych trwale związanych z budynkiem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "budowli;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ogrodzeń;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "komunikacji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zagospodarowania terenu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sportu i rekreacji;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wód;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "rzeźby terenu."
+            }
+          ],
+          "text": "W bazie BDOT500 gromadzi się informacje dotyczące:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wykaz obiektów bazy BDOT500 wraz z dozwolonymi typami geometrii określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Zakres informacji gromadzonych w bazie BDOT500"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "de3f59fc7b596d0706e7f762452d9d6244dc7d811574bdea9465787d80fcd883",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "metoda pozyskania informacji o obiekcie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "data przyjęcia do państwowego zasobu geodezyjnego i kartograficznego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer operatu technicznego, w ramach którego obiekt został wprowadzony do bazy BDOT500."
+            }
+          ],
+          "text": "Atrybutami wspólnymi dla wszystkich obiektów bazy BDOT500 są:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pomiar bezpośredni w nawiązaniu do osnowy – oznaczenie literą O;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wektoryzacja – oznaczenie literą D;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pomiar fotogrametryczny – oznaczenie literą F;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pomiar bezpośredni w nawiązaniu do szczegółów terenowych – oznaczenie literą M;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "inna metoda pozyskania – oznaczenie literą I;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "nieokreślona metoda pozyskania – oznaczenie literą X."
+            }
+          ],
+          "text": "Wyróżnia się następujące metody pozyskiwania informacji o obiekcie bazy BDOT500:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Zakres informacji gromadzonych w bazie BDOT500"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "74d985eb87249cc80656df73ea0b374cb4dce4dc1f1a52b2f8848f059a5f50ca",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Zakres informacji gromadzonych w bazie BDOT500"
+      ],
+      "text": "Z każdym obiektem bazy BDOT500 mogą być związane informacje określające wysokości punktów charakterystycznych położonych na elementach tych obiektów."
+    },
+    {
+      "content_hash": "1a4cf8f83b993b94cc450144c1e6344710d3aa2ae27d9f1db889e42620809daa",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przestrzeń nazw, w której skład wchodzi identyfikator zbioru danych przestrzennych, do którego należy dany obiekt przestrzenny, według ewidencji zbiorów oraz usług danych przestrzennych infrastruktury informacji przestrzennej, o której mowa w przepisach wydanych na podstawie art. 13 ust. 5 ustawy z dnia 4 marca 2010 r. o infrastrukturze formacji przestrzennej (Dz. U. z 2021 r. poz. 214), uzupełniona po kropce skrótem „BDOT500”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikator lokalny wyróżniający w sposób jednoznaczny dany obiekt spośród innych obiektów zapisanych w BDOT500;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "identyfikator wersji obiektu."
+            }
+          ],
+          "text": "Każdemu obiektowi bazy BDOT500 nadaje się identyfikator infrastruktury informacji przestrzennej, zwany „identyfikatorem IdIIP”, na który składają się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Elementy identyfikatora IdIIP, o których mowa w ust. 1 pkt 1 i 2, nie mogą być zmieniane.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Zakres informacji gromadzonych w bazie BDOT500"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b2cb0105bc9d128b08d76b7c5a43504f3e6f314e07ab406418b684979a847f55",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Zakres informacji gromadzonych w bazie BDOT500"
+      ],
+      "text": "Specyfikację pojęciowego modelu danych bazy BDOT500 określa załącznik nr 2 do rozporządzenia."
+    },
+    {
+      "content_hash": "f4e730b26c416bde64b479bbbc8abc876d8658936fe0199bbc1e7ea2c0ccf642",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Bazę BDOT500 tworzy się i aktualizuje w drodze czynności materialno-technicznej na podstawie materiałów przyjmowanych do państwowego zasobu geodezyjnego i kartograficznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Bazę BDOT500 aktualizuje się niezwłocznie, nie później niż w terminie 30 dni od dnia uzyskania materiałów, rych mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Tworzenie i aktualizacja bazy BDOT500 odbywają się zgodnie ze standardami technicznymi określonymi w załącznikach nr 1 i 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Organizacja, tryb i standardy techniczne tworzenia i aktualizacji bazy BDOT500"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "48d6713213b59b9d20362eff02fc82350223fa35a8c39d8d4d8f0cff6a17f61b",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane zawarte w bazie BDOT500 udostępnia się w postaci elektronicznej za pomocą usług przeglądania i pobierania, o których mowa w art. 9 ust. 1 pkt 2 i 3 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej, z uwzględnieniem przepisów wydanych na podstawie art. 40 ust. 8 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Specyfikację usług, o których mowa w ust. 1, określa załącznik nr 3 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Schemat aplikacyjny GML dotyczący udostępniania danych z bazy BDOT500, zgodny z modelem danych określonym w załączniku nr 2 do rozporządzenia, Główny Geodeta Kraju publikuje w repozytorium interoperacyjności, o którym mowa w przepisach wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2021 r. poz. 670, 952 i 1005).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Organizacja, tryb i standardy techniczne udostępniania danych z bazy BDOT500"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f8948809bcba977573b52e2d142a1b7ba93d1cb8fd3e97a9130e4d25c06d85c6",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Mapa zasadnicza jest tworzona jako wizualizacja kartograficzna generowana na podstawie zbiorów danych, o których mowa w art. 4 ust. 1a pkt 1–4, 10 i 12 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podstawową skalą mapy zasadniczej jest skala 1 : 500.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Standardy techniczne tworzenia mapy zasadniczej, w tym zakres jej treści dla poszczególnych skal oraz znaki umowne, określa załącznik nr 4 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Na mapie zasadniczej umieszcza się informację o jej skali i lokalizacji przedstawionego obszaru.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Organizacja, tryb i standardy techniczne tworzenia mapy zasadniczej"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7fe8deedf522a7f35b24770119985f14698dc2e75edc0f6f5bc80277f8df0309",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Organ prowadzący bazę BDOT500 do dnia 31 grudnia 2022 r. dostosowuje bazę BDOT500 prowadzoną podstawie przepisów dotychczasowych do przepisów niniejszego rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Układ wysokościowy inny niż określony w § 2 ust. 2 może być stosowany przy prowadzeniu bazy BDOT500, jednak nie dłużej niż do dnia 31 grudnia 2023 r.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Przepisy dostosowujące, przejściowe i końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ee1ee6886bc0f02a15f6af8de768059fdec5e49ac8534e2d422b6aa6a3c0518f",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do prac związanych z zakładaniem bazy BDOT500 rozpoczętych i niezakończonych przed dniem wejścia w niniejszego rozporządzenia stosuje się przepisy niniejszego rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do prac geodezyjnych związanych z aktualizacją bazy BDOT500 zgłoszonych i niezakończonych przed dniem wejścia w życie niniejszego rozporządzenia mogą być stosowane przepisy dotychczasowe, jednak nie dłużej niż do dnia 31 grudnia 2021 r.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Przepisy dostosowujące, przejściowe i końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "72e32baa530b1db548baaa6ff70d905ea592509002a012b62eddad544eb7a988",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepisy dostosowujące, przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 31 lipca 2021 r. Minister Rozwoju, Pracy i Technologii: J. Gowin Załączniki do rozporządzenia Ministra Rozwoju, Pracy i Technologii z dnia 23 lipca 2021 r. (poz. …) Załącznik nr 1 WYKAZ OBIEKTÓW BAZY BDOT500 WRAZ Z DOZWOLONYMI TYPAMI WYKAZ OBIEKTÓW BAZY BDOT500 GEOMETRII WRAZ Z DOZWOLONYMI TYPAMI GEOMETRII 1. Obiekty bazy BDOT500 2. W przypadku gdy zgodnie z ust. 1 dla danego obiektu dopuszcza się więcej niż jeden rodzaj geometrii, należy zastosować geometrię odpowiadającą charakterowi obiektu w terenie. 3. W przypadku gdy zgodnie z ust. 1 dla danego obiektu dopuszcza się reprezentację geometryczną obiektu za pomocą punktu albo poligonu, reprezentację punktową stosuje się, jeżeli średnica obiektu lub jego wymiary (podłużny i poprzeczny) są mniejsze niż 0,75 m lub równe 0,75 m. W przypadku większych obiektów stosuje się reprezentację za pomocą poligonu. Dziennik Ustaw – 6 – Poz. M W W 2. Diagram: prezentacja graficzna II. Ograniczenia nałożone na atrybuty Klasa: OT_RodzajObiektuZwiazanegoZBudynkiem Nazwa: geometriaPowierzchniaBud Język naturalny: Geometria obiektów: taras, weranda, ganek, wiatrołap, schody, rampa, wjazd do podziemia i podjazd dla osób niepełnosprawnych jest powierzchnią. OCL: inv: if self.rodzajObiektu='t' or self.rodzajObiektu='w' or self.rodzajObiektu='i' or self.rodzajObiektu='s' or self.rodzajObiektu='r' or self.rodzajObiektu='j' or self.rodzajObiektu='d' then self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaPunktPowierzchniaBud Język naturalny: Geometria obiektu podpora związana z budynkiem jest punktem, multipunktem, powierzchnią lub multipowierzchnią. OCL: inv: if self.rodzajObiektu='o' then self.geometria.oclIsTypeOf(GM_Surface)=true Klasa: OT_Budowle Nazwa: geometriaPunktB Język naturalny: Geometria obiektów figura i krzyż jest punktem. OCL: inv: if self.rodzajBudowli='F' then self.geometria.oclIsTypeOf(GM_Point)=true Nazwa: geometriaPunktMultiPunktPowierzchniaB Język naturalny: Geometria obiektu podpora jest punktem, multipunktem lub powierzchnią. OCL: inv: if self.rodzajBudowli='d' then self.geometria.oclIsTypeOf(GM_Point)=true or self.geometria.oclIsTypeOf(GM_MultiPoint)=true or self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaLiniaPowierzchniaB Język naturalny: Geometria obiektu ściana oporowa jest linią lub powierzchnią. OCL: inv: if self.rodzajBudowli='n' then self.geometria.oclIsTypeOf(GM_Curve)=true or self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaPunktPowierzchniaB Język naturalny: Geometria obiektów fontanna i pomnik jest punktem lub powierzchnią. OCL: inv: if self.rodzajBudowli='t' or self.rodzajBudowli='p' then self.geometria.oclIsTypeOf(GM_Point)=true or self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaPunktLiniaPowierzchniaB Język naturalny: Geometria innej budowli jest punktem, linią lub powierzchnią. OCL: inv: if self.rodzajBudowli='i' then self.geometria.oclIsTypeOf(GM_Point)=true or self.geometria.oclIsTypeOf(GM_Curve)=true or self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaPowierzchniaB Język naturalny: Geometria obiektów: chłodnia kominowa, komin przemysłowy, wieża ciśnień, wieża przeciwpożarowa, wieża szybu kopalnianego, wieża widokowa, zbiornik, silos, wiata i śmietnik jest powierzchnią. OCL: inv: if self.rodzajBudowli='k' or self.rodzajBudowli='o' or self.rodzajBudowli='c' or self.rodzajBudowli='z' or self.rodzajBudowli='s' or self.rodzajBudowli='w' or self.rodzajBudowli='b' or self.rodzajBudowi='a' or self.rodzajBudowli='m' then self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaPowierzchniaMultiPowierzchniaB Język naturalny: Geometria obiektu ruina zabytkowa jest powierzchnią lub multipowierzchnią. OCL: inv: if self.rodzajBudowli='r' then self.geometria.oclIsTypeOf(GM_Surface)=true or self.geometria.oclIsTypeOf(GM_MultiSurface)=true Klasa: OT_Komunikacja Nazwa: wymagalnoscRodzajNawierzchni Język naturalny: Atrybut rodzaj nawierzchni stosuje się do obiektów jezdnia i chodnik. OCL: inv: if self.rodzajObiektu='j' or self.rodzajObiektu='c' then self.polozenie.size=1 Nazwa: wymagalnoscPolozenie Język naturalny: Atrybut położenie stosuje się do obiektu jezdnia. OCL: inv: if self.rodzajObiektu='j' then self.polozenie.size=1 Nazwa: geometriaLiniaK Język naturalny: Geometria obiektów: krawężnik, bariera ochronna, ekran akustyczny, tor i kolej linowa jest linią. OCL: inv: if self.rodzajObiektu='k' or self.rodzajObiektu='b' or self.rodzajObiektu='y' or self.rodzajObiektu='t' or self.rodzajObiektu='l' then self.geometria.oclIsTypeOf(GM_Curve)=true Nazwa: geometriaLiniaPowierzchniaK Język naturalny: Geometria obiektów przepust i inny obiekt komunikacyjny jest linią lub powierzchnią. OCL: inv: if self.rodzajObiektu='z' or self.rodzajObiektu='i' then self.geometria.oclIsTypeOf(GM_Curve)=true or self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaPowierzchniaK Język naturalny: Geometria obiektów: jezdnia, chodnik, droga dla rowerów, obszar utwardzony, rów przydrożny, schody w ciągu komunikacyjnym, most, przepust, wiadukt, estakada, peron i rampa jest powierzchnią. OCL: nv: if self.rodzajObiektu='j' or self.rodzajObiektu='c' or self.rodzajObiektu='g' or self.rodzajObiektu='u' or self.rodzajObiektu='r' or self.rodzajObiektu='s' or self.rodzajObiektu='m' or self.rodzajObiektu='z' or self.rodzajObiektu='w' or self.rodzajObiektu='e' or self.rodzajObiektu='n' or self.rodzajObiektu='a' then self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaLiniaMultiLiniaPowierzchniaK Język naturalny: Geometria obiektu rów melioracyjny jest linią, multilinią lub powierzchnią. OCL: inv: if self.rodzajObiektu='m' then self.geometria.oclIsTypeOf(GM_Curve)=true or self.geometria.oclIsTypeOf(GM_MultiCurve)=true or self.geometria.oclIsTypeOf(GM_Surface)=true Klasa: OT_ZagospodarowanieTerenu Nazwa: geometriaPunktZ Język naturalny: Geometria obiektów drzewo liściaste i drzewo iglaste jest punktem. OCL: inv: if self.rodzajObiektu='l' or self.rodzajObiektu='g' then self.geometria.oclIsTypeOf(GM_Point)=true Nazwa: geometriaPowierzchniaZ Język naturalny: Geometria obiektów: teren zalesiony, zadrzewienie, zakrzewienie, cmentarz i trawnik jest powierzchnią. OCL: inv: if self.rodzajObiektu='z' or self.rodzajObiektu='k' or self.rodzajObiektu='c' or self.rodzajObiektu='t' then self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaPunktLiniaPowierzchniaZ Język naturalny: eometria innego obiektu zagospodarowania terenu jest punktem, linią lub powierzchnią. OCL: inv: if self.rodzajObiektu='i' then self.geometria.oclIsTypeOf(GM_Point)=true or self.geometria.oclIsTypeOf(GM_Curve)=true or self.geometria.oclIsTypeOf(GM_Surface)=true Klasa: OT_SportIRekreacja Nazwa: geometriaLiniaS Język naturalny: Geometria obiektu wyciąg narciarski jest linią. OCL: inv: if self.rodzajObiektu='w' then self.geometria.oclIsTypeOf(GM_Curve)=true Nazwa: geometriaPowierzchniaS Język naturalny: Geometria obiektów: basen odkryty, plac sportowy, plac gier i zabaw i inny obiekt sportowy jest powierzchnią. OCL: inv: if self.rodzajObiektu='b' or self.rodzajObiektu='p' or self.rodzajObiektu='z' or self.rodzajObiektu='i' then self.geometria.oclIsTypeOf(GM_Surface)=true Klasa: OT_Wody Nazwa: geometriaPowierzchniaW Język naturalny: Geometria obiektów: woda płynąca, woda stojąca, wał przeciwpowodziowy, jaz, śluza, grobla, zapora, ostroga, pomost i molo jest powierzchnią. OCL: inv: if self.rodzajObiektu='p' or self.rodzajObiektu='s' or self.rodzajObiektu='w' or self.rodzajObiektu='j' or self.rodzajObiektu='l' or self.rodzajObiektu='g' or self.rodzajObiektu='z' or self.rodzajObiektu='t' or self.rodzajObiektu='o' then self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaPunktLiniaPowierzchniaW Język naturalny: Geometria obiektu inny obiekt związany z wodą jest punktem, linią lub powierzchnią. OCL: inv: if self.rodzajObiektu='t' then self.geometria.oclIsTypeOf(GM_Point)=true or self.geometria.oclIsTypeOf(GM_Curve)=true or self.geometria.oclIsTypeOf(GM_Surface)=true Nazwa: geometriaPowierzchniaMultiPowierzchniaW Język naturalny: Geometria obiektów wał przeciwpowodziowy i grobla jest powierzchnią lub multipowierzchnią. OCL: inv: if self.rodzajObiektu='w' or self.rodzajObiektu='g' then self.geometria.oclIsTypeOf(GM_Surface)=true or self.geometria.oclIsTypeOf(GM_MultiSurface)=true Nazwa: geometriaLiniaMultiLiniaPowierzchniaW Język naturalny: Geometria obiektu rów melioracyjny jest linią, multilinią lub powierzchnią. OCL: inv: if self.rodzajObiektu='m' then self.geometria.oclIsTypeOf(GM_Curve)=true or self.geometria.oclIsTypeOf(GM_MultiCurve)=true or self.geometria.oclIsTypeOf(GM_Surface)=true Klasa: PrezentacjaGraficzna Nazwa: katObrotu Język naturalny: Kąt obrotu mierzy się od osi x układu geodezyjnego zgodnie z ruchem wskazówek zegara i podaje się w radianach. Klasa: Etykieta Nazwa: katObrotuEtykiety Język naturalny: Kąt obrotu etykiety mierzy się od osi y układu geodezyjnego przeciwnie do ruchu wskazówek zegara i podaje się w radianach. Nazwa: justyfikacja Język naturalny: Atrybut justyfikacja przyjmuje wartości w przedziale 1–9."
+    }
+  ],
+  "content_hash": "ada8ab0ad673398f11878332ce3ecaa68f73c3b1e30fc568edd744beb7fda1bd",
   "eli": "DU/2021/1385",
   "metadata": {
     "act_type": "Rozporządzenie",

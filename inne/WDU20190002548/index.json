@@ -1,7 +1,411 @@
 {
   "address": "WDU20190002548",
-  "articles": [],
-  "content_hash": "7b58aecc17e8f47940fd02c543f8b56e9c0462897c90bcb8a1830955101cfd71",
+  "articles": [
+    {
+      "content_hash": "c1e1be313dc205ab8623e9f58298c97d05dd40cadc78b0aa78bf662b62ce118f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "będących przedmiotem oferty publicznej na terytorium Rzeczypospolitej Polskiej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dopuszczonych do obrotu na rynku regulowanym na terytorium Rzeczypospolitej Polskiej lub wprowadzonych do alternatywnego systemu obrotu na terytorium Rzeczypospolitej Polskiej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób prowadzenia ewidencji akcji:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szczegółowy zakres danych podlegających wpisowi do ewidencji akcji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "środki techniczne służące do wprowadzania informacji do ewidencji akcji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "techniczne warunki wprowadzania informacji do ewidencji akcji przy użyciu środków, o których mowa w pkt 3."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "d1864d369219c0816e8175387bcb2bff75d61f54accc9f060905d502d17ea8dd",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ewidencja akcji jest prowadzona w postaci elektronicznej za pomocą systemu teleinformatycznego, udostępnionego na stronie internetowej Komisji Nadzoru Finansowego."
+    },
+    {
+      "content_hash": "9c90dd4b89b4a36d06725b6fdf1cd3feea2464d2535922506b5d172717165ef7",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ewidencja akcji jest prowadzona w podziale na emitentów akcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "firmę (nazwę),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "skrót firmy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "siedzibę i adres,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer KRS, a w przypadku emitenta z siedzibą na terytorium państwa innego niż Rzeczpospolita Polska – numer w innym właściwym rejestrze lub ewidencji, o ile emitent go posiada,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "kod LEI, o ile emitent go posiada,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "numer REGON, o ile emitent go posiada;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane emitenta akcji:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oznaczenie emisji (serii) akcji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczbę głosów wykonywanych z jednej akcji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "jednostkową wartość nominalną akcji i walutę, w której wartość ta została wyrażona;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "datę zatwierdzenia prospektu albo podstawę prawną braku obowiązku udostępnienia prospektu do publicznej wiadomości, wynikającą z rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/1129 z dnia 14 czerwca 2017 r. w sprawie prospektu, który ma być publikowany w związku z ofertą publiczną papierów wartościowych lub dopuszczeniem ich do obrotu na rynku regulowanym oraz uchylenia dyrektywy 2003/71/WE (Dz. Urz. UE L 168 z 30.06.2017, str. 12, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/1129”, albo wskazanie przepisu art. 37b ust. 1 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wskazanie, czy przedmiotem oferty były akcje nowej emisji, czy akcje istniejące;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "liczbę akcji, oddzielnie dla każdej emisji lub serii, oferowanych w ofercie publicznej, a w przypadku braku możliwości rozróżnienia emisji lub serii akcji – wskazanie zagregowanej liczby akcji oferowanych w ofercie publicznej;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "liczbę akcji, oddzielnie dla każdej emisji lub serii, przydzielonych w ofercie publicznej, a w przypadku braku możliwości rozróżnienia emisji lub serii akcji – wskazanie zagregowanej liczby akcji przydzielonych w ofercie publicznej;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "cenę emisyjną akcji, a w przypadku gdy określenie ceny emisyjnej nie jest możliwe – wartość wkładu pieniężnego lub niepieniężnego przypadającą na akcję, lub cenę sprzedaży akcji i walutę, w której ta cena lub wartość została wyrażona;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "datę rozpoczęcia oferty publicznej;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "datę przydziału akcji, a w przypadku niedokonania przydziału – datę wydania akcji, albo datę przydziału akcji albo ich wydania będącą ostatnim dniem przedziału czasowego określonego przez emitenta lub oferującego – w przypadku, o którym mowa w art. 10 ust. 7 ustawy."
+            }
+          ],
+          "text": "Dane podlegające wpisowi do ewidencji akcji, o których mowa w § 1 pkt 1 lit. a, obejmują:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "firmę (nazwę),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "skrót firmy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "siedzibę i adres,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer KRS, a w przypadku emitenta z siedzibą na terytorium państwa innego niż Rzeczpospolita Polska – numer w innym właściwym rejestrze lub ewidencji, o ile emitent go posiada,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "kod LEI, o ile emitent go posiada,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "numer REGON, o ile emitent go posiada;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane emitenta akcji:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oznaczenie emisji (serii) akcji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczbę głosów wykonywanych z jednej akcji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "jednostkową wartość nominalną oraz cenę emisyjną, a w przypadku gdy określenie ceny emisyjnej nie jest możliwe – wartość wkładu pieniężnego lub niepieniężnego przypadającą na akcję i walutę, w której ta wartość lub cena została wyrażona;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "datę zatwierdzenia prospektu albo podstawę prawną braku obowiązku udostępnienia prospektu do publicznej wiadomości wynikającą z rozporządzenia 2017/1129 – w przypadku dopuszczenia do obrotu na rynku regulowanym;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wskazanie rynku regulowanego, na którym akcje zostały dopuszczone do obrotu, lub alternatywnego systemu obrotu, do którego akcje zostały wprowadzone;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "liczbę akcji dopuszczonych do obrotu na rynku regulowanym lub wprowadzonych do alternatywnego systemu obrotu, oddzielnie dla każdej emisji lub serii, a w przypadku braku możliwości rozróżnienia emisji lub serii akcji – wskazanie zagregowanej liczby akcji dopuszczonych do obrotu na rynku regulowanym lub wprowadzonych do alternatywnego systemu obrotu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "datę dopuszczenia akcji do obrotu na rynku regulowanym lub ich wprowadzenia do alternatywnego systemu obrotu."
+            }
+          ],
+          "text": "Dane podlegające wpisowi do ewidencji akcji, o których mowa w § 1 pkt 1 lit. b, obejmują:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "47c0ae00d0b7f02a9388606c7aeadb08f6a9d6d8ae2f3315c61469ede34ef892",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wpis do ewidencji akcji polega na wprowadzeniu przez emitenta akcji lub podmiot inny niż emitent, o którym mowa w art. 10 ust. 4 ustawy, w systemie teleinformatycznym, o którym mowa w § 2, danych w zakresie określonym w § 3 ust. 2 lub 3, w formacie zgodnym z wymogami tego systemu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Komisja Nadzoru Finansowego umożliwia emitentowi akcji lub podmiotowi innemu niż emitent, o którym mowa w art. 10 ust. 4 ustawy, nieodpłatny dostęp do systemu teleinformatycznego, o którym mowa w § 2, pozwalający na dokonanie wpisu do ewidencji akcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wpisu do ewidencji akcji dokonuje osoba upoważniona przez emitenta akcji lub podmiot inny niż emitent, o którym mowa w art. 10 ust. 4 ustawy, po uprzednim uwierzytelnieniu tej osoby.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W terminie pięciu dni roboczych od dnia przesłania do ewidencji akcji wymaganych i prawidłowych danych, Komisja Nadzoru Finansowego weryfikuje je pod względem kompletności i aktualizuje ogólnodostępną ewidencję akcji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cd36e0e97146c1878759924dd09b3f971890a88c27d8c98cf9fab38eef8e1787",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dopuszczonych do obrotu na rynku regulowanym z zastrzeżeniem warunku lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wprowadzonych do alternatywnego systemu obrotu z zastrzeżeniem warunku – wpisu do ewidencji akcji dokonuje się w terminie 14 dni od dnia ziszczenia się warunku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku akcji:"
+    },
+    {
+      "content_hash": "11376345cb985bb51d80bbcb37343d036989baf305e3ddf89416690de485c0d8",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W ewidencji akcji prowadzonej za pomocą systemu teleinformatycznego, o którym mowa w § 2, nie dokonuje się wpisów akcji wpisanych do ewidencji instrumentów finansowych prowadzonej na podstawie przepisów dotychczasowych."
+    },
+    {
+      "content_hash": "a07a98f056d7fb88f3425fd7a4232498066336558e534d8d403f7d2cd64d55df",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2020 r. Minister Finansów: wz. L. Skiba"
+    }
+  ],
+  "content_hash": "004af31da8c2ccfd4eddbad269bbd54b5e57f6e39153793c45a19a1424d84d65",
   "eli": "DU/2019/2548",
   "metadata": {
     "act_type": "Rozporządzenie",

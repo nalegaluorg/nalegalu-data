@@ -1,7 +1,891 @@
 {
   "address": "WDU20180001879",
-  "articles": [],
-  "content_hash": "9b60e616da2f175d094898c711f9f4bb8b71e6ffaf949bd6e94247c8c8a968e6",
+  "articles": [
+    {
+      "content_hash": "254feb09cb5c4dbca87c77ef871a6b4be6ada3c8da5dc69ecf484238fc7796a0",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "warunki zawierania przez fundusz inwestycyjny otwarty umów, których przedmiotem są instrumenty pochodne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "warunki, jakie powinny spełniać niewystandaryzowane instrumenty pochodne oraz podmioty będące stroną umowy z funduszem;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "warunki i zasady zajmowania przez fundusz pozycji w instrumentach pochodnych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób ustalenia oraz maksymalną wartość ryzyka kontrahenta wynikającą z transakcji niewystandaryzowanymi instrumentami pochodnymi;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sposób wyznaczenia maksymalnego zaangażowania funduszu w instrumenty pochodne;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "warunki, jakie muszą spełniać uznane indeksy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "warunki, jakie muszą spełniać indeksy stanowiące bazę instrumentów pochodnych, w tym niewystandaryzowanych instrumentów pochodnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "5de492077b1d95cf4701be30d319a3fe8abfec6c4f5f737eec6dddd85fec2f69",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawie – rozumie się przez to ustawę z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "funduszu – rozumie się przez to fundusz inwestycyjny otwarty, a w przypadku funduszu inwestycyjnego otwartego z wydzielonymi subfunduszami – subfundusz;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kontrahencie – rozumie się przez to podmiot będący stroną umowy z funduszem, której przedmiotem są niewystandaryzowane instrumenty pochodne;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "CCP – rozumie się przez to podmiot, o którym mowa w art. 2 pkt 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Dz. Urz. UE L 201 z 27.07.2012, str. 1, z późn. zm. ), prowadzący działalność na podstawie zezwolenia, o którym mowa w art. 14 tego rozporządzenia, albo uznany przez Europejski Organ Nadzoru Giełd i Papierów Wartościowych na podstawie art. 25 tego rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "8fe57ac2e3ba10021d76106f79ff1c305e28fa6b95cea8006321f8ed8b37bb1e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "papiery wartościowe, instrumenty rynku pieniężnego i inne prawa majątkowe – w przypadku gdy fundusz jest zobowiązany do fizycznej dostawy tych papierów wartościowych, instrumentów rynku pieniężnego lub innych praw majątkowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "środki pieniężne, płynne papiery wartościowe emitowane przez Skarb Państwa, Narodowy Bank Polski, państwo członkowskie lub państwo należące do OECD – w przypadku gdy uregulowanie zobowiązań z tytułu rozliczeń następuje w środkach pieniężnych."
+            }
+          ],
+          "text": "Fundusz może zawierać transakcje, których przedmiotem są instrumenty pochodne, w tym niewystandaryzowane instrumenty pochodne, pod warunkiem że utrzymuje część aktywów na poziomie zapewniającym realizację tych transakcji, przy czym aktywa te obejmują:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku opcji warunek, o którym mowa w ust. 1, uznaje się za spełniony, jeżeli fundusz utrzymuje aktywa odpowiednio do wymogów ust. 1 pkt 1 albo 2 na poziomie odpowiadającym iloczynowi wartości nominalnej transakcji i prawdopodobieństwa realizacji opcji, pod warunkiem opracowania i wdrożenia metodologii wyznaczania tego prawdopodobieństwa, stanowiącej składnik systemu zarządzania ryzykiem obowiązującego w towarzystwie lub spółce zarządzającej oraz dokumentowania wyznaczanych wielkości tego prawdopodobieństwa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy bazę instrumentu pochodnego stanowią indeksy, fundusz może zawierać transakcje, o których mowa w ust. 1, pod warunkiem że indeksy te spełniają warunki, o których mowa w § 11, albo zostały wymienione w załączniku do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "77654939dbf5a592d378b173a0bdc891d24576c819d91e12e7a24fbe800a96eb",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kontrahentem jest podmiot z siedzibą w Rzeczypospolitej Polskiej, państwie członkowskim lub państwie należącym do OECD, podlegający nadzorowi właściwego organu nadzoru nad rynkiem finansowym lub kapitałowym w tym państwie, lub podmiot z siedzibą w innym państwie, podlegający nadzorowi właściwego organu nadzoru nad rynkiem finansowym lub kapitałowym w tym państwie w zakresie co najmniej takim, jak określony w prawie Unii Europejskiej oraz wskazany w statucie funduszu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "instrumenty te podlegają w każdym dniu roboczym możliwej do zweryfikowania, rzetelnej wycenie według wiarygodnie oszacowanej wartości godziwej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "instrumenty te mogą zostać w każdym czasie przez fundusz zbyte lub pozycja w nich zajęta może być w każdym czasie zamknięta przez transakcję równoważącą albo zlikwidowana."
+            }
+          ],
+          "text": "Fundusz może zawierać umowy, których przedmiotem są niewystandaryzowane instrumenty pochodne, pod warunkiem że:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Za rzetelną wycenę według wiarygodnie oszacowanej wartości godziwej uznaje się wycenę przeprowadzoną zgodnie z przepisami o rachunkowości funduszy inwestycyjnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot niezależny od kontrahenta, z częstotliwością i w sposób umożliwiający funduszowi jej sprawdzenie, lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odpowiednio przygotowaną do tego celu jednostkę organizacyjną towarzystwa zarządzającego funduszem lub spółki zarządzającej, niezależną od jednostki organizacyjnej towarzystwa lub spółki zarządzającej odpowiedzialnej za zarządzanie aktywami funduszy."
+            }
+          ],
+          "text": "Weryfikacja wyceny, o której mowa w ust. 1 pkt 2, jest dokonywana przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot jest niezależny od kontrahenta;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "weryfikacja jest prowadzona z częstotliwością i w sposób umożliwiający funduszowi jej sprawdzenie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "weryfikacja jest prowadzona przez odpowiednio przygotowaną do tego celu jednostkę organizacyjną tego podmiotu, niezależną od jednostki organizacyjnej podmiotu odpowiedzialnej za zarządzanie portfelem inwestycyjnym funduszu lub jego częścią."
+            }
+          ],
+          "text": "W przypadku zlecenia zarządzania portfelem inwestycyjnym funduszu lub jego częścią przez towarzystwo zarządzające funduszem lub spółkę zarządzającą, która zarządza funduszem i prowadzi jego sprawy, podmiotowi zewnętrznemu, weryfikacja wyceny, o której mowa w ust. 1 pkt 2, może być prowadzona przez ten podmiot, pod warunkiem że:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1b63641deaf3687db7b2d99895d9451331b3ce5120ed697d83facedc21c00464",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli fundusz zawiera transakcje, których przedmiotem są niewystandaryzowane instrumenty pochodne, jest zobowiązany ustalać wartość ryzyka kontrahenta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wartość ryzyka kontrahenta stanowi wartość ustalonego przez fundusz niezrealizowanego zysku z transakcji, których przedmiotem są niewystandaryzowane instrumenty pochodne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Na potrzeby wyznaczania wartości ryzyka kontrahenta, przy ustalaniu niezrealizowanego zysku nie uwzględnia się opłat ani świadczeń ponoszonych przez fundusz przy zawarciu transakcji, w szczególności wartości premii zapłaconej przy zakupie opcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "transakcje te zostały zawarte na podstawie umowy ramowej, spełniającej kryteria określone w art. 85 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2017 r. poz. 2344 i 2491 oraz z 2018 r. poz. 398, 685, 1544 i 1629);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "umowa ramowa przewiduje, że w przypadku jej rozwiązania zostanie wypłacona wyłącznie jedna kwota stanowiąca równoważność salda wartości rynkowych wszystkich tych transakcji niezależnie od tego, czy wynikające z nich zobowiązania są już wymagalne;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "niewypłacalność jednej ze stron umowy ramowej powoduje lub może powodować rozwiązanie tej umowy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "warunki, o których mowa w pkt 1–3, nie naruszają przepisów prawa właściwego dla każdej ze stron umowy ramowej."
+            }
+          ],
+          "text": "Jeżeli fundusz posiada otwarte pozycje w instrumentach pochodnych z tytułu kilku transakcji z tym samym kontrahentem, wartość ryzyka kontrahenta może być wyznaczana jako dodatnia różnica niezrealizowanych zysków i strat na wszystkich takich transakcjach, o ile:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2c85fbe4c5a3e00ce3400dd1bf60c39e631aada301bfd8b1b72ae12c73de70e1",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "10% wartości aktywów funduszu – w przypadku transakcji rozliczanych przez CCP;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "10% wartości aktywów funduszu – w przypadku gdy kontrahentem jest instytucja kredytowa, bank krajowy lub bank zagraniczny;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "5% wartości aktywów funduszu – w innych przypadkach niż określone w pkt 1 i 2."
+            }
+          ],
+          "text": "Wartość ryzyka danego kontrahenta w odniesieniu do wszystkich transakcji, których przedmiotem są niewystandaryzowane instrumenty pochodne, zawartych z tym kontrahentem, nie może przekroczyć:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w związku z tą transakcją kontrahent ustanowi na rzecz funduszu zabezpieczenie w środkach pieniężnych, zbywalnych papierach wartościowych lub instrumentach rynku pieniężnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "suma wartości rynkowej zbywalnych papierów wartościowych, instrumentów rynku pieniężnego i wartości środków pieniężnych przyjętych przez fundusz jako zabezpieczenie będzie ustalana w każdym dniu roboczym i będzie stanowić co najmniej równowartość wartości ryzyka kontrahenta w tej transakcji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "środki pieniężne stanowiące zabezpieczenie będą lokowane wyłącznie w papiery wartościowe lub instrumenty rynku pieniężnego emitowane, poręczone lub gwarantowane przez Skarb Państwa, Narodowy Bank Polski, państwo członkowskie, państwo należące do OECD, bank centralny państwa członkowskiego lub Europejski Bank Centralny lub w depozyty, o których mowa w art. 93 ust. 1 pkt 3 ustawy."
+            }
+          ],
+          "text": "Wartość ryzyka kontrahenta może podlegać redukcji o wielkość odpowiadającą wartości ryzyka kontrahenta w danej transakcji, jeżeli łącznie zostaną spełnione następujące warunki:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ich emitentem jest Skarb Państwa, Narodowy Bank Polski, państwo członkowskie, państwo należące do OECD, bank centralny państwa członkowskiego lub Europejski Bank Centralny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podaż i popyt umożliwiają ich nabywanie i zbywanie w sposób ciągły;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nie należy do grupy kapitałowej kontrahenta albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "należy do grupy kapitałowej kontrahenta, pod warunkiem że zabezpieczenia przed skutkami niewypłacalności tego podmiotu kształtują ryzyko posiadacza tego papieru wartościowego lub instrumentu rynku pieniężnego na takim samym poziomie, jak w przypadku zapisania papieru wartościowego lub instrumentu rynku pieniężnego na rachunku prowadzonym przez podmiot, o którym mowa w lit. a;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "są zapisane na rachunku prowadzonym przez podlegający nadzorowi właściwego organu nadzoru nad rynkiem finansowym podmiot, który:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ewentualne nabycie przez fundusz praw z papieru wartościowego lub instrumentu rynku pieniężnego w wyniku realizacji zabezpieczeń na dzień przyjęcia zabezpieczenia nie spowoduje naruszenia art. 96–100 oraz art. 104 ustawy."
+            }
+          ],
+          "text": "Papier wartościowy i instrument rynku pieniężnego mogą stanowić zabezpieczenie, jeżeli łącznie zostaną spełnione następujące warunki:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1216db61f7244a03c643181bc14e1cc3f24e031ab842f7c24d06ab8c8ac0abf9",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Maksymalne zaangażowanie funduszu w instrumenty pochodne wyznacza się z zastosowaniem metody przyjętej do obliczania całkowitej ekspozycji funduszu, zgodnie z przepisami wydanymi na podstawie art. 48a pkt 1 ustawy."
+    },
+    {
+      "content_hash": "10b573e96ff77e519759ccdda44fc0300178b680dc11e4dcacf1398c764c0bda",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku zajęcia przez fundusz pozycji w instrumentach pochodnych, skutkującej powstaniem po stronie funduszu zobowiązania albo uprawnienia do sprzedaży papierów wartościowych lub instrumentów rynku pieniężnego albo do spełnienia świadczenia pieniężnego wynikającego z zajętej pozycji – od wartości papierów wartościowych lub instrumentów rynku pieniężnego danego emitenta znajdujących się w portfelu inwestycyjnym funduszu należy odjąć kwotę zaangażowania w instrumenty pochodne, dla których bazę stanowią papiery wartościowe lub instrumenty rynku pieniężnego tego emitenta;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku zajęcia przez fundusz pozycji w instrumentach pochodnych skutkującej powstaniem po stronie funduszu zobowiązania albo uprawnienia do zakupu papierów wartościowych lub instrumentów rynku pieniężnego albo do spełnienia świadczenia pieniężnego wynikającego z zajętej pozycji – do wartości papierów wartościowych lub instrumentów rynku pieniężnego danego emitenta znajdujących się w portfelu inwestycyjnym funduszu należy dodać kwotę zaangażowania w instrumenty pochodne, dla których bazę stanowią papiery wartościowe lub instrumenty rynku pieniężnego tego emitenta."
+            }
+          ],
+          "text": "Przy stosowaniu limitów inwestycyjnych, o których mowa w art. 96–101 oraz art. 104 ustawy, fundusz jest obowiązany uwzględniać kwotę zaangażowania w instrumenty pochodne w ten sposób, że:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przez kwotę zaangażowania w instrument pochodny rozumie się wartość rynkową równoważnej pozycji w instrumencie stanowiącym bazę instrumentu pochodnego ustaloną zgodnie z przepisami wydanymi na podstawie art. 48a pkt 1 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli wartość otrzymana zgodnie z ust. 1 jest ujemna, uwzględnia się jej wartość bezwzględną.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "40c3ff108237f189d595658c6ca1b64a5a19ee6fc746ebbb2abbe2bad8c2613c",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawarcie planowanej transakcji nabycia papierów wartościowych, instrumentów rynku pieniężnego lub innych praw majątkowych jest wysoce prawdopodobne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zajęcie takiej pozycji lub zastosowanie takiej szczególnej strategii jest uzasadnione prognozami wysokości kursów, cen lub wartości papierów wartościowych, instrumentów rynku pieniężnego lub innych praw majątkowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Jeżeli zawierane przez fundusz umowy mające za przedmiot instrumenty pochodne, w tym niewystandaryzowane instrumenty pochodne, mają na celu ograniczenie ryzyka inwestycyjnego związanego z papierami wartościowymi, instrumentami rynku pieniężnego lub innymi prawami majątkowymi, które fundusz zamierza nabyć w przyszłości, fundusz może zająć pozycję w tych instrumentach pochodnych skutkującą powstaniem jego zobowiązania albo uprawnienia do zakupu papierów wartościowych, instrumentów rynku pieniężnego lub innych praw majątkowych albo do spełnienia świadczenia pieniężnego, w wysokości odpowiadającej wartości świadczenia w tej umowie sprzedaży, lub stosować szczególną strategię inwestycyjną z wykorzystaniem instrumentów pochodnych, której skutkiem miałby być efekt analogiczny do zajęcia takiej pozycji, o ile łącznie zostaną spełnione następujące warunki:"
+    },
+    {
+      "content_hash": "3cfbccb36464d9a2076179331e6fa7cfd1f5170c8cee1d808e6d75f58ba3f3f4",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "skład indeksu uwzględnia odpowiednio wymogi rozproszenia ryzyka inwestycyjnego, o których mowa w art. 96–100 oraz art. 104 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "indeks stanowi miarodajny wskaźnik charakteryzujący rynek, do którego się odnosi, przy czym metodologia zastosowana przez podmiot ustalający skład indeksu nie powoduje wykluczenia ze składu tego indeksu największego emitenta na rynku, do którego indeks się odnosi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wartość i skład indeksu są podawane do publicznej wiadomości;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "indeks został ustalony przez wyspecjalizowany w ustalaniu indeksów podmiot organizujący, prowadzący lub analizujący obrót papierami wartościowymi, niezależny od towarzystwa zarządzającego funduszem lub spółki zarządzającej, która zarządza funduszem i prowadzi jego sprawy; jeżeli podmiot ten należy do grupy kapitałowej, w skład której wchodzi towarzystwo lub spółka zarządzająca, towarzystwo lub spółka zarządzająca są obowiązane wdrożyć odpowiednie procesy zarządzania konfliktem interesów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Za uznane indeksy, o których mowa w art. 99 ustawy, uważa się indeksy łącznie spełniające następujące warunki:"
+    },
+    {
+      "content_hash": "dd7c3dff2f602607a1000424f9b1f3f352cd4a840465ccb01593ffd0704c3be1",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zmiany ceny lub aktywność transakcyjna w odniesieniu do jednego składnika indeksu nie wpływa w sposób istotny na wartość indeksu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "jeżeli w skład indeksu wchodzą składniki, o których mowa w art. 93 ust. 1 pkt 1, 2 i 4, art. 94 i art. 101 ustawy, jest on zdywersyfikowany co najmniej w stopniu określonym w art. 96–100 oraz art. 104 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "jeżeli w skład indeksu wchodzą składniki inne niż określone w art. 93 ust. 1 pkt 1, 2 i 4, art. 94 i art. 101 ustawy, jest on zdywersyfikowany w sposób równoważny sposobowi określonemu w art. 96–100 oraz art. 104 ustawy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "skład indeksu uwzględnia odpowiednio wymogi rozproszenia ryzyka inwestycyjnego, w szczególności:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "indeks w odpowiedni i właściwy sposób odzwierciedla wyniki reprezentatywnej grupy składników będących przedmiotem obrotu na rynku, do którego się odnosi,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dokonywana jest regularna weryfikacja składu indeksu, która może skutkować zmianami tego składu dokonywanymi zgodnie z powszechnie dostępnymi kryteriami, w celu zapewnienia, że spełniony jest warunek, o którym mowa w lit. a,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "składniki indeksu charakteryzują się płynnością, która w razie potrzeby umożliwia odzwierciedlenie składu indeksu;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "indeks stanowi miarodajny wskaźnik charakteryzujący rynek, do którego się odnosi, w szczególności:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ustalanie wartości i składu indeksu jest prowadzone na podstawie odpowiednich procedur gromadzenia informacji o cenach składników indeksu, obliczania wartości indeksu oraz publikowania jego wartości, w tym procedur wyceny składników indeksu w przypadku, gdy ich cena rynkowa nie jest dostępna,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "informacje dotyczące zasad obliczania indeksu, metodologii wprowadzania zmian w składzie indeksu, zmiany indeksu oraz trudności operacyjnych z terminowym dostarczeniem informacji albo poprawnością informacji są udostępniane niezwłocznie i w sposób wyczerpujący."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wartość i skład indeksu są podawane do publicznej wiadomości, w szczególności:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Indeksy stanowiące bazę instrumentów pochodnych, w tym niewystandaryzowanych instrumentów pochodnych, powinny łącznie spełniać następujące warunki:"
+    },
+    {
+      "content_hash": "9850c5f1602ccca51dd953363346ede051b9230c8292b5312e411e2a35aaae3c",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "(pominięty)."
+    },
+    {
+      "content_hash": "85531ad064202c577f714bf75a3e05c60d4a387a306d3c06ce48ebcc5564add9",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "All Ords – w Związku Australijskim;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ATX – w Republice Austrii;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "BEL20 – w Królestwie Belgii;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "BIST 30 – w Republice Turcji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "CAC40 – w Republice Francuskiej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "DAX – w Republice Federalnej Niemiec;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "DJ Euro STOXX 50 – indeks międzynarodowy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "Dow Jones Ind. Av. – w Stanach Zjednoczonych Ameryki;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "EOE25 – w Królestwie Niderlandów;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "Euronext 100 – indeks międzynarodowy;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "FTSE100 – w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "FTSE mid250 – w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "Hang Seng – w Specjalnym Regionie Administracyjnym Hongkong;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "IBEX35 – w Królestwie Hiszpanii;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "IPC Index – w Meksykańskich Stanach Zjednoczonych;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "MDAX – w Republice Federalnej Niemiec;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "MIB 30 – w Republice Włoskiej;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "NASDAQ – w Stanach Zjednoczonych Ameryki;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "Nikkei225 – w Japonii;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "OMX – w Królestwie Szwecji;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "Russell 2000 – w Stanach Zjednoczonych Ameryki;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "S&P500 – w Stanach Zjednoczonych Ameryki;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "Sao Paulo - Bovespa – w Federacyjnej Republice Brazylii;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "SMI – w Konfederacji Szwajcarskiej;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "TSE35 – w Kanadzie;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "WIG20 – w Rzeczypospolitej Polskiej;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "WIG20TR – w Rzeczypospolitej Polskiej;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "mWIG40 – w Rzeczypospolitej Polskiej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . WYKAZ INDEKSÓW"
+    }
+  ],
+  "content_hash": "01ff08db16bd1192e3edb8200d011781047b0d0e3bee4ee6c4d326593af3dbfe",
   "eli": "DU/2018/1879",
   "metadata": {
     "act_type": "Obwieszczenie",

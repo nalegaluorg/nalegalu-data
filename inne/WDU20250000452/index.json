@@ -1,7 +1,991 @@
 {
   "address": "WDU20250000452",
-  "articles": [],
-  "content_hash": "4d2e542fa763005adefbf7b2a0f170183292c2e110b1f81685a75baa4674e425",
+  "articles": [
+    {
+      "content_hash": "a5ab23ab0b2692f37c3101a06d20d43251dc2a792cfa8699a951ac6ac32ae091",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób obliczania składek należnych od poszczególnych banków i oddziałów banków zagranicznych zobowiązanych do wniesienia składki;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dobór wskaźników określających profil ryzyka banku i oddziału banku zagranicznego oraz sposób ich wykorzystania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "metody określania profilu ryzyka banku i oddziału banku zagranicznego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "minimalny poziom ulgi przy wyliczaniu składki, w przypadku przynależności banku do systemu ochrony instytucjonalnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sposób uwzględnienia przynależności banku do sektora niskiego ryzyka przy wyliczaniu składki;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zasady stosowania składek minimalnych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zasady oraz tryb dokonywania korekt określonych składek do wysokości łącznej kwoty składek w danym roku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób określania profilu ryzyka banków i oddziałów banków zagranicznych objętych obowiązkowym systemem gwarantowania depozytów wnoszących składki na fundusz gwarancyjny banków, o którym mowa w art. 272 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, zwanej dalej „ustawą”, i sposób uwzględnienia tego profilu w wyznaczaniu składek na ten fundusz:"
+    },
+    {
+      "content_hash": "456ffd19856264f01845a78538ae9ce34d81808a56be0129d1ced7eff2c9a45f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "banku – należy przez to rozumieć bank krajowy w rozumieniu art. 4 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "łącznej kwocie składek – należy przez to rozumieć łączną kwotę składek na fundusz gwarancyjny banków na dany rok kalendarzowy, określoną przez Radę Funduszu zgodnie z art. 293 ust. 1 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "łącznej kwocie składek nadzwyczajnych – należy przez to rozumieć łączną kwotę składek nadzwyczajnych na fundusz gwarancyjny banków, określoną przez Radę Funduszu zgodnie z art. 293 ust. 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "metodzie wyznaczania składek – należy przez to rozumieć odpowiednio metodę wyznaczania składek, o których mowa w art. 286 ust. 1 oraz art. 291 ust. 1 ustawy, wnoszonych przez banki albo oddziały banków zagranicznych na obowiązkowy system gwarantowania depozytów w bankach i oddziałach banków zagranicznych, opracowaną przez Fundusz zgodnie z przepisami rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "oddziale banku zagranicznego – należy przez to rozumieć oddział banku zagranicznego w rozumieniu art. 4 ust. 1 pkt 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "podmiocie wnoszącym składki – należy przez to rozumieć bank lub oddział banku zagranicznego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rozporządzeniu (UE) nr 575/2013 – należy przez to rozumieć rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych oraz zmieniające rozporządzenie (UE) nr 648/2012 (Dz. Urz. UE L 176 z 27.06.2013, str. 1, z późn. zm. );"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "składce – należy przez to rozumieć środki należne od podmiotów wnoszących składki zgodnie z art. 286 ust. 2 ustawy, w tym środki należne tytułem składek kwartalnych lub tytułem składek nadzwyczajnych, o których mowa w art. 291 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "środkach gwarantowanych – należy przez to rozumieć środki deponenta objęte ochroną gwarancyjną do wysokości, o której mowa w art. 24 ust. 1 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "25da34d8087a1cafd9470e01088ed323d4f08fb6cb69d6685e691d644a0929c5",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kapitał;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "płynność i finansowanie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "jakość aktywów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "model prowadzenia działalności i zarządzanie;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "potencjalne straty Funduszu."
+            }
+          ],
+          "text": "Bankowy Fundusz Gwarancyjny, zwany dalej „Funduszem”, w zakresie oceny profilu ryzyka podmiotu wnoszącego składki stosuje następujące kategorie ryzyka:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskaźnik dźwigni,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wskaźnik pokrycia kapitałem lub współczynnik kapitału podstawowego Tier 1, o którym mowa w art. 92 ust. 2 lit. a rozporządzenia (UE) nr 575/2013;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 1, wykorzystuje się co najmniej następujące wskaźniki ryzyka:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskaźnik pokrycia wypływów netto,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wskaźnik stabilnego finansowania netto;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 2, wykorzystuje się co najmniej następujące wskaźniki ryzyka:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pkt 3, wykorzystuje się co najmniej wskaźnik jakości kredytów;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskaźnik relacji łącznej kwoty ekspozycji na ryzyko do aktywów ogółem,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wskaźnik stopy zwrotu z aktywów;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pkt 4, wykorzystuje się co najmniej następujące wskaźniki ryzyka:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pkt 5, wykorzystuje się co najmniej wskaźnik relacji środków gwarantowanych do aktywów wolnych od obciążeń."
+            }
+          ],
+          "text": "Do oceny kategorii ryzyka, o której mowa w ust. 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Fundusz może wprowadzić dodatkowe wskaźniki ryzyka przypisane do kategorii ryzyka wskazanych w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku oceny profilu ryzyka oddziałów banków zagranicznych Fundusz może wyłączyć jeden lub więcej wskaźników, o których mowa w ust. 2, jeżeli wskaźniki te nie są dostępne w związku z charakterem prawnym oddziałów banków zagranicznych lub wymogami nadzorczymi, którym podlegają.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 4, Fundusz może zastąpić wyłączony wskaźnik najbardziej zbliżonym wskaźnikiem, odpowiednio odzwierciedlającym profil ryzyka oddziałów banków zagranicznych albo podwyższyć wagi pozostałych wskaźników ryzyka o łączną wagę wyłączonego wskaźnika.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ff455ffd64bebb7df257fdc21e86976f67c665141a89203867e498e005d540dc",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Suma wag przypisanych wszystkim wskaźnikom ryzyka wynosi 100 %.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kapitał – 20 %;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "płynność i finansowanie – 15 %;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "jakość aktywów – 12,5 %;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "model prowadzenia działalności i zarządzanie – 15 %;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "potencjalne straty Funduszu – 12,5 %."
+            }
+          ],
+          "text": "W zakresie oceny profilu ryzyka podmiotów wnoszących składki Fundusz stosuje następujące minimalne wagi w odniesieniu do kategorii ryzyka:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dźwigni wynosi 10 %,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pokrycia kapitałem lub współczynnika kapitału podstawowego Tier 1, o którym mowa w art. 92 ust. 2 lit. a rozporządzenia (UE) nr 575/2013, wynosi 10 %;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 1, dla wskaźnika:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pokrycia wypływów netto wynosi 5 %,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "stabilnego finansowania netto wynosi 10 %;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 2, dla wskaźnika:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pkt 3, dla wskaźnika jakości kredytów wynosi 12,5 %;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "relacji łącznej kwoty ekspozycji na ryzyko do aktywów ogółem wynosi 5 %,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "stopy zwrotu z aktywów wynosi 10 %;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pkt 4, dla wskaźnika:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pkt 5, dla wskaźnika relacji środków gwarantowanych do aktywów wolnych od obciążeń wynosi 12,5 %."
+            }
+          ],
+          "text": "Minimalna waga wskaźników ryzyka w ramach kategorii, o której mowa w ust. 2:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4a",
+          "label": "4a.",
+          "points": [],
+          "text": "Suma wag przypisanych wskaźnikom ryzyka, o których mowa w ust. 3, nie może być niższa niż 75 %. Fundusz przypisuje pozostałe 25 % do wskaźników ryzyka, o których mowa w ust. 3, lub do dodatkowych wskaźników ryzyka, o których mowa w § 3 ust. 3, przy czym waga żadnego ze wskaźników ryzyka nie może przekroczyć 25 %.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d10fa6d2f2c6dd33291ad8d207e53ca27ad3a6af6bf0d650aeab8a89d80a7af1",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wartość wskaźników ryzyka podmiotów wnoszących składki jest wyznaczana na poziomie jednostkowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy Komisja Nadzoru Finansowego odstąpiła od stosowania wymogów, o których mowa w art. 7, art. 8 lub art. 21 rozporządzenia (UE) nr 575/2013, wartość wskaźników ryzyka z kategorii, o których mowa w § 4 ust. 2 pkt 1 i 2, dla podmiotu wnoszącego składki jest wyznaczana na poziomie skonsolidowanym lub częściowo skonsolidowanym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f095e0d801e9b7dc8d3b957ef130e3f420aeddf12179af617c010b1bdea820a4",
+      "key": "5a",
+      "label": "§ 5a.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Szczegółowy sposób obliczania składek należnych od podmiotów wnoszących składki określa załącznik do rozporządzenia."
+    },
+    {
+      "content_hash": "8b8aed9faaa99baf387507fd6b2574405f76f294fc6ec8e385f102c4c1100722",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Fundusz stosuje mnożnik dodatkowej korekty ryzyka dla każdego podmiotu wnoszącego składki (całkowita waga ryzyka) jako funkcję wskaźników ryzyka, o których mowa w § 4, określoną zgodnie z częścią A pkt 1–4 lub częścią B pkt 1 załącznika do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1a",
+          "label": "1a.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskaźnika dźwigni – w przypadku gdy wartość wskaźnika jest niższa niż wymóg, o którym mowa w art. 92 ust. 1 lit. d rozporządzenia (UE) nr 575/2013;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wskaźnika pokrycia kapitałem – w przypadku gdy wartość wskaźnika jest niższa niż 100 %;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "współczynnika kapitału podstawowego Tier 1 – w przypadku gdy wartość wskaźnika jest niższa niż wymóg, o którym mowa w art. 92 ust. 1 lit. a rozporządzenia (UE) nr 575/2013;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wskaźnika pokrycia wypływów netto – w przypadku gdy wartość wskaźnika jest niższa niż wymóg, o którym mowa w art. 412 ust. 1 rozporządzenia (UE) nr 575/2013;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wskaźnika stabilnego finansowania netto – w przypadku gdy wartość wskaźnika jest niższa niż wymóg, o którym mowa w art. 413 ust. 1 rozporządzenia (UE) nr 575/2013;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wskaźnika relacji łącznej kwoty ekspozycji na ryzyko do aktywów ogółem – w przypadku gdy wartość wskaźnika jest wyższa niż 100 %;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wskaźnika relacji środków gwarantowanych do aktywów wolnych od obciążeń – w przypadku gdy wartość wskaźnika jest wyższa niż 100 %."
+            }
+          ],
+          "text": "Fundusz określa dolne i górne granice ryzyka dla każdego wskaźnika ryzyka, o którym mowa w części A pkt 2 załącznika do rozporządzenia, w sposób zapewniający przypisanie indywidualnych punktowych ocen ryzyka na poziomie 100 dla:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Składka dla każdego podmiotu wnoszącego składki jest ustalana według odpowiedniej metody wyznaczania składek opracowanej przez Fundusz, zgodnie z częścią A pkt 5–7 lub częścią B pkt 2–4 załącznika do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Fundusz określa zakres całkowitej wagi ryzyka jednakowy dla wszystkich podmiotów wnoszących składki, przy czym jej dolny zakres mieści się w przedziale od 50 % do 75 %, a górny – w przedziale od 150 % do 200 %.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Fundusz może rozszerzyć zakres całkowitej wagi ryzyka, uwzględniając różnice w zakresie modeli prowadzenia działalności i profilu ryzyka między podmiotami wnoszącymi składki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dla banków, które w pierwszym dniu kwartału, za który jest należna składka, były uczestnikami systemu ochrony instytucjonalnej, o którym mowa w art. 2 pkt 6 ustawy z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających (Dz. U. z 2025 r. poz. 265), przy wyliczaniu składki zgodnie z ust. 2, jest stosowana ulga polegająca na obniżeniu o 80 % całkowitej wagi ryzyka, o której mowa w ust. 1, zgodnie z częścią A pkt 6 lub częścią B pkt 3 załącznika do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "44ffe9b47a9e3cb847271e9af1f379ac256e8bfaeb2d843e17cf06213132a399",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Fundusz może zastosować składki minimalne niezależne od kwoty środków gwarantowanych zgromadzonych w podmiocie wnoszącym składkę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jako kwota doliczona do kwoty składki kwartalnej uzależnionej od ryzyka albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jako dolny poziom kwoty składki kwartalnej."
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1, składka minimalna ma zastosowanie do wszystkich podmiotów wnoszących składkę i jest uwzględniana przy wyliczaniu składki zgodnie z częścią A pkt 6 ppkt 4 lub pkt 7 ppkt 4 załącznika do rozporządzenia:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "317da75749803347d81410ef48779575ce62a33e02d83e431441e5b8b15127ea",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Fundusz może dopuścić wnoszenie niższej składki na fundusz gwarancyjny banków przez podmioty wnoszące składki należące do sektorów niskiego ryzyka regulowanych na mocy prawa krajowego, przez wprowadzenie dodatkowego wskaźnika ryzyka zgodnie z § 3 ust. 3, w ramach kategorii ryzyka, o której mowa w § 3 ust. 1 pkt 4."
+    },
+    {
+      "content_hash": "e3937a2aa8aa620db0fafa106c2aa815784536f0e6dc3e7153c0081b3f4946b2",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Fundusz określa całkowitą wagę ryzyka podmiotu wnoszącego składkę na podstawie danych pochodzących z jego ostatniego rocznego sprawozdania finansowego, które było dostępne w dniu 31 grudnia roku poprzedzającego rok kalendarzowy, na który są należne składki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Za dane, o których mowa w ust. 1, przyjmuje się dane przekazane zgodnie z właściwą uchwałą Zarządu Narodowego Banku Polskiego dotyczącą przekazywania danych niezbędnych do oceny sytuacji finansowej banków i ryzyka sektora bankowego, wydaną na podstawie art. 23 ust. 4 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025) oraz z rozporządzeniem (UE) nr 575/2013, które były dostępne w dniu 31 grudnia roku poprzedzającego rok kalendarzowy, na który są należne składki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wskaźniki ryzyka, o których mowa w § 3 ust. 3, lub dane potrzebne do ich wyznaczenia mogą pochodzić ze źródeł innych niż roczne zatwierdzone sprawozdania finansowe, w szczególności z informacji przekazywanych Funduszowi na podstawie art. 325–327 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "344d039c8c60d36905d94afd22c2c646ae69f1c4f3f527be9c6f67557484830c",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do czasu pełnego wdrożenia wskaźnika ryzyka, o którym mowa w § 3 ust. 2 pkt 1 lit. a, stosuje się zamiennie wskaźnik relacji kapitału Tier 1, o którym mowa w art. 25 rozporządzenia (UE) nr 575/2013, do aktywów ogółem określonych w załączniku nr 2 do ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863) lub zdefiniowanych zgodnie z międzynarodowymi standardami sprawozdawczości finansowej, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (WE) nr 1606/2002 z dnia 19 lipca 2002 r. w sprawie stosowania międzynarodowych standardów rachunkowości (Dz. Urz. UE L 243 z 11.09.2002, str. 1, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 29, str. 609).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy wskaźnik ryzyka, o którym mowa w § 3 ust. 2 pkt 2 lit. a, nie został w pełni wprowadzony zgodnie z art. 460 rozporządzenia (UE) nr 575/2013, Fundusz może zastosować ten wskaźnik, biorąc pod uwagę etapy określone w art. 460 ust. 2 rozporządzenia (UE) nr 575/2013, albo określić zamienny wskaźnik ryzyka z uwzględnieniem przepisów wydanych na podstawie art. 137 pkt 3 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wskaźnik ryzyka, o którym mowa w § 3 ust. 2 pkt 2 lit. b, będzie stosowany od momentu objęcia go obowiązkiem sprawozdawczym za rok objęty sprawozdaniem finansowym, o którym mowa w § 9.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do momentu rozpoczęcia stosowania wskaźnika ryzyka, o którym mowa w § 3 ust. 2 pkt 2 lit. b, Fundusz podwyższa wagę minimalną wskaźnika ryzyka, o którym mowa w § 3 ust. 2 pkt 2 lit. a, albo odpowiedniego wskaźnika zamiennego określonego na podstawie ust. 2, o wagę minimalną wskaźnika ryzyka, o którym mowa w § 3 ust. 2 pkt 2 lit. b.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6d627a9af977233de0a0fb00ab9fdfaaf9954cb13bfc8af8ff41da3c9c6be6dc",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Fundusz przypisuje indywidualne punktowe oceny ryzyka (IRS) wszystkim wskaźnikom dla każdego podmiotu. Dla każdego wskaźnika ryzyka indywidualne punktowe oceny ryzyka mieszczą się w przedziale między 0 a 100, gdzie 0 oznacza najniższe ryzyko, a 100 – najwyższe ryzyko."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Fundusz przypisuje indywidualne punktowe oceny ryzyka przy użyciu metody skali ruchomej. W metodzie skali ruchomej w odniesieniu do każdego podmiotu „i” jest obliczana indywidualna punktowa ocena ryzyka (IRS ) dla każdego wskaźnika ryzyka A . Każdy wskaźnik ma zdefiniowaną górną i dolną granicę a i b . W przypadku gdy wyższa wartość wskaźnika wskazuje na podmiot większego ryzyka i wskaźnik przyjmuje wartość powyżej górnej granicy, IRS przyjmuje wartość równą 100. W przypadku gdy wartość wskaźnika znajduje się poniżej dolnej granicy, IRS przyjmuje wartość 0. W przypadku gdy wartość wskaźnika znajduje się pomiędzy zdefiniowanymi granicami, IRS przyjmuje wartość z przedziału (0, 100). W przypadku każdego wskaźnika ryzyka A jego wartość będzie odpowiadała punktacji wyjściowej (IRS ): 100 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝐴𝐴 > 𝑎𝑎 0 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝐴𝐴 < 𝑏𝑏 𝐼𝐼𝐼𝐼𝐼𝐼 = 𝐴𝐴 −𝑏𝑏 gdzie: × 100, 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝑏𝑏 ≤ 𝐴𝐴 ≤ 𝑎𝑎 { 𝑎𝑎 −𝑏𝑏 j = 1…n, n – liczba stosowanych wskaźników ryzyka. W przypadku gdy niższa wartość wskaźnika wskazuje na podmiot większego ryzyka, a wskaźnik znajduje się poniżej dolnej granicy, IRS przyjmuje wartość równą 100. Jeżeli wartość wskaźnika kształtuje się powyżej górnej granicy, IRS przyjmuje wartość 0. W przypadku gdy wartość wskaźnika znajduje się pomiędzy zdefiniowanymi granicami, IRS przyjmuje wartość z przedziału (0, 100). W przypadku każdego wskaźnika ryzyka A jego wartość będzie odpowiadała punktacji wyjściowej (IRS ): 0 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝐴𝐴 > 𝑎𝑎 100 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝐴𝐴 < 𝑏𝑏 𝐼𝐼𝐼𝐼𝐼𝐼 = 𝑎𝑎 −𝐴𝐴 gdzie: × 100, 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝑏𝑏 ≤ 𝐴𝐴 ≤ 𝑎𝑎 { 𝑎𝑎 −𝑏𝑏 j = 1…n n – liczba stosowanych wskaźników ryzyka."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Obliczenie całkowitej oceny punktowej ryzyka (ARS) dla każdego podmiotu wnoszącego składkę Ocena ARS jest ważoną sumą wszystkich punktowych ocen ryzyka podmiotu obliczaną według wzoru: 𝐴𝐴𝐼𝐼𝐼𝐼 = ∑𝐼𝐼𝐼𝐼 ×𝐼𝐼𝐼𝐼𝐼𝐼 gdzie IW = : waga j-tej oceny, . ∑ 𝐼𝐼𝐼𝐼 = 100 %",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przypisanie każdemu podmiotowi wnoszącemu składkę całkowitej wagi ryzyka (ARW) Fundusz przypisuje podmiotom ich całkowite wagi ryzyka (ARW) na podstawie ich całkowitych ocen punktowych ryzyka (ARS) przy użyciu metody skali ruchomej. W metodzie skali ruchomej ARS jest przeliczana na całkowitą wagę ryzyka (ARW ) na podstawie wzoru funkcji wykładniczej. ARW związana z ARS ma charakter wykładniczy, z górną i dolną granicą,  i . Przeliczenie ARS na ARW metodą funkcji wykładniczej jest dokonywane według wzoru: 𝛼𝛼 𝐴𝐴𝐼𝐼𝐼𝐼 = 𝛽𝛽 ×( ) 𝛽𝛽",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Fundusz ustala łączną kwotę składek należną w danym kwartale od banków według wzoru: ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡 −1) gdzie: 𝐶𝐶𝐶𝐶𝐶𝐶(𝑡𝑡) = 0,25 × 𝐶𝐶𝐶𝐶 × ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡 −1) + ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡−1) CLb(t) = łączna kwota składek należna w danym kwartale od banków, CL = łączna kwota składek, CDb (t-1) = środki gwarantowane zgromadzone w banku „i” na koniec kwartału t-1, CDo (t-1) = środki gwarantowane zgromadzone w oddziale banku zagranicznego „i” na koniec kwartału t-1."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Fundusz ustala łączną kwotę składek należną w danym kwartale od oddziałów banków zagranicznych według wzoru: gdzie: 𝐶𝐶𝐶𝐶𝐶𝐶(𝑡𝑡) = (0,25 × 𝐶𝐶𝐶𝐶)− 𝐶𝐶𝐶𝐶𝐶𝐶(𝑡𝑡) CLo(t) = łączna kwota składek należna w danym kwartale od oddziałów banków zagranicznych."
+            }
+          ],
+          "text": "Ustalenie łącznych kwot składek należnych w danym kwartale odrębnie od banków i oddziałów banków zagranicznych",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Składki kwartalne na fundusz gwarancyjny banków wnoszone przez poszczególne banki są obliczane według wzoru: Cb (t) = CR(t) × [ARWb × (1-U )] × CDb (t-1) × μb gdzie: Cb (t) = składka kwartalna banku „i” w kwartale t, CR(t) = stawka (taka sama dla wszystkich banków w danym kwartale), ARWb = całkowita waga ryzyka dla banku „i”, U = procentowy poziom ulgi z tytułu przynależności banku „i” do systemu ochrony instytucjonalnej (IPS). Przyjmuje wartość 80 % dla banków, które w pierwszym dniu kwartału, za który należna jest składka, należały do IPS, oraz wartość 0 dla pozostałych banków, μb = współczynnik korekty (taki sam dla wszystkich banków w danym kwartale)."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Stawka jest określana jako iloraz jednej czwartej łącznej kwoty składek (CL) i sumy środków gwarantowanych wszystkich banków i oddziałów banków zagranicznych: 0,25 × 𝐶𝐶𝐶𝐶"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Współczynnik korekty 𝐶𝐶𝐶𝐶(𝑡𝑡) (µb) = ∑ jest 𝐶𝐶𝐶𝐶𝐶𝐶 wyznaczany (𝑡𝑡 −1) + według ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 wzoru: (𝑡𝑡−1) ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡 −1) μb = ∑ 𝐴𝐴𝐶𝐶𝐴𝐴𝐶𝐶 ×(1−U )× 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡−1) 6"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w przypadku gdy składka minimalna jest uwzględniana jako kwota doliczona do kwoty składki kwartalnej uzależnionej od ryzyka – według wzoru: 𝐶𝐶𝐶𝐶𝐶𝐶(𝑡𝑡)−𝑛𝑛 ×𝑀𝑀𝐶𝐶 gdzie: 𝐶𝐶𝐶𝐶 (t) = 𝑀𝑀𝐶𝐶 +( × 𝐴𝐴𝐴𝐴𝐴𝐴𝐶𝐶 ×(1−U )× 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡 −1)× µ𝐶𝐶) ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡−1) Cb *(t) = składka kwartalna banku „i” w kwartale t w przypadku stosowania składek minimalnych, n = liczba banków, MC = składka minimalna."
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w przypadku gdy składka minimalna jest uwzględniana jako dolny poziom kwoty składki kwartalnej: ⎯ banki, w przypadku których kwota składki minimalnej jest wyższa niż kwota wyznaczona zgodnie z ppkt 1, wnoszą składkę w wysokości odpowiadającej składce minimalnej, ⎯ kwoty składek pozostałych banków są wyznaczane zgodnie z ppkt 1, przy czym stawka oraz współczynnik korekty są wyznaczane wyłącznie z uwzględnieniem całkowitych wag ryzyka i środków gwarantowanych tych banków, a podziałowi podlega łączna kwota składek należna w danym kwartale od banków pomniejszona o sumę składek banków wnoszących składki w kwocie minimalnej."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "W przypadku gdy Fundusz dopuszcza wnoszenie składek minimalnych, o których mowa w § 7 rozporządzenia, składki kwartalne są wyznaczane w jeden z dwóch sposobów:"
+            }
+          ],
+          "text": "Obliczenie składek uzależnionych od ryzyka dla każdego banku",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Składki kwartalne na fundusz gwarancyjny banków wnoszone przez poszczególne oddziały banków zagranicznych są obliczane według wzoru: Co (t) = CR(t) × ARWo × CDo (t-1) × μo gdzie: Co (t) = składka kwartalna oddziału banku zagranicznego „i” w kwartale t, CR(t) = stawka (taka sama dla wszystkich oddziałów banków zagranicznych w danym kwartale), ARWo = całkowita waga ryzyka dla oddziału banku zagranicznego „i”, μo = współczynnik korekty (taki sam dla wszystkich oddziałów banków zagranicznych w danym kwartale)."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Stawka jest określana jako iloraz jednej czwartej łącznej kwoty składek i sumy środków gwarantowanych wszystkich banków i oddziałów banków zagranicznych: 0,25 × 𝐶𝐶𝐶𝐶"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Współczynnik korekty 𝐶𝐶𝐶𝐶(𝑡𝑡) (µo) = ∑ jest 𝐶𝐶𝐶𝐶𝐶𝐶 wyznaczany (𝑡𝑡 −1) + według ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 wzoru: (𝑡𝑡−1) ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡−1)"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w przypadku gdy składka minimalna jest uwzględniana jako kwota doliczona do kwoty składki kwartalnej uzależnionej od ryzyka – według wzoru: 𝐶𝐶𝐶𝐶𝐶𝐶(𝑡𝑡)−𝑛𝑛 ×𝑀𝑀𝐶𝐶 gdzie: 𝐶𝐶𝐶𝐶 (t) = 𝑀𝑀𝐶𝐶 +( × 𝐴𝐴𝐶𝐶𝐴𝐴𝐶𝐶 × 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡−1)× µ𝐶𝐶) ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡−1) Co *(t) = składka kwartalna oddziału banku zagranicznego „i” w kwartale t w przypadku stosowania składek minimalnych, n = liczba oddziałów banków zagranicznych, MC = składka minimalna,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w przypadku gdy składka minimalna jest uwzględniana jako dolny poziom kwoty składki kwartalnej: ⎯ oddziały banków zagranicznych, w przypadku których kwota składki minimalnej jest wyższa niż kwota wyznaczona zgodnie z ppkt 1, wnoszą składkę w wysokości odpowiadającej składce minimalnej, ⎯ kwoty składek pozostałych oddziałów banków zagranicznych są wyznaczane zgodnie z ppkt 1, przy czym stawka oraz współczynnik korekty są wyznaczane wyłącznie z uwzględnieniem całkowitych wag ryzyka i środków gwarantowanych tych oddziałów banków zagranicznych, a podziałowi podlega łączna kwota składek należna w danym kwartale od oddziałów banków zagranicznych pomniejszona o sumę składek oddziałów banków zagranicznych wnoszących składki w kwocie minimalnej."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "W przypadku gdy Fundusz μo = ∑ dopuszcza 𝐴𝐴𝐶𝐶𝐴𝐴𝐶𝐶 × wnoszenie 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡−1) składek minimalnych, o których mowa w § 7 rozporządzenia, składki kwartalne są wyznaczane w jeden z dwóch sposobów: B. SZCZEGÓŁOWY SPOSÓB OBLICZANIA SKŁADEK NADZWYCZAJNYCH NALEŻNYCH OD PODMIOTÓW WNOSZĄCYCH SKŁADKI"
+            }
+          ],
+          "text": "Obliczenie składek uzależnionych od ryzyka dla każdego oddziału banku zagranicznego",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przypisanie każdemu podmiotowi wnoszącemu składkę całkowitej wagi ryzyka (ARW) Przypisanie każdemu podmiotowi wnoszącemu składkę całkowitej wagi ryzyka ARW następuje zgodnie z częścią A pkt 1–4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Fundusz ustala łączną kwotę składek nadzwyczajnych należną od banków według wzoru: ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡 −1) gdzie: 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶(𝑡𝑡) = 𝐶𝐶𝐶𝐶𝐶𝐶 × ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡 −1) + ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡 −1) CLNb(t) = łączna kwota składek nadzwyczajnych należna od banków, CLN = łączna kwota składek nadzwyczajnych, CDb (t-1) = środki gwarantowane zgromadzone w banku „i” na koniec kwartału t-1, CDo (t-1) = środki gwarantowane zgromadzone w oddziale banku zagranicznego „i” na koniec kwartału t-1."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Fundusz ustala łączną kwotę składek nadzwyczajnych należną od oddziałów banków zagranicznych według wzoru: gdzie: 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶(𝑡𝑡) = 𝐶𝐶𝐶𝐶𝐶𝐶− 𝐶𝐶𝐶𝐶𝐶𝐶(𝑡𝑡) CLNo(t) = łączna kwota składek należna od oddziałów banków zagranicznych."
+            }
+          ],
+          "text": "Ustalenie łącznych kwot składek nadzwyczajnych należnych odrębnie od banków i oddziałów banków zagranicznych",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Składki nadzwyczajne na fundusz gwarancyjny banków wnoszone przez poszczególne banki są obliczane według wzoru: CNb (t) = CR(t) × [ARWb × (1-U )] × CDb (t-1) × μb gdzie: CNb (t) = składka nadzwyczajna banku „i”, CR(t) = stawka (taka sama dla wszystkich banków), ARWb = całkowita waga ryzyka dla banku „i”, U = procentowy poziom ulgi z tytułu przynależności banku „i” do systemu ochrony instytucjonalnej (IPS). Przyjmuje wartość 80 % dla banków, które w pierwszym dniu kwartału, w którym Rada Funduszu zobowiązała podmioty do wniesienia składek nadzwyczajnych, należały do IPS, oraz wartość 0 dla pozostałych banków, μb = współczynnik korekty (taki sam dla wszystkich banków w danym kwartale)."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Stawka jest określana jako iloraz łącznej kwoty składek nadzwyczajnych (CLN) i sumy środków gwarantowanych wszystkich banków i oddziałów banków zagranicznych: 𝐶𝐶𝐶𝐶𝐶𝐶"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Współczynnik korekty 𝐶𝐶𝐶𝐶(𝑡𝑡) (µb) = ∑ jest 𝐶𝐶𝐶𝐶𝐶𝐶 wyznaczany (𝑡𝑡 −1) + według ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 wzoru: (𝑡𝑡−1) ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡 −1) μb = ∑ 𝐴𝐴𝐶𝐶𝐴𝐴𝐶𝐶 × 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡 −1)"
+            }
+          ],
+          "text": "Obliczenie składek uzależnionych od ryzyka dla każdego banku",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Składki nadzwyczajne na fundusz gwarancyjny banków wnoszone przez poszczególne oddziały banków zagranicznych są obliczane według wzoru: CNo (t) = CR(t) × ARWo × CDo (t-1) × μo gdzie: CNo (t) = składka nadzwyczajna oddziału banku zagranicznego „i”, CR(t) = stawka (taka sama dla wszystkich oddziałów banków zagranicznych), ARWo = całkowita waga ryzyka dla oddziału banku zagranicznego „i”, μo = współczynnik korekty (taki sam dla wszystkich oddziałów banków zagranicznych w danym kwartale)."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Stawka jest określana jako iloraz łącznej kwoty składek nadzwyczajnych i sumy środków gwarantowanych wszystkich banków i oddziałów banków zagranicznych: 𝐶𝐶𝐶𝐶𝐶𝐶"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Współczynnik korekty 𝐶𝐶𝐶𝐶(𝑡𝑡) (µo) = ∑ jest 𝐶𝐶𝐶𝐶𝐶𝐶 wyznaczany (𝑡𝑡 −1) + według ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 wzoru: (𝑡𝑡−1) ∑ 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡−1) μo = ∑ 𝐴𝐴𝐶𝐶𝐴𝐴𝐶𝐶 × 𝐶𝐶𝐶𝐶𝐶𝐶 (𝑡𝑡−1)"
+            }
+          ],
+          "text": "Obliczenie składek uzależnionych od ryzyka dla każdego oddziału banku zagranicznego",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia . Załącznik do rozporządzenia Ministra Finansów z dnia 5 grudnia 2023 r. (Dz. U. poz. …) Załącznik do rozporządzenia Ministra Finansów z dnia 5 grudnia 2023 r. (Dz. U. poz. …) SZCZEGÓŁOWY SPOSÓB OBLICZANIA SKŁADEK NALEŻNYCH SZCZEGÓŁOWY OD PODMIOTÓW SPOSÓB OBLICZANIA WNOSZĄCYCH SKŁADEK SKŁADKI NALEŻNYCH SZCZEGÓŁOWY OD PODMIOTÓW SPOSÓB OBLICZANIA WNOSZĄCYCH SKŁADEK SKŁADKI NALEŻNYCH OD PODMIOTÓW WNOSZĄCYCH SKŁADKI A. SZCZEGÓŁOWY SPOSÓB OBLICZANIA SKŁADEK KWARTALNYCH A. SZCZEGÓŁOWY SPOSÓB OBLICZANIA SKŁADEK KWARTALNYCH NALEŻNYCH OD PODMIOTÓW WNOSZĄCYCH SKŁADKI NALEŻNYCH OD PODMIOTÓW WNOSZĄCYCH SKŁADKI 1. Obliczanie wartości wskaźników ryzyka, 1. Obliczanie wartości wskaźników ryzyka, o których mowa w § 4 ust. 2 i 3 rozporządzenia o których mowa w § 4 ust. 2 i 3 rozporządzenia NAZWA KATEGORIA NAZWA WZÓR/OPIS ZNAK KATEGORIA WSKAŹNIKA WZÓR/OPIS ZNAK WSKAŹNIKA Kapitał Wskaźnik Wskaźnik dźwigni obliczany zgodnie z art. 429 (-) Kapitał Wskaźnik Wskaźnik dźwigni obliczany zgodnie z art. 429 (-) dźwigni rozporządzenia (UE) nr 575/2013 Wyższa dźwigni rozporządzenia (UE) nr 575/2013 Wyższa wartość wartość oznacza oznacza niższe niższe ryzyko ryzyko Kapitał Wskaźnik (-) Kapitał Wskaźnik (-) pokrycia Rzeczywisty poziom współczynnika Wyższa pokrycia Rzeczywisty poziom współczynnika Wyższa kapitałem kapitału podstawowego Tier 1 wartość kapitałem Wymagany kapitału podstawowego poziom współczynnika Tier 1 wartość Wymagany kapitału podstawowego poziom albo współczynnika Tier 1 oznacza albo oznacza kapitału podstawowego Tier 1 niższe niższe Rzeczywisty poziom ryzyko Rzeczywisty poziom ryzyko funduszy własnych Wymagany funduszy własnych poziom Fundusze własne Wymagany funduszy – fundusze własnych poziom własne, o których mowa Fundusze własne funduszy – fundusze własnych własne, o których mowa w art. 4 ust. 1 pkt 118 rozporządzenia (UE) w art. 4 ust. 1 pkt 118 rozporządzenia (UE) nr 575/2013 nr 575/2013 Wymagany poziom współczynnika kapitału Wymagany poziom współczynnika kapitału podstawowego Tier 1 oraz wymagany poziom podstawowego Tier 1 oraz wymagany poziom funduszy własnych odnoszą się do wymogów funduszy własnych odnoszą się do wymogów w zakresie poziomu współczynnika kapitału w zakresie poziomu współczynnika kapitału podstawowego Tier 1 i funduszy własnych instytucji, podstawowego Tier 1 i funduszy własnych instytucji, określonych w art. 92 rozporządzenia (UE) określonych w art. 92 rozporządzenia (UE) nr 575/2013, a także wymogu połączonego bufora, nr 575/2013, a także wymogu połączonego bufora, 1 o którym mowa w art. 55 ust. 4 ustawy z dnia 5 sierpnia 2015 r. o nadzorze makroostrożnościowym nad systemem finansowym i zarządzaniu kryzysowym w systemie finansowym (Dz. U. z 2024 r. poz. 559 oraz z 2025 r. poz. 146), oraz dodatkowego wymogu w zakresie funduszy własnych, określonego przez Komisję Nadzoru Finansowego na podstawie art. 138 ust. 2 pkt 2 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe Kapitał Współczynnik Współczynnik obliczany zgodnie z art. 92 ust. 2 lit. a (-) kapitału rozporządzenia (UE) nr 575/2013 Wyższa podstawowe- wartość go Tier 1 oznacza niższe ryzyko Płynność Wskaźnik Wskaźnik pokrycia wypływów netto obliczany (-) i pokrycia zgodnie z wymogiem, o którym mowa w art. 412 Wyższa finansowanie wypływów rozporządzenia (UE) nr 575/2013 wartość netto (LCR) oznacza niższe ryzyko Płynność Wskaźnik Wskaźnik stabilnego finansowania netto obliczany (-) i stabilnego zgodnie z art. 428a–428az rozporządzenia (UE) Wyższa finansowanie finansowania nr 575/2013 wartość netto (NSFR) oznacza niższe ryzyko Jakość Wskaźnik Wskaźnik jakości kredytów odnosi się do wymogu (+) aktywów jakości określonego w art. 11 ust. 2 lit. g pkt (ii) Wyższa kredytów rozporządzenia wykonawczego Komisji (UE) wartość 2021/451 z dnia 17 grudnia 2020 r. ustanawiającego oznacza wykonawcze standardy techniczne wyższe do celów stosowania rozporządzenia Parlamentu ryzyko Europejskiego i Rady (UE) nr 575/2013 w odniesieniu do sprawozdań nadzorczych instytucji oraz uchylającego rozporządzenie wykonawcze (UE) nr 680/2014 (Dz. Urz. UE L 97 z 19.03.2021, str. 1, Dz. Urz. UE L 136 z 21.04.2021, str. 328, Dz. Urz. UE L 178 z 20.05.2021, str. 29, Dz. Urz. UE L 329 z 22.12.2022, str. 1, Dz. Urz. UE L 2024/855 z 24.04.2024 oraz Dz. Urz. UE L 2024/3117 z 27.12.2024) Model Wskaźnik (+) prowadzenia relacji łącznej Łączna kwota ekspozycji na ryzyko Wyższa działalności kwoty Łączna kwota ekspozycji Aktywa na ogółem ryzyko obliczana wartość i zarządzanie ekspozycji na zgodnie z art. 92 ust. 3 rozporządzenia (UE) oznacza ryzyko do nr 575/2013 wyższe aktywów ryzyko ogółem Model Wskaźnik (+)/(-) prowadzenia stopy zwrotu Wynik netto Wartości działalności z aktywów Aktywa ogółem ujemne i zarządzanie (ROA) oznaczają wyższe ryzyko, przy czym zbyt wysokie wartości mogą oznaczać zwiększone ryzyko Potencjalne Wskaźnik (+) straty relacji Środki gwarantowane Wyższa Funduszu środków Aktywa wolne Aktywa od obciążeń wolne – od aktywa obciążeń wolne od wartość gwarantowa- obciążeń, o których mowa w art. 411 pkt 5 oznacza nych do rozporządzenia (UE) nr 575/2013 wyższe aktywów ryzyko wolnych od obciążeń 2. Przypisanie indywidualnych punktowych ocen ryzyka (IRS) wszystkim wskaźnikom dla każdego podmiotu wnoszącego składkę"
+    }
+  ],
+  "content_hash": "180ad19620171298c27cc28d8566822abdcea33667dc0f9217c5de94cba52f02",
   "eli": "DU/2025/452",
   "metadata": {
     "act_type": "Obwieszczenie",

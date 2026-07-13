@@ -1,7 +1,480 @@
 {
   "address": "WDU20140000471",
-  "articles": [],
-  "content_hash": "79098b27fb8ffe82d08537367b00e4076704e690b69e8a21c76a8c8ff697677b",
+  "articles": [
+    {
+      "content_hash": "f065d58ca4ad6b7629df0e7ef8b5c9257ff86f7ff2717986f21b6bc5813b6537",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Określa się szczegółowe wymagania dotyczące gospodarowania numeracją w publicznych sieciach telekomunikacyjnych, stanowiące załącznik do rozporządzenia."
+    },
+    {
+      "content_hash": "04f54e64de5017f0bef138e6be603238916c4514eb84b6c904369aa9059a2425",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "abonenckiej w stacjonarnej publicznej sieci telekomunikacyjnej, w której świadczone są publicznie dostępne usługi telefoniczne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "abonenckiej w ruchomej publicznej sieci telekomunikacyjnej, w której świadczone są publicznie dostępne usługi telefoniczne, w tym do wyróżników sieci;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "skróconej, obejmującej numery abonenckich usług specjalnych, zwane dalej numerami „AUS”, i zharmonizowane europejskie numery skrócone (Harmonised European Short Codes), zwane dalej numerami „HESC”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dostępu do radiowych sieci przywoławczych, zwanej dalej „SP”;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dostępu dostawcy usług, świadczącego usługi przez numer dostępu lub w drodze preselekcji, zwanej dalej „NDS”;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dostępu do sieci teleinformatycznych, zwanej dalej „NDSI”;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "dostępu do usług sieci inteligentnych, zwanej dalej „NDIN”;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "rutingowej, służącej realizacji uprawnień abonentów do przeniesienia przydzielonego numeru, zwanej dalej „NR NP”;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "dostępu do resortowych sieci telekomunikacyjnych jednostek organizacyjnych podmiotów wymienionych w art. 4 pkt 1, 2, 4 i 8 ustawy z dnia 16 lipca 2004 r. − Prawo telekomunikacyjne w zakresie wyróżników AB;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "dostępu do sieci transmisji danych z komutacją pakietów w zakresie numeracji (Data Network Identification Code, zwanej dalej „DNIC”, oraz Private Data Network Identification Code, zwanej dalej „PNIC”), służącej do identyfikacji publicznych oraz prywatnych sieci transmisji danych;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "dla punktów sygnalizacyjnych będących węzłami sieci sygnalizacyjnej, które wysyłają, odbierają lub transferują informacje sygnalizacyjne (International Signalling Point Code, zwanej dalej „ISPC”, oraz National Signalling Point Code, zwanej dalej „NSPC”);"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "dla zamkniętej grupy użytkowników (Closed User Group), zwanej dalej „CUG”;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "dla identyfikacji sieci ruchomych (Mobile Network Code), zwanej dalej „MNC”;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "dla identyfikacji sieci ATM."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "minimalny przydzielony blok numerów, zwanych dalej „NN”, powinien składać się z 1000 NN o tych samych cyfrach SPQM, gdzie symbole literowe SPQM oznaczają początkowe cyfry przydzielonego bloku numerów, przy czym symbolowi literowemu „M” odpowiada 1000 NN;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przydzielony zakres numeracji powinien stanowić wielokrotność 1000 NN."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją abonencką w stacjonarnej publicznej sieci telekomunikacyjnej, w której świadczone są publicznie dostępne usługi telefoniczne:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przydziela się wskaźnik (wyróżnik) sieci od 2 do 5 cyfr, wraz z pełnym zakresem numeracji objętej tym wskaźnikiem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stosuje się jednolitą 9-cyfrową numerację krajową abonentów o formacie ABSPQMCDU, gdzie symbole literowe oznaczają kolejne cyfry w numerze krajowym zakończenia sieci;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "minimalny przydzielony blok numerów powinien składać się ze 100 000 NN o tych samych cyfrach ABSP;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przydzielony zakres numeracji powinien stanowić wielokrotność 100 000 NN;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dopuszcza się przydzielanie bloków n x 10 000 NN podmiotowi świadczącemu usługi telekomunikacyjne w ruchomej publicznej sieci telekomunikacyjnej, nieposiadającemu własnej infrastruktury radiowej."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją abonencką w ruchomej publicznej sieci telekomunikacyjnej, w której świadczone są publicznie dostępne usługi telefoniczne:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numery strefowe AUS przydziela się podmiotowi dostarczającemu stacjonarną publiczną sieć telekomunikacyjną, w której świadczone są publicznie dostępne usługi telefoniczne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numery HESC o formacie 116CDU przydziela się przedsiębiorcy telekomunikacyjnemu w celu świadczenia zharmonizowanych usług o walorze społecznym, na zasadach określonych w decyzji Komisji z dnia 15 lutego 2007 r. w sprawie rezerwacji krajowego zakresu numeracyjnego zaczynającego się na „116” na potrzeby zharmonizowanych usług o walorze społecznym, zgodnie z wykazem zawartym w załączniku do tej decyzji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numery HESC o formacie 118CDU przydziela się przedsiębiorcy telekomunikacyjnemu w celu świadczenia usługi informacji o numerach;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numeracja skrócona może być przydzielana i udostępniana jedynie w celu świadczenia usług całodobowo."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją skróconą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Numery SP przydziela się podmiotowi dostarczającemu radiową sieć przywoławczą.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dostawcy usług, będącemu jednocześnie operatorem, który świadczy usługi na obszarze całego kraju w publicznych sieciach telekomunikacyjnych, w których świadczone są publicznie dostępne usługi telefoniczne, przydziela się 4-cyfrowy lub 5-cyfrowy numer NDS;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dostawcy usług, który wykorzystuje infrastrukturę telekomunikacyjną operatorów w celu świadczenia usług na obszarze całego kraju w publicznych sieciach telekomunikacyjnych, w których świadczone są publicznie dostępne usługi telefoniczne, przydziela się 5-cyfrowy numer NDS."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją NDS:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiotowi świadczącemu usługi zapewnienia dostępu do sieci teleinformatycznych, w tym do Internetu, realizowane za pomocą łączy komutowanych, dla użytkowników publicznych sieci telekomunikacyjnych, w których świadczone są publicznie dostępne usługi telefoniczne, przydziela się nie więcej niż dwa numery NDSI, z zastrzeżeniem pkt 2;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "świadczenia usług telekomunikacyjnych wymagających oddzielnych wiązek łączy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "świadczenia usług telekomunikacyjnych zaliczanych i rozliczanych odmiennie od innych usług."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podmiotowi, o którym mowa w pkt 1, mogą być przydzielone dodatkowe numery NDSI, w szczególności w celu:"
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją NDSI:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numerację NDIN przydziela się przedsiębiorcy telekomunikacyjnemu, który świadczy usługi na terenie całego kraju;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "minimalny przydzielony blok numerów NDIN powinien składać się z 1000 numerów o tych samych cyfrach ABSPQM;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przydzielone numery NDIN powinny stanowić wielokrotność minimalnego bloku numerów."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją NDIN:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer NR NP przydziela się podmiotowi świadczącemu publicznie dostępne usługi telefoniczne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "do obsługi numerów geograficznych przydziela się jeden numer NR NP identyfikujący centralę telefoniczną lub inny węzeł sieci telekomunikacyjnej obsługujący grupę logicznie połączonych central właściwych dla lokalizacji, w której abonent z przeniesionym numerem został przyłączony do publicznej sieci telekomunikacyjnej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "do obsługi numerów niegeograficznych przydziela się jeden numer NR NP identyfikujący sieć telekomunikacyjną."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją NR NP:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Wyróżniki AB resortowych sieci telekomunikacyjnych jednostek organizacyjnych podmiotów wymienionych w art. 4 pkt 1, 2, 4 i 8 ustawy z dnia 16 lipca 2004 r. − Prawo telekomunikacyjne przydziela Prezes Urzędu Komunikacji Elektronicznej na wniosek tych podmiotów z zakresu numeracji wskazanej w planie numeracji krajowej (PNK).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiotowi dostarczającemu sieć transmisji danych z komutacją pakietów przydziela się 4-cyfrowy kod identyfikacji publicznej sieci teleinformatycznej DNIC, gdzie pierwsze 3 cyfry stanowią kod kraju (260 − dla Rzeczypospolitej Polskiej), natomiast ostatnia cyfra określa kod konkretnej sieci w danym kraju;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla sieci transmisji danych z komutacją pakietów niebędących publicznymi sieciami telekomunikacyjnymi dołączonych do sieci publicznych przydzielany jest kod identyfikacji sieci teleinformatycznej PNIC, składający się z sekwencji od 2 do 6 cyfr."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją dostępu do sieci transmisji danych z komutacją pakietów w zakresie numeracji DNIC oraz PNIC, służącej do identyfikacji publicznych oraz prywatnych sieci transmisji danych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przydziela się międzynarodowy kod punktu sygnalizacyjnego ISPC z zachowaniem reguły przydziału jednego kodu do identyfikacji jednego punktu sygnalizacyjnego. Format ISPC stanowi 14-bitowy kod binarny. Reprezentację dziesiętną tego kodu stanowią trzy liczby, pierwsza 1-cyfrowa z zakresu od 0 do 7, druga 3-cyfrowa z zakresu od 000 do 255 oraz trzecia 1-cyfrowa z zakresu od 0 do 7. Pierwsze dwie liczby identyfikują kod sieci sygnalizacyjnej na określonym obszarze, natomiast ostatnia liczba określa konkretny punkt sygnalizacyjny dołączony do tej sieci;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przydziela się krajowy kod punktu sygnalizacyjnego NSPC do identyfikacji elementów krajowej sieci sygnalizacyjnej. Format NSPC stanowi 14-bitowy kod binarny. Reprezentację dziesiętną kodu stanowią dwie liczby. Pierwsza 3-cyfrowa liczba określona jest przez 7 najbardziej znaczących bitów kodu i identyfikuje konkretną krajową sieć sygnalizacyjną, natomiast druga 3-cyfrowa liczba określona przez pozostałe 7 bitów identyfikuje konkretny punkt sygnalizacyjny dołączony do tej sieci."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją dla punktów sygnalizacyjnych będących węzłami sieci sygnalizacyjnej, które wysyłają, odbierają lub transferują informacje sygnalizacyjne ISPC oraz NSPC:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w polu informacyjnym sygnalizacji, w części dotyczącej kodów dla zamkniętej grupy użytkowników (CUG) pierwsze dwa oktety określają rodzaj sieci i kod kraju, stąd uwzględniając kod Rzeczypospolitej Polskiej CC = 48, ustala się reprezentację dziesiętną dwóch pierwszych oktetów jako 0480;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przydziela się liczbę bitów w 3 i 4 oktecie pola parametrów dla CUG zależną od ilości numerów CUG z wniosku o ich przydział."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją dla zamkniętej grupy użytkowników (CUG):",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiotowi dostarczającemu ruchomą publiczną sieć telekomunikacyjną przydziela się 2 lub 3-cyfrowy kod sieci ruchomej (MNC), który poprzedzony jest 3-cyfrowym Mobile Country Code, zwany dalej „MCC” (dla Rzeczypospolitej Polskiej MCC = 260). Oba kody MCC + MNC stanowią element numeru International Mobile Subscriber Identity – IMSI będącego indywidualnym identyfikatorem każdego abonenta sieci ruchomych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "4-cyfrowe kody MNC przydziela się dla sieci ruchomych typu trankingowego zgodnie ze standardem telekomunikacyjnym TETRA."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie numeracją dla identyfikacji sieci ruchomej (MNC):",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "15",
+          "label": "15.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przydziela się 4-cyfrowy kod sieci ATM umieszczany w czterech pierwszych półoktetach części Higher Order Domain Specific Part (HO–DSP) pola adresowego typu Network Service Access Point (NSAP) identyfikującego elementy dołączone do sieci ATM, przy czym identyfikator formatu AFI (Authority and Format Identifier) ma wartość równą 45;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dwie pierwsze cyfry numeru międzynarodowego E.164 umieszczonego w polu Initial Domain Identifier (IDI) powinny odpowiadać kodowi kraju."
+            }
+          ],
+          "text": "Wymagania, jakim powinno odpowiadać gospodarowanie kodami sieci ATM:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "16",
+          "label": "16.",
+          "points": [],
+          "text": "Cofnięcie przydziału numeracji może dotyczyć minimalnych bloków przydzielonych zgodnie z wymaganiami dla odpowiedniego rodzaju numeracji lub ich wielokrotności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Administracji i Cyfryzacji: R. Trzaskowski SZCZEGÓŁOWE WYMAGANIA DOTYCZĄCE GOSPODAROWANIA NUMERACJĄ W PUBLICZNYCH SIECIACH TELEKOMUNIKACYJNYCH 1. Szczegółowe wymagania dotyczące gospodarowania numeracją w publicznych sieciach telekomunikacyjnych stosuje się do numeracji:"
+    }
+  ],
+  "content_hash": "c69205459f68ac1a2c5cc6c629f9484cea087bf2b51fc3800af740c7b70820a8",
   "eli": "DU/2014/471",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +490,7 @@
     "pos": 471,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

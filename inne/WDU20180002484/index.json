@@ -1,7 +1,274 @@
 {
   "address": "WDU20180002484",
-  "articles": [],
-  "content_hash": "11027e1e7ec36ea57a7d59e18b2d3fdb8f24d4299bb3977ad0a6fc70b77629df",
+  "articles": [
+    {
+      "content_hash": "4ac3fb6f0b85839c9b79b2eff8bd76e0247b7d33046db7d7b27ac61cb19f300d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tryb rejestracji danych w rejestrze PESEL oraz w rejestrach mieszkańców;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tryb przekazywania danych pomiędzy rejestrami mieszkańców a rejestrem PESEL;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "tryb postępowania wyjaśniającego i usuwania niezgodności danych zawartych w rejestrze PESEL oraz w rejestrach mieszkańców z posiadanymi dokumentami lub stanem faktycznym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób zapisu i gromadzenia w rejestrze PESEL oraz w rejestrach mieszkańców danych o imionach i nazwiskach cudzoziemców."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepis ogólny"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "06097cf8eed8f14d8b49e2b81a7eca0cee43fb4e29a0c9097b2367ddce3f0242",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Tryb rejestracji danych w rejestrze PESEL oraz w rejestrach mieszkańców oraz tryb przekazywania danych pomiędzy rejestrami mieszkańców a rejestrem PESEL"
+      ],
+      "text": "Rejestracji danych w rejestrze PESEL oraz w rejestrach mieszkańców dokonuje się wielkimi literami. Dopuszcza się rejestrację danych dotyczących numeru domu małą literą."
+    },
+    {
+      "content_hash": "bcf006b750a2ea2c26e734b400b75237cc6b5061b0eb483529a7a94720c9af1a",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Tryb rejestracji danych w rejestrze PESEL oraz w rejestrach mieszkańców oraz tryb przekazywania danych pomiędzy rejestrami mieszkańców a rejestrem PESEL"
+      ],
+      "text": "Rejestracji danych w rejestrze PESEL dokonuje się bezpośrednio, w trybie teletransmisji, chyba że przekazywanie określonych danych do rejestru PESEL następuje w trybie określonym w art. 10 ust. 2 ustawy z dnia 24 września 2010 r. o ewidencji ludności, zwanej dalej „ustawą”. Rejestr PESEL przekazuje zwrotnie potwierdzenie zarejestrowania tych danych."
+    },
+    {
+      "content_hash": "52871e88c2431c3972b1ea4d98a0d7b6b8938ffd89ef694c0196f82fb60afa3b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Tryb rejestracji danych w rejestrze PESEL oraz w rejestrach mieszkańców oraz tryb przekazywania danych pomiędzy rejestrami mieszkańców a rejestrem PESEL"
+      ],
+      "text": "Przekazywanie danych z rejestru PESEL do rejestrów mieszkańców następuje niezwłocznie, nie później jednak niż w ciągu dwóch dni roboczych, w trybie teletransmisji."
+    },
+    {
+      "content_hash": "b7bdeccb790e8aa0d9516fdb51f6f2b069f15af25f642f8bdb32fb2729c2caf5",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rejestr PESEL przekazuje dane, zarejestrowane przez organy, o których mowa w art. 10 ust. 1 ustawy, do rejestrów mieszkańców właściwych ze względu na aktualne miejsce zameldowania na pobyt stały i czasowy osoby, a w przypadku braku zameldowania na pobyt stały – do rejestrów mieszkańców właściwych ze względu na ostatnie miejsce zameldowania na pobyt stały osoby.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy osoba nie była nigdy zameldowana na pobyt stały na terytorium Rzeczypospolitej Polskiej, rejestr PESEL przekazuje zarejestrowane dane, o których mowa w art. 8 ustawy, do rejestrów mieszkańców właściwych ze względu na ostatnie miejsce zameldowania na pobyt czasowy osoby.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy osoba nie była nigdy zameldowana na pobyt stały lub czasowy na terytorium Rzeczypospolitej Polskiej, rejestr PESEL nie przekazuje zarejestrowanych danych, o których mowa w art. 8 ustawy, do rejestrów mieszkańców.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w art. 34 ust. 3 ustawy, po zarejestrowaniu przez organ w rejestrze PESEL danych o wymeldowaniu, zarejestrowane dane z rejestru PESEL są przekazywane do rejestrów mieszkańców właściwych ze względu na poprzednie miejsce zameldowania na pobyt stały i czasowy osoby.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Tryb rejestracji danych w rejestrze PESEL oraz w rejestrach mieszkańców oraz tryb przekazywania danych pomiędzy rejestrami mieszkańców a rejestrem PESEL"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8ae033a8c8475d695510022d5e69d2f7f89734a760b6d076d8be04c71367f14f",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Tryb rejestracji danych w rejestrze PESEL oraz w rejestrach mieszkańców oraz tryb przekazywania danych pomiędzy rejestrami mieszkańców a rejestrem PESEL"
+      ],
+      "text": "Agencja Bezpieczeństwa Wewnętrznego stosuje tryb określony w § 3 do rejestracji danych niezbędnych do sporządzania i wydawania dokumentów, o których mowa w art. 35 ust. 4 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2018 r. poz. 2387, 2245 i 2399), zapewniając ochronę informacji niejawnych oraz realizację obowiązków administratora danych zawartych w rejestrze PESEL."
+    },
+    {
+      "content_hash": "a31a84ba1952930372083bb73acd9516fc7b36a9a00e31ce623b6ec9fb468a0a",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Postępowanie wyjaśniające i usuwanie niezgodności danych zawartych w rejestrze PESEL oraz w rejestrach mieszkańców"
+      ],
+      "text": "W przypadku braku możliwości usunięcia niezgodności danych w rejestrze PESEL przez organ zgodnie ze swoją właściwością, organ wszczyna postępowanie wyjaśniające."
+    },
+    {
+      "content_hash": "e461ef4f2aa777e30f6b6a6d8830790e680cbd20015e028e0d4dbd9593da1a14",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zawiadomienie, o którym mowa w art. 11 ust. 2 ustawy, kieruje się niezwłocznie, z wykorzystaniem środków komunikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po usunięciu niezgodności organ właściwy do rejestracji danych na podstawie art. 10 ust. 1 ustawy przesyła potwierdzenie usunięcia niezgodności danych w rejestrze PESEL do organu, od którego otrzymał zawiadomienie, z wykorzystaniem środków komunikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Postępowanie wyjaśniające i usuwanie niezgodności danych zawartych w rejestrze PESEL oraz w rejestrach mieszkańców"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "179acb66a8220fde96e6d0fcaf18a668054507501a268bb9614571101c398217",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Usuwanie niezgodności danych w rejestrze PESEL następuje niezwłocznie po zakończeniu postępowania wyjaśniającego, w trybie określonym w § 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Usuwanie niezgodności danych w rejestrach mieszkańców następuje przez przekazanie zaktualizowanych danych z rejestru PESEL do właściwego rejestru mieszkańców, w trybie określonym w § 4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Postępowanie wyjaśniające i usuwanie niezgodności danych zawartych w rejestrze PESEL oraz w rejestrach mieszkańców"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2f2a133ad6825b715ce814213b5ba72de1832a09f8e61e7279b24d2a29f58831",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zawiadomienie o sposobie załatwienia sprawy, o którym mowa w art. 11 ust. 4 ustawy, zawiera w szczególności informację o działaniach podjętych w związku z usunięciem niezgodności i o wyniku postępowania wyjaśniającego, a w przypadku postępowania wyjaśniającego wszczętego z urzędu, także datę jego wszczęcia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku postępowania wszczętego na wniosek, zawiadomienie jest przekazywane wnioskodawcy niezwłocznie po zakończeniu postępowania, zgodnie z formą, jaką wnioskodawca określił we wniosku. Jeżeli wnioskodawca nie określił formy otrzymania zawiadomienia, zawiadomienie jest przekazywane zgodnie z formą, w jakiej wniosek wpłynął do organu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Postępowanie wyjaśniające i usuwanie niezgodności danych zawartych w rejestrze PESEL oraz w rejestrach mieszkańców"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9bf14c5ab7040f4cf1d520f62200c15dc695dbd546a98763b39af61e7efd5b9a",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Imię (imiona) i nazwisko cudzoziemca urodzonego na terytorium Rzeczypospolitej Polskiej są zapisywane w rejestrze PESEL oraz w rejestrach mieszkańców zgodnie z pisownią wynikającą z aktu urodzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku innym niż opisany w ust. 1, imię (imiona) i nazwisko cudzoziemca są zapisywane w rejestrze PESEL oraz w rejestrach mieszkańców w pisowni oryginalnej opartej na alfabecie łacińskim, na podstawie danych zawartych w dokumencie podróży lub innym dokumencie potwierdzającym tożsamość i obywatelstwo cudzoziemca.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Sposób zapisu i gromadzenia w rejestrze PESEL oraz w rejestrach mieszkańców danych o imionach i nazwiskach cudzoziemców"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "31580baf7c92d6d1cf46134a87b6449ce3b34fabf08225db7f2b258de0fd60df",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób zapisu i gromadzenia w rejestrze PESEL oraz w rejestrach mieszkańców danych o imionach i nazwiskach cudzoziemców"
+      ],
+      "text": "Jeżeli w zapisie imienia (imion) albo nazwiska cudzoziemca występują różnice między jego dokumentem podróży lub innym dokumentem potwierdzającym tożsamość i obywatelstwo a sporządzonymi dla niego polskimi aktami stanu cywilnego, dane te są zapisywane w rejestrze PESEL oraz w rejestrach mieszkańców równorzędnie na podstawie zarówno dokumentu podróży lub innego dokumentu potwierdzającego tożsamość i obywatelstwo, jak i aktów stanu cywilnego."
+    },
+    {
+      "content_hash": "89cedf15e3a01ee4c1432f560221d9525b5a3821142cf031d092173aaf5705f8",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Sposób zapisu i gromadzenia w rejestrze PESEL oraz w rejestrach mieszkańców danych o imionach i nazwiskach cudzoziemców"
+      ],
+      "text": "Do rejestracji nazwiska cudzoziemca, który w wyniku zawarcia związku małżeńskiego przyjął nazwisko małżonka lub połączył dotychczasowe nazwisko z dotychczasowym nazwiskiem małżonka, stosuje się art. 10 ust. 6 ustawy."
+    },
+    {
+      "content_hash": "61987567f783b83ecfa3bd93ffc9821b8543dd0d4f57d005cd3b27cf3f7b536d",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2019 r. Minister Cyfryzacji: M. Zagórski"
+    }
+  ],
+  "content_hash": "cfaf5b9abeaf9305884a8744c8a9592a697ac9eedd357683d0de28b313972bd4",
   "eli": "DU/2018/2484",
   "metadata": {
     "act_type": "Rozporządzenie",

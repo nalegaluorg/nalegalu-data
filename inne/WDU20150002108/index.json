@@ -1,7 +1,535 @@
 {
   "address": "WDU20150002108",
-  "articles": [],
-  "content_hash": "9989ce91a744affe4935d29ef0b21278b39d069653c5df6631442af0a13233b7",
+  "articles": [
+    {
+      "content_hash": "ac9c07e6559a34de39c8bd21d5e7a156c59eea2a353354969f906481e1e75fa9",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa tryb zawierania umów w celu realizacji zadań z zakresu ochrony zdrowia publicznego przed zakażeniami i chorobami zakaźnymi, o których mowa w art. 42 ust. 2 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi, zwanej dalej „ustawą”, oraz sposób ich finansowania."
+    },
+    {
+      "content_hash": "3cdea878588e33958f6b44af2e7efbc1d6a3e18d2967d8fe80f4e605f233ed45",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zawieranie umów w celu realizacji zadań z zakresu ochrony zdrowia publicznego przed zakażeniami i chorobami zakaźnymi, o których mowa w art. 42 ust. 2 ustawy, zwanych dalej „umowami”, odbywa się po przeprowadzeniu postępowania w trybie konkursu ofert.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1a",
+          "label": "1a.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "potwierdzenia przez Głównego Inspektora Sanitarnego zaistnienia ryzyka zawleczenia na terytorium Rzeczypospolitej Polskiej choroby szczególnie niebezpiecznej i wysoce zakaźnej,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wystąpienia na terytorium Rzeczypospolitej Polskiej zakażenia, podejrzenia zachorowania lub zachorowania na chorobę szczególnie niebezpieczną i wysoce zakaźną,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wystąpienia na terytorium Rzeczypospolitej Polskiej zagrożenia epidemicznego lub epidemii choroby zakaźnej,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ogłoszenia przez Światową Organizację Zdrowia, zgodnie z międzynarodowymi przepisami zdrowotnymi, sytuacji zagrożenia zdrowia publicznego o znaczeniu międzynarodowym – minister właściwy do spraw zdrowia zawiera umowy z wyznaczonymi przez siebie podmiotami spośród podmiotów, o których mowa w art. 42 ust. 1 ustawy."
+            }
+          ],
+          "text": "W przypadku:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do konkursu ofert, o którym mowa w ust. 1, mogą przystępować podmioty, o których mowa w art. 42 ust. 1 ustawy, zwane dalej „oferentami”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bd63f1d688cbf86348df4af516c5e2ed2180b265b10a9d7ee9aac52bca1adb70",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Konkurs ofert przeprowadza minister właściwy do spraw zdrowia albo wskazana przez niego i podległa mu państwowa jednostka budżetowa właściwa w sprawach udzielania zamówień publicznych na dostawy, usługi lub roboty budowlane z zakresu ochrony zdrowia, zwana dalej „państwową jednostką budżetową”."
+    },
+    {
+      "content_hash": "980086f091f0e370a287964f33700dc3f5853c4054fd12b509e5fcf4a025d20e",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu przeprowadzenia konkursu ofert minister właściwy do spraw zdrowia albo kierownik państwowej jednostki budżetowej zamieszcza na tablicy ogłoszeń w siedzibie i na stronie internetowej urzędu zapewniającego obsługę ministra właściwego do spraw zdrowia ogłoszenie o przeprowadzeniu konkursu ofert.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę zamawiającego i adres siedziby;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zadań, które będą przedmiotem umowy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "trybu i miejsca realizacji zadań, które będą przedmiotem umowy;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przedmiot zamówienia, przez wskazanie:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wymagane dane identyfikujące oferenta;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rodzaj dokumentów i danych, jakie powinien złożyć oferent;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "warunki wymagane od oferentów, w tym kwalifikacje zawodowe i techniczne, jakie muszą spełniać;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "okres, na jaki zostanie zawarta umowa;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "termin składania ofert;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "kryteria oceny ofert;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "informacje o miejscu i terminie rozstrzygnięcia konkursu ofert."
+            }
+          ],
+          "text": "W ogłoszeniu, o którym mowa w ust. 1, określa się w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przedmiot zamówienia, o którym mowa w ust. 2 pkt 2, opisuje się w sposób jednoznaczny i wyczerpujący, uwzględniając wszystkie wymagania i okoliczności mogące mieć wpływ na sporządzenie oferty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku konkursu ofert na realizację zadań z zakresu ochrony zdrowia publicznego przed zakażeniami i chorobami zakaźnymi, o których mowa w art. 42 ust. 2 ustawy, które są usługami medycznymi w rozumieniu załącznika II B do dyrektywy 2004/18/WE Parlamentu Europejskiego i Rady z dnia 31 marca 2004 r. w sprawie koordynacji procedur udzielania zamówień publicznych na roboty budowlane, dostawy i usługi (Dz. Urz. UE L 134 z 30.04.2004, str. 114; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 6, t. 7, str. 132), do opisu przedmiotu zamówienia stosuje się odpowiednio art. 29 ust. 1‒3, art. 30 ust. 1‒6 i art. 31 ust. 1‒3 ustawy z dnia 29 stycznia 2004 r. ‒ Prawo zamówień publicznych (Dz. U. z 2013 r. poz. 907, z późn. zm. ) oraz przepisy wykonawcze wydane na podstawie art. 31 ust. 4 tej ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Oferenci składają oferty w formie pisemnej, w terminie określonym w ogłoszeniu, o którym mowa w ust. 1. Termin ten nie może być krótszy niż 14 dni. O zachowaniu terminu decyduje data wpływu oferty do urzędu zapewniającego obsługę ministra właściwego do spraw zdrowia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "be39e76751e9364f9c15e85ef3662b88896b8185809536e3efc3a58e2d3b6e24",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu przeprowadzenia konkursu ofert minister właściwy do spraw zdrowia albo kierownik państwowej jednostki budżetowej powołuje komisję i określa regulamin komisji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W skład komisji wchodzą osoby posiadające kwalifikacje, wiedzę i doświadczenie w zakresie specyfiki zawieranej umowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d880ae2ba393589d72b15e9f9ce102eae64ac063eae6871833a54ad384e55e71",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konkurs ofert składa się z części jawnej i niejawnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stwierdza prawidłowość ogłoszenia o przeprowadzeniu konkursu ofert oraz liczbę złożonych ofert;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "otwiera oferty i ustala, które z nich spełniają warunki formalne, o których mowa w § 4 ust. 2 pkt 3‒6;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przyjmuje do protokołu zgłoszone przez oferentów oświadczenia."
+            }
+          ],
+          "text": "W części jawnej konkursu ofert komisja w obecności oferentów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wybiera ofertę lub większą liczbę ofert, które zapewniają realizację przedmiotu zamówienia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nie dokonuje wyboru żadnej oferty, jeżeli nie wynika z nich możliwość prawidłowej realizacji przedmiotu zamówienia."
+            }
+          ],
+          "text": "W części niejawnej konkursu ofert komisja, na podstawie kryteriów, o których mowa w § 4 ust. 2 pkt 8:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7e824e3806cab62e8bd4060a9d89a08147995fce88a55ddbc5b4d5323a7a4bfe",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "złożoną po terminie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jeżeli nie spełnia wymaganych warunków określonych w ogłoszeniu, o którym mowa w § 4 ust. 1."
+            }
+          ],
+          "text": "Komisja odrzuca ofertę:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy oferent nie przedstawił wszystkich wymaganych dokumentów lub gdy oferta zawiera braki formalne, komisja wzywa oferenta do usunięcia tych braków, w terminie 7 dni od dnia otrzymania wezwania, pod rygorem odrzucenia oferty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy w toku konkursu ofert wpłynęła tylko jedna oferta niepodlegająca odrzuceniu, komisja może przyjąć tę ofertę, jeżeli z okoliczności wynika, że na ogłoszony ponownie na tych samych warunkach konkurs ofert nie wpłynie więcej ofert.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Komisja sporządza protokół z przebiegu przeprowadzonego konkursu ofert zawierający propozycję rozstrzygnięcia i przedstawia go ministrowi właściwemu do spraw zdrowia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku gdy konkurs ofert prowadzi komisja powołana przez kierownika państwowej jednostki budżetowej, protokół, o którym mowa w ust. 4, jest przedstawiany ministrowi właściwemu do spraw zdrowia przez kierownika tej jednostki.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d38d4168468b38ec993f3077c8fc07d5fcdd2120b147c33989c26372145b1f46",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nie wpłynęła żadna oferta;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odrzucono wszystkie oferty;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kwota najkorzystniejszej oferty przewyższa kwotę, którą minister właściwy do spraw zdrowia może przeznaczyć na finansowanie umowy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nastąpiła istotna zmiana okoliczności powodująca, że prowadzenie postępowania lub zawarcie umowy nie leży w interesie publicznym, czego nie można było wcześniej przewidzieć."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Minister właściwy do spraw zdrowia unieważnia konkurs ofert, jeżeli:"
+    },
+    {
+      "content_hash": "91e6f8feba755d58d7041d3edb5380127a498325b0d7ad5b80fe79f3d5884318",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli nie nastąpiło unieważnienie konkursu ofert, minister właściwy do spraw zdrowia ogłasza o rozstrzygnięciu konkursu ofert.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Ogłoszenie o rozstrzygnięciu konkursu ofert zamieszcza się na tablicy ogłoszeń w siedzibie i na stronie internetowej urzędu zapewniającego obsługę ministra właściwego do spraw zdrowia w terminie 5 dni od dnia zakończenia konkursu ofert.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Ogłoszenie, o którym mowa w ust. 2, zawiera nazwę (firmę) albo imię i nazwisko oraz siedzibę albo miejsce zamieszkania i adres oferenta, który został wybrany, oraz uzasadnienie wyboru oferty.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4678612a2884f03a0a33beb23e862755496c2a3bd43319bfc637a3fbbe430cdf",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Oferent biorący udział w konkursie ofert może wnieść do ministra właściwego do spraw zdrowia, w terminie 7 dni od dnia ogłoszenia o rozstrzygnięciu konkursu, odwołanie dotyczące rozstrzygnięcia konkursu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku unieważnienia konkursu ofert odwołanie, o którym mowa w ust. 1, nie przysługuje.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Odwołanie, o którym mowa w ust. 1, wniesione po terminie nie podlega rozpatrzeniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Odwołanie, o którym mowa w ust. 1, jest rozpatrywane w terminie 7 dni od dnia jego otrzymania. Wniesienie odwołania wstrzymuje zawarcie umowy do czasu jego rozpatrzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Po rozpatrzeniu odwołania, o którym mowa w ust. 1, minister właściwy do spraw zdrowia uwzględnia lub odrzuca odwołanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Rozstrzygnięcie, o którym mowa w ust. 5, jest zamieszczane, w terminie 5 dni od dnia jego podjęcia, na tablicy ogłoszeń w siedzibie i na stronie internetowej urzędu zapewniającego obsługę ministra właściwego do spraw zdrowia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W przypadku uwzględnienia odwołania oferenta ponownie przeprowadza się postępowanie konkursowe.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bacde1b8ab2696504c67b779c9a75f751c04c9c6757dddff750e3867a48b65e4",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku konkursu ofert na realizację zadań z zakresu ochrony zdrowia publicznego przed zakażeniami i chorobami zakaźnymi, o których mowa w art. 42 ust. 2 ustawy, które są usługami medycznymi w rozumieniu załącznika II B do dyrektywy 2004/18/WE Parlamentu Europejskiego i Rady z dnia 31 marca 2004 r. w sprawie koordynacji procedur udzielania zamówień publicznych na roboty budowlane, dostawy i usługi, stosuje się odpowiednio art. 95 ustawy z dnia 29 stycznia 2004 r. ‒ Prawo zamówień publicznych."
+    },
+    {
+      "content_hash": "fa6232bfbffc5aa6f195091db88d41dc3b01624da238f653d00fd6b192ebef32",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zadania z zakresu ochrony zdrowia publicznego przed zakażeniami i chorobami zakaźnymi, o których mowa w art. 42 ust. 2 ustawy, określone w umowie, są finansowane na podstawie faktury lub rachunku i miesięcznego zestawienia zawierającego w szczególności ilość, rodzaj oraz datę podjętych działań lub realizacji zadań.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Fakturę lub rachunek, o których mowa w ust. 1, wystawia się na ogólną kwotę za wszystkie podjęte działania lub zrealizowane zadania wymienione w załączonym do niej zestawieniu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "45faa442f7c8de3e5928ee6463266718278db0773827b77e271ac9c5cf91cedf",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozliczenie umów i przekazanie środków finansowych za ich realizację następuje w terminie 30 dni od dnia zatwierdzenia dokumentów, o których mowa w § 12."
+    },
+    {
+      "content_hash": "bc6f1eecc0ed498684ac74e9ade8800e6bdc28560bf67cc67c2866ae240d4e77",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia ."
+    }
+  ],
+  "content_hash": "8ce4c10837327262bc864ba71b72ec19a5c6ed242f00409ad2f11d0b8044484b",
   "eli": "DU/2015/2108",
   "metadata": {
     "act_type": "Obwieszczenie",
@@ -17,7 +545,7 @@
     "pos": 2108,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "eli-html",
+    "source": "pdf",
     "status": "obowiązujący",
     "text_type": null,
     "valid_from": null,

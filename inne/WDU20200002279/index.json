@@ -1,7 +1,929 @@
 {
   "address": "WDU20200002279",
-  "articles": [],
-  "content_hash": "7f76e34501eae4eaa328fcb794ee4979456e484f4ac19d5e28a33fbe19222b77",
+  "articles": [
+    {
+      "content_hash": "1166cc6b09304ec38982aad554c3bd5744b8ed09cfb775e94e0b52674d9f8e97",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "metody i zakres dokonywania oceny poziomów substancji w powietrzu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wymagania dotyczące jakości pomiarów i innych metod oceny jakości powietrza, w tym modelowania matematyczne go transportu i przemian substancji w powietrzu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "górne i dolne progi oszacowania dla niektórych substancji w powietrzu oraz dopuszczalną częstość ich przekraczania;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakresy wymaganych pomiarów, z podziałem na pomiary ciągłe oraz wskaźnikowe;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kryteria lokalizacji punktów pomiarowych oraz wymagania dotyczące reprezentatywności stanowisk pomiarowych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "minimalną liczbę stałych stanowisk pomiarowych z uwzględnieniem źródeł emisji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "powinna być dokonywana metodami pomiarowymi,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "może być dokonywana: – przy zastosowaniu kombinacji metod pomiarowych i metod modelowania matematycznego transportu i prze mian substancji w powietrzu, – metodami modelowania matematycznego transportu i przemian substancji w powietrzu lub innymi metodami szacowania;"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "przypadki, gdy ocena jakości powietrza:"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "metodyki referencyjne;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wymagania dotyczące dokumentacji dotyczącej uzasadnienia lokalizacji punktów pomiarowych, w tym jej zakres;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "kryteria kontroli poprawności danych dotyczących substancji w powietrzu w trakcie ich agregacji i obliczania parame trów statystycznych dla substancji w powietrzu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "zakres i cel prowadzenia pomiarów wspomagających ocenę jakości powietrza, w szczególności zakres prowadzenia analiz składu chemicznego pyłu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "437793ee15ff510eab485d0aaa90dbc16466ce744894f25a78d0f5c9cdb99405",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dopuszczalnych poziomów substancji w powietrzu powiększonych o margines tolerancji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dopuszczalnych poziomów substancji w powietrzu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "docelowych poziomów substancji w powietrzu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "poziomów celów długoterminowych substancji w powietrzu."
+            }
+          ],
+          "text": "Oceny poziomów substancji w powietrzu, o której mowa w art. 89 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, zwanej dalej „ustawą”, dokonuje się w strefach, o których mowa w art. 87 ust. 2 ustawy, zwanych dalej „strefami”, w odniesieniu do:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oceny poziomów substancji w powietrzu dokonuje się ze względu na ochronę zdrowia ludzi oraz ochronę roślin.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "terenów zamkniętych lub instalacji przemysłowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "miejsc niezamieszkałych, do których obowiązuje zakaz wstępu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "jezdni dróg i pasów dzielących drogi, z wyjątkiem sytuacji, w której piesi mają dostęp do pasa dzielącego drogę."
+            }
+          ],
+          "text": "Oceny poziomów substancji w powietrzu ze względu na ochronę zdrowia ludzi dokonuje się w zakresie dwutlenku siarki, dwutlenku azotu, tlenku węgla, pyłu zawieszonego PM2,5, pyłu zawieszonego PM10, benzenu i ozonu w powietrzu oraz ołowiu, arsenu, kadmu, niklu i benzo(a)pirenu w pyle zawieszonym PM10, w strefach na terytorium Rzeczypospolitej Polskiej, z wyłączeniem:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oceny poziomów substancji w powietrzu ze względu na ochronę roślin dokonuje się w zakresie dwutlenku siarki, tlenków azotu i ozonu w strefach na terytorium Rzeczypospolitej Polskiej, z wyłączeniem miejsc, o których mowa w ust. 3, oraz miast o liczbie mieszkańców większej niż 100 tysięcy i aglomeracji o liczbie mieszkańców większej niż 250 tysięcy, o których mowa w przepisach wydanych na podstawie art. 87 ust. 3 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3cf01ec54b6352fb9d2726faa0d5388ffa691b176431c05022d00f1a074d34fc",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Metodami dokonywania oceny poziomów substancji w powietrzu są pomiary ciągłe, pomiary wskaźnikowe oraz metody szacowania, w tym modelowanie matematyczne transportu i przemian substancji w powietrzu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "opis czynności wykonywanych w związku z oceną jakości powietrza;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opis zastosowanych metod w ocenie jakości powietrza;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacje o źródłach danych i informacje wykorzystane w ocenie jakości powietrza;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "opis wyników oceny jakości powietrza wraz z niepewnością;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zasięgu terytorialnym każdego z obszarów przekroczeń,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "długości drogi przebiegającej przez strefę – w przypadku przekroczeń spowodowanych oddziaływaniem komuni kacji;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "w przypadku strefy, w której stężenie substancji występujących w powietrzu przekracza poziomy dopuszczalne, po ziomy docelowe lub poziom celu długoterminowego – informacje o:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "informacje dotyczące liczby ludności potencjalnie narażonej na działanie stężeń substancji występujących w powie trzu, przekraczających poziomy dopuszczalne, poziomy docelowe i poziomy celów długoterminowych, ustanowione dla ochrony zdrowia ludzi."
+            }
+          ],
+          "text": "Dla strefy, w której ocena jakości powietrza, zgodnie z art. 89 ustawy, była wykonana metodami innymi niż pomiary, gromadzi się:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "065ee4a35c4d4e597aac8ecd02e8a6e0bd907467941a39a98f880b5f76512e6d",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Metody, o których mowa w § 3 ust. 1, spełniają wymagania dotyczące jakości pomiarów i innych metod oceny jakości powietrza i określa je załącznik nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "efd2397825af090e2e089088e0806ab88c912641155c15db7cf23b49e7c35a93",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wszystkie pomiary w zakresie oceny jakości powietrza, ustanowione na podstawie górnych i dolnych progów oszacowa nia, powinny mieć wykazaną spójność pomiarową, zgodnie z wymogami określonymi w normie PN-EN ISO/IEC 17025 „Ogólne wymagania dotyczące laboratoriów badawczych i wzorcujących”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "instytucje obsługujące sieci i poszczególne punkty pomiarowe powinny posiadać wdrożone systemy zapewniania i kontroli jakości, które gwarantują okresowe przeglądy zapewniające dokładność urządzeń pomiarowych, a także mają ustalone procedury zapewniania i kontroli jakości pomiarów w zakresie prowadzenia pomiarów, zbierania danych i przygotowywania sprawozdań;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "krajowe laboratorium referencyjne do spraw jakości powietrza atmosferycznego, jako organizator porównań między laboratoryjnych i badań biegłości na szczeblu krajowym, powinno być akredytowane zgodnie z normą PN-EN ISO/ IEC 17043 „Ocena zgodności – Ogólne wymagania dotyczące badania biegłości” oraz normą PN-EN ISO/IEC 17025 „Ogólne wymagania dotyczące laboratoriów badawczych i wzorcujących” w zakresie metodyk referencyjnych dla pomiarów zanieczyszczenia powietrza: dwutlenkiem siarki, dwutlenkiem azotu i tlenkami azotu, ołowiem, pyłem za wieszonym PM2,5 i pyłem zawieszonym PM10, benzenem, tlenkiem węgla i ozonem – przynajmniej w odniesieniu do tych zanieczyszczeń, dla których stężenia przekraczają dolny próg oszacowania;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pracują w oparciu o metodyki referencyjne w zakresie pomiarów zanieczyszczenia powietrza: dwutlenkiem siar ki, dwutlenkiem azotu i tlenkami azotu, ołowiem, pyłem zawieszonym PM2,5 i pyłem zawieszonym PM10, ben zenem, tlenkiem węgla i ozonem, określone w załączniku nr 7 do rozporządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "spełniają wymagania dotyczące skuteczności w odniesieniu do warunków środowiskowych i lokalizacji charak terystycznych dla terytorium Rzeczypospolitej Polskiej;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "urządzenia pomiarowe:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "jeżeli badania potwierdzające, że urządzenia pomiarowe spełniają wymagania określone w pkt 4, zostały wykonane w innym państwie członkowskim Unii Europejskiej, sprawozdania z tych badań muszą być wykonane przez laborato rium badawcze akredytowane w momencie wykonywania tych badań, zgodnie z normą EN ISO/IEC 17025, w zakre sie przeprowadzanych badań;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "spełnienie warunków, o których mowa w pkt 4 i 5, zostało potwierdzone przez krajowe laboratorium referencyjne do spraw jakości powietrza atmosferycznego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "potwierdzenie, o którym mowa w pkt 6, zostało udostępnione przez krajowe laboratorium referencyjne do spraw jakości powietrza atmosferycznego."
+            }
+          ],
+          "text": "W celu zagwarantowania dokładności pomiarów i zgodności z wymaganiami dotyczącymi jakości pomiarów, o których mowa w załączniku nr 1 do rozporządzenia, należy spełnić następujące warunki:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dopuszcza się stosowanie metodyk innych niż referencyjne pod warunkiem wykazania, że metodyka taka daje równoważne wyniki w porównaniu z metodykami referencyjnymi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku pyłu zawieszonego PM10 i pyłu zawieszonego PM2,5, w celu wykazania odpowiedniego poziomu po równywalności danych metodyki równoważnej do metodyki referencyjnej, należy stosować normę PN-EN 16450:2017-05 „Powietrze atmosferyczne – Automatyczne systemy pomiarowe do pomiarów stężenia pyłu zawieszonego (PM10; PM2,5)”. Wyniki uzyskane za pomocą metodyki równoważnej do metodyki referencyjnej należy skorygować (wsteczna korekta), aby uzyskane wyniki były równoważne z tymi, które otrzymano za pomocą metodyki referencyjnej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1f70eb2df1ea326d28c9185a3f6db329bca466d1b761bf31ac322ebe02023133",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Górne i dolne progi oszacowania dla benzenu, dwutlenku azotu, tlenków azotu, dwutlenku siarki, ozonu, tlenku węgla, pyłu zawieszonego PM2,5, pyłu zawieszonego PM10 oraz ołowiu, arsenu, kadmu, niklu i benzo(a)pirenu w pyle zawieszonym PM10 oraz dopuszczalne częstości ich przekraczania na potrzeby ustalania metody oceny poziomów substan cji w powietrzu określa załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "benzenu, dwutlenku azotu, tlenków azotu, dwutlenku siarki, tlenku węgla, pyłu zawieszonego PM2,5, pyłu zawieszo nego PM10, ołowiu, arsenu, kadmu, niklu, benzo(a)pirenu w pyle zawieszonym PM10, jeżeli podczas pięciu poprzed nich lat był przekroczony w trzech lub więcej odrębnych latach;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ozonu, jeżeli podczas pięciu poprzednich lat był przekroczony przynajmniej w jednym roku."
+            }
+          ],
+          "text": "Dolny lub górny próg oszacowania uznaje się za przekroczony w przypadku:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku braku danych pomiarowych z okresu poprzednich pięciu lat do określenia, czy progi, o których mowa w ust. 2, zostały przekroczone, wykorzystuje się dane z krótszego okresu pomiarowego, jeżeli pomiary były prowadzone w czasie i w miejscach o najwyższych poziomach substancji w powietrzu, w połączeniu z wynikami inwentaryzacji emisji i modelowania matematycznego transportu i przemian substancji w powietrzu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "opis czynności wykonywanych w związku z klasyfikacją;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opis zastosowanych metod przy dokonywaniu klasyfikacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacje o źródłach danych i informacje wykorzystane przy dokonywaniu klasyfikacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "opis wyników klasyfikacji wraz z niepewnością;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "informacje o zasięgu terytorialnym każdego obszaru, na którym poziom substancji przekracza górny lub dolny próg oszacowania."
+            }
+          ],
+          "text": "Dla strefy, której klasyfikacji, zgodnie z art. 88 ust. 2 ustawy, dokonuje się metodami innymi niż pomiary, gromadzi się:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "153262f45d33ead97e0ca7dcb260e0ec2909b3dfcfc4d947283e981e6426c49a",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kryteria lokalizacji punktów pomiarowych określa załącznik nr 3 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przy ocenie poziomów substancji w powietrzu ze względu na ochronę zdrowia ludzi oraz ze względu na ochronę roślin wykorzystuje się wyniki pomiarów z punktów pomiarowych substancji spełniających kryteria lokalizacji punktów pomiarowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jakość powietrza atmosferycznego jest oceniana na terytorium Rzeczypospolitej Polskiej, z wyjątkiem miejsc wy mienionych w § 2 ust. 3, według kryteriów określonych w ust. 1 i 2 załącznika nr 3 do rozporządzenia. Przepisy ust. 1 i 2 załącznika nr 3 do rozporządzenia mają również zastosowanie w stopniu, w jakim jest możliwa identyfikacja poszczegól nych miejsc, w których zostały określone stężenia danych zanieczyszczeń, w przypadku gdy jakość powietrza atmosferycz nego jest oceniana za pomocą pomiarów wskaźnikowych lub modelowania matematycznego transportu i przemian substan cji w powietrzu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "88e61cc593f504f06a331fe9397653e08ccfac2f102cc34a5dcb6989f69ac0be",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "do pomiarów poziomów benzenu, dwutlenku azotu, tlenków azotu, dwutlenku siarki, pyłu zawieszonego PM2,5, pyłu zawieszonego PM10 i tlenku węgla w powietrzu oraz ołowiu, arsenu, kadmu, niklu i benzo(a)pirenu w pyle zawieszo nym PM10,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "do pomiarów stężenia ozonu – określa załącznik nr 4 do rozporządzenia."
+            }
+          ],
+          "text": "Minimalną liczbę stałych stanowisk pomiarowych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku pomiarów poziomów benzenu, dwutlenku azotu, tlenków azotu, dwutlenku siarki, pyłu zawieszonego PM2,5, pyłu zawieszonego PM10 i tlenku węgla w powietrzu oraz ołowiu, arsenu, kadmu, niklu i benzo(a)pirenu w pyle zawieszonym PM10 minimalna liczba stałych stanowisk pomiarowych w strefach, w których są wymagane pomiary pozio mów substancji w powietrzu, może być zmniejszona do 50% w stosunku do minimalnej liczby stanowisk pomiarowych w strefach określonej w załączniku nr 4 do rozporządzenia, jeżeli wyniki pomiarów są uzupełniane danymi uzyskanymi z innych metod, takich jak modelowanie matematyczne transportu i przemian substancji w powietrzu, inwentaryzacje emisji lub pomiary wskaźnikowe, pod warunkiem że dane te umożliwią dokonanie rzetelnej oceny poziomów substancji w powie trzu i zapewnią właściwą informację dla społeczeństwa.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "af653d75317077da491b153dac3872519b6ec0a8337d0c65a2054dd21fd15801",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Oceny jakości powietrza w strefach, w których poziom substancji przekracza górny próg oszacowania, dokonuje się na podstawie pomiarów ciągłych rozumianych jako pomiary automatyczne lub jako pomiary manualne prowadzone w sposób systematyczny, w stałych punktach pomiarowych, w których występowały wcześniej najwyższe stężenia substancji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przy dokonywaniu ocen, o których mowa w ust. 1, można dodatkowo wykorzystać metody modelowania matema tycznego transportu i przemian substancji w powietrzu, którego wyniki powinny być poddane sprawdzeniu poprawności (walidacji) w oparciu o wyniki pomiarów ciągłych substancji w powietrzu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Oceny jakości powietrza w strefach, w których poziom substancji nie przekracza górnego progu oszacowania, a prze kracza dolny próg oszacowania, dokonuje się na podstawie pomiarów w stałych punktach pomiarowych w połączeniu z me todami szacowania, w tym metodą modelowania matematycznego transportu i przemian substancji w powietrzu, której wy niki powinny być poddane walidacji w oparciu o wyniki pomiarów ciągłych substancji w powietrzu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oceny jakości powietrza w strefach, w których poziom substancji nie przekracza dolnego progu oszacowania, można dokonać na podstawie modelowania matematycznego transportu i przemian substancji w powietrzu, innych metod szacowa nia lub pomiarów wskaźnikowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Pomiarów, o których mowa w ust. 1, 3 i 4, dokonuje się zgodnie z metodykami referencyjnymi, o których mowa w § 13.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "84dff0c93d0266fbc20c6d603922939e42cb663ab1938e83156732c4e653db26",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pomiary poziomów substancji, które przyczyniają się do tworzenia ozonu przyziemnego w powietrzu, obejmujące co najmniej tlenki azotu, tlenek węgla i lotne związki organiczne, prowadzi się w co najmniej jednym punkcie pomia rowym na terytorium Rzeczypospolitej Polskiej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Głównym celem pomiarów, o których mowa w ust. 1, jest analiza zmian stężeń prekursorów ozonu w czasie, spraw dzenie skuteczności strategii redukcji emisji, kontrola spójności inwentaryzacji emisji oraz pomoc w identyfikacji źródeł emisji do zaobserwowanych stężeń zanieczyszczeń. Celem dodatkowym jest lepsze zrozumienie procesów powstawania ozonu i rozprzestrzeniania się jego prekursorów, jak również zastosowanie modeli matematycznych transportu i przemian substancji w powietrzu, w tym modeli fotochemicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wykaz substancji, które przyczyniają się do tworzenia ozonu przyziemnego w powietrzu, określa załącznik nr 5 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a83e7e8bbbb30df82e7936761599b9048c8e16a681853fbede2cc82c66be6c4e",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W celu określenia udziału benzo(a)pirenu w wielopierścieniowych węglowodorach aromatycznych obecnych w powietrzu, oprócz pomiarów benzo(a)pirenu w pyle zawieszonym PM10, prowadzi się pomiary zawartości benzo(a)an tracenu, benzo(b)fluorantenu, benzo(j)fluorantenu, benzo(k)fluorantenu, indeno(l,2,3-cd)pirenu, dibenzo(a,h)antracenu w pyle zawieszonym PM10 w jednym punkcie pomiarowym w obszarze tła miejskiego w województwie."
+    },
+    {
+      "content_hash": "985ded136a0d2c509755dbd82aee2c5f9d88e7dc66fccc0058a8aa264d6740c9",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "składu chemicznego pyłu zawieszonego PM2,5 i pyłu zawieszonego PM10,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rtęci całkowitej w stanie gazowym,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "depozycji całkowitej substancji rozumianej jako masa całkowita zanieczyszczeń, które przedostają się z atmosfery na powierzchnię ziemi na określonym obszarze w danym czasie – wspomagające ocenę jakości powietrza, prowadzi się na obszarze tła regionalnego w co najmniej trzech punktach pomia rowych na terytorium Rzeczypospolitej Polskiej, w oddaleniu od istotnych źródeł zanieczyszczeń."
+            }
+          ],
+          "text": "Pomiary:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomiary, o których mowa w ust. 1, mogą być w uzasadnionych przypadkach skoordynowane ze strategią monitoro wania oraz programem pomiarów w ramach wspólnego programu monitoringu i oceny przenoszenia zanieczyszczeń powie trza na dalekie odległości w Europie (EMEP) .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Pomiary, o których mowa w ust. 1, mogą być w uzasadnionych przypadkach prowadzone wspólnie z sąsiadującymi z terytorium Rzeczypospolitej Polskiej państwami członkowskimi Unii Europejskiej, pod warunkiem że jeden punkt pomia rowy przypada na obszar 100 tysięcy km .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zakres pomiarów, o których mowa w ust. 1, określa załącznik nr 6 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1eec73d8f32807bb48e7bfca592609e2948a034a7c5cc97820fe2162aa17fb48",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Metodyki referencyjne określa załącznik nr 7 do rozporządzenia."
+    },
+    {
+      "content_hash": "c01d625cb926d63ad2b76d25c032372fba0510a7bd169484e3cc0e5b64755195",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przeglądu lokalizacji punktów pomiarowych pod kątem ich zgodności z kryteriami i warunkami określonymi w załącznikach nr 3 i 4 do rozporządzenia dokonuje się co najmniej raz na 2 lata.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokumentację dotyczącą uzasadnienia lokalizacji punktów pomiarowych, w tym jej zakres, określa załącznik nr 8 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bab7914d3bed39a248549991613fd28ffa3554187cb985e47869d86d6b37eb6a",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Kryteria kontroli poprawności danych dotyczących substancji w powietrzu w trakcie ich agregacji i obliczania parametrów statystycznych dla substancji określa załącznik nr 9 do rozporządzenia."
+    },
+    {
+      "content_hash": "f49cc6c04680acc47d832fe32409cd22ae3710ddaa92ed72f8e35bab74821851",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przepływ powietrza wokół czerpni nie był ograniczony żadnymi przeszkodami (nieograniczony napływ w promieniu co najmniej 270° lub 180° dla punktów pomiarowych zlokalizowanych przy linii zabudowy) utrudniającymi przepływ powietrza w pobliżu wlotu czerpni,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wlot czerpni był zlokalizowany w odległości kilku metrów od budynków, balkonów, drzew i innych przeszkód oraz co najmniej 0,5 m od najbliższego budynku w przypadku punktów pobierania próbek reprezentatywnych dla jakości powietrza przy linii zabudowy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "czerpnia znajdowała się na wysokości od 1,5 m (strefa oddychania) do 4 m powyżej poziomu gruntu;"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "punkty pomiarowe substancji przy prowadzeniu pomiarów ze względu na oddziaływanie transportu były lokalizowane w odległości co najmniej 25 m od granicy głównych skrzyżowań, na których krzyżują się drogi o największym natężeniu ruchu i które przerywają przepływ ruchu drogowego oraz powodują emisje (zatrzymywanie i ruszanie z miejsca) inne niż pozostała część drogi; punkty te nie mogą być jednak zlokalizowane w odległości większej niż 10 m od krawężnika,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "czerpnia, w przypadku pomiarów ozonu, znajdowała się w odległości co najmniej 10 m od najbliższej drogi, ale tym większej, im większe jest natężenie ruchu drogowego, oraz z dala od takich źródeł emisji substancji do powietrza jak paleniska i kominy,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "uniknąć ponownego zasysania przez czerpnię powietrza odprowadzanego z punktu pomiarowego ,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "uniknąć bezpośredniego zasysania przez czerpnię substancji przed ich dostatecznym wymieszaniem z powietrzem;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyboru lokalizacji punktów pomiarowych należy dokonać w taki sposób, aby: dopuszcza się wyższe usytuowanie czerpni w przypadkach, gdy punkt pomiarowy ma być reprezentatywny dla większego obszaru,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odstępstwa od kryteriów wymienionych w pkt 1 należy udokumentować zgodnie z § 14 rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dostarczały danych z obszarów stref o najwyższych poziomach substancji w powietrzu, na które ludność będzie narażona przez okres odpowiedni do okresu uśredniania wyników pomiarów, dla którego określono poziomy dopuszczalne, poziomy docelowe lub poziomy celów długoterminowych substancji w powietrzu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dostarczały danych z innych obszarów stref niż określone w lit. a, dotyczących narażenia ogółu ludności,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "na poziom mierzonej substancji miało wpływ połączenie substancji pochodzących ze wszystkich źródeł emisji położonych pod wiatr w stosunku do punktu pomiarowego; poziom substancji nie powinien być zdominowany przez jedno źródło, chyba że sytuacja ta jest typowa dla większego obszaru miejskiego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "były reprezentatywne dla: – segmentu ulicy nie mniejszego niż 100 m długości lub obszaru o powierzchni co najmniej 200 m w przypadku pomiarów prowadzonych z uwagi na oddziaływanie komunikacji, – obszaru o powierzchni kilku km w przypadku pomiarów tła miejskiego, – obszaru o powierzchni co najmniej 250 m × 250 m w przypadku pomiarów prowadzonych z uwagi na oddziaływanie przemysłu, – podobnych lokalizacji nieznajdujących się w bezpośrednim sąsiedztwie;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "punkty pomiarowe substancji przy prowadzeniu pomiarów poziomów benzenu, dwutlenku azotu, dwutlenku siarki, ołowiu, arsenu, kadmu, niklu, benzo(a)pirenu, pyłu zawieszonego PM2,5, pyłu zawieszonego PM10 i tlenku węgla w powietrzu ze względu na ochronę zdrowia ludzi powinny być zlokalizowane tak, aby:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "punkty pomiarowe substancji przy prowadzeniu pomiarów poziomów benzenu, dwutlenku azotu, dwutlenku siarki, ołowiu, pyłu zawieszonego PM2,5, pyłu zawieszonego PM10 i tlenku węgla w powietrzu ze względu na ochronę zdrowia ludzi na obszarze pozamiejskim nie powinny być zlokalizowane w pobliżu (to jest w odległości mniejszej niż pięć kilometrów) aglomeracji lub instalacji przemysłowych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w odległości ponad 20 km od aglomeracji powyżej 250 000 mieszkańców lub ponad 5 km od innych obszarów zabudowanych, instalacji przemysłowych i głównych szlaków komunikacyjnych (średnie natężenie ruchu powyżej 50 000 pojazdów na dobę),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "tak, aby były reprezentatywne dla obszaru o powierzchni co najmniej 1000 km ;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "punkty pomiarowe substancji do prowadzenia pomiarów poziomów tlenków azotu i dwutlenku siarki w powietrzu ze względu na ochronę roślin powinny być zlokalizowane:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "co najmniej jeden punkt pomiarowy przy prowadzeniu pomiarów ze względu na oddziaływanie przemysłu powinien znajdować się po stronie zawietrznej instalacji przemysłowej na najbliższym terenie mieszkalnym; w przypadku braku danych na temat poziomu tła dodatkowy punkt pomiarowy powinien być zlokalizowany w dominującym kierunku wiatru (od strony nawietrznej instalacji przemysłowej);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ochronę zdrowia ludzi na obszarze miejskim powinny: – uwzględniać ocenę narażania ludności na ozon (być zlokalizowane na obszarach z dużą gęstością zaludnienia i stosunkowo wysokimi stężeniami ozonu), – reprezentować obszar kilku km , – być zlokalizowane z dala od wpływu źródeł emisji lokalnych, w szczególności ruchu samochodowego i stacji benzynowych, – być zlokalizowane w miejscach przewiewnych, – być zlokalizowane na obszarach z zabudową mieszkaniową, w szczególności na osiedlach i terenach handlowych w obrębie miast (w odpowiedniej odległości od drzew); w takim przypadku należy brać pod uwagę szerokie ulice i skwery z bardzo ograniczonym ruchem samochodów lub zamknięte dla ruchu ulicznego, obszary otwarte, takie jak boiska, tereny sportowe i rekreacyjne,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ochronę zdrowia ludzi i ochronę roślin na obszarze podmiejskim powinny: – uwzględniać ocenę narażania ludności i roślin na obrzeżach aglomeracji powyżej 250 000 mieszkańców, tam gdzie poziomy ozonu wykazują wartości najwyższe, – reprezentować obszar kilkudziesięciu km , – być zlokalizowane w pewnej odległości od obszaru emisji maksymalnych, po stronie zawietrznej dla dominującego kierunku lub kierunków wiatru występujących w warunkach sprzyjających powstawaniu wysokich stężeń ozonu, – być zlokalizowane w miejscach pobytu ludzi oraz występowania wrażliwych upraw roślin lub naturalnych ekosystemów, zlokalizowanych na obrzeżach aglomeracji powyżej 250 000 mieszkańców, narażonych na wysokie poziomy ozonu, – być zlokalizowane po nawietrznej stronie miasta na obszarach podmiejskich w celu określenia regionalnego tła stężeń ozonu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ochronę zdrowia ludzi i ochronę roślin na obszarze pozamiejskim powinny: – uwzględniać ocenę narażania ludności, upraw roślin i naturalnych ekosystemów na stężenia ozonu, – reprezentować obszar kilkuset km , – być zlokalizowane na terenie niewielkich osiedli lub na obszarach, na których występują naturalne ekosystemy, lasy lub uprawy roślin, z dala od bezpośredniego wpływu źródeł emisji lokalnych, takich jak instalacje przemysłowe i drogi, na terenach otwartych, ale nie na szczytach górskich,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "ochronę zdrowia ludzi i ochronę roślin na obszarze tła regionalnego: – powinny być zlokalizowane na terenach o niskiej gęstości zaludnienia, w szczególności w obrębie naturalnych ekosystemów, lasów, w odległości co najmniej 20 km od terenów miejskich i przemysłowych i z dala od lokalnych źródeł emisji, – powinny reprezentować obszar od 1000 do 10 000 km , – nie powinny być zlokalizowane na terenach narażonych na występowanie lokalnej inwersji atmosferycznej, na szczytach wyższych gór oraz na obszarach nadmorskich ze stwierdzoną lokalną cyrkulacją powietrza w cyklu dobowym,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "w uzasadnionych przypadkach lokalizację stanowisk pomiarowych do oceny poziomu ozonu w powietrzu na obszarze pozamiejskim i tła regionalnego należy skoordynować z wymogami monitorowania określonymi w rozporządzeniu Komisji (WE) nr 1737/2006 z dnia 7 listopada 2006 r."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "stanowiska pomiarowe do oceny poziomu ozonu w powietrzu ze względu na: ustanawiającym szczegółowe zasady wykonania rozporządzenia (WE) nr 2152/2003 Parlamentu Europejskiego i Rady dotyczącego monitorowania wzajemnego oddziaływania lasów i środowiska naturalnego we Wspólnocie (Dz. Urz. UE L 334 z 30.11.2006, str. 1)."
+            }
+          ],
+          "text": "Lokalizacja w skali makro",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Klimatu i Środowiska: M. Kurtyka … M W W W W Załącznik nr3 KRYTERIALOKALIZACJI KRYTERIA LOKALIZACJI PUNKTÓWPOMIAROWYCH PUNKTÓW POMIAROWYCH 1. Lokalizacja w skali mikro"
+    }
+  ],
+  "content_hash": "8097f6d31701f8434041086afcc27cdda04cbe2427532f9290a19ae5ae5a3bee",
   "eli": "DU/2020/2279",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +939,7 @@
     "pos": 2279,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

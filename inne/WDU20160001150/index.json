@@ -1,7 +1,174 @@
 {
   "address": "WDU20160001150",
-  "articles": [],
-  "content_hash": "2e660f0d67163b04ffb388be0a631daea05653280de39c9d2a022fa1f18bd1ee",
+  "articles": [
+    {
+      "content_hash": "09b3419826563a3794515f01a9713c15a9dc62cc5fbcb0448566073129c2e28c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa warunki, sposób i tryb wyjaśniania niezgodności danych przez podmioty, które te dane przekazują, a także terminy, zakres, sposób, tryb i warunki przekazywania poprawnych danych do centralnej ewidencji posiadaczy kart parkingowych, zwanej dalej „ewidencją”."
+    },
+    {
+      "content_hash": "8bf0dbc5757bfebea3151e3d8d1580b3a34d0d49534142981fee703d58b39fee",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot, który stwierdzi niezgodność danych zgromadzonych w ewidencji, niezwłocznie odnotowuje w systemie teleinformatycznym ewidencji, za pośrednictwem systemu obsługującego zadania realizowane przez ten podmiot, stwierdzoną niezgodność, wskazując jej zakres, chyba że jest właściwy do jej usunięcia i bezpośrednio po jej stwierdzeniu usunie tę niezgodność.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Administrator ewidencji przekazuje niezwłocznie, do właściwego podmiotu, za pomocą systemu teleinformatycznego obsługującego ewidencję lub za pomocą systemu teleinformatycznego obsługującego zadania realizowane przez ten podmiot, informację o konieczności usunięcia niezgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot, który pobrał do wyjaśnienia niezgodność, a nie jest właściwy do jej usunięcia, ustala, za pomocą dostępnych źródeł informacji, podmiot właściwy i odnotowuje w systemie teleinformatycznym obsługującym ewidencję informację o podmiocie właściwym do usunięcia niezgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 3, administrator ewidencji przekazuje, do wskazanego podmiotu, za pomocą systemu teleinformatycznego obsługującego ewidencję lub systemu teleinformatycznego obsługującego zadania realizowane przez ten podmiot, informację o konieczności usunięcia niezgodności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4a9cc8a530cfb140d9da44e58be762b80bbe4fd87e4551a2c1fe90adeaeee654",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot, który jest właściwy do usunięcia niezgodności, wyjaśnia tę niezgodność, w szczególności w oparciu o posiadane bazy danych, rejestry i dokumenty. Wyjaśnienie niezgodności następuje niezwłocznie, nie później jednak niż w terminie 14 dni od dnia, w którym stwierdził niezgodność, albo od dnia, w którym pobrał informację o konieczności usunięcia niezgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku konieczności wyjaśnienia niezgodności z udziałem podmiotu, którego dane dotyczą, termin, o którym mowa w ust. 1, może być przedłużony o kolejne 14 dni.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli z przyczyn niezależnych od podmiotu, który jest właściwy do usunięcia niezgodności, nie jest możliwe usunięcie niezgodności w terminach, o których mowa w ust. 1 i 2, terminy te mogą ulec przedłużeniu o kolejne 14 dni.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cb22436641a5918e5de57296669717bd43de16a11764cc8afb115e8debb98ccb",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przekazaniu poprawnych danych do ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przekazaniu informacji o poprawności danych w ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przekazaniu informacji o nieuzasadnionym wprowadzeniu danych w ewidencji."
+            }
+          ],
+          "text": "Wyjaśnienie niezgodności polega na:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku braku możliwości usunięcia niezgodności podmiot, za pomocą systemu teleinformatycznego obsługującego ewidencję lub systemu teleinformatycznego obsługującego zadania realizowane przez ten podmiot, wskazuje przyczynę jej nieusunięcia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4b2b5be68dcc41ccb5bafa9fb0dc1def74b875e640bf3c08ead2251d69d321e5",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku gdy usunięcie niezgodności wymaga udziału administratora ewidencji, dokonuje on, w systemie teleinformatycznym obsługującym ewidencję, zmiany umożliwiającej usunięcie tej niezgodności."
+    },
+    {
+      "content_hash": "1c4dd328ca96fc52051da3b7553064d64579ad79e31e6486edd71eaaf0d9a32a",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przekazanie informacji o konieczności usunięcia niezgodności następuje przez automatyczne udostępnienie przez system teleinformatyczny obsługujący ewidencję, do pobrania za pomocą systemu teleinformatycznego obsługującego zadania realizowane przez ten podmiot lub za pomocą systemu teleinformatycznego obsługującego ewidencję, informacji zawierającej zestawienie niezgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informacja zawierająca zestawienie niezgodności jest generowana przez system teleinformatyczny ewidencji nie rzadziej niż raz na dzień.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot pobiera informację zawierającą zestawienie niezgodności nie później niż w ciągu 3 dni roboczych od dnia jej udostępnienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2954ece8b635adf61c0f1faad584fe1fc135725dbc9664ea87f86d20d0d8a03b",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2017 r. Minister Cyfryzacji: A. Streżyńska"
+    }
+  ],
+  "content_hash": "8ff36165bea2c781f6b870ddec03942f9b61704b5b962a97ced9bf6d124ee625",
   "eli": "DU/2016/1150",
   "metadata": {
     "act_type": "Rozporządzenie",

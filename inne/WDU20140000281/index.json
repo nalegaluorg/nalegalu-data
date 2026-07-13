@@ -1,7 +1,1754 @@
 {
   "address": "WDU20140000281",
-  "articles": [],
-  "content_hash": "1d00cf7c6febacce4194aa6d672022344027a58021488c8d02c825b5c56be33f",
+  "articles": [
+    {
+      "content_hash": "00711ae1ccbbe29a2100e8bf75533b26a487fb5be394548847e5c6d4aeaec31e",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "radarowe,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "laserowe,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "prędkościomierze kontrolne;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymagania w zakresie konstrukcji, wykonania, materiałów oraz charakterystyk metrologicznych, którym powinny odpowiadać następujące przyrządy do pomiaru prędkości pojazdów w ruchu drogowym:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wymagania w zakresie warunków właściwego stosowania przyrządów, o których mowa w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej przyrządów, o których mowa w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres informacji, jakie powinna zawierać instrukcja obsługi przyrządów, o których mowa w pkt 1."
+            }
+          ],
+          "text": "Rozporządzenie określa:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Ilekroć w rozporządzeniu jest mowa o przyrządzie bez bliższego określenia, należy przez to rozumieć każdy z przyrządów, o których mowa w ust. 1 pkt 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "347a86c0f8400cdfef98872702ae67301f7519c513870bd10fe8e002d0dcdd74",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyprodukowanego lub wprowadzonego do obrotu w innym państwie członkowskim Unii Europejskiej albo Republice Turcji lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyprodukowanego w państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – będącym stroną umowy o Europejskim Obszarze Gospodarczym – zgodnie z przepisami obowiązującymi w tych państwach, pod warunkiem że przyrząd ten spełnia wymagania w stopniu odpowiadającym przepisom rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Wymagań określonych w rozporządzeniu nie stosuje się do przyrządu:"
+    },
+    {
+      "content_hash": "b6387cc184213e2225a4ceab77bd725fd7a25cb2fad67001fbccb88bc2f44a3c",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "interfejs – układ elektryczny, elektroniczny lub optyczny umożliwiający łączenie, współpracę i wymianę sygnałów o określonej postaci pomiędzy urządzeniami połączonymi za jego pośrednictwem zgodnie ze specyfikacją techniczną;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nominalna suma kontrolna – ciąg liter lub cyfr charakterystyczny dla określonej wersji oprogramowania przyrządu, uzyskany w wyniku przeprowadzenia określonych operacji matematycznych na danych oprogramowania w celu sprawdzenia poprawności tych danych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pojazd kontrolowany – pojazd, którego prędkość jest mierzona;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pomiaru prędkości pojazdu, w którym przyrząd ten jest zainstalowany, albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pomiaru czasu przebycia przez pojazd kontrolowany odcinka drogi o określonej długości;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "prędkościomierz kontrolny – przyrząd do pomiaru prędkości pojazdów w ruchu drogowym, który wykonuje pomiar prędkości pojazdu kontrolowanego na podstawie:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przyrząd bezobsługowy – przyrząd, który może wykonywać pomiar prędkości pojazdów w ruchu drogowym bez udziału użytkownika przyrządu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "na podstawie pomiaru czasu powrotu impulsów odbitych od pojazdu kontrolowanego mierzy odległość do tego pojazdu, a następnie na podstawie serii dokonanych pomiarów odległości i czasu wyznacza prędkość pojazdu kontrolowanego albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykonuje pomiar prędkości pojazdu kontrolowanego na podstawie zmian częstotliwości fali modulującej promieniowanie laserowe, powstałych wskutek odbicia od ruchomych obiektów (efekt Dopplera);"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "przyrząd laserowy – przyrząd do pomiaru prędkości pojazdów w ruchu drogowym emitujący promieniowanie laserowe, który:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "przyrząd radarowy – przyrząd do pomiaru prędkości pojazdów w ruchu drogowym emitujący wiązkę fal elektromagnetycznych o kierunku zbliżonym do równoległego lub o kierunku skośnym do kierunku ruchu pojazdu kontrolowanego, wykonujący pomiar prędkości pojazdu kontrolowanego na podstawie zmian częstotliwości fal elektromagnetycznych powstałych wskutek odbicia od ruchomych obiektów (efekt Dopplera);"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "urządzenie dodatkowe rejestrujące – urządzenie dodatkowe rejestrujące zmierzoną prędkość, datę i czas dokonania pomiaru prędkości oraz inne dane o kontrolowanym pojeździe;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "warunki znamionowe użytkowania – warunki użytkowania przyrządu, w których charakterystyki metrologiczne przyrządu są zawarte w określonych granicach."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "2a73b3d8c1714803f289305c2587145d0b179a87dc2b71cb64e4387678ccb741",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konstrukcja i wykonanie przyrządu oraz materiały użyte do jego wykonania powinny zapewniać trwałość przyrządu podczas jego użytkowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przyrząd powinien być wykonany z materiałów dostosowanych do przewidywanych warunków, w których ten przyrząd może być użytkowany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Urządzenia dodatkowe połączone z przyrządem powinny spełniać wymagania określone w ust. 1 i 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Urządzenia dodatkowe połączone z przyrządem nie powinny wpływać na wynik pomiaru prędkości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "cf35bb17d14b7ad5ec41a38ffa74140c92e63509f9cbc2444692dd9f9f414e80",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konstrukcja i wykonanie przyrządu powinny zapewniać wskazanie pojazdu, którego prędkość została zmierzona.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wymaganie, o którym mowa w ust. 1, powinno być spełnione również w przypadku, gdy wykonuje się pomiar prędkości pojazdu jadącego w grupie pojazdów, lub w przypadku, gdy pojazd ten wymija, omija lub wyprzedza inny pojazd.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku niespełnienia wymagania, o którym mowa w ust. 1, przyrząd nie powinien wskazywać i rejestrować wyniku pomiaru prędkości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c8f905031e8d09962ee60d51132deb5a1132895ebb59ef2031132e668d3a55e0",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konstrukcja i wykonanie przyrządu powinny zapewniać odróżnianie kierunku ruchu pojazdu, którego prędkość została zmierzona.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wymaganie, o którym mowa w ust. 1, nie dotyczy prędkościomierza kontrolnego przeznaczonego do wykonywania pomiarów prędkości pojazdów poruszających się wyłącznie w jednym kierunku ruchu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "172f725e03529167156dc3a7da7b99a6d93d8c5b1209641467da1e3a8ed577f9",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wynik pomiaru prędkości powinien być wyrażony w kilometrach na godzinę (km/h). Oznaczenie jednostki prędkości km/h powinno znajdować się przy wartości wyniku pomiaru prędkości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zakres pomiarowy przyrządu powinien wynosić co najmniej od 30 km/h do 220 km/h.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wartość działki elementarnej wskazań prędkości przyrządu nie powinna być większa niż 1 km/h.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "354dbc97170ca12183b4cbd2a3b8b04ee2e2f3b33d13ed3dd81fdfc365cd9ddc",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "powinien być wyświetlany wynik pomiaru prędkości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "powinno być zablokowane wykonanie nowego pomiaru do czasu skasowania przez użytkownika przyrządu wyniku wykonanego pomiaru prędkości, przy czym żadne zdarzenia lub działania, które nastąpiły w tym czasie, nie mogą wpływać na zmianę wyniku ostatniego pomiaru."
+            }
+          ],
+          "text": "W przyrządzie bez urządzeń dodatkowych rejestrujących:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wynik pomiaru prędkości powinien być możliwy do odczytania równocześnie przez dwie osoby w warunkach oświetlenia odpowiadających warunkom, w których przyrząd jest stosowany zgodnie z instrukcją obsługi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przyrząd powinien umożliwiać sprawdzenie działania poszczególnych elementów cyfr i znaków wyświetlanego wyniku pomiaru prędkości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9705ddc99da73c40c81bf1c30a9c552ae47e4f4e41b1238a76f96c0bde108afa",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rejestrować wynik pomiaru prędkości oraz datę i co najmniej godzinę i minutę wykonanego pomiaru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "umożliwiać identyfikację pojazdu w sposób określony w instrukcji obsługi."
+            }
+          ],
+          "text": "Przyrząd z urządzeniami dodatkowymi rejestrującymi powinien:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przyrząd z urządzeniami dodatkowymi rejestrującymi i urządzenia dodatkowe rejestrujące powinny zapewniać zgodność zmierzonych i zarejestrowanych danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zarejestrowane dane powinny być zabezpieczone przed dostępem osób nieupoważnionych oraz przed ich zmianą i zniszczeniem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wymaganie, o którym mowa w ust. 3, powinno być spełnione także podczas transmisji zarejestrowanych danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c138ad6818ab6bbedfdaf8da79de74caaefdbcbba6759039ce9852029a3541c5",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przyrząd powinien blokować wykonanie pomiaru prędkości albo wyłączać się, w przypadku gdy napięcie zasilania przyrządu osiągnie wartość spoza zakresu napięcia zasilania określonego dla warunków znamionowych użytkowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przyrząd bezobsługowy powinien blokować wykonanie pomiaru albo wyłączać się, w przypadku gdy temperatura otoczenia przyrządu osiągnie wartość spoza zakresu temperatur określonego dla warunków znamionowych użytkowania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3387b69947bfc7257d7ee189772e7221ca8a86e83ffed5d038af0ba825b0982c",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zaburzenia wywołane przez pole elektromagnetyczne, wyładowania elektrostatyczne i serie szybkich elektrycznych stanów przejściowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z miany temperatury i wilgotności względnej otoczenia przyrządu określone dla warunków znamionowych użytkowania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zmiany napięcia zasilania określone dla warunków znamionowych użytkowania;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "oddziaływanie wody lub pyłu na te części przyrządu, które są na to narażone;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "udary mechaniczne spowodowane przewróceniem przyrządu, jego zrzuceniem lub upadkiem."
+            }
+          ],
+          "text": "Przyrząd powinien być odporny na:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przyrząd wyłączony powinien być odporny na temperaturę otoczenia przyrządu w zakresie od −25°C do +70°C.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przyrząd przeznaczony do pomiaru prędkości pojazdów z poruszającego się pojazdu powinien być odporny na wibracje o częstotliwościach w zakresie od 20 Hz do 150 Hz i o wartości skutecznej przyśpieszenia (RMS) 20 m/s .",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ad029509ef6007c77a569f85236c61da9d939981f122167541732ee351a0afff",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konstrukcja i wykonanie przyrządu powinny zapewniać po każdym jego włączeniu sprawdzenie prawidłowości działania przyrządu oraz potwierdzenie wykonania tego sprawdzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku braku potwierdzenia prawidłowości działania przyrząd nie powinien wykonywać pomiaru prędkości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Sprawdzenie prawidłowości działania przyrządu powinno być możliwe także w dowolnym czasie w wyniku włączenia funkcji sprawdzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9eeea19ec31484c17ef8c82e417c73920026658253e224776cc03b41cb882bad",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przyrząd powinien umożliwiać identyfikację wersji i nominalnej sumy kontrolnej oprogramowania istotnego dla prawidłowego funkcjonowania przyrządu i jego charakterystyk metrologicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oprogramowanie przyrządu powinno być zabezpieczone przed jego przypadkową i nieupoważnioną zmianą.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przyrząd powinien mieć zabezpieczenie dostępu do interfejsów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2cc4a9f7f8a2b99eb97d73814cb2fcab4eb0f5dbb841c49ee7fde133d5ec26a3",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dostęp do części przyrządu istotnych dla charakterystyk metrologicznych powinien być zabezpieczony za pomocą cech zabezpieczających.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wymaganie, o którym mowa w ust. 1, dotyczy także części przyrządu, których naruszenie może spowodować błąd pomiaru.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9b1955715e9541f7f8c1321737e9231791a7a52a69d88c84d6364d6b265f96f0",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": "Konstrukcja i wykonanie przyrządu bezobsługowego powinny zapewniać odpowiedni poziom ufności wskazujący, że błąd każdego pomiaru zawiera się w granicach błędów granicznych dopuszczalnych. Poziom ufności powinien wynosić co najmniej 99,8%. Sposób zapewniania poziomu ufności określa producent przyrządu."
+    },
+    {
+      "content_hash": "b8423520cf2424dbb6124e5494299b8fcb8414d48379707598ef891d3f27a896",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "umożliwiać ustawienie kąta osi wiązki promieniowania elektromagnetycznego o wartości z zakresu od 0° do 30° do kierunku ruchu pojazdów za pomocą urządzenia celowniczego w taki sposób, aby niedokładność jego ustawienia nie powodowała zmiany wartości względnej błędu pomiaru o więcej niż ± 0,5%;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ograniczać wpływ na błąd wskazań przyrządu listków bocznych charakterystyki anteny oraz kąta ich odchylenia w stosunku do głównego listka promieniowania anteny, przez tłumienie lub stosowanie specjalnego przetwarzania sygnałów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewniać stabilność długoterminową częstotliwości urządzenia nadawczego na poziomie nie niższym niż ± 0,2% wartości nominalnej w okresie 2 lat."
+            }
+          ],
+          "text": "Konstrukcja i wykonanie przyrządu radarowego powinny:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli przyrząd radarowy przewidziany jest do stosowania pod kątem ustawienia osi wiązki promieniowania elektromagnetycznego nie większym niż 10°, urządzenie celownicze nie jest wymagane.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "31d96f0943730d1d5a4aa95026dcf54e41c186813b2fdcca5fcc5536a4eedfe0",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "celownicze z wizjerem, umożliwiające ustawienie osi optycznej tego urządzenia w stosunku do osi wiązki promieniowania laserowego w taki sposób, aby zapewnione było jednoznaczne namierzenie celu w całym określonym zakresie odległości od pojazdu, którego prędkość może być przez przyrząd zmierzona;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sygnalizujące lub wskazujące zachowanie zbieżności osi optycznej wizjera z wiązką promieniowania laserowego."
+            }
+          ],
+          "text": "Przyrząd laserowy powinien być wyposażony w urządzenie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wymagania, o których mowa w ust. 1, nie dotyczą przyrządu laserowego, w którego skład wchodzi urządzenie zapewniające przypisanie wskazywanej prędkości do pojazdu, którego prędkość jest mierzona, w inny sposób niż za pomocą urządzenia celowniczego z wizjerem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kąt rozwarcia wiązki promieniowania emitowanego przez przyrząd laserowy powinien być nie większy niż 3 mrad. W przyrządzie z urządzeniem dodatkowym rejestrującym dopuszcza się większy kąt rozwarcia wiązki promieniowania, pod warunkiem że przyrząd w zasięgu działania określonym przez producenta umożliwia identyfikację pojazdu, którego prędkość została zmierzona.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f12010a589483e5575ba99b0c842b16b5535d1632f574f864b9a368bfe627f2a",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa lub znak producenta;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer fabryczny (numer seryjny) i rok produkcji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nadany znak zatwierdzenia typu."
+            }
+          ],
+          "text": "Na przyrządzie oraz na każdej oddzielnej części przyrządu powinny być zamieszczone w sposób czytelny, trwały i nieusuwalny następujące oznaczenia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oznaczenia, o których mowa w ust. 1, powinny ulegać zniszczeniu przy próbie ich usunięcia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b44b88c5eeaa14e3af063ece69db119d3dc6ea5cbd0dea4c85d3841413573368",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Wymagania w zakresie charakterystyk metrologicznych przyrządów"
+      ],
+      "text": "Błąd pomiaru wykonanego przyrządem w warunkach znamionowych użytkowania nie powinien przekraczać wartości błędów granicznych dopuszczalnych określonych w § 21 pkt 2."
+    },
+    {
+      "content_hash": "e98e1fa33dcdb1febad95216be3e3a0318d2c0ab7fc8a4ccf0cbd4d67af561b1",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Warunki znamionowe użytkowania przyrządu określa producent.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "od 85% do 110% wartości znamionowej napięcia przemiennego lub stałego – w przypadku przyrządu zasilanego z zewnętrznego źródła zasilania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "od 90% wartości znamionowej do wartości napięcia znamionowego – w przypadku przyrządu zasilanego napięciem stałym z wewnętrznego źródła zasilania;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "napięcia zasilania w zakresie wartości napięcia nie mniejszym niż:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "temperatury otoczenia w zakresie nie mniejszym niż od 0°C do +50°C;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wilgotności względnej powietrza w zakresie nie mniejszym niż od 20% do 95%."
+            }
+          ],
+          "text": "Warunki znamionowe użytkowania przyrządu powinny być określone co najmniej dla:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wymagania w zakresie charakterystyk metrologicznych przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f66327666a56b239c96e4f68ef0dab0e8df6e712072d7cefaebe81d6fe7a8a78",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "± 1 km/h – dla prędkości do 100 km/h,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "± 1% wartości mierzonej – dla prędkości powyżej 100 km/h;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podczas badań w laboratorium:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "± 3 km/h – dla prędkości do 100 km/h,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "± 3% wartości mierzonej – dla prędkości powyżej 100 km/h."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podczas badań i sprawdzeń poza laboratorium:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wymagania w zakresie charakterystyk metrologicznych przyrządów"
+      ],
+      "text": "Wartości błędów granicznych dopuszczalnych przyrządu wynoszą:"
+    },
+    {
+      "content_hash": "2ede1d32178a9155a17a6b647760db2f670cb42c115beccdeb0d8ed2e84f4289",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podczas badania typu przyrządu radarowego poza laboratorium w warunkach znamionowych użytkowania wartość średnia błędów pomiaru prędkości nie powinna przekraczać ± 1 km/h.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "3 km/h – dla prędkości do 100 km/h;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "3% wartości mierzonej – dla prędkości powyżej 100 km/h."
+            }
+          ],
+          "text": "Wartość średnią, o której mowa w ust. 1, oblicza się na podstawie błędów wszystkich wykonanych i uznanych za prawidłowo wykonane pomiarów prędkości, przy czym żaden pomiar nie może mieć dodatniego błędu większego niż:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku przyrządu bezobsługowego wyniki pomiarów prędkości podczas badania w warunkach znamionowych użytkowania powinny potwierdzać odpowiedni poziom ufności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wymagania w zakresie charakterystyk metrologicznych przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "28111e9ac3245ca7663b8b3c303dde8445eccaeb5ef6569e11e289ec867fc3ed",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przyrząd powinien być stosowany w warunkach znamionowych użytkowania w sposób zgodny z instrukcją obsługi i decyzją zatwierdzenia typu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przyrząd powinien być zainstalowany w sposób zgodny z instrukcją obsługi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przyrząd radarowy, w przypadku którego zakres częstotliwości roboczej urządzenia nadawczo-odbiorczego wynosi od 21 GHz do 27 GHz, nie może być użytkowany w pojeździe, w którym zostało zainstalowane urządzenie radarowe bliskiego zasięgu o częstotliwości roboczej (24,15 ± 2,50) GHz.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wymagania w zakresie warunków właściwego stosowania przyrządów oraz zakres informacji, jaki powinna zawierać instrukcja obsługi"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f4226b7c80f41460983d9808405f53fd4d63e1369bdd60b60872e1996f12a564",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do każdego przyrządu powinna być dołączona instrukcja obsługi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "opis konstrukcji i działania przyrządu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "określenie części składowych przyrządu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane techniczne i charakterystyki metrologiczne, w tym określenie stabilności długoterminowej urządzenia nadawczego dla okresu 2 lat, w przypadku przyrządu radarowego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "opis sposobu wykonywania pomiarów przez przyrząd;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "opis wersji oraz trybów pracy przyrządu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "opis sposobu instalacji i ustawienia przyrządu, w szczególności na poboczu drogi, w pojazdach, na masztach lub innych konstrukcjach – w odniesieniu do wszystkich wersji i trybów pracy przyrządu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "informacje o możliwych przyczynach wystąpienia błędów w działaniu przyrządu i opis komunikatów o wystąpieniu błędów;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "opis warunków właściwego stosowania przyrządu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "opis sposobu i metody rejestracji zdarzeń w przypadku przyrządu z urządzeniem dodatkowym rejestrującym;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "opis sposobu identyfikacji pojazdu kontrolowanego;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "opis urządzeń dodatkowych, które mogą był połączone z przyrządem."
+            }
+          ],
+          "text": "Instrukcja obsługi powinna zawierać w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "opis warunków, jakie należy brać pod uwagę przy wyznaczaniu miejsca instalacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opis sposobu zapewnienia odpowiedniego poziomu ufności wskazującego, że błąd każdego wyniku pomiaru zawiera się w granicach błędów granicznych dopuszczalnych."
+            }
+          ],
+          "text": "W przypadku przyrządu bezobsługowego instrukcja obsługi powinna zawierać dodatkowo:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wymagania w zakresie warunków właściwego stosowania przyrządów oraz zakres informacji, jaki powinna zawierać instrukcja obsługi"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7fb8a2b186134c7e1b27874f676b23e913b417c9e0ccef504dd920a7d5285915",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "temperatura otoczenia (20 ± 5)°C;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wilgotność względna powietrza (30 ÷ 85)%;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "znamionowe napięcie zasilania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej przyrządów"
+      ],
+      "text": "Ustala się następujące warunki dla badań przyrządu w laboratorium:"
+    },
+    {
+      "content_hash": "816927d0a9e9994883ce411107f2e98c11cbf51251b5be1e1eaead6d02fa4613",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "analizę złożonych przez wnioskodawcę dokumentów, w tym dokumentacji techniczno-konstrukcyjnej typu przyrządu, w celu sprawdzenia zgodności charakterystyk technicznych i metrologicznych określonych przez producenta z wymaganiami określonymi w § 4–22;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "analizę instrukcji obsługi w celu sprawdzenia zgodności jej zakresu informacji z zakresem informacji określonym w § 24 ust. 2 i 3;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "oględziny zewnętrzne przyrządu w celu sprawdzenia jego zgodności z dokumentacją techniczno-konstrukcyjną typu przyrządu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sprawdzenie zgodności wykonania przyrządu z wymaganiami określonymi w § 4, § 7, § 8, § 9 ust. 1 pkt 1 i ust. 2, § 15, § 16 ust. 1 pkt 3, § 17 ust. 3 i § 18;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przyrząd zapewnia wskazanie pojazdu, którego prędkość została zmierzona, a w przypadku niespełnienia tego wymagania – czy wynik pomiaru prędkości nie jest wskazywany i rejestrowany,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przyrząd zapewnia odróżnianie kierunków ruchu pojazdu, którego prędkość została zmierzona,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "j est wykonywane sprawdzenie prawidłowości działania przyrządu z potwierdzeniem wykonania tego sprawdzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "przyrząd blokuje wykonywanie pomiarów prędkości w przypadku braku potwierdzenia prawidłowości działania przyrządu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "możliwe jest, za pomocą cech zabezpieczających, zabezpieczenie dostępu do części przyrządu istotnych dla charakterystyk metrologicznych lub do części, których naruszenie może spowodować błąd pomiaru prędkości,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "dane zarejestrowane w przyrządzie są zabezpieczone przed dostępem osób nieupoważnionych oraz przed zmianą i zniszczeniem tych danych, w szczególności podczas ich transmisji,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "przyrząd umożliwia identyfikację wersji i nominalnej sumy kontrolnej oprogramowania,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "oprogramowanie przyrządu jest zabezpieczone przed jego przypadkową i nieupoważnioną zmianą,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "zabezpieczony jest dostęp do interfejsów,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "przyrząd z urządzeniem dodatkowym rejestrującym umożliwia identyfikację pojazdu, którego prędkość została zmierzona,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "następuje blokowanie wykonywania pomiaru prędkości albo wyłączenie przyrządu, jeżeli wartość napięcia zasilania przyrządu jest poza zakresem napięcia zasilania określonym dla znamionowych warunków użytkowania,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "następuje blokowanie wykonywania pomiaru prędkości lub wyłączenie przyrządu bezobsługowego, jeżeli temperatura otoczenia przyrządu jest poza zakresem temperatur określonym dla warunków znamionowych użytkowania;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sprawdzenie, czy:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sprawdzenie w laboratorium, czy wartości błędów pomiaru nie przekraczają wartości błędów granicznych dopuszczalnych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sprawdzenie w laboratorium, czy zmiany napięcia zasilania, temperatury otoczenia i wilgotności względnej w zakresach określonych dla warunków znamionowych użytkowania nie powodują, że wartości błędów pomiaru przekraczają wartości błędów granicznych dopuszczalnych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "sprawdzenie w laboratorium, czy woda lub pył nie przenikają do wnętrza przyrządu; z badania wyłączone są przyrządy lub części przyrządów, które nie są narażone na działanie wody lub pyłu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "sprawdzenie w laboratorium, czy po oddziaływaniu na wyłączony przyrząd temperatury w zakresie od −25°C do +70°C przyrząd nie jest uszkodzony i czy wartości błędów pomiaru nie przekraczają wartości błędów granicznych dopuszczalnych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "sprawdzenie w laboratorium, czy po podniesieniu kolejno każdej z krawędzi dolnych przyrządu do wysokości 50 mm od poziomego podłoża, na którym przyrząd się znajduje, i swobodnym upuszczeniu przyrządu na to podłoże przyrząd nie jest uszkodzony i czy wartości błędów pomiaru nie przekraczają wartości błędów granicznych dopuszczalnych; w przypadku braku krawędzi dolnych przyrząd powinien być podnoszony i upuszczany w taki sposób, aby możliwe było sprawdzenie jego wytrzymałości z każdej strony;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "sprawdzenie w laboratorium, czy podczas poddawania przyrządu przeznaczonego do wykonywania pomiaru prędkości pojazdów z poruszającego się pojazdu wibracjom o częstotliwościach w zakresie od 20 Hz do 150 Hz i o wartości skutecznej przyśpieszenia (RMS) 20 m/s wartości błędów pomiaru nie przekraczają wartości błędów granicznych dopuszczalnych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "10 V/m w zakresie częstotliwości od 27 MHz do 1 GHz,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "20 V/m w zakresie częstotliwości od 1,4 GHz do 2 GHz – wartości błędów pomiaru nie przekraczają wartości błędów granicznych dopuszczalnych;"
+                }
+              ],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "sprawdzenie w laboratorium, czy podczas oddziaływania na przyrząd pola elektromagnetycznego z falą nośną modulowaną amplitudowo, z głębokością modulacji 80% falą sinusoidalną o częstotliwości 1 kHz i wartościach natężenia:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "6 kV – dla wyładowania bezpośrednio przez kontakt z przyrządem,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "8 kV – dla wyładowania przez powietrze,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "8 kV – dla wyładowania pośredniego do płyt sprzęgających, poziomej i pionowej – wartości błędów pomiaru nie przekraczają wartości błędów granicznych dopuszczalnych;"
+                }
+              ],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "sprawdzenie w laboratorium, czy podczas oddziaływania na przyrząd wyładowań elektrostatycznych o wartości napięcia probierczego:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "1 kV – na przyłączu zasilania i uziemienia lub zerowania ochronnego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "0,5 kV – na przyłączach sygnałowych i sterujących – wartości błędów pomiaru nie przekraczają wartości błędów granicznych dopuszczalnych;"
+                }
+              ],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "sprawdzenie w laboratorium, czy podczas oddziaływania na przyrząd serii szybkich elektrycznych stanów przejściowych o polaryzacji dodatniej i ujemnej, czasie trwania impulsu 50 ns i czasie jego narastania 10 ns, o wartości szczytowej napięcia:"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "sprawdzenie, czy wartości błędów pomiaru wykonywanego przyrządem poza laboratorium w warunkach znamionowych użytkowania nie przekraczają wartości błędów granicznych dopuszczalnych."
+            }
+          ],
+          "text": "Szczegółowy zakres badań wykonywanych podczas zatwierdzenia typu przyrządów obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Badania, o których mowa w ust. 1 pkt 15, wykonuje się po połączeniu z przyrządem wszystkich urządzeń dodatkowych, które zgodnie z instrukcją obsługi mogą być z nim połączone.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku przyrządów zasilanych napięciem stałym wyłącznie z wewnętrznych źródeł zasilania nie wykonuje się sprawdzeń przy parametrach, o których mowa w ust. 1 pkt 13 lit. a i b oraz pkt 14 lit. a.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ocenę wpływu parametrów charakterystyk promieniowania anteny przyrządu radarowego na błędy pomiaru, na podstawie analizy tych charakterystyk;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wartości częstotliwości roboczej urządzenia nadawczego przyrządu radarowego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wpływu niedokładności ustawienia kąta osi wiązki fal promieniowania elektromagnetycznego przyrządu radarowego na wskazania tego przyrządu."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawdzenie:"
+            }
+          ],
+          "text": "Badanie typu przyrządu radarowego dodatkowo obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zbieżności osi optycznej wizjera z wiązką promieniowania laserowego, o ile ma to zastosowanie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kąta rozwarcia wiązki promieniowania laserowego."
+            }
+          ],
+          "text": "Badanie typu przyrządu laserowego dodatkowo obejmuje sprawdzenie:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a24cf8d3b64b2ff87cb43b609c916ed2b65f3ff0fbe5f15a5008eea97f3ad02f",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podczas badań, o których mowa w § 26 ust. 1 pkt 11–14, za poprawne działanie przyrządu należy uznać także stan, w którym podczas oddziaływania na przyrząd określonych w tych przepisach narażeń przyrząd nie wskazuje wyniku pomiaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku stanu, o którym mowa w ust. 1, należy sprawdzić, czy po ustaniu oddziaływania na przyrząd narażeń określonych w § 26 ust. 1 pkt 11–14 przyrząd poprawnie działa i błędy pomiarów nie przekraczają wartości błędów granicznych dopuszczalnych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "367f9f274363be4ce4890e2f5cb86225d6fcc096c60978ae69f16ad82c7e161c",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podczas sprawdzenia, czy wartości błędów pomiaru wykonywanego przyrządem radarowym poza laboratorium w warunkach znamionowych użytkowania nie przekraczają wartości błędów granicznych, wykonuje się co najmniej 500 pomiarów prędkości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W uzasadnionych przypadkach może być wykonana mniejsza liczba pomiarów niż określona w ust. 1. W przypadku wykonania mniejszej liczby pomiarów niż określona w ust. 1 pomiary te mogą być uznane za próbkę, której wynik badań ma odpowiadać wymaganiu, o którym mowa w § 22 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9860239164cdbeadc580c8b3391db4e406672f589777f2eab32ddf97ad24c049",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgodność konstrukcji i wykonania przyrządu oraz materiałów, z których przyrząd jest wykonany, z zatwierdzonym typem;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "jest kompletny i nieuszkodzony,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ma wersję i wartość sumy kontrolnej oprogramowania zgodne z decyzją zatwierdzenia typu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ma wymagane oznaczenia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "jest przystosowany do nałożenia cech zabezpieczających,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "jest przystosowany do właściwej instalacji i właściwego ustawienia w warunkach użytkowania przyrządu;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "czy przyrząd:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "czy wartości błędów pomiarów, wykonanych w warunkach znamionowych użytkowania dla co najmniej 10 pomiarów różnych prędkości w zakresie pomiarowym przyrządu dla każdego mierzonego kierunku ruchu pojazdów, nie przekraczają wartości błędów granicznych dopuszczalnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej przyrządów"
+      ],
+      "text": "Podczas legalizacji pierwotnej przyrządu należy sprawdzić:"
+    },
+    {
+      "content_hash": "4cf42c19ad3008dbcc9c78eb2dfda710f0628b4debdace89c5e8141e153fc405",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "jest kompletny i nieuszkodzony,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ma wersję i wartość sumy kontrolnej oprogramowania zgodne z decyzją zatwierdzenia typu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ma wymagane oznaczenia;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "czy przyrząd:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "czy wartości błędów pomiarów, wykonanych w warunkach znamionowych użytkowania dla co najmniej 10 pomiarów różnych prędkości w zakresie pomiarowym przyrządu dla każdego mierzonego kierunku ruchu pojazdów, nie przekraczają wartości błędów granicznych dopuszczalnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej przyrządów"
+      ],
+      "text": "Podczas legalizacji ponownej przyrządu należy sprawdzić:"
+    },
+    {
+      "content_hash": "e35323be284e73291baaeb485cd1b2d70b43ad952f26ce7978e1d2bd111ad348",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podczas legalizacji pierwotnej i ponownej sprawdzenie wartości błędów pomiarów w warunkach znamionowych użytkowania przyrządu przeznaczonego do pomiaru prędkości pojazdów z poruszającego się pojazdu wykonuje się w pojeździe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podczas legalizacji pierwotnej i ponownej sprawdzenie wartości błędów pomiarów w warunkach znamionowych użytkowania prędkościomierza kontrolnego, o którym mowa w § 3 pkt 4 lit. a, wykonuje się w pojeździe, w którym przyrząd ten jest zainstalowany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podczas legalizacji pierwotnej i ponownej sprawdzenie wartości błędów pomiarów w warunkach znamionowych użytkowania prędkościomierza kontrolnego, o którym mowa w § 3 pkt 4 lit. b, wykonuje się w miejscu jego zainstalowania, w przypadku gdy przyrząd ten lub jego część są zainstalowane na stałe w tym miejscu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Z zastrzeżeniem ust. 1, podczas legalizacji pierwotnej i ponownej sprawdzenie wartości błędów pomiarów w warunkach znamionowych użytkowania przyrządów, o których mowa w § 3 pkt 6 i 7, może być wykonywane w miejscu użytkowania tych przyrządów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej przyrządów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ecc092b572ad258a7bfea12b419710b3faec9feba630e145dfe13f38779859e3",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Do prawnej kontroli metrologicznej przyrządów w sprawach wszczętych i niezakończonych przed dniem wejścia w życie rozporządzenia stosuje się przepisy dotychczasowe."
+    },
+    {
+      "content_hash": "6ffc720e1059c90ab02de42f47b7edcb6004d40141e6a6d7631dfde354e91a68",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Traci moc rozporządzenie Ministra Gospodarki z dnia 9 listopada 2007 r. w sprawie wymagań, którym powinny odpowiadać przyrządy do pomiaru prędkości pojazdów w ruchu drogowym, oraz szczegółowego zakresu badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej tych przyrządów pomiarowych (Dz. U. Nr 225, poz. 1663)."
+    },
+    {
+      "content_hash": "bedaa9c59f698411a6fbc1787cb88ef791369e448006e4bff9a60dd0f6d607f5",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Gospodarki: wz. J. Pietrewicz"
+    }
+  ],
+  "content_hash": "729085b3d96085c904fe55c9e1b319912417ed1efc05e8bcbb032ba3448336e9",
   "eli": "DU/2014/281",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +1764,7 @@
     "pos": 281,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "eli-html",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

@@ -1,7 +1,632 @@
 {
   "address": "WDU20210001182",
-  "articles": [],
-  "content_hash": "a0d70d86a6f020dcae92262d47aa0d6b2e259e7d8f70d562aa25163abf0b82d1",
+  "articles": [
+    {
+      "content_hash": "211286f754257e299b5bf0cac8d6378cdc6bfcbd463013fed864edb534e528cf",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "minimalną funkcjonalność oraz minimalne wymagania techniczne, a także administrowanie systemem zarządzającym trybami obsługi pacjenta w szpitalnym oddziale ratunkowym, zwanym dalej „TOPSOR”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "warunki organizacyjno-techniczne gromadzenia, przetwarzania i pobierania danych zgromadzonych w TOPSOR."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "9a5cf9e5699677adf75aa20c9497dd02d990e87c1e2aed07c55276f53b0880c2",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rejestrację czasu przybycia pacjenta do SOR, odnotowanego jako czas pobrania w automacie biletowym biletu z oznaczeniem indywidualnego numeru pacjenta;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "całościowy i częściowe pomiary czasu pobytu pacjenta w SOR, w podziale na etap rejestracji i poszczególne etapy udzielania świadczeń zdrowotnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pomiar średniego czasu oczekiwania pacjenta w SOR na pierwszy kontakt z lekarzem, z uwzględnieniem kategorii, o których mowa w art. 33a ust. 2 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "prezentację na ekranach zbiorczych, zainstalowanych w obszarze segregacji medycznej, rejestracji i przyjęć SOR, średniego przewidywalnego czasu oczekiwania na pierwszy kontakt z lekarzem, z uwzględnieniem kategorii, o których mowa w art. 33a ust. 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pomiar indywidualnego czasu oczekiwania pacjenta w SOR na pierwszy kontakt z lekarzem;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "prezentację indywidualnego czasu oczekiwania pacjenta w SOR na pierwszy kontakt z lekarzem, przy użyciu czytnika kodów kreskowych na ekranie automatu biletowego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "przechowywanie wszystkich danych przetwarzanych w TOPSOR, w tym danych osobowych i statystycznych, zgodnie z art. 33a ust. 9 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "możliwość przeprowadzania segregacji medycznej przy wykorzystaniu karty segregacji medycznej, zwanej dalej „KSM”, prowadzonej w postaci elektronicznej, z możliwością jej wydruku, spełniającej wymagania określone w przepisach wydanych na podstawie art. 30 ust. 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2020 r. poz. 849);"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "prowadzenie segregacji medycznej w systemie segregacji medycznej, zgodnie z algorytmem Emergency Severity Index (ESI) wersja 4.0, w sposób odpowiadający wytycznym twórcy lub licencjodawcy metodologii systemu segregacji medycznej;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "możliwość obsługi TOPSOR na komputerach klasy PC oraz urządzeniach przenośnych (terminalach stanowiskowych i tabletach medycznych);"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "możliwość integracji z kardiomonitorem, z uwzględnieniem automatycznego i manualnego importu danych do KSM;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "niezwłocznie po zajściu zdarzenia: – zanonimizowanych danych o czasie oczekiwania pacjentów (informacje o zdarzeniach informatycznych w TOPSOR) dotyczące zdarzeń: „wygenerowanie numeru”, „wygenerowanie numeru poza kolejnością”, „numer oczekuje”, „wezwanie numeru”, „rozpoczęcie obsługi”, „przypisanie numeru do kategorii kolejki”, „przeniesienie do innej kategorii kolejki”, „zakończenie obsługi”, „numer nie zgłosił się po wezwaniu”, „usunięcie numeru z kolejki”, „zawieszenie numeru”), – informacje o zdarzeniach informatycznych w TOPSOR,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nie rzadziej niż raz na godzinę, danych telemetrycznych o dostępności infrastruktury technicznej lokalnego TOPSOR, o której mowa w § 4;"
+                }
+              ],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "przekazywanie do serwera centralnego TOPSOR:"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "odbieranie z serwera centralnego TOPSOR danych do wyświetlenia na wyświetlaczach zbiorczych, nie rzadziej niż co 10 minut;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "możliwość generowania statystyk pracy z uwzględnieniem zdefiniowanych użytkowników w podziale na czas pracy poświęcony poszczególnym kategoriom, o których mowa w art. 33a ust. 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "aplikację przeglądarkową umożliwiającą kompleksową obsługę TOPSOR działającą na terminalach stanowiskowych, tabletach medycznych oraz komputerach klasy PC;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "możliwość dwustronnej komunikacji z systemami zewnętrznymi, w tym z systemami informatycznymi podmiotu leczniczego, w którego strukturach funkcjonuje SOR."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Minimalne wymagania funkcjonalne dla TOPSOR użytkowanego w szpitalnym oddziale ratunkowym, zwanym dalej „SOR”, obejmują:"
+    },
+    {
+      "content_hash": "97763bfbd8f370b1a20aedb264008201c2366b2f19e927e26f6d53e7da8292c3",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "możliwość bieżącego monitoringu TOPSOR w zakresie liczby osób oczekujących na pierwszy kontakt z lekarzem we wszystkich SOR oraz średnich przybliżonych czasów oczekiwania w poszczególnych kategoriach, o których mowa w art. 33a ust. 2 ustawy, przez udostępnienie danych statystycznych na potrzeby funkcjonowania responsywnej strony internetowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "możliwość kontroli TOPSOR w zakresie monitoringu liczby osób oczekujących na pierwszy kontakt z lekarzem, średnich czasów oczekiwania na ten kontakt, liczby pacjentów obsłużonych i nieobsłużonych oraz średniego czasu obsługi pacjentów w SOR, rozumianego jako czas od pobrania biletu w biletomacie do zakończenia udzielania świadczeń zdrowotnych w SOR;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "możliwość generowania statystyk z uwzględnieniem zdefiniowanych stanowisk pracy i kategorii, o których mowa w art. 33a ust. 2 ustawy, przez udostępnienie danych statystycznych (bieżących i historycznych) na potrzeby funkcjonowania strony internetowej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "możliwość administrowania TOPSOR w zakresie zarządzania treściami wyświetlanymi na ekranach oraz generowania raportów i analiz."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Minimalne wymagania funkcjonalne dla systemu obsługującego serwer centralny TOPSOR obejmują:"
+    },
+    {
+      "content_hash": "b44373ecf7c2e48b252c4f43b9d2e8c53f8adc19bc08e852be60c2c791a53142",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "automat biletowy stojący z ekranem dotykowym wykonanym w technologii LCD, o przekątnej wynoszącej co najmniej 24 cale, drukarką do biletów i czytnikiem kodów kreskowych, zainstalowany przy wejściu do SOR;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "automat biletowy stojący, z przyciskami mechanicznymi i drukarką, zainstalowany przy podjeździe dla specjalistycznych środków transportu sanitarnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "drukarka nabiurkowa do biletów zainstalowana na stanowisku rejestracji w SOR;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wyświetlacz zbiorczy z ekranem wykonanym w technologii LCD, o przekątnej wynoszącej co najmniej 42 cale, z jednostką sterującą, zainstalowany w obszarze segregacji medycznej, rejestracji i przyjęć SOR;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wyświetlacz stanowiskowy z ekranem wykonanym w technologii LCD, o przekątnej wynoszącej co najmniej 21 cali, zainstalowany w obszarze segregacji medycznej, rejestracji i przyjęć SOR;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "terminal stanowiskowy z ekranem dotykowym wykonanym w technologii LCD, o przekątnej wynoszącej co najmniej 10 cali;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "tablet o zwiększonej odporności na uszkodzenia mechaniczne, z możliwością jego dezynfekcji;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zestaw nagłaśniający;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "komputer centralny klasy PC dostosowany do pracy ciągłej;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "kardiomonitor stacjonarno-transportowy z ekranem LCD, o przekątnej wynoszącej co najmniej 12 cali, umożliwiający komunikację z TOPSOR przez eksport danych do KSM."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Minimalne wymagania infrastruktury technicznej wykorzystywanej w TOPSOR stanowią:"
+    },
+    {
+      "content_hash": "07abfefdfa43caf5da8ec3caf89eb3ba82608b1c734cb1ef8cea928791ac7267",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stałym monitorowaniu infrastruktury TOPSOR na poziomie centralnym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewnieniu sprzętu o odpowiedniej mocy obliczeniowej oraz pojemności pamięci masowych w celu zagwarantowania właściwej wydajności przetwarzania danych oraz ich gromadzenia w infrastrukturze na poziomie centralnym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "organizacji wsparcia technicznego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykonywaniu kopii bezpieczeństwa danych przetwarzanych na poziomie centralnym w TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "monitorowaniu funkcjonowania sieci transmisji danych, pracy aplikacji, baz danych oraz systemu operacyjnego systemu centralnego TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "aktualizacji minimalnych wymagań funkcjonalnych TOPSOR, o których mowa w § 2;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wdrażaniu rozwiązań poprawiających parametry funkcjonalne TOPSOR i bezpieczeństwo przetwarzanych danych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zarządzaniu certyfikatami zewnętrznymi i wewnętrznymi wykorzystywanymi przez TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "monitorowaniu wirtualnej sieci prywatnej utworzonej na potrzeby TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "zarządzaniu aplikacją oprogramowania standardowego i aplikacyjnego TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "zarządzaniu kontami użytkowników oraz ich uprawnieniami systemowymi w TOPSOR na poziomie centralnym;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "zarządzaniu elementami konfiguracji TOPSOR na poziomie centralnym;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "zarządzaniu słownikami i kategoriami TOPSOR oraz ich aktualizacją;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "zarządzaniu incydentami aplikacji TOPSOR, zgłaszanymi przez administratora lokalnego;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "opracowywaniu procedur dotyczących obsługi zgłoszeń użytkowników TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "sporządzaniu miesięcznych raportów z działania systemu TOPSOR i przekazywaniu ich ministrowi właściwemu do spraw zdrowia;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "informowaniu ministra właściwego do spraw zdrowia o awariach TOPSOR, wpływających na realizowanie zadań przez jego użytkowników."
+            }
+          ],
+          "text": "Administrowanie systemem zarządzającym TOPSOR polega na:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kontrolowanie i monitorowanie lokalnej infrastruktury sieciowej i sprzętowej oraz jej obsługę techniczną i konfigurację;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "monitorowanie TOPSOR w zakresie bieżącego funkcjonowania systemu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "konfigurowanie na poziomie lokalnym kategorii, o których mowa w art. 33a ust. 2 ustawy – zgodnych z wynikami przeprowadzonej segregacji medycznej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "kont, grup uprawnień dla administratorów TOPSOR i użytkowników TOPSOR,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "uprawnień użytkowników,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "informacji prezentowanych na automatach biletowych, wyświetlaczach zbiorczych i wyświetlaczach stanowiskowych;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "tworzenie i konfigurowanie na poziomie lokalnym:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "tworzenie harmonogramów pracy oraz oznaczanie dni wolnych od pracy dla poszczególnych pracowników, konfigurację kompozycji biletów, uruchamianie, blokowanie i wznawianie wydawania biletów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "generowanie raportów statystycznych, w trybie on-line i historycznym;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "udostępnianie danych z raportów statystycznych administratorowi danych przetwarzanych w TOPSOR lub podmiotom przez niego wskazanym;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "eksport danych i raportów statystycznych do aplikacji zewnętrznych;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "utrzymanie i zapewnienie wsparcia dla lokalnej infrastruktury sprzętowej, wchodzącej w skład TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "ochronę przed nieuprawnionym dostępem do TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "przeciwdziałanie uszkodzeniom lokalnej infrastruktury sprzętowej TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "zgłaszanie do administratora danych przetwarzanych w TOPSOR przypadków naruszenia zasad bezpieczeństwa przetwarzanych danych, w tym danych osobowych;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "zapewnienie rozwiązania technicznego, w tym urządzeń teleinformatycznych i współpracujących z nimi narzędzi programowych, umożliwiającego porozumiewanie się na odległość przy wykorzystaniu transmisji danych oraz zestawienie bezpiecznego tunelu komunikacyjnego do serwera centralnego TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "zarządzanie aplikacją TOPSOR, połączeniami stacji roboczych i terminali mobilnych ze środowiskiem TOPSOR;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "sporządzanie miesięcznych raportów z działania systemu TOPSOR i przekazywanie ich administratorowi danych przetwarzanych w TOPSOR."
+            }
+          ],
+          "text": "Podmiot leczniczy, w którego strukturach funkcjonuje SOR, zapewnia:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4a987fef11392fe41491126e50356bcf9b68e75b5b8add638945d1066065643a",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "PN-EN ISO 13606-1:2019-08 Informatyka w ochronie zdrowia – Przesyłanie elektronicznej dokumentacji zdrowotnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "PN-EN ISO 13606:2-4:2009 Informatyka w ochronie zdrowia – Przesyłanie elektronicznej dokumentacji zdrowotnej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "PN-EN ISO 13606-5:2019-08 Informatyka w ochronie zdrowia – Przesyłanie elektronicznej dokumentacji zdrowotnej – albo normami lub wersjami norm lub standardami je zastępującymi."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W zakresie warunków organizacyjno-technicznych gromadzenia i pobierania danych przetwarzanych w TOPSOR, TOPSOR jest zgodny z warunkami określonymi w przepisach wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2021 r. poz. 670, 952 i 1005), a w zakresie nieuregulowanym w tych przepisach, z następującymi normami, których przedmiotem są zasady gromadzenia i wymiany informacji w ochronie zdrowia:"
+    },
+    {
+      "content_hash": "b8a57734c5887dcfa65f263dc4f05642795c11635abba5f26242a0f1ddc66657",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 lipca 2021 r. Minister Zdrowia: wz. W. Kraska"
+    }
+  ],
+  "content_hash": "ed79205aa0662e71f1db7811da3fee9d85473859732fbb66bc479c9919684402",
   "eli": "DU/2021/1182",
   "metadata": {
     "act_type": "Rozporządzenie",

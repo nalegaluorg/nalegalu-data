@@ -1,7 +1,240 @@
 {
   "address": "WDU20130000489",
-  "articles": [],
-  "content_hash": "155a3e8e841096bd26d015ceead9f0d530e7840a0ae79a3cf644771c3ffb3cfa",
+  "articles": [
+    {
+      "content_hash": "f3fa952bb1bfdb2b1e15cfae5839def8a706aa01f45557673bf1201e54c068cf",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "identyfikator oddziału wojewódzkiego Funduszu właściwego dla miejsca udzielenia świadczenia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dane świadczeniodawcy – identyfikator świadczeniodawcy nadany przez Fundusz oraz NIP,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dane dotyczące dostawcy leków, środków spożywczych specjalnego przeznaczenia żywieniowego lub wyrobów medycznych – nazwę, NIP, adres siedziby lub adres głównego miejsca wykonywania działalności gospodarczej;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "strony transakcji dostawy leków, środków spożywczych specjalnego przeznaczenia żywieniowego lub wyrobów medycznych:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer faktury,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę wystawienia faktury,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "kwotę należności ogółem wraz z należnym podatkiem od towarów i usług;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane dotyczące faktury:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer pozycji na fakturze,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwę handlową leku,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nazwę (firmę) producenta leku,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "kod EAN/GTIN,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer serii i datę ważności leku,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "postać farmaceutyczną leku,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "dawkę leku,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "liczbę opakowań,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "wielkość opakowania,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "cenę opakowania wraz z należnym podatkiem od towarów i usług,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "cenę opakowania wraz z należnym podatkiem od towarów i usług po rabacie lub upuście, jeżeli został udzielony;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dane dotyczące nabytego leku:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer pozycji na fakturze,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwę środka spożywczego specjalnego przeznaczenia żywieniowego lub wyrobu medycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nazwę (firmę) producenta środka spożywczego specjalnego przeznaczenia żywieniowego lub wytwórcy wyrobu medycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer serii i datę ważności środka spożywczego specjalnego przeznaczenia żywieniowego lub wyrobu medycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "liczbę sztuk środka spożywczego specjalnego przeznaczenia żywieniowego lub wyrobu medycznego w opakowaniu,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "liczbę opakowań,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "cenę opakowania wraz z należnym podatkiem od towarów i usług,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "cenę opakowania wraz z należnym podatkiem od towarów i usług po rabacie lub upuście, jeżeli został udzielony."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dane dotyczące nabytego środka spożywczego specjalnego przeznaczenia żywieniowego lub wyrobu medycznego:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Zakres niezbędnych informacji gromadzonych przez świadczeniodawców posiadających umowę z Narodowym Funduszem Zdrowia, zwanym dalej „Funduszem”, o udzielanie całodobowych lub całodziennych świadczeń zdrowotnych związanych z nabywaniem leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych obejmuje:"
+    },
+    {
+      "content_hash": "795bbdb73103e4265d494e11dbbf4f601195d229894463a910db88fc320ef3ff",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 maja 2013 r. Minister Zdrowia: B.A. Arłukowicz"
+    }
+  ],
+  "content_hash": "e9d9cc83c5cd61b04af02d4b761722ddcee7ac6bee86a1db69e2f650c9dd90ec",
   "eli": "DU/2013/489",
   "metadata": {
     "act_type": "Rozporządzenie",

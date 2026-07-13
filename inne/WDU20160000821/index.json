@@ -1,7 +1,1585 @@
 {
   "address": "WDU20160000821",
-  "articles": [],
-  "content_hash": "dd1a26e3af30f58e83b9a672abe6d3bfe019289f5db9b4f89202dd5c33480a85",
+  "articles": [
+    {
+      "content_hash": "450b60a985597f1a9add35d9272f26b163cd99cebfb67427d663777050219f97",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa wymagania, jakim powinny odpowiadać wewnętrzne oraz zewnętrzne plany operacyjno-ratownicze, w szczególności formę sporządzenia planów, zakres zagadnień, które powinny zostać w nich określone, ocenione i ustalone, oraz zakres terytorialny planów."
+    },
+    {
+      "content_hash": "bb7537c8744e90a58d868b8cea33e69cb6bd64381dbcd9479efd8620c5db5c3c",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wewnętrzne plany operacyjno-ratownicze, zwane dalej „planami wewnętrznymi”, opracowuje się na podstawie scenariuszy poważnej awarii przemysłowej wymienionych w raporcie o bezpieczeństwie dotyczących zdarzeń, w szczególności pożarów, wybuchów i emisji, charakteryzujących się najbardziej niekorzystnymi skutkami, zwanych dalej „scenariuszami zawartymi w planie wewnętrznym”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Plany wewnętrzne obejmują swoim zakresem teren zakładu o dużym ryzyku wystąpienia poważnej awarii przemysłowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zewnętrzne plany operacyjno-ratownicze, zwane dalej „planami zewnętrznymi”, opracowuje się na podstawie scenariuszy zawartych w planach wewnętrznych, których skutki zdarzeń wykraczają poza teren zakładu o dużym ryzyku wystąpienia poważnej awarii przemysłowej, zwanych dalej „scenariuszami zawartymi w planie zewnętrznym”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Plany zewnętrzne obejmują swoim zakresem teren poza zakładem o dużym ryzyku wystąpienia poważnej awarii przemysłowej, zwanym dalej „zakładem”, narażony na skutki poważnej awarii przemysłowej mogącej wystąpić w zakładzie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W planach zewnętrznych uwzględnia się informacje zawarte w planach ratowniczych opracowanych na podstawie przepisów o ochronie przeciwpożarowej, w wojewódzkich planach działania systemu opracowanych na podstawie przepisów o Państwowym Ratownictwie Medycznym oraz w planach zarządzania kryzysowego opracowanych na podstawie przepisów o zarządzaniu kryzysowym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "dff12b062829a8f397ac993fd82e905883acbcd309b66e02fe3a96efca752fbe",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Plany wewnętrzne i plany zewnętrzne sporządza się w postaci papierowej i elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W planach wewnętrznych i planach zewnętrznych sporządzonych w postaci papierowej dane opisowe opracowuje się w szczególności w formie schematów, zestawień i wykazów w formacie wydruku A4 lub A3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "PDF generowanego z możliwością przeszukiwania tekstu dokumentu, umożliwiającego bez konieczności dokonywania zmian w dokumencie wydruk w formacie A4, a w przypadku map i szkiców w formatach od A4 do A0 – w jakości prezentacji niepozostawiającej wątpliwości co do treści dokumentu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "GML, DGN, DWG, SHP lub DXF w przypadku danych przestrzennych."
+            }
+          ],
+          "text": "Plany wewnętrzne i plany zewnętrzne w postaci elektronicznej sporządza się za pomocą systemu informatycznego zapewniającego ich udostępnianie w formacie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Po uzgodnieniu z właściwym komendantem wojewódzkim Państwowej Straży Pożarnej można przekazać dane przestrzenne w innym formacie niż określone w ust. 3 pkt 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Schematy zawarte w planach wewnętrznych sporządza się w standardzie BPMN.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Plany wewnętrzne i plany zewnętrzne można sporządzić z wykorzystaniem danych przestrzennych dostępnych za pośrednictwem systemu teleinformatycznego, o którym mowa w art. 40 ust. 3e ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2015 r. poz. 520, z późn. zm. ).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "da310f3e9ef4e5fb2abe75eb78827022ab5faa659d5d28b726b084df646cc1ea",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ze strony tytułowej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dotyczącej charakterystyki zakładu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "organizacyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "operacyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "informacyjnej."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z części:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": "Plany wewnętrzne składają się:"
+    },
+    {
+      "content_hash": "05487c0fb23908178b9692d4c2e3a4596cf20099dfd85135ec5cf2167889c04f",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szkic określający położenie zakładu w terenie, z zaznaczeniem kierunków geograficznych oraz lokalizacji najbliższych jednostek osadniczych na każdym kierunku, granic administracyjnych, głównych dróg i szlaków kolejowych, a także rodzaj użytku gruntowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykaz scenariuszy poważnych awarii przemysłowych wymienionych w raporcie o bezpieczeństwie, z zaznaczeniem scenariuszy zawartych w planie wewnętrznym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykaz kart charakterystyki dla posiadanych substancji niebezpiecznych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ogólną charakterystykę poszczególnych instalacji stwarzających zagrożenie poważną awarią przemysłową;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "systemie i rozkładzie czasu pracy, z określeniem szacunkowej liczby osób pracujących na poszczególnych zmianach, wraz ze schematem struktury organizacyjnej zakładu w czasie poważnej awarii przemysłowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "służbach zakładowych niebędących jednostkami ochrony przeciwpożarowej, które zgodnie z planem wewnętrznym realizują zadania mające na celu likwidację poważnej awarii przemysłowej lub ograniczanie jej skutków;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "informacje o:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rodzaju jednostki ochrony przeciwpożarowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "schematu struktury organizacyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "minimalnej obsady osobowej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "systemu i rozkładu czasu pracy, w tym systemu podnoszenia stanów osobowych w przypadku powstania poważnej awarii przemysłowej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wyposażenia jednostki ochrony przeciwpożarowej, które może być wykorzystane podczas prowadzenia działań ratowniczych, w tym pojazdów ratowniczych, z podaniem parametrów technicznych i taktycznych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "zestawienia ilości środków gaśniczych, w tym środków pianotwórczych, neutralizatorów i sorbentów;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "informacje o jednostce ochrony przeciwpożarowej funkcjonującej w zakładzie, dotyczące:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zestawienie innych niż określone w pkt 5 lit. b i pkt 6 sił i środków znajdujących się w dyspozycji zakładu, które mogą być wykorzystane podczas działań ratowniczych."
+            }
+          ],
+          "text": "Część dotycząca charakterystyki zakładu zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W planie wewnętrznym sporządzonym w postaci elektronicznej część dotycząca charakterystyki zakładu poza elementami wskazanymi w ust. 1 zawiera komplet kart charakterystyk dla posiadanych substancji niebezpiecznych znajdujących się w zakładzie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "13167cfd249cbdd76cff9adafcd9b607ef0e41b79fc6f3f3c02868da6f3fe8cd",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "uruchomienia działań w przypadku wystąpienia poważnej awarii przemysłowej oraz podejmowania działań ograniczających skutki poważnej awarii przemysłowej na terenie zakładu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kierowania działaniami ratowniczymi na terenie zakładu i ich koordynacji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "przekazywania informacji właściwemu terytorialnie komendantowi wojewódzkiemu lub powiatowemu (miejskiemu) Państwowej Straży Pożarnej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "uruchamiania działań związanych z usuwaniem skutków poważnej awarii przemysłowej poza terenem zakładu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wykaz osób upoważnionych przez prowadzącego zakład do:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "schemat systemu ostrzegania osób znajdujących się na terenie zakładu i innych podmiotów o wystąpieniu poważnej awarii przemysłowej oraz ustalenia w zakresie wczesnego ostrzegania o poważnych awariach przemysłowych organów odpowiedzialnych za wprowadzenie w życie planów zewnętrznych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób postępowania pracowników zakładu w przypadku ogłoszenia alarmu o poważnej awarii przemysłowej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób organizacji i prowadzenia ewakuacji ludzi i mienia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "działań ograniczających skutki poważnej awarii przemysłowej, w tym – gdy istnieje taka możliwość – zwiększenia ciśnienia w wewnątrzzakładowej sieci wodociągowej stanowiącej źródło wody do celów przeciwpożarowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "czynności ratowniczych, w tym udzielania pierwszej pomocy przed przybyciem pierwszej jednostki ochrony przeciwpożarowej lub zespołu ratownictwa medycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "stosowania urządzeń i instalacji zabezpieczających procesy technologiczne,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "bezpiecznego zatrzymania instalacji stwarzających zagrożenie poważną awarią przemysłową,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "organizacji przyjęcia sił i środków zewnętrznych podmiotów ratowniczych;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zadania komórek organizacyjnych zakładu, służb zakładowych i pracowników zakładu w zakresie ograniczania i likwidacji skutków poważnej awarii przemysłowej wynikających z analizy scenariuszy zawartych w planie wewnętrznym, z uwzględnieniem:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "w przypadku zakładów, na terenie których funkcjonują jednostki ochrony przeciwpożarowe – zasady przejmowania kierowania działaniami ratowniczymi;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wykaz osób zatrudnionych w zakładzie oraz podmiotów spoza zakładu przewidzianych do współdziałania z kierującym działaniem ratowniczym;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zadania innych podmiotów realizujących działania ratownicze na podstawie odrębnych umów lub porozumień zawartych z prowadzącym zakład;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "możliwości zakładu w zakresie logistycznego wsparcia długotrwałych działań ratowniczych, w tym zapewnienia środków gaśniczych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zasady zabezpieczania miejsca wystąpienia poważnej awarii przemysłowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dokumentowanie powstałych poważnych awarii przemysłowych oraz ich skutków,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zadania komórek organizacyjnych zakładu i osób oraz podmiotów zewnętrznych w zakresie przywrócenia środowiska do stanu poprzedniego, w tym zadania wynikające z umów lub porozumień;"
+                }
+              ],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "sposób postępowania mający na celu usunięcie skutków poważnej awarii przemysłowej i przywrócenie środowiska do stanu poprzedniego, określający:"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "ustalenia w zakresie udzielania pomocy w usuwaniu skutków poważnych awarii przemysłowych poza terenem zakładu;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "w razie konieczności ustalenia w zakresie szkoleń dla pracowników na temat obowiązków, które będą musieli wykonywać, oraz – w odpowiednich przypadkach – w zakresie koordynacji tych szkoleń ze służbami odpowiedzialnymi za bezpieczeństwo poza terenem zakładu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": "Część organizacyjna zawiera w szczególności:"
+    },
+    {
+      "content_hash": "b7b1bad72bee72b361670b447be5ee96349e69bba8a0842bc4b776fe48490190",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szkic terenu zakładu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykaz instalacji stwarzających zagrożenie poważną awarią przemysłową;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "karty informacyjne instalacji opracowane oddzielnie dla każdej instalacji stwarzającej zagrożenie poważną awarią przemysłową;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykaz kart operacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "karty operacyjne wykonane oddzielnie dla każdego scenariusza zawartego w planie wewnętrznym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": "Część operacyjna zawiera w szczególności:"
+    },
+    {
+      "content_hash": "7f60d7b092bdbaac08d678d8687697d6974f52108d390b0e3eba94c99092ea8b",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kierunek północny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "lokalizację budynków z naniesieniem ich numeracji, a także lokalizację obiektów, urządzeń technicznych i składowisk;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "lokalizację instalacji, w tym instalacji stwarzających zagrożenie poważną awarią przemysłową, z podaniem ich nazw lub symboli;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "lokalizację i numery bram wjazdowych na teren zakładu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sieć głównych dróg wewnątrzzakładowych z zaznaczeniem dróg pożarowych oraz miejsc utrudnień w ruchu pojazdów na terenie zakładu, w szczególności przejazdów przez tory kolejowe, lokalnych zwężeń i ograniczeń wysokości przejazdów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zbiorniki przeciwpożarowe i inne zbiorniki mogące służyć do celów przeciwpożarowych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zbiorniki i cieki wód powierzchniowych, ze wskazaniem kierunków ich spływu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "miejsca stałego występowania substancji niebezpiecznych oraz urządzeń typu liniowego służących do ich transportu, w szczególności rurociągi i taśmociągi z substancjami niebezpiecznymi łączące poszczególne instalacje;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "występujące formy ochrony przyrody;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "elementy środowiska i infrastruktury terenu zakładu, jeżeli z przeprowadzonej analizy scenariuszy zawartych w planie wewnętrznym wynika, że są one istotne dla organizacji i prowadzenia działań ratowniczych."
+            }
+          ],
+          "text": "Na szkicu terenu zakładu zaznacza się w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli z analizy scenariuszy zawartych w planie wewnętrznym wynika, że przewidywany zasięg poważnej awarii przemysłowej obejmuje teren przyległy do zakładu, to szkicem terenu zakładu obejmuje się również ten teren.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli dane zawarte na szkicu terenu zakładu nie są czytelne, można wykonać kilka szkiców cząstkowych terenu zakładu obejmujących teren całego zakładu, pod warunkiem poprzedzenia ich szkicem ogólnym terenu zakładu z naniesieniem numeracji i zasięgów terytorialnych poszczególnych szkiców cząstkowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do szkiców cząstkowych terenu zakładu stosuje się ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0e0fb188aa721867b45ba91e3c11c72ab6f874ba73366eb3a436a9e85a22239c",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwy lub symbole instalacji stwarzających zagrożenie poważną awarią przemysłową;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odniesienie umożliwiające odnalezienie danych o tej instalacji w planie wewnętrznym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer karty informacyjnej instalacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "odniesienie do instalacji stwarzających zagrożenie poważną awarią przemysłową, budynków i innych obiektów sąsiadujących z tą instalacją."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": "Wykaz instalacji stwarzających zagrożenie poważną awarią przemysłową, o którym mowa w § 7 pkt 2, zawiera w szczególności:"
+    },
+    {
+      "content_hash": "ba9c5adf678eb7b7e434b3e47044be52b1e88a12c398d03268e92eb517ab19a5",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "z metryki w formie tabeli zawierającej nazwę instalacji oraz jej numer odpowiadający pozycji w wykazie instalacji stwarzających zagrożenie poważną awarią przemysłową;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z wykazu występujących w instalacji substancji niebezpiecznych, z podaniem ich ilości, charakterystycznych parametrów, w szczególności temperatury i ciśnienia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "z wykazu scenariuszy zawartych w planie wewnętrznym, które mogą wystąpić na instalacji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "budynki i inne obiekty budowlane oraz składowiska, z podaniem ich nazw i, o ile jest to możliwe, ich numerów porządkowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "drogi i place wewnętrzne,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "miejsca lokalizacji urządzeń i elementów infrastruktury niezbędnych do przeciwdziałania skutkom poważnej awarii przemysłowej i usuwania ich,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "miejsca usytuowania instalacji gaśniczych, a w przypadku instalacji gaśniczych uruchamianych manualnie – miejsca ich uruchomienia, a także elementy oddzieleń przeciwpożarowych oraz miejsca składowania urządzeń i sprzętu ratowniczego, i innego sprzętu przydatnego do wykorzystania w działaniach ratowniczych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "naziemne linie elektroenergetyczne,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "zbiorniki i cieki wód powierzchniowych, a także studzienki kanalizacyjne znajdujące się w sąsiedztwie instalacji, ze wskazaniem kierunku spływu,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "systemy ograniczające skutki poważnej awarii przemysłowej, w szczególności kurtyny wodne i układy zraszające, oraz miejsca ich uruchamiania, a także hydranty zewnętrzne i przeciwpożarowe zbiorniki wody,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "miejsca usytuowania sprzętu i urządzeń pomiarowo-sygnalizacyjnych do wykrywania stężeń wybuchowych oraz skażeń chemicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "miejsca usytuowania przeciwpożarowych wyłączników prądu, zaworów głównych instalacji gazowej, zaworów odcinających oraz zbiorników awaryjnych, które mogą być wykorzystane przez jednostki ochrony przeciwpożarowej,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "inne elementy środowiska i infrastruktury instalacji, jeżeli z przeprowadzonej analizy scenariuszy zawartych w planie wewnętrznym wynika, że są one istotne dla organizacji i prowadzenia działań ratowniczych,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "kontakt do osoby odpowiedzialnej lub osób odpowiedzialnych za przeciwdziałanie skutkom poważnej awarii przemysłowej na instalacji przed przybyciem jednostek ochrony przeciwpożarowej oraz za przekazanie informacji o podjętych działaniach kierującemu działaniami ratowniczymi."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ze szkicu terenu zakładu obejmującego:"
+            }
+          ],
+          "text": "Karta informacyjna instalacji, o której mowa w § 7 pkt 3, składa się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "charakterystyce pożarowej obiektu obejmującej klasyfikację budynku, wielkość gęstości obciążenia ogniowego dla obiektów produkcyjno-magazynowych, palność ścian, stropów, dachów i stropodachów oraz lokalizację ścian oddzielenia przeciwpożarowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "lokalizacji wejść do budynku ze wskazaniem wejścia głównego oraz lokalizacji klatek schodowych z zaznaczeniem numerów łączonych przez nie kondygnacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "charakterystyce występującego zagrożenia, w szczególności pożarowego, wybuchowego i toksycznego."
+            }
+          ],
+          "text": "Znajdujące się na szkicu sytuacyjnym instalacji obrysy budynków, w przypadku gdy w budynkach tych znajdują się pomieszczenia przeznaczone na pobyt ludzi, należy uzupełnić symbolami graficznymi informującymi o:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "cf53b691ee4e194114cc27367017e726f1ff22c459c1dcaca7845004e84820d8",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W wykazie kart operacyjnych, o których mowa w § 7 pkt 4, wskazuje się numer i tytuł karty operacyjnej wraz z odpowiadającą karcie operacyjnej nazwą scenariusza zawartego w planie wewnętrznym. Tytuł karty operacyjnej umieszcza się w wykazie według przyjętej numeracji, od najniższego numeru do najwyższego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy zgodnie ze scenariuszem zawartym w planie wewnętrznym skutki poważnej awarii przemysłowej wykraczają poza teren zakładu, w wykazie kart operacyjnych oraz w tytule kart operacyjnych tytuły kart należy wyróżnić wytłuszczonym drukiem o czerwonym kolorze czcionki.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9b60ba8b9d574c1b5307210fd672c2c81bd692d7aca64694ced525a13bec43d9",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Karta operacyjna składa się z części A i części B.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer lub symbol scenariusza zawartego w planie wewnętrznym,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwę scenariusza zawartego w planie wewnętrznym charakteryzującą rodzaj zdarzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nazwę lub symbol instalacji technologicznej, której dotyczy scenariusz zawarty w planie wewnętrznym,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "nazwy lub symbole innych instalacji technologicznych, na których może dojść do poważnej awarii przemysłowej o zbliżonym charakterze;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "metrykę w formie tabeli, w której umieszcza się:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oceny skutków scenariusza zawartego w planie wewnętrznym wraz z tabelą określającą zasięg oraz skutki poważnej awarii przemysłowej i jej skalę; zasięg poważnej awarii przemysłowej uwzględnia charakterystyczne cechy zagrożeń, takie jak stężenia wybuchowe i toksyczne, nadciśnienia wybuchu i promieniowanie termiczne określone według parametrów granicznych oddziaływania potencjalnych skutków poważnych awarii przemysłowych w zakresie palności, promieniowania cieplnego, wybuchowości i toksyczności substancji niebezpiecznych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykaz innych scenariuszy zawartych w planie wewnętrznym, do których może dojść na instalacji."
+            }
+          ],
+          "text": "Część A zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskazanie parametrów taktycznych, w szczególności intensywności podawania środków gaśniczych i ich zasięgu rzutu, rodzaju i ilości sprzętu, w tym sprzętu specjalistycznego, niezbędnych do podjęcia skutecznych działań ratowniczych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zestawienie potrzeb sił i środków będących w dyspozycji zakładu oraz niezbędnych do wprowadzenia do działań przez zewnętrzne podmioty ratownicze;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "określenie zadań realizowanych przez służby zakładowe podczas prowadzonych działań ratowniczych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "określenie zadań realizowanych przez podmioty spoza zakładu podczas prowadzonych działań ratowniczych, o ile jest to konieczne."
+            }
+          ],
+          "text": "Część B zawiera:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4742d1a75bf5716dc623d71ae3e7815ea503bd235a8063fcbcb9962498315a66",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Szkice zamieszczone w części operacyjnej mogą być sporządzane z wykorzystaniem materiałów państwowego zasobu geodezyjnego i kartograficznego. Na szkice nanosi się podziałki pozwalające na odczytanie skali.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do sporządzania szkiców stosuje się symbole określone w Polskich Normach. Można stosować własne symbole do oznaczenia elementów, które nie są określone w Polskich Normach. W szkicach umieszcza się legendę opisującą zastosowane symbole.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Karty informacyjne instalacji oraz karty operacyjne opracowuje się w formacie wydruku od A4 do A2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy formaty, o których mowa w ust. 3, nie pozwalają na czytelne przedstawienie danych, dokonuje się podziału szkicu na sektory i poprzedza je stroną przedstawiającą całość terenu objętego zobrazowaniem, z zaznaczeniem przyjętego podziału i numeracją poszczególnych sektorów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6d8333c410645cbb17d74306ba28c32cb9a7e4ec6968aa69228ff1b761153c2d",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "charakterystyki rodzajów zagrożeń poważnymi awariami przemysłowymi, z uwzględnieniem ich potencjalnych skutków dla ludności i środowiska;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykazu zastosowanych środków zapobiegawczych i działań, które będą podjęte w przypadku wystąpienia poważnej awarii przemysłowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zaleceń dotyczących działań, które zagrożona ludność powinna podjąć, oraz ze sposobu, w jaki powinna się zachować w razie wystąpienia poważnej awarii przemysłowej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacji przedstawionych w formie zestawienia porozumień według podmiotów oraz zadań o podjęciu współpracy z innymi podmiotami w zakresie postępowania w przypadku wystąpienia poważnej awarii przemysłowej oraz ograniczenia jej skutków;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykazu podmiotów, w tym zarządcy infrastruktury kolejowej, zarządców dróg oraz zarządzającego lotniskiem, do których prowadzący zakład przekazał informację o udostępnieniu, ogłoszeniu i przekazaniu informacji dotyczącej środków bezpieczeństwa i sposobu postępowania w przypadku wystąpienia poważnej awarii przemysłowej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": "Część informacyjna składa się w szczególności z:"
+    },
+    {
+      "content_hash": "a2cc29d236e211debe9cac175f8d70c8137f48846ccae0260d0207a63cd42f80",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "strony tytułowej wewnętrznego planu operacyjno-ratowniczego, o której mowa w § 4 pkt 1, jest określony w załączniku nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacji o systemie i rozkładzie czasu pracy, o którym mowa w § 5 ust. 1 pkt 5 lit. a, jest określony w załączniku nr 2 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykazu osób upoważnionych przez prowadzącego zakład do uruchomienia działań w przypadku wystąpienia poważnej awarii przemysłowej oraz podejmowania działań ograniczających skutki poważnej awarii przemysłowej na terenie zakładu, o którym mowa w § 6 pkt 1 lit. a, jest określony w załączniku nr 3 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykazu osób upoważnionych przez prowadzącego zakład do kierowania działaniami ratowniczymi na terenie zakładu i ich koordynacji, o którym mowa w § 6 pkt 1 lit. b, jest określony w załączniku nr 4 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykazu osób upoważnionych przez prowadzącego zakład do przekazywania informacji właściwemu terytorialnie komendantowi wojewódzkiemu lub powiatowemu (miejskiemu) Państwowej Straży Pożarnej, o którym mowa w § 6 pkt 1 lit. c, jest określony w załączniku nr 5 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wykazu osób upoważnionych przez prowadzącego zakład do uruchamiania zasad lub procedur związanych z usuwaniem skutków poważnej awarii przemysłowej poza terenem zakładu, o którym mowa w § 6 pkt 1 lit. d, jest określony w załączniku nr 6 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wykazu osób zatrudnionych w zakładzie oraz podmiotów spoza zakładu przewidzianych do współdziałania z kierującym działaniem ratowniczym, o którym mowa w § 6 pkt 7, jest określony w załączniku nr 7 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "wykazu instalacji stwarzających zagrożenie poważną awarią przemysłową, o którym mowa w § 7 pkt 2, jest określony w załączniku nr 8 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wykazu substancji niebezpiecznych występujących w instalacji stwarzających zagrożenie poważną awarią przemysłową, o którym mowa w § 10 ust. 1 pkt 2, jest określony w załączniku nr 9 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "wykazu podmiotów, do których prowadzący zakład przekazał informację o udostępnieniu, ogłoszeniu i przekazaniu informacji dotyczącej środków bezpieczeństwa i sposobu postępowania w przypadku wystąpienia poważnej awarii przemysłowej, o którym mowa w § 14 pkt 5, jest określony w załączniku nr 10 do rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Plany wewnętrzne"
+      ],
+      "text": "Wzór:"
+    },
+    {
+      "content_hash": "041432ed9f868b01999098e1c3d75ac1848cdfec809d6b7110430be3b1ebbdf4",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ze strony tytułowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z części opisowej w formie dokumentu tekstowego, tabelarycznego, schematów, zestawień i wykazów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "z map wraz z legendą."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Plany zewnętrzne"
+      ],
+      "text": "Plany zewnętrze składają się:"
+    },
+    {
+      "content_hash": "abe2e013f14f466b03b86373036ad60f5c8343adeb1ffd7a706f02e58182d100",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Część opisowa składa się z części ogólnej i części szczegółowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "charakterystykę zagrożeń pożarowych, wybuchowych i toksycznych wynikających ze stosowanych w zakładzie technologii produkcji, przetwarzania, transportu i magazynowania substancji niebezpiecznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykaz scenariuszy zawartych w planie zewnętrznym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "charakterystykę scenariuszy zawartych w planie zewnętrznym, w których zamieszcza się istotne parametry określające skutki dla ludzi, środowiska i mienia oraz zasięgi ich oddziaływania z ich graficznym zobrazowaniem;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zasady i sposoby informowania oraz ostrzegania ludności o zagrożeniach i postępowaniu na wypadek wystąpienia zagrożeń, przygotowane z uwzględnieniem planów opracowanych na podstawie przepisów o zarządzaniu kryzysowym."
+            }
+          ],
+          "text": "Część ogólna obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "szczegółową charakterystykę zagrożeń z uwzględnieniem zestawienia parametrów charakteryzujących poszczególne strefy zagrożeń, dla różnych czynników zagrożeń, wynikające ze szczególnej charakterystyki zagrożeń, z uwzględnieniem potencjalnych zdarzeń o charakterze efektu domina zarówno w zakładzie, jak i poza zakładem,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zestawienie sił i środków niezbędnych do realizacji działań ratowniczych i innych zadań w zakresie ograniczania i usuwania skutków poważnej awarii przemysłowej, w tym wielkość i rodzaj sił i środków poszczególnych podmiotów, z wyłączeniem sił i środków przewidzianych do realizacji zadań w tym samym czasie, ujętych w planie wewnętrznym,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wykaz specjalistów do spraw ratownictwa i ekspertów do spraw zagrożeń według dziedzin ratownictwa,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "ustalenia z prowadzącym zakład dotyczące realizacji działań ratowniczych i innych zadań w zakresie usuwania skutków poważnej awarii przemysłowej na terenie zakładu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla każdego scenariusza zawartego w planie zewnętrznym informacje zawierające:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "organizację łączności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób współdziałania służb, podmiotów i instytucji zaangażowanych w realizację działań ratowniczych i innych zadań w zakresie usuwania skutków poważnej awarii przemysłowej poza terenem zakładu, w tym ze służbami zakładu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "powiadamianie właściwych służb kraju zagrożonego transgranicznymi skutkami poważnej awarii przemysłowej o skali zagrożenia i możliwych skutkach tej awarii,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "współdziałanie służb ratowniczych podczas usuwania skutków tej awarii;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób postępowania w przypadku przewidywania wystąpienia transgranicznych skutków poważnej awarii przemysłowej, w tym w szczególności:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sposób powiadamiania właściwych organów, ludzi i sąsiednich zakładów lub obiektów, niebędących zakładami o dużym ryzyku wystąpienia poważnej awarii przemysłowej, w tym zarządców infrastruktury kolejowej, zarządców dróg i zarządzającego lotniskiem, o wystąpieniu poważnej awarii przemysłowej, której skutki mogą wykroczyć poza teren zakładu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "informacje dotyczące działań podejmowanych przez właściwe organy w celu ograniczenia skutków poważnej awarii przemysłowej dla ludzi i środowiska;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "sposób wykorzystania zasobów zakładu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykaz podmiotów przewidzianych do realizacji zadań oraz zasady ich powiadamiania o zdarzeniu."
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sposób przywracania środowiska do stanu poprzedniego, w tym:"
+            }
+          ],
+          "text": "Część szczegółowa obejmuje w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zasady i procedury przyjmowania ostrzeżeń, alarmowania i wzywania pomocy oraz ochrony ludności są określone w przepisach dotyczących ochrony przeciwpożarowej i systemu powiadamiania ratunkowego i przygotowywane zgodnie z planami zarządzania kryzysowego, sporządzonymi na podstawie przepisów ustawy o zarządzaniu kryzysowym, odpowiednio dla gminy, powiatu i województwa.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Plany zewnętrzne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a820cdd68ca6c3b42c428a829c085d306b85b631c83cabc9053c3e1c683a7661",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zasięgi poszczególnych stref zagrożenia wynikające ze scenariusza zawartego w planie zewnętrznym;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "sieci wodnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "sieci komunikacyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "sieci uzbrojenia terenu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "pokrycia terenu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "budynków, budowli i urządzeń,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "kompleksów użytkowania terenu,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "terenów chronionych,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "jednostek podziału terytorialnego,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "innych obiektów;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane z bazy danych obiektów topograficznych (BDOT 10k), z uwzględnieniem:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane z bazy danych obiektów ogólnogeograficznych (BDOO), niezbędne do planowania działań ratowniczych i innych zadań w zakresie usuwania skutków poważnej awarii przemysłowej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacje o ludności i demografii na podstawie danych Głównego Urzędu Statystycznego lub na podstawie danych Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), niezbędne do planowania działań ratowniczych i innych zadań w zakresie usuwania skutków poważnej awarii przemysłowej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dane o jednostkach ochrony przeciwpożarowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dane dotyczące służb i podmiotów współdziałających z Państwową Strażą Pożarną,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dane dotyczące przeciwpożarowego zaopatrzenia w wodę,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "punkty przyjęcia sił i środków podmiotów ratowniczych oraz podmiotów współdziałających z Państwową Strażą Pożarną, dysponowanych do działań spoza powiatu lub województwa."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dane Państwowej Straży Pożarnej niezbędne do planowania działań ratowniczych i innych zadań w zakresie usuwania skutków poważnej awarii przemysłowej, w szczególności:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Plany zewnętrzne"
+      ],
+      "text": "Mapy zawierają w szczególności:"
+    },
+    {
+      "content_hash": "5b39bf8572303469cd6c517d13161bce80cc8002a6f13b1ed44753da31b487af",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Plany zewnętrzne"
+      ],
+      "text": "Wzór strony tytułowej zewnętrznego planu operacyjno-ratowniczego, o której mowa w § 16 pkt 1, jest określony w załączniku nr 11 do rozporządzenia."
+    },
+    {
+      "content_hash": "77d0fa8ac19507375c61054953de63b3b3249202606e420cc251c2627f2edcb6",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Spraw Wewnętrznych i Administracji: M. Błaszczak Załączniki do rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia ………. (poz. ….) Załącznik nr 1 WZÓR WZÓR STRONA TYTUŁOWA WEWNĘTRZNEGO PLANU OPERACYJNO-RATOWNICZEGO dla …………………………………………………………………………………………………………… (nazwa i adres zakładu) …………………………………………………………………………………………………………… (współrzędne geograficzne głównej bramy wjazdowej zakładu przeznaczonej dla służb ratowniczych) Telefony dostępne całodobowo: – osób odpowiedzialnych za udzielanie informacji dotyczących poważnej awarii przemysłowej w zakładzie: ..………………………………………………………………………………………... – punktu dyspozytorskiego jednostki ochrony przeciwpożarowej w zakładzie: …………………………………………………………………………..……………...………….… ……………………………………………………………………………………………..………… (nazwa i adres prowadzącego zakład, jeśli różnią się od adresu zakładu) Data opracowania planu lub jego ostatniej aktualizacji: ……………………..……………………….… Załącznik nr 2 WZÓR WZÓR ……………………………. INFORMACJA O SYSTEMIE I ROZKŁADZIE CZASU PRACY Załącznik nr 3 WZÓR WZÓR WYKAZ OSÓB UPOWAŻNIONYCH PRZEZ PROWADZĄCEGO ZAKŁAD DO URUCHOMIENIA DZIAŁAŃ W PRZYPADKU WYSTĄPIENIA POWAŻNEJ AWARII PRZEMYSŁOWEJ ORAZ PODEJMOWANIA DZIAŁAŃ OGRANICZAJĄCYCH SKUTKI POWAŻNEJ AWARII PRZEMYSŁOWEJ NA TERENIE ZAKŁADU Lp. Funkcja sprawowana Zakres Sposób powiadamiania Dyspozycyjność w zakładzie upoważnienia (nr telefonu, nr faksu) 1 2 3 4 5 Załącznik nr 4 WZÓR WZÓR WYKAZ OSÓB UPOWAŻNIONYCH PRZEZ PROWADZĄCEGO ZAKŁAD DO KIEROWANIA DZIAŁANIAMI RATOWNICZYMI NA TERENIE ZAKŁADU I ICH KOORDYNACJI Funkcja Poziom kierowania Sposób powiadamiania Lp. sprawowana działaniami (nr telefonu, nr faksu) Dyspozycyjność w zakładzie ratowniczymi 1 2 3 4 5 Załącznik nr 5 WZÓR WZÓR WYKAZ OSÓB UPOWAŻNIONYCH PRZEZ PROWADZĄCEGO ZAKŁAD DO PRZEKAZYWANIA INFORMACJI WŁAŚCIWEMU TERYTORIALNIE KOMENDANTOWI WOJEWÓDZKIEMU LUB POWIATOWEMU (MIEJSKIEMU) PAŃSTWOWEJ STRAŻY POŻARNEJ Funkcja sprawowana Sposób Numery telefonów Lp. w zakładzie powiadamiania umożliwiających Dyspozycyjność (nr telefonu, nr faksu) całodobowy kontakt 1 2 3 4 5 Załącznik nr 6 WZÓR WZÓR WYKAZ OSÓB UPOWAŻNIONYCH PRZEZ PROWADZĄCEGO ZAKŁAD DO URUCHAMIANIA ZASAD LUB PROCEDUR ZWIĄZANYCH Z USUWANIEM SKUTKÓW POWAŻNEJ AWARII PRZEMYSŁOWEJ POZA TERENEM ZAKŁADU Funkcja Zakres upoważnienia, Forma upoważnienia Sposób Lp. sprawowana uruchamiane zasady (np. jednoosobowo, powiadamiania Dyspozycyjność w zakładzie i procedury w konsultacji, (nr telefonu, w porozumieniu) nr faksu) 1 2 3 4 5 6 Załącznik nr 7 WZÓR WZÓR WYKAZ OSÓB ZATRUDNIONYCH W ZAKŁADZIE ORAZ PODMIOTÓW SPOZA ZAKŁADU PRZEWIDZIANYCH DO WSPÓŁDZIAŁANIA Z KIERUJĄCYM DZIAŁANIEM RATOWNICZYM Instytucja lub Sposób Lp. Funkcja sprawowana jednostka powiadamiania Dyspozycyjność Inne w zakładzie organizacyjna (nr telefonu, nr faksu) (specjalizacja) W M W W W W W )ogewoktsondej ainawokapo ćśonmejop( eineinśic )ogewoktsondej W ainawokapo jazdor( arutarepmet )unyzagam jazdor( ynzcyzif nats W ] m/gm - .jbo %[ SDN M unołpaz arutarepmet W ] m/gm - .jbo %[ anróg W ] m/gm - .jbo %[ ………………………… ………………………… ………………………… anlod W W W iirogetak ydok i aineżorgaz asalk aineżorgaz jazdor hcycąjuzaksw wótorwz dok mynzrtęnwew einalp w ęis mycąjudjanz ikytsyretkarahc trak eizakyw w ikytsyretkarahc ytrak remuN ijcalatsni w ijcnatsbus ćśoli anlamyskam - Q EW rn SAC rn W awzan Załącznik nr 10 WZÓR WZÓR WYKAZ PODMIOTÓW, DO KTÓRYCH PROWADZĄCY ZAKŁAD PRZEKAZAŁ INFORMACJĘ O UDOSTĘPNIENIU, OGŁOSZENIU I PRZEKAZANIU INFORMACJI DOTYCZĄCEJ ŚRODKÓW BEZPIECZEŃSTWA I SPOSOBU POSTĘPOWANIA W PRZYPADKU WYSTĄPIENIA POWAŻNEJ AWARII PRZEMYSŁOWEJ Nazwa Numer Adres poczty Lp. podmiotu Adres Inne telefonu elektronicznej lub instytucji 1 2 3 4 5 6 ."
+    }
+  ],
+  "content_hash": "b73dcba1dfcb4b6f616ce2dc7dc00389303606097b2f741de73684a2bcac9f1b",
   "eli": "DU/2016/821",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,47 @@
 {
   "address": "WDU20150002276",
-  "articles": [],
-  "content_hash": "aac837d847112d0053f2a3ebc328f10e86d1a8fe954167d2a83aaf35f17a8178",
+  "articles": [
+    {
+      "content_hash": "84c70aaf813cdefa7907cba2d180b09f15fde78de4e8996b175e457d00d795b1",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wniosku dłużnika o ogłoszenie upadłości osoby nieprowadzącej działalności gospodarczej jest określony w załączniku nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wniosku wierzyciela o ogłoszenie upadłości osoby nieprowadzącej działalności gospodarczej jest określony w załączniku nr 2 do rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wzór formularza:"
+    },
+    {
+      "content_hash": "a848ada25b1c2ecab2a87be3e366e9ef60e36fd223dc81e71c03f9c313bbcf62",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2016 r. Minister Sprawiedliwości: Z. Ziobro Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 978, 1166, 1259 i 1844."
+    }
+  ],
+  "content_hash": "4411e5a4d1e5ea537fdff235dd2c8697ae295e93913572722687f8d7eb0d1920",
   "eli": "DU/2015/2276",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +57,7 @@
     "pos": 2276,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "eli-html",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

@@ -1,7 +1,722 @@
 {
   "address": "WDU20180001124",
-  "articles": [],
-  "content_hash": "e43d6e6d0dff83b72c2bdb19a9c27ba6c8b438915c2348b28c78fa11a379093a",
+  "articles": [
+    {
+      "content_hash": "df9e2d68fcab0c5eb215e845049936f615c404b805187917adb95acbc0e29120",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób i tryb korzystania z Rejestru Należności Publicznoprawnych, zwanego dalej „rejestrem”, przez zobowiązanego, podmiot zainteresowany oraz podmiot, o którym mowa w art. 18q § 2 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji, zwanej dalej „ustawą”, w tym uzyskania z rejestru danych, o których mowa w art. 18b § 2 ustawy, zwanych dalej „danymi”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tryb i sposób wprowadzania danych do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "formaty danych wymagane przy wprowadzaniu danych do rejestru."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "792cac262ffda273320234d8c7e28a605c6f1e1dff3cac09640fcf3d6e0e782f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wierzycielowi niebędącemu organem Krajowej Administracji Skarbowej organ prowadzący rejestr, na wniosek opatrzony kwalifikowanym podpisem elektronicznym albo podpisem potwierdzonym profilem zaufanym ePUAP, przesłany na elektroniczną skrzynkę podawczą tego organu, nadaje identyfikator i hasło uprawniające do wprowadzania do rejestru, zmieniania w rejestrze lub wykreślania z rejestru danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wierzycielowi będącemu organem Krajowej Administracji Skarbowej organ prowadzący rejestr z urzędu nadaje identyfikator i hasło uprawniające do dostępu do systemu teleinformatycznego, w którym prowadzony jest rejestr, zwanego dalej „systemem”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "66a13add2c264da82c4abaabee1f50a6115b192ef0e9373067d043a8cc5f5005",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotowi, o którym mowa w art. 18q § 2 ustawy, zwanemu dalej „podmiotem uprawnionym”, niebędącemu organem Krajowej Administracji Skarbowej organ prowadzący rejestr, na wniosek opatrzony kwalifikowanym podpisem elektronicznym albo podpisem potwierdzonym profilem zaufanym ePUAP, przesłany na elektroniczną skrzynkę podawczą tego organu, nadaje identyfikator i hasło uprawniające do korzystania z funkcjonalności systemu, umożliwiające ułatwiony sposób wyszukiwania zobowiązanych w rejestrze.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podmiotowi uprawnionemu będącemu organem Krajowej Administracji Skarbowej organ prowadzący rejestr z urzędu nadaje identyfikator i hasło uprawniające do dostępu do systemu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6e34d0fa40cff65d535944ba71ded85f88345ccc5fd4002e4d7c813c8d4206ba",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Udostępnienie danych z rejestru oraz dostęp do systemu następuje po uwierzytelnieniu odpowiednio wierzyciela i podmiotu uprawnionego niebędącego organem Krajowej Administracji Skarbowej oraz wierzyciela i podmiotu uprawnionego będącego organem Krajowej Administracji Skarbowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "użycia danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "profilu zaufanego ePUAP."
+            }
+          ],
+          "text": "Uwierzytelnienie wymaga:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "07dfd64d45fa9418956e85c8d81f798107b79344fe4e2ef94243d8309a25b7f7",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Korzystając z rejestru, zobowiązany używa swojego konta na portalu podatkowym."
+    },
+    {
+      "content_hash": "b49bada9fa1c526807a7eff483b5fee4feac6e2fc4ca548b536895261434f6df",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), jeżeli został nadany, albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę urodzenia, jeżeli nie został nadany numer PESEL;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "osobą fizyczną, podaje imię i nazwisko zobowiązanego oraz:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer PESEL, jeżeli został nadany,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer identyfikacji podatkowej (NIP),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer identyfikacji w Krajowym Rejestrze Urzędowym Podmiotów Gospodarki Narodowej (REGON);"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "osobą fizyczną prowadzącą działalność gospodarczą, podaje dwie z następujących danych dotyczących zobowiązanego:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "firmę albo nazwę,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "NIP,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer REGON;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "osobą prawną lub jednostką organizacyjną niebędącą osobą prawną, podaje dwie z następujących danych dotyczących zobowiązanego:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "NIP albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kraj wydania i numer paszportu, albo"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer identyfikacyjny nadany w innym kraju, w szczególności numer podatkowy lub ubezpieczeniowy, jeżeli nierezydent nie posiada identyfikatora podatkowego, albo"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę urodzenia, jeżeli nierezydent nie posiada NIP, paszportu lub numeru identyfikacyjnego nadanego w innym kraju;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nierezydentem w rozumieniu przepisów Prawa dewizowego będącym osobą fizyczną, podaje imię i nazwisko zobowiązanego oraz:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "NIP albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kraj wydania i numer paszportu, albo"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer identyfikacyjny nadany w innym kraju, w szczególności numer podatkowy lub numer ubezpieczeniowy, jeżeli nierezydent nie posiada numeru identyfikatora podatkowego, albo"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę urodzenia albo adres miejsca prowadzenia działalności gospodarczej, w tym adres głównego miejsca prowadzenia działalności gospodarczej, jeżeli nierezydent nie posiada NIP, paszportu lub numeru identyfikacyjnego nadanego w innym kraju;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "nierezydentem w rozumieniu przepisów Prawa dewizowego będącym osobą fizyczną prowadzącą działalność gospodarczą, podaje imię i nazwisko zobowiązanego oraz:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "firmę albo nazwę,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "NIP,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer identyfikacyjny nadany w innym kraju, w szczególności numer podatkowy, jeżeli nierezydent nie posiada numeru identyfikatora podatkowego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "adres siedziby, jeżeli nierezydent nie posiada NIP lub numeru identyfikacyjnego nadanego w innym kraju."
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "nierezydentem w rozumieniu przepisów Prawa dewizowego będącym osobą prawną lub jednostką organizacyjną niebędącą osobą prawną, podaje dwie z następujących danych dotyczących zobowiązanego:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Podmiot zainteresowany w celu wyszukiwania w rejestrze zobowiązanego, jako kryterium wyszukiwania zobowiązanego będącego:"
+    },
+    {
+      "content_hash": "dcf6a5e4222684cff8ed8dde2238090f7deedf10acdaa1d7acb3773d413ef924",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer PESEL, jeżeli został nadany, albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "imię i nazwisko oraz datę urodzenia, jeżeli nie został nadany numer PESEL;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "osobą fizyczną, podaje jego:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "NIP albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer REGON;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "osobą fizyczną prowadzącą działalność gospodarczą, podaje jego:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "NIP albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer REGON;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "osobą prawną lub jednostką organizacyjną niebędącą osobą prawną, podaje jego:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "NIP albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kraj wydania i numer paszportu, albo"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer identyfikacyjny nadany w innym kraju, w szczególności numer podatkowy lub ubezpieczeniowy, jeżeli nierezydent nie posiada identyfikatora podatkowego, albo"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "imię i nazwisko oraz datę urodzenia, jeżeli nierezydent nie posiada NIP, paszportu lub numeru identyfikacyjnego nadanego w innym kraju;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nierezydentem w rozumieniu przepisów Prawa dewizowego będącym osobą fizyczną, podaje jego:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "NIP albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kraj wydania i numer paszportu, albo"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer identyfikacyjny nadany w innym kraju, w szczególności numer podatkowy lub numer ubezpieczeniowy, jeżeli nierezydent nie posiada numeru identyfikatora podatkowego, albo"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "imię i nazwisko, firmę lub nazwę oraz datę urodzenia, albo"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "adres miejsca prowadzenia działalności gospodarczej, w tym adres głównego miejsca prowadzenia działalności gospodarczej, jeżeli nierezydent nie posiada NIP, paszportu lub numeru identyfikacyjnego nadanego w innym kraju;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "nierezydentem w rozumieniu przepisów Prawa dewizowego będącym osobą fizyczną prowadzącą działalność gospodarczą, podaje jego:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "NIP albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer identyfikacyjny nadany w innym kraju, w szczególności numer podatkowy, jeżeli nierezydent nie posiada numeru identyfikatora podatkowego, albo"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "firmę lub nazwę oraz adres siedziby, jeżeli nierezydent nie posiada NIP lub numeru identyfikacyjnego nadanego w innym kraju."
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "nierezydentem w rozumieniu przepisów Prawa dewizowego będącym osobą prawną lub jednostką organizacyjną niebędącą osobą prawną, podaje jego:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Podmiot uprawniony w celu wyszukiwania w rejestrze zobowiązanego, jako kryterium wyszukiwania zobowiązanego będącego:"
+    },
+    {
+      "content_hash": "0f3301420d0b88023a50d50bf164ad1efdac405b671a54d1f2a8a3db6daa00d9",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wierzyciel, po jego uwierzytelnieniu w systemie, na podstawie podanego identyfikatora i hasła wprowadza dane do rejestru."
+    },
+    {
+      "content_hash": "bb6fd5e1184a3a6349f4747a998ac60943c5f65ea07c5abfb34474787e0e7a7f",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "jego nazwę, adres siedziby lub jego jednostki organizacyjnej, a jeżeli wierzyciel posiada obsługujący go urząd – adres tego urzędu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "NIP wierzyciela, a jeżeli wierzyciel go nie posiada – urzędu obsługującego wierzyciela lub jednostki samorządu terytorialnego, której organ jest wierzycielem;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oznaczenia wierzyciela, podaje się:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rodzaj dokumentu, o którym mowa w art. 3a § 1 i art. 18b § 1 pkt 2–4 ustawy, nazwę organu, który wydał ostateczną decyzję, postanowienie lub inne orzeczenie, datę i numer tej decyzji, postanowienia lub innego orzeczenia, nazwę organu, który wydał prawomocny wyrok, postanowienie lub mandat karny na podstawie przepisów Kodeksu karnego skarbowego, Kodeksu karnego lub Kodeksu postępowania w sprawach o wykroczenia, datę i sygnaturę wyroku albo postanowienia, datę, serię i numer mandatu karnego, albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przepis prawa, jeżeli obowiązek uiszczenia należności pieniężnej wynika bezpośrednio z przepisu prawa."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podstawy prawnej należności pieniężnej, podaje się:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku wprowadzania do rejestru danych dotyczących:"
+    },
+    {
+      "content_hash": "dd2568ed85a77368c665677288243c450e85afac882325f961990b93f273b383",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 1, 2 i 5–8 ustawy, podaje się wysokość należności pieniężnej będącej przedmiotem tej informacji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwę organu, który wydał postanowienie o umorzeniu postępowania egzekucyjnego w pierwszej instancji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer i datę wydania postanowienia, o którym mowa w lit. a,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wysokość należności pieniężnej niewyegzekwowanej w postępowaniu egzekucyjnym będącej przedmiotem tej informacji."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 9 ustawy, podaje się:"
+            }
+          ],
+          "text": "W przypadku wprowadzania do rejestru informacji, o których mowa w art. 18f § 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 1 ustawy, podaje się informację o wygaśnięciu, uchyleniu lub stwierdzeniu nieważności decyzji o odroczeniu terminu zapłaty należności pieniężnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 2 ustawy, podaje się informację o wygaśnięciu, uchyleniu lub stwierdzeniu nieważności decyzji o rozłożeniu na raty spłaty należności pieniężnej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pkt 3, 4, 6 i 7 ustawy, podaje się odpowiednio informację o zakończeniu postępowania;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pkt 8 ustawy, podaje się informację o zakończeniu postępowania wszczętego sprzeciwem;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pkt 9 ustawy, podaje się informację o zakończeniu postępowania, w którym uchylono lub stwierdzono nieważność postanowienia o umorzeniu postępowania egzekucyjnego."
+            }
+          ],
+          "text": "W przypadku wprowadzania do rejestru informacji dotyczących ustania okoliczności, o których mowa w art. 18f § 1:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "58c16e20a84dfb00a87bbc46ebf03b427211e7e325094ae0bec67ded20d2481c",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do rejestru wprowadza się dane w formacie XML według struktury logicznej udostępnionej w Biuletynie Informacji Publicznej na stronie podmiotowej organu prowadzącego rejestr."
+    },
+    {
+      "content_hash": "1134f960b6de58c0eff6582c3b0e09a24f6a6564fb563a0e2786d0260741082e",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Finansów: T. Czerwińska"
+    }
+  ],
+  "content_hash": "7492305b8f035b7d3b8c87a1cd6fe301d03ccbaaffa4d40007c69fd1ffcfc333",
   "eli": "DU/2018/1124",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +732,7 @@
     "pos": 1124,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,

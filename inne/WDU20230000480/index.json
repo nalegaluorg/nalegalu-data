@@ -1,7 +1,401 @@
 {
   "address": "WDU20230000480",
-  "articles": [],
-  "content_hash": "1cfb2b488ee74c05861a186b9e899df37ca1da2dcdbbc31be2b72fb419fa4ba3",
+  "articles": [
+    {
+      "content_hash": "1a57886127e02f048f3c1356c93cf424ca7f06e952fcbb5d26029f29b3db5a80",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kod dostępu do systemu teleinformatycznego Agencji Restrukturyzacji i Modernizacji Rolnictwa, zwany dalej „kodem dostępu”, jest generowany automatycznie po złożeniu przez producenta w rozumieniu art. 3 pkt 2 ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności (Dz. U. z 2022 r. poz. 2001 i 2727 oraz z 2023 r. poz. 412), zwanego dalej „producentem”, za pomocą systemu teleinformatycznego Agencji Restrukturyzacji i Modernizacji Rolnictwa, zwanej dalej „Agencją”, wniosku o jego nadanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "login do systemu teleinformatycznego Agencji, zwany dalej „loginem”, którym jest numer identyfikacyjny nadany mu zgodnie z art. 12 ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności, zwany dalej „numerem identyfikacyjnym”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "8 ostatnich cyfr numeru rachunku bankowego albo numeru rachunku prowadzonego w spółdzielczej kasie oszczędnościowo-kredytowej, o których mowa w art. 7 ust. 1 pkt 6 ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności, zwanej dalej „ustawą o ewidencji producentów”;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "Agencja wypłaciła więcej niż jedną kwotę środków finansowych w ostatnim dniu wypłaty środków finansowych temu wnioskodawcy, producent podaje największą z wypłaconych tego dnia kwot,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "Agencja nie wypłaciła producentowi środków finansowych, producent wpisuje cyfrę zero;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kwotę środków finansowych wypłaconą przez Agencję jako ostatnią w roku kalendarzowym bezpośrednio poprzedzającym rok, w którym jest składany wniosek o nadanie kodu dostępu, a w przypadku gdy w tym roku:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dane osoby, którą producent upoważnił do dokonania zgłoszenia, złożenia wniosku lub przekazania informacji do komputerowej bazy danych, o których mowa w przepisach o systemie identyfikacji i rejestracji zwierząt, w tym imię i nazwisko albo nazwę, numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (numer PESEL) i numer identyfikacyjny w krajowym rejestrze urzędowym podmiotów gospodarki narodowej (numer REGON), jeżeli zostały nadane, kod kraju i numer paszportu tej osoby lub innego dokumentu stwierdzającego jej tożsamość – w przypadku osoby fizycznej nieposiadającej numeru PESEL, adres poczty elektronicznej lub adres do doręczeń elektronicznych oraz numer telefonu, jeżeli dotyczy."
+            }
+          ],
+          "text": "We wniosku o nadanie kodu dostępu producent podaje:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "95a5aa0db66306bc98e129c4108ea9301d55b8fc8fd7588bdf7648dae3f13758",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "producenta, który we wniosku, o którym mowa w art. 11 ust. 1 ustawy o ewidencji producentów, nie podał numeru rachunku bankowego lub numeru rachunku prowadzonego w spółdzielczej kasie oszczędnościowo-kredytowej, o których mowa w art. 7 ust. 1 pkt 6 ustawy o ewidencji producentów, zwanego dalej „innym producentem”,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podmiotu, któremu nie nadano numeru identyfikacyjnego, zwanego dalej „podmiotem niebędącym producentem” – login i kod dostępu uzyskuje się po złożeniu przez innego producenta albo podmiot niebędący producentem wniosku o ich nadanie do kierownika biura powiatowego Agencji osobiście lub za pośrednictwem placówki pocztowej operatora pocztowego w rozumieniu art. 3 pkt 12 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2022 r. poz. 896, 1933 i 2042) lub placówki podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej."
+            }
+          ],
+          "text": "W przypadku:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer identyfikacyjny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres poczty elektronicznej lub adres do doręczeń elektronicznych, jeżeli dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "miejsce zamieszkania i adres albo siedzibę i adres;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wskazanie sposobu odbioru loginu i kodu dostępu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "adres korespondencyjny;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dane, o których mowa w § 1 ust. 2 pkt 4, osoby, którą inny producent upoważnił do dokonania zgłoszenia, złożenia wniosku lub przekazania informacji do komputerowej bazy danych, o których mowa w przepisach o systemie identyfikacji i rejestracji zwierząt, jeżeli dotyczy."
+            }
+          ],
+          "text": "We wniosku o nadanie loginu i kodu dostępu inny producent podaje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko albo nazwę;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer PESEL i numer REGON, jeżeli zostały nadane, a w przypadku gdy podmiotem niebędącym producentem jest osoba fizyczna nieposiadająca numeru PESEL – kod kraju i numer paszportu tej osoby lub innego dokumentu stwierdzającego jej tożsamość;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "adres poczty elektronicznej lub adres do doręczeń elektronicznych, jeżeli dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "miejsce zamieszkania i adres albo siedzibę i adres;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wskazanie sposobu odbioru loginu i kodu dostępu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "adres korespondencyjny;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "dane, o których mowa w § 1 ust. 2 pkt 4, osoby, którą podmiot niebędący producentem upoważnił do dokonania zgłoszenia, złożenia wniosku lub przekazania informacji do komputerowej bazy danych, o których mowa w przepisach o systemie identyfikacji i rejestracji zwierząt, jeżeli dotyczy."
+            }
+          ],
+          "text": "We wniosku o nadanie loginu i kodu dostępu podmiot niebędący producentem podaje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Jeżeli wniosek o nadanie loginu i kodu dostępu zawiera braki formalne albo login i kod dostępu zostały już nadane, kierownik biura powiatowego Agencji informuje innego producenta albo podmiot niebędący producentem o odmowie nadania loginu i kodu dostępu z podaniem przyczyny tej odmowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "515d13fe5f262e2c5385f31ebdcfc5b55cc6a2776c96e70e2f6948c56bd62ab8",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Producent odbiera kod dostępu w systemie teleinformatycznym Agencji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przy zastosowaniu zabezpieczeń chroniących przed nieuprawnionym dostępem w postaci elektronicznej na adres poczty elektronicznej lub adres do doręczeń elektronicznych, o których mowa w § 2 ust. 2 pkt 2, albo"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskazany we wniosku o wpis do ewidencji producentów, o którym mowa w art. 11 ust. 1 ustawy o ewidencji producentów, albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "o którym mowa w § 2 ust. 2 pkt 3."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przesyłką poleconą za potwierdzeniem odbioru na adres:"
+            }
+          ],
+          "text": "Inny producent odbiera login i kod dostępu od kierownika biura powiatowego Agencji albo Agencja przesyła ten login i kod dostępu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przy zastosowaniu zabezpieczeń chroniących przed nieuprawnionym dostępem w postaci elektronicznej na adres poczty elektronicznej lub adres do doręczeń elektronicznych, o których mowa w § 2 ust. 3 pkt 3, albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przesyłką poleconą za potwierdzeniem odbioru na adres, o którym mowa w § 2 ust. 3 pkt 4."
+            }
+          ],
+          "text": "Podmiot niebędący producentem odbiera login i kod dostępu od kierownika biura powiatowego Agencji albo Agencja przesyła ten login i kod dostępu:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0b972210f1391e79e46ee34c8426d288803d1a1681ac87d0471947659981856c",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Login, o którym mowa w § 2 ust. 1, składa się z co najmniej 8 znaków i jest nadawany bezterminowo.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kod dostępu składa się z co najmniej 12 znaków.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Producent, inny producent albo podmiot niebędący producentem, którzy uzyskali kod dostępu, mogą w każdym czasie dokonać zmiany kodu dostępu przy wykorzystaniu systemu teleinformatycznego Agencji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku trzykrotnego podania podczas uwierzytelniania w systemie teleinformatycznym Agencji błędnego kodu dostępu Agencja zablokuje dostęp do tego systemu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dostęp do systemu teleinformatycznego Agencji uniemożliwiony w przypadku, o którym mowa w ust. 4, oraz w przypadku utraty kodu dostępu można uzyskać po nadaniu nowego kodu dostępu. Uzyskanie nowego kodu dostępu jest możliwe po złożeniu wniosku, o którym mowa w § 1 ust. 1 albo § 2 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "14a9e2140a752b4c7a86f4d731d9b7d3ea6edd3d6353873ce0d5be31feb47f0e",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "login i kod dostępu nadane na podstawie przepisów wydanych na podstawie art. 5 ust. 7 ustawy z dnia 28 listopada 2003 r. o wspieraniu rozwoju obszarów wiejskich ze środków pochodzących z Sekcji Gwarancji Europejskiego Funduszu Orientacji i Gwarancji Rolnej (Dz. U. z 2022 r. poz. 2026 oraz z 2023 r. poz. 412), art. 22 ust. 6 ustawy z dnia 2 kwietnia 2004 r. o systemie identyfikacji i rejestracji zwierząt (Dz. U. z 2021 r. poz. 1542 oraz z 2022 r. poz. 1570), art. 25 ust. 7 ustawy z dnia 26 stycznia 2007 r. o płatnościach w ramach systemów wsparcia bezpośredniego (Dz. U. z 2012 r. poz. 1164 i 1529, z 2013 r. poz. 311 oraz z 2014 r. poz. 240) lub art. 45 ust. 3 ustawy z dnia 4 listopada 2022 r. o systemie identyfikacji i rejestracji zwierząt (Dz. U. poz. 2727 oraz z 2023 r. poz. 412) lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kod dostępu nadany na podstawie przepisów wydanych na podstawie art. 24 ust. 4 ustawy z dnia 7 marca 2007 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2007–2013 (Dz. U. z 2022 r. poz. 2138 oraz z 2023 r. poz. 412), art. 22 ust. 11 ustawy z dnia 5 lutego 2015 r. o płatnościach w ramach systemów wsparcia bezpośredniego (Dz. U. z 2022 r. poz. 1775 i 2727) lub art. 42 ust. 6 ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 (Dz. U. z 2022 r. poz. 2422, 2433 i 2727 oraz z 2023 r. poz. 412)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do uwierzytelnienia w systemie teleinformatycznym Agencji mogą być wykorzystane:"
+    },
+    {
+      "content_hash": "54fab5b43684b353f3ea3da518be075de91b9ac2727ef67f653d978677652ec8",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kod dostępu generowany do dnia 31 grudnia 2023 r. składa się z co najmniej 8 znaków.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Od dnia 1 stycznia 2024 r. kod dostępu podlega zmianie w systemie teleinformatycznym Agencji na kod dostępu składający się z co najmniej 12 znaków.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bbd2316a2ee1d8a5f8b82bd73398872cbd0b3bfc44ba87275d28bd3885a75acd",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 15 marca 2023 r. Minister Rolnictwa i Rozwoju Wsi: H. Kowalczyk"
+    }
+  ],
+  "content_hash": "0c8b9560213573b9c38b672f53bf7d4b5bb53cd2d9329bcc9d368d75038ef730",
   "eli": "DU/2023/480",
   "metadata": {
     "act_type": "Rozporządzenie",

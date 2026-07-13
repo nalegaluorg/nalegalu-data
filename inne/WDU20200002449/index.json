@@ -1,7 +1,1807 @@
 {
   "address": "WDU20200002449",
-  "articles": [],
-  "content_hash": "8aed04c92009b94bf8e6163780d67f053cf49a529e34e0c90fae3ffeb7238f8d",
+  "articles": [
+    {
+      "content_hash": "9cff5ef0b7e775da2414dd3a376827e68a952207def879f1d844180f1849ad48",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowe wymagania dotyczące dokumentacji geologicznych innych niż dokumentacja geologiczna złoża kopaliny, z wyłączeniem złoża węglowodorów, dokumentacja geologiczno-inwestycyjna złoża węglowodorów, dokumentacja hydrogeologiczna i dokumentacja geologiczno-inżynierska, zwanych dalej „dokumentacją geologiczną”, w tym wzory druków, zestawień i kart dołączanych do dokumentacji geologicznej."
+    },
+    {
+      "content_hash": "f98e8a11019b7d9d99fe1b497f1860098071bbc82e44a012e6c8174c53a79ecc",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W dokumentacji geologicznej przedstawia się wyniki prac geologicznych przeprowadzonych w przestrzeni określonej w tej dokumentacji wraz z ich interpretacją oraz określeniem stopnia osiągnięcia zamierzonego celu wraz z uzasadnieniem."
+    },
+    {
+      "content_hash": "72111d21d153bfe313e294f7f52771d65862a8e88d40d930068dd28f896d0c2f",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wydruku komputerowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokumentu elektronicznego w rozumieniu art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2020 r. poz. 346, 568, 695, 1517 i 2320)."
+            }
+          ],
+          "text": "Dokumentację geologiczną sporządza się z podziałem na część tekstową i część graficzną, w postaci:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwę i adres podmiotu, który wykonał dokumentację geologiczną,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwę i adres podmiotu, który zamówił i sfinansował wykonanie dokumentacji geologicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "tytuł dokumentacji geologicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "podpis sporządzającego dokumentację geologiczną z podaniem imienia i nazwiska oraz numeru kwalifikacji w zawodzie geolog albo numeru decyzji uznającej kwalifikacje zawodowe w dziedzinie geologii albo podpis z podaniem imienia i nazwiska i informacji „osoba świadcząca usługi transgraniczne w dziedzinie geologii”,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "imiona i nazwiska osób wchodzących w skład zespołu autorskiego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "datę sporządzenia dokumentacji geologicznej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ze strony tytułowej zawierającej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "załączniku nr 1 do rozporządzenia – dla dokumentacji geologicznej sporządzanej w przypadku wykonywania prac geologicznych niekończących się udokumentowaniem zasobów złoża kopaliny,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "załączniku nr 2 do rozporządzenia – dla dokumentacji geologicznej sporządzanej w przypadku wykonywania prac geologicznych niekończących się udokumentowaniem zasobów wód podziemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "załączniku nr 3 do rozporządzenia – dla dokumentacji geologicznej sporządzanej w przypadku wykonywania otworu wiertniczego w celu rozpoznania budowy głębokiego podłoża, niezwiązanego z dokumentowaniem złóż kopaliny,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "załączniku nr 4 do rozporządzenia – dla dokumentacji geologicznej sporządzanej w przypadku wykonywania prac geologicznych w celu wykorzystania ciepła Ziemi,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "załączniku nr 5 do rozporządzenia – dla dokumentacji geologicznej sporządzanej w przypadku likwidacji otworu wiertniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "załączniku nr 6 do rozporządzenia – dla dokumentacji geologicznej sporządzanej w przypadku wykonywania badań geofizycznych w celu zbadania struktur geologicznych związanych z występowaniem złóż węglowodorów,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "załączniku nr 7 do rozporządzenia – dla dokumentacji geologicznej sporządzanej w przypadku wykonywania prac geologicznych z zastosowaniem metod geofizycznych w granicach obszarów morskich Rzeczypospolitej Polskiej albo w celu rozpoznania budowy głębokiego podłoża;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z karty informacyjnej, której wzór jest określony w:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "punktów wyznaczających granice dokumentowanego obszaru zestawionych zgodnie z kolejnością ich łączenia;"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykonanych otworów wiertniczych, a dla obszarów lądowych wraz z podaniem numerów nieruchomości, na których są zlokalizowane otwory,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wykonanych badań sejsmicznych."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "z zestawienia współrzędnych płaskich prostokątnych w państwowym systemie odniesień przestrzennych: na obszarach morskich Rzeczypospolitej Polskiej wykaz punktów wyznaczających granice dokumentowanego obszaru określa się dodatkowo w geodezyjnym systemie odniesienia WGS 84,"
+            }
+          ],
+          "text": "Część tekstowa dokumentacji geologicznej składa się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "mapy w skali nie mniejszej niż 1:100 000, zawierającej skalę i podziałkę liniową, siatkę kilometrową lub kartograficzną, ramkę z opisem współrzędnych geograficznych narożników arkusza mapy oraz objaśnienia znaków (legenda) wraz ze wskazaniem geodezyjnego układu odniesienia dla współrzędnych płaskich prostokątnych, sporządzonej na podstawie danych i informacji uzyskanych z państwowego zasobu geodezyjnego i kartograficznego dla obszarów lądowych lub mapy morskiej nawigacyjnej wykonanej przez Biuro Hydrograficzne Marynarki Wojennej dla obszarów morskich Rzeczypospolitej Polskiej, z naniesioną na niej w szczególności granicą dokumentowanego obszaru oraz lokalizacją wykonanych prac geologicznych albo lokalizacją otworu wiertniczego lub likwidowanego otworu wiertniczego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mapy sytuacyjno-wysokościowej dla obszarów lądowych, sporządzonej na podstawie danych i informacji uzyskanych z państwowego zasobu geodezyjnego i kartograficznego, w odpowiednio dobranej skali, nie mniejszej niż 1:50 000, umożliwiającej szczegółowe przedstawienie lokalizacji obszaru lub miejsc wykonanych prac geologicznych, z naniesioną na niej granicą dokumentowanego obszaru, lokalizacją stanowisk pomiarowych, prac geofizycznych, otworów wiertniczych, wyrobisk górniczych, prac geochemicznych oraz miejsc pobrania próbek;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "mapy sytuacyjno-batymetrycznej (planu sondażowego) dla obszarów morskich Rzeczypospolitej Polskiej, w tym sporządzonej przez urzędy morskie i Biuro Hydrograficzne Marynarki Wojennej, w odpowiednio dobranej skali, nie mniejszej niż 1:50 000, umożliwiającej szczegółowe przedstawienie lokalizacji obszaru lub miejsc wykonanych prac geologicznych, z naniesioną na niej granicą dokumentowanego obszaru, lokalizacją stanowisk pomiarowych, prac geofizycznych, otworów wiertniczych, wyrobisk górniczych, prac geochemicznych oraz miejsc pobrania próbek;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "mapy geologicznej, geośrodowiskowej, hydrogeologicznej, geologiczno-inżynierskiej lub geofizycznej badanego obszaru, w zależności od rodzaju wykonanych prac geologicznych w odpowiednio dobranej skali, nie mniejszej niż 1:50 000;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przekroju geologicznego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "profili geologicznych i technicznych otworów wiertniczych wykonanych w zależności od głębokości otworu wiertniczego w skali nie mniejszej niż 1:2000, przedstawiających konstrukcję otworu, jego średnicę, głębokość posadowienia rur okładzinowych oraz wyniki badań geofizyki wiertniczej, wraz ze wskazaniem wykonanych zabiegów likwidacyjnych."
+            }
+          ],
+          "text": "Część graficzna dokumentacji geologicznej składa się z:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kopie dokumentów, których treść ma istotne znaczenie dla opracowanej dokumentacji geologicznej, w szczególności kopie decyzji zatwierdzających projekt robót geologicznych oraz dodatki do projektu robót geologicznych, decyzji o udzieleniu koncesji oraz decyzji zmieniających koncesję;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykaz wykonanych badań;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wyniki badań w formie zbioru danych na informatycznym nośniku danych, dane źródłowe i szczegółową lokalizację prac lub kopie spisów zdawczo-odbiorczych albo innych dokumentów potwierdzających przekazanie informacji geologicznej z bieżącego dokumentowania przebiegu prac geologicznych organowi koncesyjnemu lub państwowej służbie geologicznej prowadzącej centralne archiwum geologiczne, o którym mowa w art. 162 ust. 1 pkt 2 ustawy z dnia 9 czerwca 2011 r. − Prawo geologiczne i górnicze."
+            }
+          ],
+          "text": "Do części tekstowej dokumentacji geologicznej dołącza się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przepisu ust. 3 pkt 5 nie stosuje się do sporządzania dokumentacji likwidowanego odwiertu wiertniczego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Przepisu ust. 4 pkt 1 nie stosuje się do sporządzania dokumentacji geologicznej w przypadku wykonywania prac geologicznych w celu wykorzystania ciepła Ziemi oraz do sporządzania dokumentacji geologicznej w przypadku wykonywania badań geofizycznych w celu zbadania struktur geologicznych związanych z występowaniem złóż węglowodorów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "15f28615fe262bf8c9d39244d2ec072baa14346bb1461272c332ff58e0a3a5cb",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "opisu celu prac geologicznych oraz stopnia jego osiągnięcia, a także terminu rozpoczęcia i zakończenia prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "charakterystyki geograficznej dokumentowanego obszaru wraz z jego lokalizacją, z uwzględnieniem trójstopniowego podziału terytorialnego państwa dla obszarów lądowych, oraz opisem stanu zagospodarowania powierzchni, z uwzględnieniem obiektów i obszarów chronionych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "opisu budowy geologicznej i warunków hydrogeologicznych w rejonie wykonanych prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "szczegółowego omówienia wykonanych prac geologicznych oraz ich wyników,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "omówienia wyników badań laboratoryjnych oraz wyników innych badań uzyskanych w trakcie wykonywania prac,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wniosków wynikających z wykonanych prac,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "określenia sposobu likwidacji otworów wiertniczych i innych wyrobisk oraz daty rozpoczęcia i zakończenia prac likwidacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "informacji dotyczących uzysku rdzenia i interwałów, z których pobrano próbki, wraz z wykazem ilości, wielkości i rodzaju próbek przeznaczonych do badań powodujących całkowite zniszczenie próbek geologicznych oraz badań geomechanicznych powodujących naruszenie integralności calizny rdzenia wiertniczego, oraz wskazania miejsca przechowywania próbek geologicznych, w tym próbek podlegających obowiązkowemu przekazaniu państwowej służbie geologicznej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "część tekstowa dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 2, składa się także z:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "planu sytuacyjno-wysokościowego dla obszarów lądowych w skali 1:500 lub 1:1000 albo planu sytuacyjno-batymetrycznego w skali 1:5000, 1:10 000 lub 1:25 000 dla obszarów morskich Rzeczypospolitej Polskiej, wraz z lokalizacją otworów wiertniczych zrealizowanych w ramach wykonywania prac geologicznych niekończących się udokumentowaniem zasobów wód podziemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "profili geologicznych wyrobisk górniczych wraz z miejscami pobrania próbek, wykonanych w skali dostosowanej do wielkości wyrobiska i sytuacji geologicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "map specjalnych sporządzonych w zależności od rodzaju wykonanych badań."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "część graficzna dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 3, składa się także z:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku wykonywania prac geologicznych niekończących się udokumentowaniem zasobów złoża kopaliny lub wykonywania prac geologicznych niekończących się udokumentowaniem zasobów wód podziemnych:"
+    },
+    {
+      "content_hash": "e743ce865c1976b3dcc6867d246ebbdce68b7abad438f6beca97e80165ef8256",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "opisu celu prac geologicznych oraz stopnia jego osiągnięcia, a także terminu rozpoczęcia i zakończenia prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "charakterystyki geograficznej dokumentowanego obszaru wraz z lokalizacją otworu wiertniczego, z uwzględnieniem trójstopniowego podziału terytorialnego państwa dla obszarów lądowych, oraz opisem stanu zagospodarowania powierzchni, z uwzględnieniem obiektów i obszarów chronionych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "opisu budowy geologicznej i warunków hydrogeologicznych w rejonie wykonanych prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "informacji dotyczących uzysku rdzenia i interwałów, z których pobrano próbki, oraz wskazania miejsca przechowywania próbek geologicznych, w tym próbek podlegających obowiązkowemu przekazaniu państwowej służbie geologicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "określenia głębokości, na których stwierdzono występowanie poziomów wodonośnych, oraz charakterystyki poziomów wodonośnych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "opisu konstrukcji otworu wiertniczego oraz średnicy i głębokości posadowienia rur okładzinowych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "opisu mineralogiczno-petrograficznego i stratygraficznego przewierconych utworów,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "wyników badań geofizycznych wraz z ich interpretacją,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "wyników badań laboratoryjnych próbek geologicznych wraz z ich opisem i interpretacją,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "wniosków wynikających ze zrealizowanych prac,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "określenia sposobu likwidacji otworu wiertniczego oraz daty rozpoczęcia i zakończenia prac likwidacyjnych;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "część tekstowa dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 2, składa się także z:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "część graficzna dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 3, składa się także z planu sytuacyjno-wysokościowego dla obszarów lądowych w skali 1:500 lub 1:1000 albo planu sytuacyjno-batymetrycznego w skali 1:5000, 1:10 000 lub 1:25 000 dla obszarów morskich Rzeczypospolitej Polskiej, wraz z lokalizacją wiercenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku wykonywania otworu wiertniczego w celu rozpoznania budowy głębokiego podłoża, niezwiązanego z dokumentowaniem złóż kopaliny:"
+    },
+    {
+      "content_hash": "6d9eb3dcec30b4f7eb6e47a52c93144afe66cd7d87cdf184afa1dcee3297322e",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskazania daty zgłoszenia projektu robót geologicznych obejmujących wykonanie prac geologicznych w celu wykorzystania ciepła Ziemi,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "opisu celu prac geologicznych oraz stopnia jego osiągnięcia, a także terminu rozpoczęcia i zakończenia prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "charakterystyki geograficznej dokumentowanego obszaru wraz z jego lokalizacją, z uwzględnieniem trójstopniowego podziału terytorialnego państwa dla obszarów lądowych, oraz opisem stanu zagospodarowania powierzchni, z uwzględnieniem obiektów i obszarów chronionych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "opisu budowy geologicznej i warunków hydrogeologicznych w rejonie wykonanych prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "opisu profilu geologicznego ze szczególnym uwzględnieniem opisu interwału przeznaczonego do wykorzystania ciepła Ziemi,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "określenia głębokości występowania stropu i spągu przewierconych poziomów wodonośnych i opisu warunków geotermicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "opisu sposobu izolacji przewierconych poziomów wodonośnych,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "charakterystyki rozwiązań technicznych, w tym określenia rodzaju technologii zastosowanej do wykorzystania ciepła Ziemi, ilości, głębokości i średnicy otworów wiertniczych, ich konstrukcji oraz uzyskanej mocy instalacji w kW,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "opisu zakresu i wyników wykonanych badań, w tym prób ciśnieniowych układu instalacji,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "oceny wpływu instalacji na środowisko, w tym omówienia konfliktowości z innymi otworami wiertniczymi,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "opisu zagrożeń na etapie użytkowania instalacji oraz w przypadku awarii,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "zaleceń dotyczących obserwacji i pomiarów w trakcie eksploatacji instalacji oraz określenia sposobu kontroli pracy systemu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "część tekstowa dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 2, składa się także z:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "planu sytuacyjno-wysokościowego dla obszarów lądowych w skali 1:500 lub 1:1000 albo planu sytuacyjno-batymetrycznego w skali 1:5000, 1:10 000 lub 1:25 000 dla obszarów morskich Rzeczypospolitej Polskiej, wraz z lokalizacją wierceń,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "profilu geologicznego reprezentatywnego otworu lub grupy otworów wiertniczych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "profilu termicznego otworów."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "część graficzna dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 3, składa się także z:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku wykonywania prac geologicznych w celu wykorzystania ciepła Ziemi, w tym wykorzystania ciepła suchych skał:"
+    },
+    {
+      "content_hash": "f8ea832fcc69dc84cbfc03df74ca03cb4be94f792bb6fa44c641775d0505fe47",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "charakterystyki geograficznej dokumentowanego obszaru wraz z lokalizacją likwidowanego otworu wiertniczego, z uwzględnieniem trójstopniowego podziału terytorialnego państwa dla obszarów lądowych, oraz opisem stanu zagospodarowania powierzchni, z uwzględnieniem obiektów i obszarów chronionych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "określenia daty wykonania otworu wiertniczego i dotychczasowego sposobu jego wykorzystania oraz określenia zamierzonego celu prac geologicznych i stopnia jego osiągnięcia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "omówienia wyników wykonanych badań specjalistycznych, pomiarów, obserwacji oraz opróbowania,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "określenia przyczyn likwidacji otworu wiertniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "określenia sposobu likwidacji otworu wiertniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "określenia daty rozpoczęcia i zakończenia prac likwidacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "określenia miejsca przechowywania dokumentacji otworu wiertniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "informacji dotyczących uzysku rdzenia i interwałów, z których pobrano próbki, wraz z wykazem ilości, wielkości i rodzaju próbek przeznaczonych do badań powodujących całkowite zniszczenie próbek geologicznych oraz badań geomechanicznych powodujących naruszenie integralności calizny rdzenia wiertniczego, oraz wskazania miejsca przechowywania próbek geologicznych, w tym próbek podlegających obowiązkowemu przekazaniu państwowej służbie geologicznej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "część tekstowa dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 2, składa się także z:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "część graficzna dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 3, składa się także z planu sytuacyjno-wysokościowego dla obszarów lądowych w skali 1:500 lub 1:1000 albo planu sytuacyjno-batymetrycznego w skali 1:5000, 1:10 000 lub 1:25 000 dla obszarów morskich Rzeczypospolitej Polskiej, wraz z lokalizacją likwidowanego otworu wiertniczego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku likwidacji otworu wiertniczego:"
+    },
+    {
+      "content_hash": "02dd1d82d32306554b900c78163261bd9e4219ddbacbc287f215bc7ae8d1319c",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "daty zgłoszenia projektu robót geologicznych obejmujących wykonanie badań geofizycznych w celu zbadania struktur geologicznych związanych z występowaniem złóż węglowodorów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "opisu celu prac geologicznych oraz stopnia jego osiągnięcia, a także terminu rozpoczęcia i zakończenia prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "charakterystyki geograficznej dokumentowanego obszaru wraz jego z lokalizacją, z uwzględnieniem trójstopniowego podziału terytorialnego państwa dla obszarów lądowych, oraz opisem stanu zagospodarowania powierzchni, z uwzględnieniem obiektów i obszarów chronionych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "opisu budowy geologicznej i warunków hydrogeologicznych w rejonie wykonanych prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "szczegółowego omówienia wykonanych prac geologicznych z zastosowaniem metod geofizycznych i ich wyników,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wniosków wynikających ze zrealizowanych prac, w szczególności wskazania zbadanych struktur geologicznych związanych z występowaniem złóż węglowodorów;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "część tekstowa dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 2, składa się także z:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "część graficzna dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 3, składa się także z map specjalnych sporządzonych w zależności od rodzaju wykonanych badań."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku wykonywania badań geofizycznych w celu zbadania struktur geologicznych związanych z występowaniem złóż węglowodorów:"
+    },
+    {
+      "content_hash": "819363511d69a2ed50802eea6598291b5fa7f72ac72f3894516e216937367e01",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "opisu celu prac geologicznych oraz stopnia jego osiągnięcia, a także terminu rozpoczęcia i zakończenia prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "charakterystyki geograficznej dokumentowanego obszaru wraz jego z lokalizacją, z uwzględnieniem trójstopniowego podziału terytorialnego państwa dla obszarów lądowych, oraz opisem stanu zagospodarowania powierzchni, z uwzględnieniem obiektów i obszarów chronionych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "opisu budowy geologicznej i warunków hydrogeologicznych w rejonie wykonanych prac geologicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "szczegółowego omówienia wykonanych prac geologicznych z zastosowaniem metod geofizycznych i ich wyników,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wniosków wynikających ze zrealizowanych prac;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "część tekstowa dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 2, składa się także z:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "map specjalnych sporządzonych w zależności od rodzaju wykonanych badań,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "planu sytuacyjno-wysokościowego dla obszarów lądowych w skali 1:500 lub 1:1000 albo planu sytuacyjno-batymetrycznego w skali 1:5000, 1:10 000 lub 1:25 000 dla obszarów morskich Rzeczypospolitej Polskiej."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "część graficzna dokumentacji geologicznej, oprócz elementów, o których mowa w § 3 ust. 3, składa się także z:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku wykonywania prac geologicznych z zastosowaniem metod geofizycznych w granicach obszarów morskich Rzeczypospolitej Polskiej albo w celu rozpoznania budowy głębokiego podłoża:"
+    },
+    {
+      "content_hash": "11e9efcf92c55fb2326916ca31dd22edeeb1110c6e0bb2bc799046b8b36112c1",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do dokumentacji geologicznej sporządzonej i nieprzekazanej przed dniem wejścia w życie niniejszego rozporządzenia odpowiednio organowi, który udzielił koncesji, zatwierdził projekt robót geologicznych lub któremu zgłoszono projekt robót geologicznych, stosuje się przepisy rozporządzenia Ministra Środowiska z dnia 6 grudnia 2016 r. w sprawie innych dokumentacji geologicznych (Dz. U. poz. 2023)."
+    },
+    {
+      "content_hash": "2be49aa64658b5f3b1c66bfb77d982685b28ea5c7b97470efcc50887620335b9",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla obszarów lądowych: miejscowość: ………………………………………, gmina: …………………………………, powiat: …………………………………, województwo: ………………………………….…;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla obszarów morskich: region: ……… (w szczególności: basen, ławica, zatoka, głębia)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Arkusz mapy topograficznej/nawigacyjnej 1:100 000: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Okres realizacji prac geologicznych: …………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Powierzchnia obszaru dokumentowanego: …………………………………………………..",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Liczba wykonanych wierceń: …………………, głębokość wierceń: …………………, łączny metraż: …………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Współrzędne otworu wiertniczego / otworów wiertniczych w państwowym systemie odniesień przestrzennych: x ………, y ………, układ współrzędnych płaskich prostokątnych: ………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Rzędna otworu / Rzędne otworów wiertniczych : ………………… m n.p.m.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "Stratygrafia i głębokość przewierconych utworów: ……………………………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Miejsce przechowywania próbek geologicznych: …………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "badania geofizyczne powierzchniowe: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "badania geofizyczne w otworach: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "badania laboratoryjne: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "badania hydrogeologiczne: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "inne badania: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………….………………………..…."
+            }
+          ],
+          "text": "Wykonane prace geologiczne:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "15",
+          "label": "15.",
+          "points": [],
+          "text": "Przyczyna nieudokumentowania zasobów: ……………………………………………… Sporządzający dokumentację: ………………………………………… (podpis z podaniem imienia i nazwiska oraz nr kwalifikacji w zawodzie geolog albo nr decyzji uznającej kwalifikacje zawodowe w dziedzinie geologii albo podpis z podaniem imienia i nazwiska i informacji „osoba świadcząca usługi transgraniczne w dziedzinie geologii”) ………………………………………… (miejscowość, rok) Objaśnienia: Niewypełnione punkty karty informacyjnej oznacza się wyrazami „nie dotyczy”. Niepotrzebne skreślić. WZÓR Załącznik nr 2 WZÓR kARTA INFORMACYJNA DOkuMENTACJI GEOlOGICZNEJ SPORZĄDZANEJ W PRZYPADku WYkONYWANIA PRAC GEOlOGICZNYCH NIEKOŃCZĄCYCH SIĘ UDOKUMENTOWANIEM ZASOBÓW WÓD PODZIEMNYCH",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Tytuł dokumentacji geologicznej: …………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podstawa wykonania prac geologicznych (nr decyzji): ……………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot wykonujący prace geologiczne: ……………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Podmiot finansujący i zamawiający prace geologiczne: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla obszarów lądowych: miejscowość: ………………………………………, gmina: …………………………………, powiat: …………………………………, województwo: ………………………………….…;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla obszarów morskich: region: ……… (w szczególności: basen, ławica, zatoka, głębia)."
+            }
+          ],
+          "text": "Lokalizacja prac geologicznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Arkusz mapy topograficznej/nawigacyjnej 1:100 000: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Okres realizacji prac geologicznych: …………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Liczba wykonanych wierceń: …………………, głębokość wierceń: …………………, łączny metraż: …………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Współrzędne otworu wiertniczego / otworów wiertniczych w państwowym systemie odniesień przestrzennych: x ……………, y ……………, układ współrzędnych płaskich prostokątnych: ……………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Rzędna otworu / Rzędne otworów wiertniczych : ………………… m n.p.m.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "badania hydrogeologiczne: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "badania laboratoryjne: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "badania geofizyczne: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………."
+            }
+          ],
+          "text": "Wykonane prace geologiczne:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "Stratygrafia i głębokość przewierconych utworów: ………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Stratygrafia i głębokość poziomów wodonośnych: ……………………………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [],
+          "text": "Parametry hydrogeologiczne poziomów wodonośnych: ………………………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "15",
+          "label": "15.",
+          "points": [],
+          "text": "Przyczyna nieudokumentowania zasobów: ………………………………………………. Sporządzający dokumentację: ………………………………………… (podpis z podaniem imienia i nazwiska oraz nr kwalifikacji w zawodzie geolog albo nr decyzji uznającej kwalifikacje zawodowe w dziedzinie geologii albo podpis z podaniem imienia i nazwiska i informacji „osoba świadcząca usługi transgraniczne w dziedzinie geologii”) ………………………………………… (miejscowość, rok) Objaśnienia: Niewypełnione punkty karty informacyjnej oznacza się wyrazami „nie dotyczy”. Niepotrzebne skreślić. WZÓR Załącznik nr 3 WZÓR kARTA INFORMACYJNA DOKUMENTACJI GEOLOGICZNEJ SPORZĄDZANEJ W PRZYPADku WYkONYWANIA OTWORu WIERTNICZEGO ……………… W CELU ROZPOZNANIA BUDOWY GŁĘBOKIEGO PODŁOŻA, NIEZWIĄZANEGO Z DOKUMENTOWANIEM ZŁÓŻ KOPALINY",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Tytuł dokumentacji geologicznej: …………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podstawa wykonania prac geologicznych (nr decyzji): ……………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot wykonujący prace geologiczne: ………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wykonawca wiercenia: ………………………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Podmiot finansujący i zamawiający prace geologiczne: …………………………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla obszarów lądowych: miejscowość: ………………………………………, gmina: …………………………………, powiat: …………………………………, województwo: ………………………………….…;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla obszarów morskich: region: ……… (w szczególności: basen, ławica, zatoka, głębia)."
+            }
+          ],
+          "text": "Lokalizacja prac geologicznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Arkusz mapy topograficznej/nawigacyjnej 1:100 000: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Okres realizacji prac geologicznych: …………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Imię i nazwisko kierownika wiercenia i numer świadectwa stwierdzającego kwalifikacje w zawodzie geolog: ………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Cel wiercenia: ………………………………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Typ zestawu wiertniczego: …………………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "Współrzędne otworu wiertniczego w państwowym systemie odniesień przestrzennych: x ……………, y ……………, układ współrzędnych płaskich prostokątnych: ……………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Rzędna terenu: ………………… m n.p.m.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [],
+          "text": "Głębokość otworu wiertniczego: …………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "15",
+          "label": "15.",
+          "points": [],
+          "text": "Zarurowanie: średnica rur: ………………, głębokość posadowienia rur: ………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "16",
+          "label": "16.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "badania geofizyczne: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "badania laboratoryjne: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………."
+            }
+          ],
+          "text": "Wykonane prace geologiczne:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "17",
+          "label": "17.",
+          "points": [],
+          "text": "Stratygrafia i głębokość przewierconych utworów: ………………………………………..",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "18",
+          "label": "18.",
+          "points": [],
+          "text": "Liczba rdzeni wiertniczych oraz miejsce ich przechowywania: …………………………… Sporządzający dokumentację: ………………………………………… (podpis z podaniem imienia i nazwiska oraz nr kwalifikacji w zawodzie geolog albo nr decyzji uznającej kwalifikacje zawodowe w dziedzinie geologii albo podpis z podaniem imienia i nazwiska i informacji „osoba świadcząca usługi transgraniczne w dziedzinie geologii”) ………………………………………… (miejscowość, rok) Objaśnienia: Niewypełnione punkty karty informacyjnej oznacza się wyrazami „nie dotyczy”. Niepotrzebne skreślić. WZÓR Załącznik nr 4 WZÓR kARTA INFORMACYJNA DOkuMENTACJI GEOlOGICZNEJ SPORZĄDZANEJ W PRZYPADku WYkONYWANIA PRAC GEOlOGICZNYCH W CElu WYKORZYSTANIA CIEPŁA ZIEMI",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Tytuł dokumentacji geologicznej: …………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podstawa wykonania prac geologicznych (zgłoszenie projektu robót geologicznych z dnia): ……………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot wykonujący prace geologiczne: ……………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Podmiot finansujący i zamawiający prace geologiczne: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla obszarów lądowych: miejscowość: ………………………………………, gmina: …………………………………, powiat: …………………………………, województwo: ………………………………….…;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla obszarów morskich: region: ……… (w szczególności: basen, ławica, zatoka, głębia)."
+            }
+          ],
+          "text": "Lokalizacja prac geologicznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Arkusz mapy topograficznej/nawigacyjnej 1:100 000: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Okres realizacji prac geologicznych: …………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Powierzchnia obszaru badań: …………………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Otwory wykonane w celu zainstalowania wymienników ciepła: ……………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Liczba wykonanych otworów: …………………, głębokość otworów: ………………….., łączny metraż: …………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rzędna: …………………………… m n.p.m.;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "współrzędne otworu wiertniczego w państwowym systemie odniesień przestrzennych: x ……………, y ……………, układ współrzędnych płaskich prostokątnych: ……………;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "głębokość: …………………, średnica: …………………, stratygrafia: …………………"
+            }
+          ],
+          "text": "Dane dotyczące reprezentatywnego otworu wiertniczego / otworów wiertniczych :",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaj technologii zastosowanej do wykorzystania ciepła Ziemi: ………………………;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "łączna długość kolektora: …………………………;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "medium wypełniające: ……………………………;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "moc cieplna instalacji: ……………………………;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "maksymalna wydajność instalacji : ……………………… Sporządzający dokumentację: ………………………………………… (podpis z podaniem imienia i nazwiska oraz nr kwalifikacji w zawodzie geolog albo nr decyzji uznającej kwalifikacje zawodowe w dziedzinie geologii albo podpis z podaniem imienia i nazwiska i informacji „osoba świadcząca usługi transgraniczne w dziedzinie geologii”) ………………………………………… (miejscowość, rok) Objaśnienia: Niewypełnione punkty karty informacyjnej oznacza się wyrazami „nie dotyczy”. Niepotrzebne skreślić. W przypadku wykorzystania ciepła suchych skał. WZÓR Załącznik nr 5 WZÓR kARTA INFORMACYJNA DOkuMENTACJI GEOlOGICZNEJ SPORZĄDZANEJ W PRZYPADku lIkWIDACJI OTWORu WIERTNICZEGO …………………………"
+            }
+          ],
+          "text": "Parametry technologiczne instalacji cieplnej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Tytuł dokumentacji geologicznej: …………………………………………………………..",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podstawa wykonania prac geologicznych (nr decyzji lub koncesji): ……………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot wykonujący prace geologiczne: ……………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Podmiot finansujący i zamawiający prace geologiczne: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla obszarów lądowych: miejscowość: ………………………………………, gmina: …………………………………, powiat: …………………………………, województwo: ………………………………….…;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla obszarów morskich: region: ……… (w szczególności: basen, ławica, zatoka, głębia)."
+            }
+          ],
+          "text": "Lokalizacja prac geologicznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Arkusz mapy topograficznej/nawigacyjnej 1:100 000: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Okres realizacji prac geologicznych: ………………………………………………………...",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Współrzędne otworu wiertniczego w państwowym systemie odniesień przestrzennych: x ……………, y ……………, układ współrzędnych płaskich prostokątnych: ……………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Rzędna terenu: ………………… m n.p.m.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Dotychczasowe wykorzystanie otworu wiertniczego: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Przyczyna likwidacji otworu wiertniczego: ………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "Sposób likwidacji otworu wiertniczego: ………………………………………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Liczba rdzeni wiertniczych oraz miejsce ich przechowywania: …………………………. Sporządzający dokumentację: ………………………………………… (podpis z podaniem imienia i nazwiska oraz nr kwalifikacji w zawodzie geolog albo nr decyzji uznającej kwalifikacje zawodowe w dziedzinie geologii albo podpis z podaniem imienia i nazwiska i informacji „osoba świadcząca usługi transgraniczne w dziedzinie geologii”) ………………………………………… (miejscowość, rok) Objaśnienia: Niewypełnione punkty karty informacyjnej oznacza się wyrazami „nie dotyczy”. Niepotrzebne skreślić. WZÓR Załącznik nr 6 WZÓR kARTA INFORMACYJNA DOkuMENTACJI GEOlOGICZNEJ SPORZĄDZANEJ W PRZYPADku WYkONYWANIA BADAŃ GEOFIZYCZNYCH W CELU ZBADANIA STRUKTUR GEOLOGICZNYCH ZWIĄZANYCH Z WYSTĘPOWANIEM ZŁÓŻ WĘGLOWODORÓW",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Tytuł dokumentacji geologicznej: …………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podstawa wykonania prac geologicznych (zgłoszenie projektu robót geologicznych z dnia): ……………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot wykonujący prace geologiczne: ……………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Podmiot finansujący i zamawiający prace geologiczne: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla obszarów lądowych: miejscowość: ………………………………………, gmina: …………………………………, powiat: …………………………………, województwo: ………………………………….…;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla obszarów morskich: region: ……… (w szczególności: basen, ławica, zatoka, głębia)."
+            }
+          ],
+          "text": "Lokalizacja prac geologicznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Arkusz mapy topograficznej/nawigacyjnej 1:100 000: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Okres realizacji prac geologicznych: ………………………………………………………...",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Powierzchnia obszaru dokumentowanego lub długość profili sejsmicznych: ……………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "badania geofizyczne powierzchniowe: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "inne badania: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………."
+            }
+          ],
+          "text": "Wykonane prace geologiczne:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla obszarów lądowych: miejscowość: ………………………………………, gmina: …………………………………, powiat: …………………………………, województwo: ………………………………….…;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla obszarów morskich: region: ……… (w szczególności: basen, ławica, zatoka, głębia). Sporządzający dokumentację: ………………………………………… (podpis z podaniem imienia i nazwiska oraz nr kwalifikacji w zawodzie geolog albo nr decyzji uznającej kwalifikacje zawodowe w dziedzinie geologii albo podpis z podaniem imienia i nazwiska i informacji „osoba świadcząca usługi transgraniczne w dziedzinie geologii”) ………………………………………… (miejscowość, rok) Objaśnienia: Niewypełnione punkty karty informacyjnej oznacza się wyrazami „nie dotyczy”. Niepotrzebne skreślić. – 13 – WZÓR Załącznik nr 7 WZÓR kARTA INFORMACYJNA DOkuMENTACJI GEOLOGICZNEJ SPORZĄDZANEJ W PRZYPADku WYkONYWANIA PRAC GEOlOGICZNYCH Z ZASTOSOWANIEM METOD GEOFIZYCZNYCH W GRANICACH OBSZARÓW MORSkICH RZECZYPOSPOlITEJ POlSkIEJ AlBO W CElu ROZPOZNANIA BUDOWY GŁĘBOKIEGO PODŁOŻA"
+            }
+          ],
+          "text": "Lokalizacja udokumentowanych struktur geologicznych związanych z występowaniem węglowodorów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Tytuł dokumentacji geologicznej: ………………………………………………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podstawa wykonania prac geologicznych (nr decyzji): ……………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot wykonujący prace geologiczne: ……………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Podmiot finansujący i zamawiający prace geologiczne: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla obszarów lądowych: miejscowość: ………………………………………, gmina: …………………………………, powiat: …………………………………, województwo: ………………………………….…;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla obszarów morskich: region: ……… (w szczególności: basen, ławica, zatoka, głębia)."
+            }
+          ],
+          "text": "Lokalizacja prac geologicznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Arkusz mapy topograficznej/nawigacyjnej 1:100 000: ……………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Okres realizacji prac geologicznych: …………………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Powierzchnia obszaru dokumentowanego lub długość profili sejsmicznych: ……………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "badania geofizyczne powierzchniowe: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "inne badania: rodzaj: ……………………, liczba: …………………, imię i nazwisko wykonawcy: ……………………………………………. Sporządzający dokumentację: ………………………………………… (podpis z podaniem imienia i nazwiska oraz nr kwalifikacji w zawodzie geolog albo nr decyzji uznającej kwalifikacje zawodowe w dziedzinie geologii albo podpis z podaniem imienia i nazwiska i informacji „osoba świadcząca usługi transgraniczne w dziedzinie geologii”) ………………………………………… (miejscowość, rok) Objaśnienia: Niewypełnione punkty karty informacyjnej oznacza się wyrazami „nie dotyczy”. Niepotrzebne skreślić."
+            }
+          ],
+          "text": "Wykonane prace geologiczne:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia. Minister Klimatu i Środowiska: M. Kurtyka Załączniki do rozporządzenia Ministra Klimatu i Środowiska z dnia 23 grudnia 2020 r. (poz. …….) WZÓR Załącznik nr 1 WZÓR kARTA INFORMACYJNA DOkuMENTACJI GEOlOGICZNEJ SPORZĄDZANEJ W PRZYPADku WYkONYWANIA PRAC GEOlOGICZNYCH NIEKOŃCZĄCYCH SIĘ uDOkuMENTOWANIEM ZASOBÓW ZŁOŻA kOPAlINY 1. Tytuł dokumentacji geologicznej: ………………………………………………………….. 2. Podstawa wykonania prac geologicznych (nr decyzji lub koncesji): ………………………. 3. Podmiot wykonujący prace geologiczne: …………………………………………………………… 4. Podmiot finansujący i zamawiający prace geologiczne: …………………………………… 5. Lokalizacja prac geologicznych:"
+    }
+  ],
+  "content_hash": "98363ed72724a03f56e95bcf58f10c3bd4655c9fe606559606aafbb3543a21a0",
   "eli": "DU/2020/2449",
   "metadata": {
     "act_type": "Rozporządzenie",

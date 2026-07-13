@@ -1,7 +1,242 @@
 {
   "address": "WDU20160000429",
-  "articles": [],
-  "content_hash": "33a5d801efb3435636685bd179d4d6be9fe8c541ed09838411357b08da77ffee",
+  "articles": [
+    {
+      "content_hash": "c1a39ff44adaabb6d5febab4324f88a575350661eebd986296c0410db12bd772",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa wymagania techniczne i jakościowe w zakresie standardów przesyłanych danych oraz tryb wprowadzania danych do centralnej ewidencji kierowców, zwanej dalej „ewidencją”."
+    },
+    {
+      "content_hash": "a362309a90ef961cead3a27a351fc94a690dad674fa7ac090e99f20e01fb7787",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obiekt – obiekt w rozumieniu przepisów wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2014 r. poz. 1114 oraz z 2016 r. poz. 352);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "schemat zasilania – strukturę danych cech informacyjnych obiektów przekazywanych do ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "suma kontrolna – zestaw danych generowany przez system teleinformatyczny obsługujący ewidencję, potwierdzający aktualność danych zgromadzonych w ewidencji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "981d92b7da08eb8aa10ededf808cb9191a3804b0bbbc7a8f7a35771fa0615bfe",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wprowadzanie danych do ewidencji jest realizowane zgodnie ze schematem zasilania udostępnionym przez administratora ewidencji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zmiany schematu zasilania administrator ewidencji przekazuje niezwłocznie podmiotom obowiązanym do wprowadzania danych do ewidencji zaktualizowany schemat zasilania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "00a0cbf0d08052aac0415ba722a2d91c96f07844ba365c41351bfa43c9a3b216",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane zgromadzone w ewidencji, pobrane w celu wprowadzenia danych do ewidencji, opatrzone są sumą kontrolną potwierdzającą aktualność tych danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wprowadzenie danych do ewidencji, w celu aktualizacji ewidencji, wymaga użycia przez podmiot obowiązany do wprowadzania danych do ewidencji, sumy kontrolnej potwierdzającej aktualność danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "643b430493bb31dd2f59cb765abb60d947794d281b1e0435a761ace4e82c0062",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku pobrania danych zgromadzonych w ewidencji, w celu wprowadzenia danych do ewidencji, dotyczących więcej niż jednego obiektu, podmiot obowiązany do wprowadzania danych do ewidencji wskazuje, którego obiektu dotyczą wprowadzane dane."
+    },
+    {
+      "content_hash": "4c701092a8226438ef79df186a92ad362ace59829c76bb9396de7ddfd8186749",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Administrator ewidencji weryfikuje poprawność wprowadzanych danych w oparciu o dane zgromadzone w rejestrach PESEL, REGON i TERYT.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku komunikatu o negatywnej weryfikacji poprawności wprowadzanych danych, wraz z tym komunikatem wskazane zostają dane zawierające błędy oraz określające ich rodzaj.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2d75e421dc3f454fae59b65d7126775699096834e3b90642c3e825d93bc8dab3",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wprowadzenie danych do ewidencji wymaga użycia danych słownikowych udostępnianych przez system teleinformatyczny obsługujący ewidencję.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku konieczności uzupełnienia udostępnionych przez system teleinformatyczny obsługujący ewidencję danych słownikowych, podmiot obowiązany do wprowadzania danych do ewidencji zgłasza, za pośrednictwem systemu teleinformatycznego obsługującego ewidencję lub systemu teleinformatycznego obsługującego zadania realizowane przez ten podmiot, administratorowi ewidencji konieczność uzupełnienia danych słownikowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Uzupełnienia danych słownikowych dokonuje administrator ewidencji niezwłocznie po stwierdzeniu konieczności ich uzupełnienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku braku konieczności uzupełnienia danych słownikowych administrator ewidencji niezwłocznie powiadamia podmiot, o którym mowa w ust. 2, o danej słownikowej, której należy użyć.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku gdy uzupełnienie danych słownikowych wymaga uprzedniego wprowadzenia danych do rejestrów lub ewidencji, o których mowa w art. 28 ust. 1, art. 30 ust. 1, art. 33 ust. 1 pkt 9, art. 38 ust. 2, art. 58 ust. 1 pkt 10, art. 77 ust. 1 pkt 5, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 2 pkt 4, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 2 pkt 8 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2015 r. poz. 155, z późn. zm. ) oraz w art. 100ag ust. 1 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, administrator ewidencji niezwłocznie przekazuje zgłoszenie do organu właściwego do prowadzenia tego rejestru lub ewidencji. Uzupełnienie danych słownikowych, o którym mowa w ust. 3, następuje po potwierdzeniu przez organ właściwy do prowadzenia rejestru lub ewidencji zasadności zgłoszenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1303de9d29b916032a623cc786245f364f32712e27de81114ad62ede8c5dbd8f",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskazania sumy kontrolnej potwierdzającej aktualność danych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wskazania obiektu, którego dane dotyczą;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wskazania wszystkich danych wymaganych przepisami prawa;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "użycia schematu zasilania udostępnianego przez administratora ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wyjaśnienia niepoprawności w przypadku zidentyfikowania niezgodności z danymi zgromadzonymi w rejestrze PESEL i REGON."
+            }
+          ],
+          "text": "Otrzymanie komunikatu z systemu teleinformatycznego obsługującego ewidencję, potwierdzającego poprawne wprowadzenie danych do ewidencji, wymaga:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku braku możliwości wprowadzenia danych do ewidencji administrator ewidencji za pomocą systemu teleinformatycznego obsługującego ewidencję przekaże podmiotowi obowiązanemu do wprowadzania danych do ewidencji informacje o danych, które powodują brak możliwości wprowadzenia danych do ewidencji, i o konieczności ponownego wprowadzenia danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a8e761ccb2db110f98e6714f457ad4ebe98dc7785a3d4db8a9f4b1f2e430b4d8",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2017 r. Minister Cyfryzacji: A. Streżyńska"
+    }
+  ],
+  "content_hash": "c9e99691604971d4905a363cb1aa78b1ef761d6875061c75a486903018627d03",
   "eli": "DU/2016/429",
   "metadata": {
     "act_type": "Rozporządzenie",

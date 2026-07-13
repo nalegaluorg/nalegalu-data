@@ -1,7 +1,223 @@
 {
   "address": "WDU20200000598",
-  "articles": [],
-  "content_hash": "802866af4fa81ad686946c29068606e95261112e8b70d5a93036db98c17e21c4",
+  "articles": [
+    {
+      "content_hash": "2ec0a84208f392ebee6fbdb104f3e305a09c951a61aef6a3564846d93ba849a8",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa tryb ubiegania się o dofinansowanie kosztów związanych z zaopatrzeniem w leki, środki spożywcze specjalnego przeznaczenia żywieniowego objęte decyzją o refundacji oraz leki o kategorii dostępności Rp lub Rpz nieobjęte decyzją o refundacji przysługujące bezpłatnie osobom posiadającym status weterana poszkodowanego nadany na podstawie art. 5 ust. 1 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2019 r. poz. 1569 i 1726), których ustalony procentowy uszczerbek na zdrowiu wynosi co najmniej 30%, zwanym dalej „weteranami poszkodowanymi”, oraz sposób dofinansowania tych kosztów."
+    },
+    {
+      "content_hash": "9d521a9040efb497d831056afbf35f631b941c0ca970940ea649e736b6fccfb1",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer PESEL weterana poszkodowanego, a w przypadku gdy nie posiada numeru PESEL – serię i numer dowodu osobistego, paszportu lub innego dokumentu stwierdzającego tożsamość,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "okres przysługującego prawa do dofinansowania – całościowo, w ciągu pierwszych pięciu dni roboczych po kwartale, za który ma zostać opracowane zestawienie zawierające informacje o wysokości należnej kwoty dofinansowania za zrealizowane w poprzednim kwartale zaopatrzenie weteranów poszkodowanych."
+            }
+          ],
+          "text": "Dyrektor departamentu Ministerstwa Obrony Narodowej właściwego do spraw zdrowia przekazuje Prezesowi Narodowego Funduszu Zdrowia dane w formie wykazu, dotyczące weteranów poszkodowanych, obejmujące:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "leki, środki spożywcze specjalnego przeznaczenia żywieniowego, których cena detaliczna jest wyższa od limitu finansowania, w części stanowiącej odpłatność świadczeniobiorcy, o której mowa w art. 6 ust. 2 pkt 2 i 3 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2020 r. poz. 357), zwanej dalej „ustawą o refundacji”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "leki o kategorii dostępności Rp lub Rpz, nieobjęte decyzją o refundacji."
+            }
+          ],
+          "text": "Dyrektor właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia sporządza kwartalne zestawienie, zawierające informacje o wysokości należnej kwoty dofinansowania za zrealizowane w poprzednim kwartale zaopatrzenie weteranów poszkodowanych w:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kwartalne zestawienie dyrektor właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia przekazuje dyrektorowi departamentu Ministerstwa Obrony Narodowej właściwego do spraw zdrowia, w terminie do ostatniego dnia miesiąca następującego po kwartale, którego dotyczy zestawienie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer PESEL weterana poszkodowanego, a w przypadku gdy nie posiada numeru PESEL – serię i numer dowodu osobistego, paszportu lub innego dokumentu stwierdzającego tożsamość;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "okres, za jaki zrealizowano zaopatrzenie;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "łączny koszt leków, środków spożywczych specjalnego przeznaczenia żywieniowego, których cena detaliczna była wyższa od limitu finansowania, w części stanowiącej odpłatność świadczeniobiorcy, o której mowa w art. 6 ust. 2 pkt 2 i 3 ustawy o refundacji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "łączny koszt leków, środków spożywczych specjalnego przeznaczenia żywieniowego, które zostały sfinansowane przez Narodowy Fundusz Zdrowia w ramach limitu finansowania, w części stanowiącej odpłatność świadczeniobiorcy, o której mowa w art. 6 ust. 2 pkt 2 i 3 ustawy o refundacji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wysokość należnej kwoty dofinansowania stanowiącą różnicę między łącznym kosztem leków, których cena detaliczna była wyższa od limitu finansowania, w części stanowiącej odpłatność świadczeniobiorcy, o której mowa w art. 6 ust. 2 pkt 2 i 3 ustawy o refundacji, a ich łącznym kosztem sfinansowanym przez Narodowy Fundusz Zdrowia w ramach limitu;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacje o lekach, środkach spożywczych specjalnego przeznaczenia żywieniowego objętych decyzją o refundacji, przysługujących weteranowi poszkodowanemu, w tym:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "koszt leków nieobjętych decyzją o refundacji, o kategorii dostępności Rp lub Rpz,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wysokość należnej kwoty dofinansowania leków nieobjętych decyzją o refundacji, o kategorii dostępności Rp lub Rpz;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacje o lekach nieobjętych decyzją o refundacji, o kategorii dostępności Rp lub Rpz, przysługujących bezpłatnie weteranowi poszkodowanemu, w tym:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "nazwę oraz numer rachunku bankowego właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "kod uprawnienia dodatkowego pacjenta, określony w przepisach wydanych na podstawie art. 96a ust. 12 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2019 r. poz. 499, z późn. zm. );"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "podpis dyrektora właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia."
+            }
+          ],
+          "text": "Kwartalne zestawienie zawiera:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "144786c10244b55b56a0893b8e3579439ac5513578b8900b9f078706883ce80e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uprawnień osób, na rzecz których zrealizowano zaopatrzenie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kosztów leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz leków o kategorii dostępności Rp lub Rpz i wysokości ich dofinansowania, w tym wysokości limitu dofinansowania ze środków publicznych."
+            }
+          ],
+          "text": "Dyrektor departamentu Ministerstwa Obrony Narodowej właściwego do spraw zdrowia dokonuje weryfikacji kwartalnego zestawienia w zakresie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dyrektor departamentu Ministerstwa Obrony Narodowej właściwego do spraw zdrowia po dokonaniu czynności, o których mowa w ust. 1, sporządza zaświadczenie o wysokości dofinansowania, które zawiera: datę wystawienia oraz oznaczenie numeru ewidencyjnego, datę zestawienia za zrealizowane zaopatrzenie, nazwę oddziału wojewódzkiego Narodowego Funduszu Zdrowia oraz numer rachunku bankowego, okres, którego dotyczy dofinansowanie, kwotę należnego dofinansowania i termin przekazania środków oraz podpis dyrektora lub osoby upoważnionej, a następnie przekazuje je do dysponenta środków budżetu państwa ustanowionego przez Ministra Obrony Narodowej, w sposób określony w przepisach w sprawie szczegółowego sposobu wykonywania budżetu państwa wydanych na podstawie art. 198 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2019 r. poz. 869, z późn. zm. ), celem realizacji płatności z tego tytułu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Środki finansowe w wysokości wynikającej z zaświadczenia, o którym mowa w ust. 2, są przekazywane na wskazany rachunek bankowy właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia, w terminie 30 dni od dnia otrzymania przez dyrektora departamentu Ministerstwa Obrony Narodowej właściwego do spraw zdrowia kwartalnego zestawienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c8f713284dfa5eb0b1a37d7e19b3d380ef774d576a25fa3fc879c4c52a742011",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Obrony Narodowej: wz. T. Zdzikot"
+    }
+  ],
+  "content_hash": "7f59c17c0bc1fe6d5a958c3c2ba7631c0391e1c86b7ce60d869b2e3488fcf508",
   "eli": "DU/2020/598",
   "metadata": {
     "act_type": "Rozporządzenie",

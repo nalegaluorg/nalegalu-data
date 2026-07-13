@@ -1,7 +1,115 @@
 {
   "address": "WDU20180001012",
-  "articles": [],
-  "content_hash": "7492be33e61a5bfa82f13554a14a18b8072d492a38016470680a727ceff288c3",
+  "articles": [
+    {
+      "content_hash": "221bedcaef21c3134aab68d5f92cecc40a40746e6cff317b17b24cb189c23304",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "protokoły i formaty danych wykorzystywane do przekazywania danych PNR do JIP;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "format danych, zgodnie z którym są przekazywane dane API, które przewoźnicy lotniczy gromadzą odrębnie od pozostałych danych PNR dla tego samego lotu PNR."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "048583f49225be19a196b59034e7dad007cefabe9bd422eaa6caa7a01c2af1d2",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "EDIFACT PNRGOV (Electronic Data Interchange For Administration), opisany w normach dotyczących wymiany danych o pasażerach i portach lotniczych PADIS (Passenger and Airport Data Interchange Standards; EDIFACT Implementation Guide), w wersji 11.1 lub późniejszej, albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "XML PNRGOV (Extensible Markup Language), opisany w normach dotyczących wymiany danych o pasażerach i portach lotniczych PADIS (Passenger and Airport Data Interchange Standards; XML Implementation Guide), w wersji 13.1 lub późniejszej."
+            }
+          ],
+          "text": "Przewoźnik lotniczy przekazuje dane PNR do JIP, wykorzystując następujące formaty danych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "IBM MQ albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "IATA Type B, albo"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "AS4 Profile of ebMS 3.0 w wersji 1.0."
+            }
+          ],
+          "text": "Przewoźnik lotniczy przekazuje dane PNR, wykorzystując do transmisji danych następujące protokoły:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bbf3b88eb6add74fbfa1b7928daea15b87d30f0fb0ef492e3d0b86332b488232",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przewoźnik lotniczy, który zbiera dane API odrębnie od pozostałych danych PNR dla tego samego lotu PNR, przesyła te dane w formacie EDIFACT PAXLST, opisanym w WCO/IATA/ICAO Passenger List Message (PAXLST) Implementation Guide, w wersji z 2003 r. lub późniejszej."
+    },
+    {
+      "content_hash": "4f822eb356411c980401abfc9aaa95ddb6ff839e19497fc9eccec0eb7be75f7b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 29 maja 2018 r. Minister Spraw Wewnętrznych i Administracji: wz. K. Kozłowski"
+    }
+  ],
+  "content_hash": "72ab24d63a4f49463fd4a63934b0d153557c5601f4a0dfd83a4cbf4683cd6398",
   "eli": "DU/2018/1012",
   "metadata": {
     "act_type": "Rozporządzenie",

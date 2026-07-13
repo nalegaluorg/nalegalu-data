@@ -1,7 +1,313 @@
 {
   "address": "WDU20260000023",
-  "articles": [],
-  "content_hash": "2068abdcf00952422f4d5516a298105292108ea1d3db34f0d619cd37f3f08a3c",
+  "articles": [
+    {
+      "content_hash": "3ac1ad6388748346e6d282378aaddffe584484e6b3cce9dfc25123fc353c3115",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wyznacza się Instytut Łączności − Państwowy Instytut Badawczy z siedzibą w Warszawie do dokonywania analizy danych gromadzonych w rejestrze zgłoszeń."
+    },
+    {
+      "content_hash": "385428c791fe6574a1d15750b9d8ef01d779ab60511f2e1a7f08de0cbfc56aa1",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer referencyjny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numery rejestracyjne środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzaj towaru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ilość, masa brutto, objętość towaru;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "współrzędne geograficzne dotyczące położenia środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "prędkość środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "data i godzina pozyskania danych, o których mowa w pkt 5;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "azymut środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "błąd przekazywania danych satelitarnych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "numer lokalizatora albo numer urządzenia przekazującego dane geolokalizacyjne środka transportu do zewnętrznego systemu lokalizacji używanego przez przewoźnika."
+            }
+          ],
+          "text": "W przypadku zgłoszeń, o których mowa w art. 5 ust. 1, art. 6 ust. 1 i art. 7 ust. 1 ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi, zwanej dalej „ustawą”, realizowanych środkiem transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy, zwanym dalej „środkiem transportu”, analizie podlegają następujące dane:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane adresowe miejsca załadunku towaru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane adresowe miejsca dostarczenia towaru albo miejsca zakończenia przewozu na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "data faktycznego rozpoczęcia przewozu towaru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "planowana data zakończenia przewozu towaru;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "informacja o odbiorze towaru."
+            }
+          ],
+          "text": "W przypadku zgłoszenia, o którym mowa w art. 5 ust. 1 ustawy, realizowanego środkiem transportu, analizie podlegają również:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "miejsce i data rozpoczęcia przewozu towaru na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane adresowe miejsca dostarczenia towaru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "planowana data zakończenia przewozu towaru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacja o odbiorze towaru."
+            }
+          ],
+          "text": "W przypadku zgłoszenia, o którym mowa w art. 6 ust. 1 ustawy, realizowanego środkiem transportu, analizie podlegają również:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "miejsce i data rozpoczęcia przewozu towaru na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "miejsce zakończenia przewozu towaru na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "planowana data zakończenia przewozu towaru na terytorium kraju."
+            }
+          ],
+          "text": "W przypadku zgłoszenia, o którym mowa w art. 7 ust. 1 ustawy, realizowanego środkiem transportu, analizie podlegają również:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7ec1ed91f65af68a080b93dc996698feb959706f08ded5b19060f0755de05d6c",
+      "key": "2a",
+      "label": "§ 2a.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer referencyjny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numery rejestracyjne i kraj rejestracji środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "współrzędne geograficzne dotyczące położenia środka transportu oraz data i godzina pozyskania tych danych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "prędkość środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "azymut środka transportu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "błąd przekazywania danych satelitarnych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "numer lokalizatora albo numer urządzenia przekazującego dane geolokalizacyjne środka transportu do zewnętrznego systemu lokalizacji używanego przez przewoźnika;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "dane dotyczące zezwoleń, o których mowa w art. 28 ust. 1 i art. 29 ust. 1 ustawy z dnia 6 września 2001 r. o transporcie drogowym, albo wielokrotnego zagranicznego zezwolenia wydanego przez Międzynarodowe Forum Transportu (International Transport Forum), albo zwolnienia z obowiązku posiadania takich zezwoleń;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "miejsce i data rozpoczęcia przewozu na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "miejsce i data zakończenia przewozu na terytorium kraju;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "informacja, czy przewóz jest wykonywany z ładunkiem czy bez ładunku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku zgłoszeń, o których mowa w art. 28b ust. 1 i 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2025 r. poz. 1490, 1676, 1795 i 1843), realizowanych środkiem transportu, analizie podlegają:"
+    },
+    {
+      "content_hash": "bf434410eac35e6e9529dff879e3f45899219285ec9abb3fe3139b06aebd6727",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia , z wyjątkiem § 2 ust. 1 pkt 5–10, które wchodzą w życie z dniem 1 października 2018 r."
+    }
+  ],
+  "content_hash": "89a05bb956bc107cd46f3a92043bbfcec53e4022f23611907634582352d34d44",
   "eli": "DU/2026/23",
   "metadata": {
     "act_type": "Obwieszczenie",

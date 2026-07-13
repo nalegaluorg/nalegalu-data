@@ -1,7 +1,4214 @@
 {
   "address": "WDU20220000068",
-  "articles": [],
-  "content_hash": "865ec0b5c6333ae741c4ebbfc4f9a56874ca898f2ca22e56daf0e25d4987a2ad",
+  "articles": [
+    {
+      "content_hash": "d08f230c4f224a9c0dd0404593b6ed9a08837a53fd9399ca589d9abb762f2e5b",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kotłów parowych,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szybkowarów ciśnieniowych,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kotłów cieczowych,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zbiorników stałych,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zbiorników przenośnych, z wyjątkiem zbiorników eksploatowanych jako transportowe naczynia ciśnieniowe w rozumieniu przepisów o przewozie towarów niebezpiecznych,"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wytwornic acetylenu i rurociągów technologicznych acetylenu wraz z osprzętem, przeznaczonych do transportu acetylenu,"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rurociągów technologicznych,"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "rurociągów pary łączących kocioł z turbogeneratorem – o których mowa w przepisach wydanych na podstawie art. 5 ust. 2 ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa warunki techniczne dozoru technicznego w zakresie projektowania, wytwarzania i eksploatacji urządzeń technicznych, materiałów i elementów stosowanych do wytwarzania, naprawy lub modernizacji urządzeń technicznych oraz naprawy i modernizacji urządzeń technicznych dla urządzeń ciśnieniowych:"
+    },
+    {
+      "content_hash": "7ebb4b9599b5966e79717e2bd9c6663f80a3b29b655d5d650915121ee82149bf",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "o których mowa w pkt 19 lit. a tiret drugie oraz w lit. b i c,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "obwody wyłączników awaryjnych oraz łączników bezpieczeństwa,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "urządzenia monitorujące realizujące funkcje bezpieczeństwa, o ile mają zastosowanie, takie jak: wskaźniki lub układy alarmowe, które umożliwiają podjęcie odpowiedniego automatycznego lub ręcznego działania, mającego na celu utrzymanie urządzenia ciśnieniowego w granicach parametrów dopuszczalnych;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "automatyka zabezpieczająca – obwody i systemy elektryczne, elektroniczne, programowalne elektroniczne oraz hydrauliczne i pneumatyczne realizujące funkcje bezpieczeństwa:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "bezpiecznik acetylenowy – urządzenie zabezpieczające wytwornicę acetylenu lub instalację acetylenową przed przedostaniem się do niej tlenu, płomienia, powietrza lub fali ciśnieniowej powstałej w wyniku cofnięcia płomienia z palnika acetylenowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "bezpiecznik acetylenowy wodny – bezpiecznik acetylenowy, którego prawidłowe działanie jest uzależnione od określonego poziomu wody lub roztworu wodnego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "butla na gaz pędny – zbiornik ciśnieniowy służący do zasilania zbiornika na czynnik gaśniczy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ciśnienie dopuszczalne – graniczną wartość nadciśnienia przestrzeni ciśnieniowej urządzenia w najwyższym punkcie przestrzeni ciśnieniowej, przy której organ właściwej jednostki dozoru technicznego zezwala na eksploatację urządzenia ciśnieniowego, oznaczone symbolem PD;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dopuszczalny stopień napełnienia zbiornika stałego – wyrażoną w procentach największą część pojemności zbiornika, która w najwyższej temperaturze dopuszczalnej może być napełniona gazem skroplonym lub skroplonym schłodzonym, oznaczony symbolem F;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "gaśnica przenośna – gaśnicę o masie nieprzekraczającej 20 kg w stanie gotowym do użycia;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "gaśnica przewoźna – gaśnicę o masie przekraczającej 20 kg w stanie gotowym do użycia;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "instalacja awaryjnego odstawienia kotła sodowego – instalację składającą się co najmniej z instalacji szybkiego odstawienia kotła i instalacji awaryjnego spustu wody z kotła;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "kocioł karłowaty – kocioł parowy o ciśnieniu dopuszczalnym PD < 5 barów i o pojemności całkowitej nie większej niż 5 litrów;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "kocioł mały – kocioł parowy lub cieczowy o ciśnieniu dopuszczalnym PD < 5 barów, którego iloczyn ciśnienia dopuszczalnego PD i pojemności całkowitej V jest nie większy niż 300 barów × litr;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "kocioł piekarski – palenisko wraz z zespołem rur grzejnych, w których wytwarzana jest para w celu przekazania energii cieplnej do komór wypiekowych;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "kocioł sodowy – kocioł parowy, którego podstawowym paliwem są zagęszczone ługi powarzelne: miazga drzewna nasycona siarczynem sodu i wodorotlenkiem sodu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dla wytwornic acetylenu szufladowych ładunek karbidu równy jest sumie ładunków umieszczanych we wszystkich jej szufladach,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dla wytwornic acetylenu o zasilaniu ciągłym jako ładunek karbidu przyjmuje się zużycie karbidu wyrażone w kilogramach w ciągu jednej godziny pracy wytwornicy acetylenu z najwyższą wydajnością;"
+                }
+              ],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "ładunek karbidu – największą określoną przez wytwórcę masę karbidu umieszczaną jednorazowo w reaktorach wytwornicy acetylenu lub w zbiorniku karbidu, nie wliczając masy karbidu umieszczonego w zasobniku, przy czym:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "chemiczne czyszczenie – w celu usunięcia zanieczyszczeń i osadów powstałych w trakcie eksploatacji urządzenia oraz wytworzenia na oczyszczonych ściankach warstwy pasywnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "trawienie – w celu usunięcia produktów korozji, środków konserwujących i zanieczyszczeń pomontażowych oraz wytworzenia na oczyszczonych ściankach warstwy pasywnej;"
+                }
+              ],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "naprawa metodą chemiczną – zespół czynności organizacyjno-technicznych polegających na oddziaływaniu na ścianki urządzenia technicznego lub jego elementy substancjami lub preparatami chemicznymi przez:"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "niebezpieczne uszkodzenie – nieprzewidziane uszkodzenie urządzenia ciśnieniowego, w wyniku którego urządzenie nie może być eksploatowane albo przy istnieniu którego dalsza jego eksploatacja stanowi zagrożenie dla życia lub zdrowia ludzkiego oraz mienia i środowiska;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "nieszczęśliwy wypadek – nagłe zdarzenie, które spowodowało obrażenia ciała albo śmierć;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "osprzęt ciśnieniowy – urządzenia wykonujące funkcje eksploatacyjne i posiadające powłoki ciśnieniowe;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "urządzenia do bezpośredniego ograniczenia ciśnienia, takie jak: – zawory bezpieczeństwa, głowice bezpieczeństwa, pręty wyboczeniowe, – sterowane układy zrzutu ciśnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ograniczniki, które aktywują środki korekcyjne albo powodują wyłączenie lub wyłączenie i zablokowanie pracy, takie jak: wyłączniki ciśnieniowe lub temperaturowe albo wyłączniki sterowane poziomem płynu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zabezpieczające pomiarowe urządzenia sterujące i regulujące;"
+                }
+              ],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "osprzęt zabezpieczający – urządzenia i obwody realizujące funkcje bezpieczeństwa, przeznaczone do zabezpieczania urządzeń ciśnieniowych przed przekroczeniem parametrów dopuszczalnych, w szczególności:"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "piec piekarski – urządzenie, w skład którego wchodzą: kocioł piekarski, komory wypiekowe oraz urządzenia niezbędne do prowadzenia procesu wypieku;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "płyn – gaz, ciecz i parę w postaci czystej, a także ich mieszaniny; płyn może zawierać zawiesiny ciał stałych;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "próba funkcjonalna – przeprowadzone przez eksploatującego sprawdzenie funkcji bezpieczeństwa automatyki zabezpieczającej zgodnie z procedurami kontroli;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w instalacjach,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pomiędzy instalacjami,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "pomiędzy instalacjami i zbiornikami magazynowymi;"
+                }
+              ],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "rurociąg technologiczny – system ciśnieniowy powstały przez połączenie ze sobą takich elementów, jak: rury, złączki, kształtki, kompensatory, osprzęt ciśnieniowy i osprzęt zabezpieczający oraz, we właściwych przypadkach, innych elementów ciśnieniowych (z powłokami ciśnieniowymi), służący do przemieszczania płynów w obrębie obiektu przemysłowego:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w bloku energetycznym: – rurociąg prowadzący parę świeżą (pierwotnie przegrzaną) z przegrzewacza do części wysokoprężnej turbiny, pomiędzy głównym zaworem odcinającym parę lub złączem spawanym od strony kotła a złączem spawanym łączącym rurociąg z zaworem szybkozamykającym turbiny, bez tego zaworu, – rurociąg prowadzący parę z wylotu części wysokoprężnej turbiny do przegrzewacza pary wtórnie przegrzanej, pomiędzy złączem łączącym rurociąg z zaworem zawrotnym na wylocie turbiny lub króćcem wylotowym z turbiny a złączem spawanym łączącym rurociąg z króćcem wlotowym przegrzewacza pary wodnej, – rurociąg obejściowy wraz ze stacją redukcyjno-schładzającą, łączący rurociąg pary świeżej, prowadzonej do turbiny, z rurociągiem pary wylotowej z części wysokoprężnej turbiny, – rurociąg prowadzący parę wtórnie przegrzaną z kotła do części średnioprężnej turbiny wraz z odgałęzieniami, prowadzącymi parę do stacji zrzutowej i do zaworów bezpieczeństwa, pomiędzy złączem spawanym łączącym rurociąg z króćcem wylotowym kotła a złączem spawanym łączącym rurociąg z zaworem szybkozamykającym części średnioprężnej turbiny, – rurociągi odgałęźne od wymienionych w tiret pierwszym–czwartym, w tym do osprzętu zabezpieczającego, odwadniające i odpowietrzające – do pierwszej armatury zaporowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w układzie kolektorowym: – rurociąg między wylotem pary z przegrzewacza a kolektorem lub kolektorami, – kolektor wraz z połączonymi rurociągami, – rurociąg łączący kolektor z turbogeneratorem, – rurociągi odgałęźne od wymienionych w tiret pierwszym–trzecim, w tym do osprzętu zabezpieczającego, odwadniające i odpowietrzające – do pierwszej armatury zaporowej;"
+                }
+              ],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "rurociąg pary łączący kocioł z turbogeneratorem:"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "szybkowar ciśnieniowy – naczynie kuchenne o pojemności całkowitej do 25 litrów, ciśnieniu roboczym w zakresie 0,4–1,5 bara i ciśnieniu dopuszczalnym nie wyższym niż 1,5 bara, wyposażone w zdejmowaną pokrywę, która jest mocowana w celu umożliwienia gotowania produktów spożywczych w wodzie lub parze wodnej pod ciśnieniem, przy czym naczynie to może być przeznaczone do pracy na płycie grzejnej lub być wyposażone we własne zintegrowane źródło ciepła;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "temperatura dopuszczalna – wartość najwyższej lub najniższej temperatury roboczej, przy której organ właściwej jednostki dozoru technicznego zezwala na eksploatację urządzenia ciśnieniowego, oznaczana symbolem TD;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "wytwornica acetylenu niskociśnieniowa – wytwornicę acetylenu, której najwyższe ciśnienie dopuszczalne nie przekracza 0,1 bara;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wężami elastycznymi albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "rurociągiem stalowym – w przypadku ustawienia wytwornicy acetylenu w wydzielonym pomieszczeniu i zasilania nie więcej niż dwóch stanowisk poboru acetylenu wyposażonych w bezpieczniki stanowiskowe;"
+                }
+              ],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "wytwornica acetylenu przenośna – wytwornicę acetylenu, której ładunek karbidu nie przekracza 10 kg, a wytworzony w niej acetylen jest doprowadzany do miejsc użytkowania:"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "wytwornica acetylenu stała – wytwornicę acetylenu inną niż wymieniona w pkt 28;"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "wytwornica acetylenu średniociśnieniowa – wytwornicę acetylenu, której najwyższe ciśnienie dopuszczalne jest większe niż 0,1 bara, ale nie przekracza 1,5 bara;"
+            },
+            {
+              "children": [],
+              "key": "31",
+              "kind": "punkt",
+              "label": "31)",
+              "text": "zbiornik gaśnicy na czynnik gaśniczy – zbiornik ciśnieniowy zawierający czynnik gaśniczy pod stałym ciśnieniem gazu pędnego albo pod ciśnieniem wynikającym z prężności par czynnika gaśniczego lub zbiornik ciśnieniowy z czynnikiem gaśniczym zasilany gazem pędnym z butli na gaz pędny;"
+            },
+            {
+              "children": [],
+              "key": "32",
+              "kind": "punkt",
+              "label": "32)",
+              "text": "zbiornik przeznaczony na gaz skroplony – zbiornik, w którym gaz skroplony jest przechowywany w temperaturze równej lub zbliżonej do temperatury otoczenia;"
+            },
+            {
+              "children": [],
+              "key": "33",
+              "kind": "punkt",
+              "label": "33)",
+              "text": "zbiornik przeznaczony na gaz skroplony schłodzony – zbiornik, w którym temperatura gazu skroplonego i wynikające z tej temperatury ciśnienie nasycenia są utrzymywane drogą odparowania bądź sztucznego schładzania gazu lub za pomocą izolacji;"
+            },
+            {
+              "children": [],
+              "key": "34",
+              "kind": "punkt",
+              "label": "34)",
+              "text": "zbiornik podziemny – zbiornik o osi poziomej umieszczony nad lub pod poziomem gruntu, przykryty lub obsypany warstwą ziemi o grubości co najmniej 0,5 m, lub zbiornik o osi pionowej, którego najwyżej położony punkt górnego dna znajduje się co najmniej 0,5 m poniżej powierzchni otaczającego terenu;"
+            },
+            {
+              "children": [],
+              "key": "35",
+              "kind": "punkt",
+              "label": "35)",
+              "text": "zbiornik przenośny – zbiornik gaśnicy na czynnik gaśniczy, butlę aparatu oddechowego, butlę aparatu do nurkowania lub zbiornik urządzenia specjalnego;"
+            },
+            {
+              "children": [],
+              "key": "36",
+              "kind": "punkt",
+              "label": "36)",
+              "text": "zbiornik urządzenia specjalnego – zbiornik przenośny inny niż zbiornik gaśnicy na czynnik gaśniczy lub butla aparatu oddechowego, lub butla aparatu do nurkowania, który nie jest naczyniem ciśnieniowym lub innym urządzeniem w rozumieniu przepisów o przewozie towarów niebezpiecznych;"
+            },
+            {
+              "children": [],
+              "key": "37",
+              "kind": "punkt",
+              "label": "37)",
+              "text": "zbiornik w instalacji ziębniczej – zbiornik wchodzący w skład instalacji, w której czynnik ziębniczy odparowuje i skrapla się w obiegu zamkniętym;"
+            },
+            {
+              "children": [],
+              "key": "38",
+              "kind": "punkt",
+              "label": "38)",
+              "text": "zbiornik wypełniony katalizatorem lub złożem aktywnym – zbiornik z wypełnieniem, które może ulec uszkodzeniu lub zmianie właściwości, w tym przez dezaktywację katalizatora lub sorbentu w wyniku kontaktu z powietrzem lub wilgocią, w trakcie usuwania ze zbiornika i ponownego zasypu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "caff67bd4f31c483b193b5959f58e846c7afed45283a85878b51883cb04bfaf5",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w sposób zapewniający ich bezpieczną eksploatację w określonym czasie i warunkach możliwych do przewidzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z materiałów właściwych dla danego czynnika roboczego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział ii Projektowanie"
+      ],
+      "text": "Urządzenia ciśnieniowe projektuje się:"
+    },
+    {
+      "content_hash": "7f08cf96ae3fb76386f37879586df09c0742fe4bce7c913fb8bcbd84069a260e",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział ii Projektowanie"
+      ],
+      "text": "Urządzenia ciśnieniowe nieobjęte w zakresie projektowania przepisami o systemach oceny zgodności i nadzoru rynku lub o przewozie towarów niebezpiecznych projektuje się zgodnie ze specyfikacją techniczną uzgodnioną z organem właściwej jednostki dozoru technicznego."
+    },
+    {
+      "content_hash": "6bfd1e9aa89ce61eb9c4a730fc23133345963b779b0a357ad1bc04db63de7c17",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział ii Projektowanie"
+      ],
+      "text": "Urządzenia ciśnieniowe wyposaża się w osprzęt umożliwiający ich prawidłową eksploatację i przeprowadzanie badań."
+    },
+    {
+      "content_hash": "2587b7443fa4bc8865ac3d4e5df888daf00dc97b621a6a794a3302a68e8d616b",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "spełniać wymagania określone w Polskich Normach lub w specyfikacjach technicznych, o których mowa w ustawie z dnia 21 grudnia 2000 r. o dozorze technicznym, uzgodnionych z organem właściwej jednostki dozoru technicznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "być dostarczone z dokumentami kontroli odbiorczej, ustalonymi z organem właściwej jednostki dozoru technicznego na etapie uzgadniania dokumentacji technicznej dotyczącej wytwarzania, naprawy lub modernizacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział iii Materiały i elementy stosowane do wytwarzania, naprawy lub modernizacji urządzeń ciśnieniowych"
+      ],
+      "text": "Materiały przeznaczone do wytwarzania, naprawy lub modernizacji urządzeń ciśnieniowych oraz ich elementów powinny:"
+    },
+    {
+      "content_hash": "27df245c83c1a7ff2316fd303b99dc1226ff6c62d1e57c6c3db4e0fb9894b2bb",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Materiały przeznaczone do wytwarzania, naprawy lub modernizacji urządzeń ciśnieniowych oraz ich elementów powinny być oznakowane w sposób zapewniający ich identyfikację zgodnie z Polskimi Normami lub przyjętymi specyfikacjami technicznymi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Urządzenia ciśnieniowe nieobjęte w zakresie wytwarzania przepisami o systemach oceny zgodności i nadzoru rynku wytwarza się zgodnie ze specyfikacjami technicznymi uzgodnionymi z organem właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział iii Materiały i elementy stosowane do wytwarzania, naprawy lub modernizacji urządzeń ciśnieniowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8243beae45c63e18731b13b191805d310b5cd9c492f6cfe9e4062f24e2854429",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "być odpowiednie do takiego zastosowania w takich urządzeniach i ich elementach oraz zachowywać własności określone w projektowej dokumentacji technicznej lub dokumentacji, o której mowa w § 11 ust. 2, w założonym okresie eksploatacji, o ile nie przewiduje się wcześniejszej wymiany elementów wykonanych z tych materiałów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "posiadać odpowiednie właściwości do warunków eksploatacji dających się racjonalnie przewidzieć;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "być odporne chemicznie w założonym okresie eksploatacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "być odpowiednie do przewidywanej technologii wytwarzania, napraw i modernizacji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "być tak dobierane, aby uniknąć niepożądanych skutków łączenia różnych materiałów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział iii Materiały i elementy stosowane do wytwarzania, naprawy lub modernizacji urządzeń ciśnieniowych"
+      ],
+      "text": "Materiały przeznaczone do wytwarzania, naprawy lub modernizacji urządzeń ciśnieniowych oraz ich elementów powinny:"
+    },
+    {
+      "content_hash": "82718253fe23f8e5dff66da6644f12307b86a73dac36bb551c951835e9f1845a",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Urządzenia ciśnieniowe wytwarza się zgodnie ze specyfikacjami technicznymi uzgodnionymi z organem właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "złącza spajane urządzeń ciśnieniowych, przeróbkę plastyczną i obróbkę cieplną wykonuje się zgodnie z instrukcjami technologicznymi, uzgodnionymi z organem właściwej jednostki dozoru technicznego, na podstawie kwalifikowanej przez właściwą jednostkę dozoru technicznego technologii spajania, przeróbki plastycznej i obróbki cieplnej. zakres badań elementów próbnych i kryteria ich akceptacji powinny być zgodne z Polskimi Normami lub specyfikacjami technicznymi uzgodnionymi z organem właściwej jednostki dozoru technicznego i określonymi w dokumentacji projektowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wytwórca urządzenia ciśnieniowego wystawia dokument poświadczający, że urządzenie zostało wykonane i zbadane zgodnie z projektową dokumentacją techniczną i warunkami określonymi w warunkach uprawnienia, o których mowa w art. 9 ust. 1 ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział iV wytwarzanie"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "356df821d3a01c44c1330106c011f27391e86f01012d3ceab4e1c6cc22479990",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podlegających obowiązkowej ocenie zgodności, dla których określono wymagania w bezpośrednio stosowanym unijnym prawodawstwie harmonizacyjnym lub przepisach wdrażających unijne prawodawstwo harmonizacyjne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "poddanych w toku eksploatacji istotnym zmianom ich oryginalnej charakterystyki lub przeznaczenia, do których zastosowano przepisy dotyczące projektowania i wytwarzania, o których mowa w pkt 1."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział iV wytwarzanie"
+      ],
+      "text": "Przepisów § 3, § 4 i § 9 oraz działu iii w zakresie wytwarzania nie stosuje się do urządzeń ciśnieniowych:"
+    },
+    {
+      "content_hash": "7d1ff4abacadb6c6cc9325a4da61cf8b578adff8510cd4ff4298d00981762da8",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przed przystąpieniem do eksploatacji urządzenia ciśnieniowego eksploatujący składa wniosek w postaci papierowej albo elektronicznej do organu właściwej jednostki dozoru technicznego w celu uzyskania decyzji zezwalającej na eksploatację urządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "opis techniczny urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokumenty dostarczone przez wytwarzającego wraz z urządzeniem ciśnieniowym, określone w przepisach dotyczących oznakowania CE w rozumieniu art. 2 pkt 20 rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 765/2008 z dnia 9 lipca 2008 r. ustanawiającego wymagania w zakresie akredytacji i uchylającego rozporządzenie (EWG) nr 339/93 (Dz. Urz. UE L 218 z 13.08.2008, str. 30, z późn. zm. ), zwanego dalej „CE”, dla urządzeń wytworzonych zgodnie z przepisami o systemach oceny zgodności i nadzoru rynku albo, po uzgodnieniu z organem właściwej jednostki dozoru technicznego, dokumentację umożliwiającą ocenę wyjściowego poziomu bezpieczeństwa urządzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rysunek urządzenia ciśnieniowego z podaniem nominalnej i minimalnej grubości ścianek głównych elementów, w szczególności płaszcza i den, oraz wykazem materiałów użytych do jego budowy; informacje o nominalnej i minimalnej grubości ścianek mogą być podane w innym dokumencie;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "schemat technologiczny instalacji z zaznaczeniem lokalizacji urządzenia, źródeł zasilania, osprzętu ciśnieniowego oraz osprzętu zabezpieczającego i automatyki zabezpieczającej, a w przypadku automatyki zabezpieczającej dodatkowo: – wykaz elementów automatyki zabezpieczającej z podaniem typów, wytwórców lub zamiennie innych charakterystycznych parametrów elementów automatyki zabezpieczającej mających znaczenie dla projektowanej niezawodności automatyki i umożliwiających prawidłową ocenę doboru elementów w przypadku konieczności wymiany w toku dalszej eksploatacji, zakresów pomiarowych i wartości nastaw oraz, jeżeli ma to zastosowanie, także ich oznaczeń technologicznych, – schematy elektryczne obwodowe i logiczne układu automatyki zabezpieczającej, – opis sposobu oraz częstotliwość przeprowadzenia prób funkcjonalnych, z uwzględnieniem uruchomienia środków korekcyjnych lub przejścia urządzenia w stan bezpieczny, – dokumentację dodatkową określoną w zastosowanych specyfikacjach technicznych automatyki zabezpieczającej, w szczególności: instrukcje obsługi i konserwacji zainstalowanego wyposażenia automatyki zabezpieczającej, aktualne protokoły kalibracji i nastaw członów pomiarowych oraz przetworników,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "plan usytuowania urządzenia ciśnieniowego, z uwzględnieniem rozmieszczenia sąsiednich urządzeń lub budynków,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "opis doboru osprzętu zabezpieczającego, automatyki zabezpieczającej, osprzętu ciśnieniowego, elementów urządzenia ciśnieniowego i ich połączeń oraz źródeł zasilania, wraz z ich dokumentacją;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "o ile ma to zastosowanie:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "instrukcję eksploatacji urządzenia ciśnieniowego w języku polskim, zwaną dalej „instrukcją eksploatacji”."
+            }
+          ],
+          "text": "Do wniosku, o którym mowa w ust. 1, eksploatujący dołącza, w postaci papierowej w dwóch egzemplarzach albo w postaci elektronicznej, dokumentację zawierającą w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przed uzyskaniem decyzji zezwalającej na eksploatację urządzenia ciśnieniowego, w oparciu o instrukcję eksploatacji, można przeprowadzić rozruch w pełni wyposażonego urządzenia, zespołu urządzeń lub instalacji w celu sprawdzenia działania i regulacji osprzętu zabezpieczającego i osprzętu ciśnieniowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wymóg dołączenia dokumentów, o których mowa w ust. 2 pkt 1, 3 i 4, nie dotyczy zbiorników przenośnych, o których mowa w § 1 pkt 5, oraz urządzeń ciśnieniowych zainstalowanych i eksploatowanych w jednostkach sił zbrojnych państw obcych przebywających na terytorium Rzeczypospolitej Polskiej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6bfb122722dbda11365849b8d7524d5e13d8bc76acb147b8b0b31bc9aa234add",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę i adres eksploatującego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane techniczne, numer fabryczny i oznakowanie urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "określenie parametrów źródeł zasilania oraz, jeżeli ma to zastosowanie, parametrów paleniska, charakterystyk i rodzajów czynników grzewczych i ogrzewanych, rodzaju paliwa oraz wydajności palników;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykaz i sposób zabudowy osprzętu zabezpieczającego i osprzętu ciśnieniowego oraz wykaz nastaw osprzętu zabezpieczającego i automatyki zabezpieczającej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "informację o przeznaczeniu urządzenia ciśnieniowego wraz z opisem jego pracy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": "Opis techniczny, o którym mowa w § 11 ust. 2 pkt 1, zawiera w szczególności:"
+    },
+    {
+      "content_hash": "e516ab5bd87cd9ae04cfc672069ede7bec140154bf893dfecadba8610dfd1178",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "charakterystykę urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opis czynności związanych z uruchomieniem, ruchem i zatrzymaniem urządzenia ciśnieniowego, w tym z zatrzymaniem awaryjnym tego urządzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacje o sposobie przygotowania urządzenia ciśnieniowego do badań technicznych, w tym określenie miejsc i sposobu odcięcia urządzenia od instalacji przed wejściem do jego wnętrza, najwyższą temperaturę płynu, w której może nastąpić otwarcie urządzenia, oraz wyszczególnienie sprzętu i środków ochrony indywidualnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wymagania określone w przepisach dotyczących bezpieczeństwa i higieny pracy, ochrony przeciwpożarowej oraz ochrony środowiska;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wymagania dotyczące konserwacji i kontroli stanu urządzenia ciśnieniowego oraz jego osprzętu, w szczególności sposób i częstotliwość kontroli osprzętu ciśnieniowego, osprzętu zabezpieczającego oraz zamknięć szybko działających, a w przypadku automatyki zabezpieczającej także opis sposobu przeprowadzenia prób funkcjonalnych i kryteria akceptacji ich wyników;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "opis sposobu postępowania w przypadku wystąpienia uszkodzeń, nieprawidłowości lub zakłóceń w pracy urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "opis sposobu i zakresu rejestracji parametrów eksploatacyjnych, o ile ma to zastosowanie;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "opis sposobu posadowienia urządzenia ciśnieniowego, o ile ma to zastosowanie;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "opis dodatkowych wymagań eksploatacyjnych określonych przez eksploatującego urządzenie ciśnieniowe."
+            }
+          ],
+          "text": "instrukcja eksploatacji zawiera w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "instrukcja eksploatacji jest umieszczona w miejscu dostępnym dla obsługującego urządzenie ciśnieniowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku wprowadzenia zmian w wyposażeniu urządzenia ciśnieniowego lub w instalacji, które mają wpływ na sposób eksploatacji urządzenia ciśnieniowego, lecz nie zwiększają poziomu zagrożeń, należy dokonać stosownych zmian w instrukcji eksploatacji i przedłożyć aktualną instrukcję eksploatacji organowi właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "agregatu,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "maszyny,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zespołu urządzeń ciśnieniowych,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "instalacji technologicznej – w której jest zainstalowane urządzenie ciśnieniowe."
+            }
+          ],
+          "text": "W zależności od konstrukcji urządzenia ciśnieniowego i jego warunków eksploatacji instrukcja eksploatacji danego urządzenia ciśnieniowego może być ujęta w instrukcji eksploatacji:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku wyposażenia urządzenia ciśnieniowego w osprzęt zabezpieczający i osprzęt ciśnieniowy, który powoduje wyłączenie urządzenia po wystąpieniu zakłóceń, bez możliwości jego uszkodzenia, w instrukcji eksploatacji określa się warunki użytkowania urządzenia ciśnieniowego bez stałej obecności osób je obsługujących oraz czynności związane z jego obsługą, mające na celu przywrócenie normalnej pracy urządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku zbiorników przenośnych, o których mowa w § 1 pkt 5, wprowadzanych do obrotu w zespole urządzeń ciśnieniowych oznakowanym CE instrukcja eksploatacji urządzenia ciśnieniowego ogranicza się do instrukcji użytkowania dołączonej przez wytwórcę tego zespołu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "fffb49acfe3ca0d753ff8758bf3aae7b784e675ac493d0233f6051ec6a1eb258",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Eksploatację urządzeń ciśnieniowych prowadzi się zgodnie z ich przeznaczeniem, zasadami określonymi w rozporządzeniu oraz instrukcją eksploatacji, stosując odpowiednie środki bezpieczeństwa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Urządzenia ciśnieniowe mogą być eksploatowane tylko wtedy, gdy ich stan techniczny nie budzi zastrzeżeń, osprzęt zabezpieczający, osprzęt ciśnieniowy i automatyka zabezpieczająca są sprawne oraz nie zostały wyłączone z działania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "63b952f1ca2db44c6dfa49abb2cf0918ea1b816a01dded865a5a889e108742e8",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Otwarcie urządzenia ciśnieniowego może nastąpić dopiero po zamknięciu dopływu płynów ze wszystkich źródeł zasilania i po zrównaniu się ciśnienia wewnątrz urządzenia z ciśnieniem atmosferycznym, przy czym najwyższą temperaturę płynu, w której może nastąpić otwarcie urządzenia, określa się w instrukcji eksploatacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wejście do urządzeń ciśnieniowych, w których może nastąpić przekroczenie dopuszczalnych temperatur lub stężeń i natężeń czynników szkodliwych dla zdrowia ludzkiego, jest dopuszczalne po dokonaniu neutralizacji, przewietrzenia oraz innych czynności gwarantujących bezpieczeństwo zgodnie z przepisami dotyczącymi bezpieczeństwa i higieny pracy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b8d0dfc24324f42d1ac60e8f207f1fe800c646a85e82c276cfd999d320e90c16",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": "zmiany nastaw osprzętu zabezpieczającego lub jego połączeń z urządzeniem ciśnieniowym lub atmosferą można dokonać po uprzednim uzgodnieniu z organem właściwej jednostki dozoru technicznego."
+    },
+    {
+      "content_hash": "66a3a5374d9a9a32b51ca3a57846169218cb283b627a0f5882d51fd45cbd543d",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "manometrów i termometrów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "armatury zaporowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przyrządów cieczowskazowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zaworów redukcyjnych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zaworów bezpieczeństwa;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "urządzeń zasilających przestrzeń roboczą urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "podzespołów układu automatyki zabezpieczającej."
+            }
+          ],
+          "text": "Eksploatujący urządzenie ciśnieniowe może dokonać wymiany:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Nowo zainstalowane elementy, o których mowa w ust. 1, w razie potrzeby są zastępowane elementami określonymi w dokumentacji, o której mowa w § 11 ust. 2, lub księdze rewizyjnej urządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Nowo instalowane zawory bezpieczeństwa lub nastawialne elementy automatyki zabezpieczającej powinny posiadać protokół nastawy wystawiony przez organ właściwej jednostki dozoru technicznego. Nie jest wymagany protokół nastawy wystawiony przez organ właściwej jednostki dozoru technicznego w przypadku zaworów bezpieczeństwa lub nastawialnych elementów automatyki zabezpieczającej, instalowanych po raz pierwszy, oznakowanych CE, dostarczonych z deklaracją zgodności, o której mowa w art. 4 pkt 6 ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku (Dz. U. z 2021 r. poz. 514 i 925), z instrukcją eksploatacji i poświadczeniem nastawy przez wytwórcę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Uszkodzone lub zużyte elementy zamknięć, połączeń rozłącznych, takie jak: śruby, nakrętki, uszczelki, rygle, klamry, kabłąki, oraz elementy instalacji elektrycznych, takie jak: przewody elektryczne, styczniki i przekaźniki, zastępuje się odpowiednimi elementami, zgodnie z dokumentacją, o której mowa w § 11 ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Wymiana elementów, o których mowa w ust. 1 i 4, powinna być nadzorowana przez osoby odpowiedzialne za nadzór eksploatacyjny urządzenia ciśnieniowego i udokumentowana przez eksploatującego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0066ad16ee56a934f86088700d059d2352b4bf8b3fb4038d011497b103e3d328",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": "Urządzenie ciśnieniowe mogą obsługiwać osoby, które wykazują się znajomością instrukcji eksploatacji, praktycznymi umiejętnościami obsługi urządzenia ciśnieniowego oraz znajomością przepisów dotyczących bezpieczeństwa i higieny pracy oraz spełniają wymagania dodatkowe określone w instrukcji eksploatacji."
+    },
+    {
+      "content_hash": "725b7d1cdbfb872e5bab5697f459e47e60075cacd316d49a2a7745952c475c53",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "parametrów pracy urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kontroli osprzętu zabezpieczającego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stopnia napełnienia urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "istotnych zakłóceń w pracy urządzenia ciśnieniowego oraz wykonywanych czynności konserwacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "innych wykonywanych czynności określonych w instrukcji eksploatacji."
+            }
+          ],
+          "text": "W książce ruchu, prowadzonej dla urządzeń wymienionych w załączniku nr 1 do rozporządzenia, dokonuje się wpisów o treści odpowiednio dostosowanej do rodzaju i charakteru urządzenia ciśnieniowego, przy czym wpisuje się dane dotyczące w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wpisów można dokonywać w książce ruchu urządzenia lub w książce ruchu zespołów urządzeń ciśnieniowych i instalacji, w których urządzenie jest zabudowane.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Książki ruchu, o których mowa w ust. 2, mogą być prowadzone w postaci elektronicznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "48ecdf140c1a2d2729e9324d111a5af0c1c187a5017ee52260c853793ca1ce3f",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dla urządzeń w instalacjach procesowych w przemyśle rafineryjnym i petrochemicznym, o których mowa w pozycji 85 oraz w pozycjach od 96 do 102 załącznika nr 1 do rozporządzenia, eksploatujący może opracować program badań eksploatacyjnych, zawierający wymagania dla rodzajów, zakresów i terminów badań diagnostycznych z określeniem kryteriów akceptacji wyników tych badań, oraz innych wymaganych działań niezbędnych dla zapewnienia bezpieczeństwa eksploatacji urządzenia ciśnieniowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Program badań eksploatacyjnych opracowuje się na podstawie analizy bezpieczeństwa eksploatacji urządzenia i w oparciu o standardy techniczne, odpowiednie normy, specyfikacje techniczne uzgodnione z organem właściwej jednostki dozoru technicznego oraz znajomość stanu technicznego urządzenia. Przez analizę bezpieczeństwa eksploatacji rozumie się udokumentowany proces obejmujący identyfikację zagrożeń związanych z eksploatacją urządzenia oraz określenie potencjalnych mechanizmów degradacji i miejsc ich występowania oraz sposobu wykrywania przy zastosowaniu odpowiednich badań diagnostycznych, mający na celu ocenę przydatności urządzenia do bezpiecznej eksploatacji w określonym analizą okresie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Program badań eksploatacyjnych uzgadnia się z organem właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 1 wymagania ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ed14f18e71b99d52fefda3f1f52e5e0825629c51c544c3a058a74a55367c7aff",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odbiorcze – w warunkach gotowości do pracy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "okresowe – w terminach określonych dla danego rodzaju urządzenia w załączniku nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "doraźne – wynikające z bieżących potrzeb, w szczególności: eksploatacyjne, powypadkowe, poawaryjne lub wykonywane w ramach nadzoru i kontroli, o których mowa w art. 37 pkt 1 ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym."
+            }
+          ],
+          "text": "W toku eksploatacji urządzeń ciśnieniowych przeprowadzane są badania techniczne:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sprawdzenie, czy urządzenie ciśnieniowe jest zainstalowane i wyposażone zgodnie z dokumentacją, o której mowa w § 11 ust. 2;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawdzenie działania osprzętu zabezpieczającego i osprzętu ciśnieniowego, a w razie potrzeby dokonanie ich regulacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dodatkowe badania, w tym próby funkcjonalne, zgodnie z wymaganiami szczegółowymi odpowiednio do rodzaju urządzenia ciśnieniowego oraz wymaganiami zawartymi w instrukcji eksploatacji i dokumentacji, o której mowa w § 11 ust. 2;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dodatkowe badania umożliwiające ocenę wyjściowego poziomu bezpieczeństwa urządzenia, o której mowa w § 11 ust. 2 pkt 2."
+            }
+          ],
+          "text": "Badania odbiorcze obejmują:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W ramach badań odbiorczych, w technicznie uzasadnionych przypadkach, badania, które zostały wykonane i udokumentowane w ramach procesu oceny zgodności urządzenia lub zespołu urządzeń ciśnieniowych, nie muszą być ponownie wykonywane.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rewizje wewnętrzne, a dla rurociągów jako rewizja główna;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "próby ciśnieniowe;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rewizje zewnętrzne."
+            }
+          ],
+          "text": "Badania okresowe i doraźne są wykonywane jako:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Badania zbiorników przenośnych wykonuje się z uwzględnieniem wymagań, o których mowa w rozdziale 7.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Badania rurociągów wykonuje się z uwzględnieniem wymagań, o których mowa w rozdziale 9.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3553e656b842944aa4877643c0db09843ca43d714eca01d1c9b9836d11dab705",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rewizja wewnętrzna obejmuje ocenę wizualną stanu ścianek urządzenia ciśnieniowego, jego połączeń rozłącznych i nierozłącznych oraz osprzętu zabezpieczającego i osprzętu ciśnieniowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W technicznie uzasadnionych przypadkach, po uzgodnieniu z organem właściwej jednostki dozoru technicznego, ocena wizualna, o której mowa w ust. 1, może być uzupełniona lub zastąpiona innymi badaniami.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f589d2105c660291d0fe1e0aeb3897d30edb0320e7399290a6ad50a5867717ab",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Próbę ciśnieniową wykonuje się jako próbę hydrauliczną, z zastrzeżeniem § 25.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podczas wykonywania próby ciśnieniowej wartość ciśnienia próbnego oraz sposób przeprowadzenia próby przyjmuje się zgodnie z dokumentacją, o której mowa w § 11 ust. 2, w szczególności instrukcją eksploatacji urządzenia ciśnieniowego lub specyfikacją techniczną, zgodnie z którą urządzenie ciśnieniowe zostało zaprojektowane. Jeżeli wartość ciśnienia próbnego dla badania okresowego nie jest określona, przyjmuje się jego wartość równą 1,25 × ciśnienie dopuszczalne PD.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Organ właściwej jednostki dozoru technicznego może ustalić inną niż określona w ust. 2 wartość ciśnienia próbnego w zależności od parametrów eksploatacyjnych i warunków pracy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku konieczności ustalenia innej wartości ciśnienia próbnego, o której mowa w ust. 3, należy uzgodnić przeprowadzenie próby ciśnieniowej z organem właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Temperatura płynu próbnego nie powinna być niższa niż 10°C i wyższa niż 50°C, o ile w dokumentacji urządzenia ciśnieniowego, o której mowa w § 11 ust. 2, nie została ustalona inna temperatura próby ciśnieniowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ciśnienie podnosi się równomiernie aż do osiągnięcia ciśnienia próbnego, przy czym szybkość wzrostu ciśnienia od dopuszczalnego do próbnego nie powinna przekraczać 1 bar/min;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ciśnienie próbne utrzymuje się przez co najmniej 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "obniża się ciśnienie do ciśnienia dopuszczalnego i dokonuje się oględzin urządzenia wraz z osprzętem."
+            }
+          ],
+          "text": "Podczas przeprowadzania próby ciśnieniowej, o ile dokumentacja urządzenia ciśnieniowego, o której mowa w § 11 ust. 2, nie stanowi inaczej:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bf70350581860604ed28eff15a7f65de4f1083ce191cee997043adf101810f25",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Próbę ciśnieniową, o ile jest to możliwe, przeprowadza się w warunkach umożliwiających oględziny ścianek urządzenia ciśnieniowego, w szczególności złączy spawanych i połączeń rozłącznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Próba ciśnieniowa może być wykonywana bez zdejmowania izolacji zewnętrznej lub po częściowym zdjęciu izolacji w miejscach wskazanych przez organ właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wynik próby ciśnieniowej uznaje się za pozytywny, jeżeli podczas tej próby nie stwierdzono odkształceń trwałych, uszkodzeń lub nieszczelności ścianek i połączeń urządzenia ciśnieniowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "457cf5ee8deb1aa1ca44355c7bda66cf99890dd55147dfa7eb65e702749bec9b",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": "Po uzgodnieniu z organem właściwej jednostki dozoru technicznego próbę hydrauliczną można zastąpić inną próbą lub badaniem innego rodzaju, umożliwiającym równoważną ocenę stanu technicznego urządzenia."
+    },
+    {
+      "content_hash": "e628442a59738a480eb818dfafd4c684a2c5d7616f486afb3415d3e3fe0398ff",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": "Rewizja zewnętrzna obejmuje zewnętrzną ocenę wizualną stanu ścianek urządzenia ciśnieniowego oraz osprzętu w miejscach dostępnych, a w miarę możliwości także sprawdzenie działania tego osprzętu i przeprowadzenie prób funkcjonalnych."
+    },
+    {
+      "content_hash": "34026ae37583a9d4beb592f40cb7f330b99ebee859a86f18b5454f0f2f81fa8c",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zmiany miejsca zainstalowania urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "naprawy urządzenia ciśnieniowego, w tym naprawy metodami chemicznymi, lub jego modernizacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wymiany elementów urządzenia ciśnieniowego, z wyłączeniem nienastawialnych elementów, o których mowa w § 17 ust. 1, oraz elementów spełniających wymagania określone w § 17 ust. 3;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zmiany nastaw osprzętu zabezpieczającego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zmiany charakterystyki lub rodzaju urządzeń zasilających;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zmiany rodzaju paliwa urządzenia zasilającego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zmiany dokonywanej w instalacji współpracującej z urządzeniem ciśnieniowym, mającej wpływ na warunki eksploatacji urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "stwierdzenie nieszczelności lub uszkodzeń ścianek urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "uzasadnionym stanem technicznym urządzenia ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "zmiany eksploatującego skutkującej zmianami warunków eksploatacji urządzenia ciśnieniowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": "Badania doraźne eksploatacyjne są wykonywane na wniosek eksploatującego urządzenie ciśnieniowe, w szczególności w przypadku:"
+    },
+    {
+      "content_hash": "a26ecf982f51422656897f8f3f1c50ca272c293297238d062c24be15b0c4c001",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "zakres badań doraźnych ustala organ właściwej jednostki dozoru technicznego, w zależności od okoliczności uzasadniających ich przeprowadzenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli zakres badania doraźnego eksploatacyjnego uzgodnionego z organem właściwej jednostki dozoru technicznego odpowiada badaniu okresowemu, badanie doraźne eksploatacyjne wykonywane jest jako badanie okresowe.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "cd34d96427d58fbb7ad495ea8a0cc86695e612a74146f24e9b6bda695171dcf9",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku niebezpiecznego uszkodzenia urządzenia ciśnieniowego eksploatujący niezwłocznie je zabezpiecza zgodnie z instrukcją eksploatacji oraz powiadamia o tym uszkodzeniu organ właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku niebezpiecznego uszkodzenia urządzenia ciśnieniowego, które może spowodować zagrożenie dla życia lub zdrowia ludzkiego oraz mienia i środowiska, eksploatujący niezwłocznie podejmuje działania mające na celu wyeliminowanie zagrożenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Po wystąpieniu niebezpiecznego uszkodzenia urządzenia ciśnieniowego lub nieszczęśliwego wypadku organ właściwej jednostki dozoru technicznego ustala zakres badań i przeprowadza badania doraźne powypadkowe lub poawaryjne w celu ustalenia przyczyn zdarzenia, sformułowania wniosków dotyczących działań zapobiegawczych oraz ich wdrożenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do czasu przeprowadzenia czynności, o których mowa w ust. 3, eksploatujący zabezpiecza miejsce zdarzenia w sposób pozwalający na zebranie dowodów i ustalenie przyczyn zaistniałego niebezpiecznego uszkodzenia lub nieszczęśliwego wypadku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Na miejscu zdarzenia dopuszcza się wykonanie prac wynikających z konieczności zapewnienia bezpieczeństwa eksploatacji urządzeń sąsiadujących.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8833efd034dedb135a94f1c6fe9af477e36d6bbd6c522741e74dc03b1e6757e1",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Eksploatujący przygotowuje urządzenie ciśnieniowe do badań technicznych w zakresie umożliwiającym ich przeprowadzenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku urządzeń ciśnieniowych objętych programem badań eksploatacyjnych uzgodnionym z organem właściwej jednostki dozoru technicznego zakres tych badań powinien uwzględniać wymagania, o których mowa w § 22 ust. 2, § 23 ust. 4 oraz § 25.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dla urządzeń, o których mowa w pozycji 82 załącznika nr 1 do rozporządzenia, po przeprowadzeniu przez eksploatującego analizy warunków eksploatacji, okresową próbę ciśnieniową oraz rewizję wewnętrzną można zastąpić nadzorem nad eksploatacją i okresową analizą warunków eksploatacji w zakresie uzgodnionym z organem właściwej jednostki dozoru technicznego. W takim przypadku rewizję wewnętrzną i próbę ciśnieniową wykonuje się podczas naprawy lub modernizacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Eksploatujący przygotowuje urządzenia ciśnieniowe do badań, o których mowa w ust. 1 i 2, w sposób zapewniający bezpieczeństwo osób wykonujących badania oraz zapewnia obsługę techniczną do ich wykonania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f4635b9fae1b7bbe30fce8afe279a72d731f87c999dd31839a9c950a7c83442b",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Formy dozoru technicznego i maksymalne terminy badań technicznych urządzeń ciśnieniowych określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadkach uzasadnionych w szczególności stanem technicznym urządzenia ciśnieniowego, intensywnością oddziaływania mechanizmów degradacji na urządzenie ciśnieniowe oraz mającymi wpływ na bezpieczeństwo eksploatacji urządzeń ciśnieniowych warunkami tej eksploatacji lub gdy wynika to z programu badań eksploatacyjnych, terminy badań mogą zostać skrócone przez organ właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "parametry dopuszczalne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ciśnienie próbne;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "formę dozoru technicznego inną niż określona w załączniku nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rodzaj, zakres i terminy badań technicznych inne niż określone w załączniku nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "konieczność prowadzenia książki ruchu."
+            }
+          ],
+          "text": "Dla urządzeń ciśnieniowych określonych w załączniku nr 1 do rozporządzenia jako „pozostałe”, o których mowa w pozycjach: 16, 18, 21, 26, 29, 33, 85, oraz urządzeń ciśnieniowych, o których mowa w pozycjach 96–102 tego załącznika, organ właściwej jednostki dozoru technicznego może na podstawie norm, specyfikacji technicznych, ekspertyz technicznych, analiz lub na podstawie powszechnie uznanego stanu wiedzy technicznej ustalić dla urządzenia ciśnieniowego:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "de9637faca8d19bc5c7b8585709007dd94c5c9c7b59d4bd7c5a851f95263f0ae",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": "Termin pierwszych badań okresowych ustala się, licząc od daty wydania decyzji zezwalającej na eksploatację urządzenia ciśnieniowego z uwzględnieniem stanu technicznego tego urządzenia."
+    },
+    {
+      "content_hash": "38e2d7122530e94719c236afe68ebb9981d427276973fa135e9a8f117835bf67",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W uzasadnionych przypadkach, na wniosek eksploatującego, organ właściwej jednostki dozoru technicznego, po przeprowadzeniu z wynikiem pozytywnym rewizji zewnętrznej w ramach badania doraźnego eksploatacyjnego, może odroczyć termin wykonania okresowej rewizji wewnętrznej lub próby ciśnieniowej do sześciu miesięcy, przy czym odroczenie terminu może nastąpić nie więcej niż dwukrotnie, tak aby łączny czas odroczenia nie przekroczył dwunastu miesięcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dla zbiorników podziemnych organ właściwej jednostki dozoru technicznego, w przypadku wyposażenia zbiorników w funkcjonującą elektrochemiczną ochronę przed korozją, może odroczyć termin wykonania rewizji wewnętrznej albo wyrazić zgodę na zastąpienie jej innymi badaniami, uwzględniając, że powinna ona być wykonywana nie rzadziej niż co 12 lat, a na stacjach tankowania pojazdów nie rzadziej niż co 10 lat.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 2 Rodzaje, zakres i terminy badań technicznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "468ea4ca61ee3e38ea9c1c7dbc0121626a1be30ba82a8f081b9ce49bd0fe1533",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bezzwłocznie zostaną podjęte działania mające na celu doprowadzenie do właściwego funkcjonowania wszystkich przyrządów wodowskazowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w instrukcji eksploatacji określono warunki eksploatacji kotła z niesprawnym przyrządem wodowskazowym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 3 Eksploatacja kotłów parowych i cieczowych"
+      ],
+      "text": "Kocioł parowy lub cieczowy wyposażony w więcej niż jeden przyrząd wodowskazowy, w przypadku niesprawności jednego z tych przyrządów, może być nadal eksploatowany, pod warunkiem że:"
+    },
+    {
+      "content_hash": "f9430741de6fd9aa350a51e08617aa4377f80e3afa023027bb1f8516a4ceabc6",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bezzwłocznie zostaną podjęte działania mające na celu doprowadzenie do właściwego funkcjonowania wszystkich urządzeń zasilających;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w instrukcji eksploatacji określono warunki eksploatacji kotła z niesprawnym urządzeniem zasilającym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 3 Eksploatacja kotłów parowych i cieczowych"
+      ],
+      "text": "Kocioł parowy lub cieczowy wyposażony w więcej niż jedno urządzenie zasilające, w przypadku niesprawności jednego z tych urządzeń, może być nadal eksploatowany, pod warunkiem że:"
+    },
+    {
+      "content_hash": "4a0c99bb2a46f3cdba6cbb6a5a9143437f9854abec407c0248bdfa755ba1e6ec",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Sterowane zawory bezpieczeństwa kotłów parowych lub cieczowych powinny być sprawdzane w terminach określonych w instrukcji ruchowej zaworów, jednak nie rzadziej niż raz na 12 miesięcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sprawdzenie zaworów bezpieczeństwa w ruchu przeprowadza się w taki sposób, aby można było sprawdzić prawidłowość działania zaworów głównych oraz poszczególnych obwodów sterujących.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 3 Eksploatacja kotłów parowych i cieczowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0394cc174090aa5034d9e5ffb380c482264219e66be5680dd9bbae2be276ad39",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kotły parowe o wydajności pary większej niż 100 t/h obejmuje się programem badań diagnostycznych uzgodnionym z organem właściwej jednostki dozoru technicznego. zakres programu powinien obejmować co najmniej elementy pracujące w warunkach pełzania i elementy, dla których dominującym mechanizmem degradacji jest zmęczenie materiału konstrukcyjnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "10 lat – w przypadku temperatury dopuszczalnej TD ≥ 500°C;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "15 lat – w przypadku temperatury dopuszczalnej 350°C ≤ TD < 500°C;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "20 lat – w przypadku temperatury dopuszczalnej TD < 350°C."
+            }
+          ],
+          "text": "Komory kotłów parowych o wydajności pary większej niż 100 t/h poddaje się rewizji wewnętrznej nie rzadziej niż co:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Komory kotłów, o których mowa w ust. 1, o średnicy wewnętrznej nie większej niż 160 mm nie podlegają okresowym rewizjom wewnętrznym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 3 Eksploatacja kotłów parowych i cieczowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6df6fe6e9d357f35a71004f3c947659417ace9b0ccf1b92a653c671de18b3ad0",
+      "key": "38",
+      "label": "§ 38.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pobierania z kotła próbek organicznego nośnika ciepła w celu przeprowadzania badań;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zakresu badań organicznego nośnika ciepła;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "potrzeby regeneracji lub wymiany organicznego nośnika ciepła."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 3 Eksploatacja kotłów parowych i cieczowych"
+      ],
+      "text": "instrukcja eksploatacji dla kotła parowego lub cieczowego z organicznymi nośnikami ciepła poza danymi określonymi w § 13 ust. 1 zawiera w szczególności wymagania dotyczące:"
+    },
+    {
+      "content_hash": "6d323cc836a236c9b56e95f2cacfcfd74bbec6709bdb3ad41e858fae4f14ba2e",
+      "key": "39",
+      "label": "§ 39.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymagania dotyczące uruchamiania instalacji awaryjnego odstawienia kotła sodowego oraz częstotliwości i sposobu sprawdzania instalacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "terminy przeprowadzenia pomiarów grubości ścianek rur powierzchni ogrzewalnej nie dłuższe niż terminy, o których mowa w ust. 3 i 4."
+            }
+          ],
+          "text": "instrukcja eksploatacji dla kotła sodowego poza danymi określonymi w § 13 ust. 1 zawiera w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W odniesieniu do kotła sodowego dodatkowe badanie, o którym mowa w § 21 ust. 2 pkt 3, obejmuje wykonanie pomiarów grubości ścianek rur powierzchni ogrzewalnej. Liczbę i rozmieszczenie punktów pomiaru grubości ścianek uzgadnia się z organem właściwej jednostki dozoru technicznego. Protokół pomiarów grubości ścianek wraz z rysunkami i szkicami powierzchni ogrzewalnej kotła sodowego z naniesionymi punktami pomiaru grubości ścianek dołącza się do dokumentacji kotła sodowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "po trzech latach – pierwszy pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po pięciu latach – drugi pomiar."
+            }
+          ],
+          "text": "Badanie okresowe kotła sodowego obejmuje czynności określone w § 21 ust. 4 oraz pomiary grubości ścianek rur powierzchni ogrzewalnej w miejscach ustalonych przez organ właściwej jednostki dozoru technicznego. Pomiary wykonuje się, licząc od dnia zakończenia badania odbiorczego kotła sodowego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Po upływie terminu, o którym mowa w ust. 3 pkt 2, pomiary wykonuje się w zależności od stanu technicznego rur, nie rzadziej niż co dwa lata.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Eksploatujący powiadamia organ właściwej jednostki dozoru technicznego o każdym odstawieniu kotła sodowego, a po awaryjnym spuście wody zgłasza kocioł do badań doraźnych. zakres badań doraźnych ustala organ właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 3 Eksploatacja kotłów parowych i cieczowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "99901b40cdf9ae448897823166490b2891213880e261cce71bd1b850334ab91d",
+      "key": "40",
+      "label": "§ 40.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przed rozpaleniem kotła piekarskiego eksploatujący sprawdza stan rur grzejnych w komorze paleniskowej. Kocioł piekarski, w którym wykryto uszkodzenie lub nieszczelność dwóch rur w jednym rzędzie lub pięciu rur ogółem, eksploatujący wyłącza z eksploatacji i powiadamia organ właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Piec piekarski zbudowany z pętli rur może być eksploatowany, o ile liczba uszkodzeń rur nie przekracza wartości dopuszczalnych określonych w instrukcji eksploatacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przepisów § 34–39 nie stosuje się do kotłów piekarskich.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 3 Eksploatacja kotłów parowych i cieczowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "801107ad1408d47ba406a259e8cceabca73ee1b3e50075b1a868249f1790ceab",
+      "key": "41",
+      "label": "§ 41.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "90% pojemności zbiornika stałego przeznaczonego na gaz lub mieszaninę gazów palnych lub trujących;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "95% pojemności zbiornika stałego przeznaczonego na gaz lub mieszaninę gazów innych niż wymienione w pkt 1."
+            }
+          ],
+          "text": "Wartość dopuszczalnego stopnia napełnienia zbiornika stałego przeznaczonego na gaz skroplony, z wyłączeniem gazów, o których mowa w § 44, nie może być większa niż:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "95% pojemności zbiornika stałego przeznaczonego na gaz lub mieszaninę gazów palnych, utleniających lub trujących;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "98% pojemności zbiornika stałego przeznaczonego na gaz lub mieszaninę gazów innych niż wymienione w pkt 1."
+            }
+          ],
+          "text": "Wartość dopuszczalnego stopnia napełnienia zbiornika stałego przeznaczonego na gaz skroplony schłodzony nie może być większa niż:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wagowo, metodą bezpośredniego ważenia napełnionego zbiornika stałego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pojemnościowo."
+            }
+          ],
+          "text": "Stopień napełnienia zbiornika stałego przeznaczonego na gaz skroplony lub zbiornika stałego przeznaczonego na gaz skroplony schłodzony może być określony:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f303d0575c82436507abe0253e1f6efe0491f10d18f5508fb6fe821db7e6d45b",
+      "key": "42",
+      "label": "§ 42.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": "Wartość wagową stopnia napełnienia zbiornika stałego przeznaczonego na gaz skroplony lub zbiornika stałego przeznaczonego na gaz skroplony schłodzony oblicza się według wzoru: F × V × γ G = [kg] 100 gdzie poszczególne symbole oznaczają: G – wartość wagową stopnia napełnienia zbiornika stałego, F – wartość dopuszczalnego stopnia napełnienia zbiornika stałego określoną w § 41 ust. 1 i 2, V – pojemność zbiornika stałego, wyrażoną w m lub litrach, γ – gęstość gazu skroplonego lub gazu skroplonego schłodzonego w najwyższej temperaturze dopuszczalnej zbiornika stałego, wyrażoną odpowiednio w kg/m lub kg/litr."
+    },
+    {
+      "content_hash": "87e1cf11c59384cdc8ee3ab3dc3d0c754e1b72e9ddcbb6f29346afdf9ec177a0",
+      "key": "43",
+      "label": "§ 43.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": "Wartość pojemnościową stopnia napełnienia zbiornika stałego przeznaczonego na gaz skroplony lub zbiornika stałego przeznaczonego na gaz skroplony schłodzony oblicza się według wzoru: F γ = γ × F[%] gdzie poszczególne symbole oznaczają: F – wartość pojemnościową stopnia napełnienia zbiornika stałego, γ – gęstość gazu skroplonego lub gazu skroplonego schłodzonego w najwyższej temperaturze dopuszczalnej zbiornika stałego, wyrażoną odpowiednio w kg/m lub kg/litr, γ – gęstość gazu skroplonego lub gazu skroplonego schłodzonego w temperaturze napełnienia, wyrażoną odpowiednio w kg/m lub kg/litr, F – wartość dopuszczalnego stopnia napełnienia zbiornika stałego określoną w § 41 ust. 1 i 2."
+    },
+    {
+      "content_hash": "96825f58f363b1f8f4f25ab86abbdd51b99295c11daec1fbdeefd8f6d76022f0",
+      "key": "44",
+      "label": "§ 44.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": "W trakcie napełniania zbiornika stałego przeznaczonego na gazy skroplone propan i butan techniczny oraz ich mieszaniny objętość cieczy w zbiorniku stałym nie może przekroczyć 85% jego pojemności."
+    },
+    {
+      "content_hash": "9cd8405a93c6ea7423813c1e1d644a5d60a04875ec3aab6b6263d5de639e89e7",
+      "key": "45",
+      "label": "§ 45.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wytworzeniu się mieszaniny wybuchowej lub palnej w zbiorniku stałym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "obniżeniu się temperatury ścianek zbiornika stałego do temperatury niższej niż najniższa temperatura dopuszczalna zbiornika stałego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": "Przed wprowadzeniem gazu skroplonego lub gazu skroplonego schłodzonego do zbiornika stałego należy przedsięwziąć środki zapobiegające:"
+    },
+    {
+      "content_hash": "a130ea95afa7472a68536a012f1bc00996d8b6ed83db752b123907bb771f3a39",
+      "key": "46",
+      "label": "§ 46.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "datę napełnienia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę gazu wprowadzonego do zbiornika stałego wraz z jego objętością oraz potwierdzenie zgodności składu chemicznego z odpowiednimi dokumentami odniesienia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stopień napełnienia zbiornika stałego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "temperaturę napełnienia dla gazów, o których mowa w § 41 ust. 1;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "nazwę firmy oraz imię i nazwisko osoby, która dokonała napełnienia;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "potwierdzenie informacji, o których mowa w pkt 1–5, przez eksploatującego lub jego służbę eksploatacyjną."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": "Każde napełnienie zbiornika stałego przeznaczonego na gaz skroplony lub zbiornika stałego przeznaczonego na gaz skroplony schłodzony dokumentuje się, w postaci papierowej albo elektronicznej, w książce ruchu zbiornika stałego lub w książce napełnień. Wpis powinien zawierać w szczególności:"
+    },
+    {
+      "content_hash": "0eb70f58c12ff57391b10f4165d416233f9ce3a25f11a944d9c3c8ba273aed70",
+      "key": "47",
+      "label": "§ 47.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": "Napełnienie zbiornika stałego przeznaczonego na gaz skroplony lub zbiornika stałego przeznaczonego na gaz skroplony schłodzony innym gazem niż wymieniony na tabliczce fabrycznej zamocowanej na zbiorniku stałym wymaga uzyskania zgody organu właściwej jednostki dozoru technicznego."
+    },
+    {
+      "content_hash": "6eef2583f6e6b5d99a3ef585f47d6dc4a8074175d62e3d4411a28831e853b858",
+      "key": "48",
+      "label": "§ 48.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kontrolę zaworów bezpieczeństwa przeprowadza eksploatujący w terminach i zakresie określonych przez wytwarzającego zawory, nie rzadziej niż co 12 miesięcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kontrolę działania i nastawy zaworów bezpieczeństwa przeprowadza eksploatujący w obecności inspektora dozoru technicznego nie rzadziej niż co 9 lat, o ile wytwarzający zawory nie określił krótszego terminu, a na stacjach tankowania pojazdów nie rzadziej niż co 8 lat.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f38e970f64efcef1780f0f123de7789ca16333f74eb454bfa906dc8dbfb6703c",
+      "key": "49",
+      "label": "§ 49.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku zbiorników stałych podziemnych jedno dno zbiornika stałego poziomego może nie być przykryte warstwą ziemi, o ile jest zaopatrzone w skuteczną osłonę przeciwsłoneczną, a najwyższa dopuszczalna temperatura zbiornika stałego jest nie niższa niż 40°C.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Bezpośrednio przed przykryciem zbiornika stałego ziemią organ właściwej jednostki dozoru technicznego, w ramach badania odbiorczego, przeprowadza wizualne badanie zewnętrznych powierzchni zbiornika stałego w celu wykrycia uszkodzeń, które mogły powstać podczas jego transportu lub posadowienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Okresową rewizję wewnętrzną zbiornika stałego w przypadku stwierdzenia uszkodzeń wewnętrznej powierzchni uzupełnia się o oględziny zewnętrznych powierzchni, po uprzednim częściowym lub całkowitym odkopaniu zbiornika stałego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5d19703b536bc2843dabbfe9b2b7a8852959a4c90b3373c1c9c570a3b76833f3",
+      "key": "50",
+      "label": "§ 50.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 4 Eksploatacja zbiorników stałych przeznaczonych na gazy skroplone i skroplone schłodzone"
+      ],
+      "text": "Do zbiorników w instalacjach ziębniczych nie stosuje się przepisów niniejszego rozdziału."
+    },
+    {
+      "content_hash": "571e1e9993e6777940b3990727064e5e2f05378dee3e1f4dab63a797a9131bbe",
+      "key": "51",
+      "label": "§ 51.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "antykorozyjnymi, służącymi do ochrony ścianek zbiornika przed chemicznym działaniem płynu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "izolacyjnymi, służącymi do ochrony ścianek zbiornika przed przekroczeniem temperatury dopuszczalnej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "antyerozyjnymi, chroniącymi ścianki zbiornika przed mechanicznym ich zużyciem;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "chroniącymi zawartość zbiornika przed niepożądanym wpływem materiału ścianki."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 5 Eksploatacja zbiorników stałych z wykładzinami"
+      ],
+      "text": "Przepisy niniejszego rozdziału określają wymagania szczególne w zakresie eksploatacji zbiorników ciśnieniowych z wykładzinami, w szczególności:"
+    },
+    {
+      "content_hash": "5a16f39af1af3095a0aa2c83d00eeda80c28ab6ab5b5d15b60725d3ce17bb5ef",
+      "key": "52",
+      "label": "§ 52.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Stan wykładziny powinien być okresowo kontrolowany przez eksploatującego. Podczas kontroli wykładziny dokonuje się oględzin dostępnych ścianek zbiornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Urządzenia i wyposażenie niezbędne do przeprowadzenia kontroli, częstotliwość kontroli oraz sposoby, warunki i kryteria oceny wyników kontroli powinny być określone w dokumentacji technicznej lub instrukcji eksploatacji zbiornika z wykładziną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wynik kontroli wykładziny zbiornika wpisuje się do książki ruchu zbiornika.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 5 Eksploatacja zbiorników stałych z wykładzinami"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3f05cde46aaf4574a4e3970e32a1844b321189f422b3d62c19d75ac794cbff0b",
+      "key": "53",
+      "label": "§ 53.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podczas eksploatacji zbiornika z wymurówką lub inną wykładziną izolacyjną prowadzi się ciągłą kontrolę temperatury ścianek zbiornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku przekroczenia temperatury dopuszczalnej należy bezzwłocznie powiadomić organ właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W instrukcji eksploatacji zbiornika z wymurówką lub inną wykładziną izolacyjną powinna być podana dopuszczalna szybkość nagrzewania i studzenia zbiornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Kontrolę stanu wymurówki warników celulozy i parników drewna przeprowadza się w odstępach czasu nie dłuższych niż miesiąc.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 5 Eksploatacja zbiorników stałych z wykładzinami"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "639bdd84ed3336c0d7941a65e0e4d38452512f57004becb446c07317759542bb",
+      "key": "54",
+      "label": "§ 54.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Okresowe i doraźne badania techniczne w zakresie rewizji wewnętrznej oraz próby ciśnieniowej zbiornika z wykładziną poprzedza się kontrolą wykładziny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rewizja wewnętrzna zbiornika z wykładziną może być przeprowadzona bez usuwania wykładziny, jeżeli podczas jej kontroli nie wykryto uszkodzeń.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "usunięcia całej wykładziny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "usunięcia wykładziny z powierzchni większej niż 1 m ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stwierdzenia wżerów korozyjnych w ściance zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "stwierdzenie uszkodzenia wykładziny."
+            }
+          ],
+          "text": "zbiornik z wykładziną zgłasza się do doraźnej rewizji wewnętrznej w przypadku:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 5 Eksploatacja zbiorników stałych z wykładzinami"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "72839cc63be3190d9c4542a7b746ebc65485725353caf66fa59d75e790a61035",
+      "key": "55",
+      "label": "§ 55.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 5 Eksploatacja zbiorników stałych z wykładzinami"
+      ],
+      "text": "Próba ciśnieniowa zbiornika z wykładziną może być przeprowadzana bez usuwania wykładziny, jeżeli podczas kontroli nie stwierdzono jej uszkodzeń."
+    },
+    {
+      "content_hash": "8b2fd5d2ab15b6aa33528446668bdc22550a364370d33cb2eba9b8db123d2a7f",
+      "key": "56",
+      "label": "§ 56.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Eksploatujący konserwuje zawory bezpieczeństwa i przeprowadza kontrolę ich działania w odstępach czasu określonych w instrukcji eksploatacji, jednak nie dłuższych niż 6 miesięcy dla instalacji amoniakalnych, a dla pozostałych instalacji ziębniczych nie dłuższych niż 12 miesięcy. Eksploatujący dokonuje wpisów potwierdzających wykonanie tych czynności w przeznaczonej do tego celu książce, która może być częścią książki ruchu urządzenia ciśnieniowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Eksploatujący jest obowiązany posiadać co najmniej jeden rezerwowy zawór bezpieczeństwa dla każdego typu zaworów stosowanych w instalacji ziębniczej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli dokumentacja instalacji ziębniczej przewiduje okresowe kontrole działania automatyki zabezpieczającej, eksploatujący potwierdza wykonanie tych czynności wpisami w przeznaczonej do tego książce, która może być częścią książki ruchu urządzenia ciśnieniowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 6 Eksploatacja zbiorników stałych w instalacjach ziębniczych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "20410f3245b0004d6e66cbbbf2e1365e454f9152fef563765af5f2eb40886c61",
+      "key": "57",
+      "label": "§ 57.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dodatkowe badanie, o którym mowa w § 21 ust. 2 pkt 4, obejmuje ocenę połączenia zbiornika przenośnego z osprzętem bezpośrednio na nim zamontowanym, o ile połączenie to nie jest objęte przepisami o systemach oceny zgodności i nadzoru rynku. Oceny dokonuje się z uwzględnieniem instrukcji eksploatacji zbiornika i osprzętu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po wykonaniu badań odbiorczych z wynikiem pozytywnym organ właściwej jednostki dozoru technicznego oznacza zbiornik przenośny informacją o dacie następnego badania okresowego, wskazując rok i miesiąc. Oznaczenie nanosi się trwale, np. przez wytłoczenie, grawerowanie lub wytrawianie. Sposób i miejsce oznaczenia zbiornika przenośnego eksploatujący uzgadnia z organem właściwej jednostki dozoru technicznego. Wzór trwałego oznaczenia na zbiorniku przenośnym określa załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Termin następnego badania okresowego powinien być wyznaczony, licząc od daty wyprodukowania zbiornika przenośnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku zgłoszenia do badań odbiorczych zbiorników przenośnych, dla których upłynął termin przewidzianego badania okresowego, zakres badania odbiorczego uzupełnia się o badania przewidziane w ramach badań okresowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dla zbiorników, o których mowa w ust. 4, stosuje się oznakowanie stosowane po badaniu okresowym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 7 Eksploatacja zbiorników przenośnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "06f3aa7a7f70eb9c0f3475ff28cd7722574df355bb97c795fd8ba30790db781b",
+      "key": "58",
+      "label": "§ 58.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 7 Eksploatacja zbiorników przenośnych"
+      ],
+      "text": "Badania okresowe i doraźne eksploatacyjne są przeprowadzane przez organ właściwej jednostki dozoru technicznego z uwzględnieniem wiedzy technicznej podanej w odpowiednich Polskich Normach oraz specyfikacji technicznych, a także z uwzględnieniem wymagań instrukcji eksploatacji."
+    },
+    {
+      "content_hash": "0d1d573d07049856becd0bb5e5ca474dc1eedcc367daa64fdda65d722feb815b",
+      "key": "59",
+      "label": "§ 59.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po wykonaniu badania okresowego i doraźnego eksploatacyjnego z wynikiem pozytywnym organ właściwej jednostki dozoru technicznego oznacza zbiornik przenośny informacją o dacie następnego badania okresowego, wskazując rok i miesiąc.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Na zbiornikach przenośnych, o ile ich konstrukcja pozwala, w szczególności butlach aparatów oddechowych i butlach aparatów do nurkowania oraz zbiornikach gaśnic na dwutlenek węgla, zamiast oznaczenia, o którym mowa w ust. 1, nanosi się trwałe oznaczenie na zbiorniku przenośnym określone w załączniku nr 2 do rozporządzenia. W przypadku zbiorników kompozytowych oznaczenia, o których mowa w załączniku nr 2 do rozporządzenia, nanosi się zgodnie z instrukcją eksploatacji, o ile sposób naniesienia został w niej określony, lub na trwałej tabliczce, która jest naklejona na zbiornik przenośny i zabezpieczona przed zniszczeniem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 7 Eksploatacja zbiorników przenośnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "29f8205179ac53286fd7bf234611266d59535ab07faa5873a973c41b55ca7a1c",
+      "key": "60",
+      "label": "§ 60.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Badania okresowe i doraźne eksploatacyjne są wykonywane na wniosek eksploatującego lub przedstawiciela działającego w jego imieniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do wniosku, o którym mowa w ust. 1, dołącza się dwa egzemplarze wykazu zbiorników przenośnych podlegających badaniu według wzoru uzgodnionego z organem właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Eksploatujący lub działający w jego imieniu przedstawiciel przygotowuje zbiorniki przenośne do badań technicznych po uzgodnieniu z organem właściwej jednostki dozoru technicznego sposobu ich przygotowania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 7 Eksploatacja zbiorników przenośnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "cb045b14eaf7abd1204de2f58b1b55d1b0a085b4ec7f7cefac712a6d2786080a",
+      "key": "61",
+      "label": "§ 61.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "zbiorniki przenośne powinny być napełniane zgodnie z wymaganiami określonymi w przepisach dotyczących bezpieczeństwa i higieny pracy przy napełnianiu i magazynowaniu zbiorników przenośnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "właściwego oznakowania i cech identyfikacyjnych zbiornika przenośnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stanu technicznego zbiornika przenośnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zgodności czynnika, którym zbiornik przenośny ma być napełniony, z oznaczeniami na zbiorniku lub instrukcją eksploatacji."
+            }
+          ],
+          "text": "Czynności, o których mowa w ust. 1, powinny obejmować sprawdzenie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "upłynął termin badania okresowego lub nie posiadają wyznaczonego terminu badania okresowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nie mają sprawnego osprzętu, w tym zaworu odcinającego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "mają uszkodzone ścianki;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "były poddane działaniu płomienia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "nie są oznakowane czytelnie i zgodnie z obowiązującymi przepisami."
+            }
+          ],
+          "text": "zbiorniki przenośne nie mogą być napełniane, jeżeli:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Każdy napełniony zbiornik przenośny powinien być opatrzony znakiem identyfikującym wyłącznie ostatni zakład napełniający. Oznaczenie znakiem identyfikującym powinno zawierać się w powierzchni o wymiarach 5 cm × 5 cm, a sposób jego naniesienia nie powinien naruszać powłoki zbiornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "zbiorniki przenośne mogą być napełniane tylko przez osoby, które posiadają zaświadczenia kwalifikacyjne wydane przez organ właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Dla zbiorników przenośnych używanych jako próbniki do poboru czynnika w instalacjach petrochemicznych nie mają zastosowania przepisy ust. 1 i 4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 7 Eksploatacja zbiorników przenośnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "706bd98f0b30effb198d0dd537bd7a87cc2fd6fa8f249029fa627856fbc25983",
+      "key": "62",
+      "label": "§ 62.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wszystkie oznaczenia na zbiorniku przenośnym niedopuszczonym do eksploatacji ze względu na stan techniczny i nieprzeznaczonym do naprawy należy, w obecności inspektora przeprowadzającego badanie, odpowiednio usunąć, np. przez zasiatkowanie lub w inny trwały sposób odpowiedni do metody oznaczania przez zgłaszającego do badania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "zbiornik niedopuszczony do eksploatacji, o którym mowa w ust. 1, powinien zostać pozbawiony cech użytkowych przez eksploatującego lub na jego zlecenie, w sposób uniemożliwiający jego dalszą eksploatację.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 7 Eksploatacja zbiorników przenośnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e46c29ada611e28dfc6df0855bb262f8222daed122596c9f46316716802de6ca",
+      "key": "63",
+      "label": "§ 63.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 7 Eksploatacja zbiorników przenośnych"
+      ],
+      "text": "Maksymalny okres eksploatacji zbiorników przenośnych nie może przekraczać okresu określonego przez wytwórcę w instrukcji eksploatacji lub oznaczonego na zbiorniku."
+    },
+    {
+      "content_hash": "4ce0b0dd52cd2ff2529b569bab3f0c267f1952d6583678c6c49c4243446993bc",
+      "key": "64",
+      "label": "§ 64.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oznakowania zbiornika przenośnego przez szlifowanie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "trwałego oznakowania identyfikującego zbiornik przenośny;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "naniesionego przez organ właściwej jednostki dozoru technicznego oznaczenia zbiornika przenośnego informującego o dacie następnego badania okresowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 7 Eksploatacja zbiorników przenośnych"
+      ],
+      "text": "Niedopuszczalne jest usuwanie:"
+    },
+    {
+      "content_hash": "a7fe925dce9315f12ced8c8ee7553e47470cab5e638b74b3c240c3309b576a23",
+      "key": "65",
+      "label": "§ 65.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wytwornicę acetylenu stałą eksploatuje się w acetylenowni, dla której wymagania techniczne określają przepisy dotyczące bezpieczeństwa i higieny pracy. acetylenownia nie może być wykorzystywana do celów niezwiązanych z eksploatacją wytwornicy acetylenu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wytwornicę acetylenu przenośną eksploatuje się na otwartej przestrzeni lub w pomieszczeniu, z uwzględnieniem wymagań określonych w przepisach dotyczących bezpieczeństwa i higieny pracy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 8 Eksploatacja wytwornic acetylenu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "76a2063cac5a1b4acf830226367973a64f8275b8310ee4dd9ae79db3c7b82c38",
+      "key": "66",
+      "label": "§ 66.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 8 Eksploatacja wytwornic acetylenu"
+      ],
+      "text": "Wytwornica acetylenu powinna być tak ustawiona, aby zapewniony był swobodny dostęp do niej podczas wykonywania czynności związanych z obsługiwaniem, konserwacją, naprawami i badaniami."
+    },
+    {
+      "content_hash": "af0647b35c1c099ac3b5d9fbe9ed53545efe5457012446676384126ee3e4dd2c",
+      "key": "67",
+      "label": "§ 67.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "temperatura powietrza nie powinna być niższa niż 5°C;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po zakończeniu pracy wszystkie elementy wytwornicy acetylenu i bezpieczniki acetylenowe wodne narażone na zamarznięcie powinny być opróżnione z wody;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wytwornica acetylenu i bezpieczniki acetylenowe wodne, w których zamarzła woda, powinny być rozmrożone przy użyciu gorącej wody lub pary wodnej, a następnie zgłoszone do właściwej jednostki dozoru technicznego w celu przeprowadzenia badania doraźnego przed rozpoczęciem ponownej eksploatacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wytwornice acetylenu przenośne powinny być oddalone od otwartego ognia co najmniej o 5 m;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "równoległe łączenie wytwornic acetylenu przenośnych jest niedopuszczalne;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "równoległe łączenie wytwornic acetylenu stałych przeznaczonych do pracy we wspólnej instalacji wymaga uzyskania zgody organu właściwej jednostki dozoru technicznego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "masa stosowana do chemicznego oczyszczania acetylenu nie powinna tworzyć związków chemicznych z acetylenem;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "odstojnik na muł wapienny i silos na proszek wapienny powinny znajdować się poza budynkiem acetylenowni i być tak usytuowane, aby wydobywający się z nich acetylen nie przedostawał się do acetylenowni lub innych budynków;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "przed transportem wytwornicę acetylenu opróżnia się i transportuje w pozycji pionowej, przy czym przez transport wytwornicy acetylenu rozumie się każdą zmianę miejsca pracy wytwornicy acetylenu stałej albo przeniesienie albo przewiezienie wytwornicy acetylenu przenośnej poza teren zakładu lub budowy, gdzie była eksploatowana."
+            }
+          ],
+          "text": "Podczas eksploatacji wytwornic acetylenu powinny być spełnione następujące wymagania:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podczas eksploatacji, montażu albo demontażu wytwornicy acetylenu, która jest albo była eksploatowana, oraz do otwierania bębnów zawierających karbid stosowanie urządzeń lub przedmiotów mogących wywołać zapłon acetylenu jest niedopuszczalne.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 8 Eksploatacja wytwornic acetylenu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "66a9239a2ebfef78e2ad4060fca55157b2923aac46f0159fcb4cf3c3c0d66f41",
+      "key": "68",
+      "label": "§ 68.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "plan usytuowania wytwornicy acetylenu i acetylenowni, odstojników, silosów oraz magazynu karbidu z oceną zagrożenia wybuchem wraz z wyznaczeniem stref zagrożenia wybuchem, zgodnie z wymaganiami określonymi w przepisach przeciwpożarowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokumenty wystawione przez instytucję niezależną od wykonawcy budynku i eksploatującego, potwierdzające spełnienie przez acetylenownię wymagań dotyczących obiektów zagrożonych wybuchem w rozumieniu przepisów prawa budowlanego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 8 Eksploatacja wytwornic acetylenu"
+      ],
+      "text": "W przypadku wytwornicy acetylenu stałej do wniosku, o którym mowa w § 11 ust. 1, eksploatujący dołącza oprócz dokumentacji, o której mowa w § 11 ust. 2:"
+    },
+    {
+      "content_hash": "3989100f9725f8706fac4072a096dc107c43a33f3a60f1674829732ec7e59dec",
+      "key": "69",
+      "label": "§ 69.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "prawidłowości montażu wytwornicy acetylenu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "działania wytwornicy acetylenu i jej wyposażenia podczas rozruchu, pracy i przerwania poboru gazu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "znajomości instrukcji eksploatacji przez osoby obsługujące wytwornicę acetylenu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 8 Eksploatacja wytwornic acetylenu"
+      ],
+      "text": "Dodatkowe badanie, o którym mowa w § 21 ust. 2 pkt 3, w przypadku wytwornicy acetylenu obejmuje sprawdzenie:"
+    },
+    {
+      "content_hash": "4e981a77c8366077b2afb8c1188ea1f81c1305be000a23c91f29f2e4f3be2326",
+      "key": "70",
+      "label": "§ 70.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wartości hydrostatycznego ciśnienia słupa wody, jeżeli nie ma możliwości zaślepienia wszystkich otworów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "0,5 bara, jeżeli jest możliwość zaślepienia otworów;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku wytwornicy acetylenu niskociśnieniowej i bezpiecznika acetylenowego niskociśnieniowego:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "2,5 bara w przypadku wytwornicy acetylenu średniociśnieniowej i jej wyposażenia, z wyjątkiem bezpiecznika acetylenowego średniociśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "30 barów w przypadku wodnego bezpiecznika acetylenowego średniociśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w przypadku bezpiecznika acetylenowego innego niż wodny, wartości określonej w instrukcji eksploatacji lub w dokumentacji uzgodnionej z organem właściwej jednostki dozoru technicznego."
+            }
+          ],
+          "text": "Ciśnienie próbne podczas próby ciśnieniowej powinno być równe:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podczas próby ciśnieniowej bezpiecznika acetylenowego sprawdza się szczelność i działanie zaworu zwrotnego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 8 Eksploatacja wytwornic acetylenu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "525665a78916afb6644d6f64a6483221476e9b0bcfe478126999083720fb5f3c",
+      "key": "71",
+      "label": "§ 71.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 8 Eksploatacja wytwornic acetylenu"
+      ],
+      "text": "W celu sprawdzenia działania osprzętu zabezpieczającego i osprzętu ciśnieniowego, przed uruchomieniem wytwornicy acetylenu, warunki ruchowe mogą być symulowane zgodnie z instrukcją eksploatacji."
+    },
+    {
+      "content_hash": "00d43d7aa93a0b4e462124abdecef78f65edf7e26975b0059b899245c4cb5c61",
+      "key": "72",
+      "label": "§ 72.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pobór acetylenu nie może przekraczać przepustowości bezpiecznika acetylenowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Stosowanie cieczy niezamarzającej w temperaturze niższej niż 0°C do napełniania bezpieczników acetylenowych wodnych wymaga uzgodnienia z organem właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 8 Eksploatacja wytwornic acetylenu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "dc17720ae3d110220f0d442925cfc8f21c90f577685b22cc22228b0ae2d022a6",
+      "key": "73",
+      "label": "§ 73.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "schemat przestrzennego ułożenia rurociągu z oznaczeniem jego wymiarów, w tym rozmieszczenie zawieszeń i podparć, granic i kierunku przepływu, pochyleń i odwodnień;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane techniczne ochrony przeciwkorozyjnej i izolacji, jeżeli zostały zastosowane;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykaz zawieszeń i podparć z określeniem nastaw roboczych oraz nastaw w warunkach próby hydraulicznej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "protokół z pomiarów początkowego położenia elementów rurociągu w przypadku użytkowania rurociągu w warunkach pełzania materiału lub w podwyższonych temperaturach, jeżeli zostały określone w dokumentacji, o której mowa w § 11 ust. 2."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 9 Eksploatacja rurociągów technologicznych i rurociągów pary łączących kocioł z turbogeneratorem"
+      ],
+      "text": "W przypadku rurociągu technologicznego i rurociągu pary łączącego kocioł z turbogeneratorem do wniosku, o którym mowa w § 11 ust. 1, eksploatujący dołącza oprócz dokumentacji, o której mowa w § 11 ust. 2:"
+    },
+    {
+      "content_hash": "8f0a65dbf917ae5c1c4827f5c983b8934853844ff517cc8f99a4fd376f59a45f",
+      "key": "74",
+      "label": "§ 74.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Badanie odbiorcze, o którym mowa w § 21 ust. 2, rurociągu technologicznego i rurociągu pary łączącego kocioł z turbogeneratorem obejmuje dodatkowo sprawdzenie wyników pomiarów początkowego położenia elementów rurociągu wykonanych przez eksploatującego lub jego służby. Protokół pomiarów dołącza się do dokumentacji rurociągu technologicznego i rurociągu pary łączącego kocioł z turbogeneratorem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku rurociągów podziemnych, bezpośrednio przed przykryciem rurociągu ziemią, organ właściwej jednostki dozoru technicznego, w ramach badania odbiorczego, przeprowadza wizualne badanie zewnętrznych powierzchni rurociągu w celu wykrycia uszkodzeń, które mogły powstać podczas jego transportu lub posadowienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 9 Eksploatacja rurociągów technologicznych i rurociągów pary łączących kocioł z turbogeneratorem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6a6e43ccff60f2cb2047a05dccdaab3eca23e194cb5305171f8868f7e005112d",
+      "key": "75",
+      "label": "§ 75.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane dotyczące zastosowanych czynników roboczych w obwodach impulsowych i sterujących;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opis sposobu sprawdzania działania obwodu sterującego zaworów głównych w ruchu oraz działania układów sygnalizacyjnych i alarmowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 9 Eksploatacja rurociągów technologicznych i rurociągów pary łączących kocioł z turbogeneratorem"
+      ],
+      "text": "instrukcja eksploatacji dla rurociągu pary łączącego kocioł z turbogeneratorem, pracującego w stacji redukcyjno-schładzającej, oprócz danych, o których mowa w § 13 ust. 1, zawiera:"
+    },
+    {
+      "content_hash": "cc13fd3cd3ce6de26d0f9ffb27f2982aa094dbcd47e8d8b01996cfaeecf19b8a",
+      "key": "76",
+      "label": "§ 76.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "zawory główne stacji redukcyjno-schładzającej z funkcją bezpieczeństwa rurociągów pary łączących kocioł z turbogeneratorem powinny być sprawdzane w terminach określonych w instrukcji eksploatacji zaworów, jednak nie rzadziej niż raz na 12 miesięcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sprawdzenie zaworów w ruchu przeprowadza się w taki sposób, aby można było sprawdzić prawidłowość działania zaworów głównych oraz poszczególnych obwodów sterujących.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 9 Eksploatacja rurociągów technologicznych i rurociągów pary łączących kocioł z turbogeneratorem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "fb456188604e011147e2a1f561b6eaa1b86cce6f5d519602dfa504eca70efd7e",
+      "key": "77",
+      "label": "§ 77.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ocenę warunków eksploatacji rurociągu technologicznego i rurociągu pary łączącego kocioł z turbogeneratorem w oparciu o dokumentację, o której mowa w § 73;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ocenę wizualną powierzchni rurociągu technologicznego i rurociągu pary łączącego kocioł z turbogeneratorem w miejscach dostępnych, w tym powłok i izolacji, elementów zabudowy i posadowienia, osprzętu ciśnieniowego i osprzętu zabezpieczającego, a w miarę możliwości także sprawdzenie działania tego osprzętu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ocenę wyników badań określonych w dokumentacji, o której mowa w § 73, lub ustalonych z organem właściwej jednostki dozoru technicznego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "inne badania określone w dokumentacji, o której mowa w § 73."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 9 Eksploatacja rurociągów technologicznych i rurociągów pary łączących kocioł z turbogeneratorem"
+      ],
+      "text": "Rewizja zewnętrzna rurociągów technologicznych i rurociągów pary łączących kocioł z turbogeneratorem oprócz czynności, o których mowa w § 26, obejmuje również:"
+    },
+    {
+      "content_hash": "22710a3a026f6a9747f5cbb0a3f29d465d45cf1eaeec345f94d0cddc207bd527",
+      "key": "78",
+      "label": "§ 78.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ocenie wizualnej ścianek rurociągu i jego zabudowy w zakresie określonym w dokumentacji, o której mowa w § 73, lub ustalonym z organem właściwej jednostki dozoru technicznego, oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ocenie wyników badań określonych w dokumentacji, o której mowa w § 73, lub ustalonych z organem właściwej jednostki dozoru technicznego."
+            }
+          ],
+          "text": "Rewizja główna rurociągu technologicznego i rurociągu pary łączącego kocioł z turbogeneratorem polega na wykonaniu rewizji zewnętrznej rurociągów oraz:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Osprzęt i wyposażenie rurociągu technologicznego i rurociągu pary łączącego kocioł z turbogeneratorem powinny być zdemontowane w zakresie uzgodnionym z organem właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przepis § 22 ust. 2 stosuje się odpowiednio",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 9 Eksploatacja rurociągów technologicznych i rurociągów pary łączących kocioł z turbogeneratorem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "be8034b79e22b286b6e44975782b6410d164c6daa54e92cb60fddb698854053b",
+      "key": "79",
+      "label": "§ 79.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Próbę ciśnieniową rurociągu wykonuje się zgodnie z dokumentacją, o której mowa w § 73.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepis § 25 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział V Eksploatacja",
+        "Rozdział 9 Eksploatacja rurociągów technologicznych i rurociągów pary łączących kocioł z turbogeneratorem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a2ccf538ae8020db49030e5c6b774a112b65bbaef0fc37bc8089579c4b3238ca",
+      "key": "80",
+      "label": "§ 80.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane techniczne, numer ewidencyjny i fabryczny urządzenia oraz opis zakresu modernizacji wraz z analizą wpływu modernizacji na bezpieczeństwo eksploatacji urządzenia oraz urządzeń współpracujących;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykaz zastosowanych specyfikacji technicznych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rysunki urządzenia, w szczególności: rysunki zestawieniowe i rysunki elementów, schematy elektryczne, hydrauliczne, pneumatyczne, w tym schematy podzespołów, obwodów, odpowiednio do zakresu modernizacji i zastosowanych dokumentów odniesienia, umożliwiające ocenę zakresu i technologii planowanej modernizacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykaz materiałów, elementów i podzespołów mających zastosowanie do modernizacji, z przywołaniem odpowiadających im specyfikacji technicznych oraz wymaganych dokumentów kontroli;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "instrukcje technologiczne wykonania połączeń nierozłącznych, obróbki cieplnej, przeróbki plastycznej, jeżeli technologie te mają zastosowanie;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "obliczenia projektowe, w tym obliczenia wytrzymałościowe, jeżeli modernizacja wiąże się ze zmianą konstrukcji, materiałów lub parametrów urządzenia;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wyniki prób i inne dane techniczne umożliwiające sprawdzenie doboru elementów, jeżeli jest to uzasadnione zakresem modernizacji w przypadku projektowania metodą doświadczalną;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "plan badań i kontroli planowanych w trakcie i po zakończeniu modernizacji;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "uaktualnioną instrukcję eksploatacji lub jej część obejmującą zmiany wynikające z modernizacji, jeżeli zakres modernizacji ma wpływ na sposób eksploatacji urządzenia;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "wykaz osprzętu zabezpieczającego z podaniem jego typu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "pozostałe informacje i dokumentację wymagane w zastosowanych specyfikacjach technicznych z uwzględnieniem zakresu modernizacji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "oryginalną dokumentację automatyki zabezpieczającej albo w razie jej braku albo braku aktualizacji – jej aktualizację lub szczegółową dokumentację techniczną stanu wyjściowego automatyki zabezpieczającej oraz opis wymagań bezpieczeństwa dla stanu projektowanego automatyki zabezpieczającej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "opis zakresu modernizacji automatyki zabezpieczającej z określeniem zastosowanych dokumentów odniesienia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "analizę wpływu modernizacji automatyki zabezpieczającej na bezpieczeństwo eksploatacji urządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "wartości innych wielkości mające wpływ na nastawy automatyki zabezpieczającej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "schemat technologiczny i rysunek zawierające rozmieszczenie elementów automatyki zabezpieczającej realizującej funkcje bezpieczeństwa danego urządzenia ciśnieniowego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wykaz elementów automatyki zabezpieczającej z podaniem ich oznaczeń technologicznych, typów, wytwórców, zakresów pomiarowych i wartości nastaw,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "diagram przyczyn i skutków lub algorytm działania automatyki zabezpieczającej dla każdej z realizowanych funkcji bezpieczeństwa, a w przypadku zastosowania swobodnie programowalnej jednostki logicznej realizującej funkcje bezpieczeństwa – także kod oprogramowania aplikacyjnego tej jednostki lub schemat logiczny realizacji funkcji bezpieczeństwa wewnątrz tej jednostki logicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "dokumentację dodatkową określoną w zastosowanych specyfikacjach technicznych dotyczących automatyki zabezpieczającej,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "schematy elektryczne obwodowe, a w przypadku rozbudowanych układów – również schematy ideowe,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "wytyczne dotyczące częstotliwości i sposobu testowania funkcji bezpieczeństwa w toku eksploatacji urządzenia zawierające opis sposobu przeprowadzenia prób funkcjonalnych oraz opis poprawnej reakcji automatyki zabezpieczającej."
+                }
+              ],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "w przypadku modernizacji automatyki zabezpieczającej:"
+            }
+          ],
+          "text": "Dokumentacja techniczna modernizacji urządzenia ciśnieniowego, przedłożona do uzgodnienia z organem właściwej jednostki dozoru technicznego, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane techniczne, numer ewidencyjny i fabryczny urządzenia oraz zakres naprawy metodami chemicznymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "instrukcję technologiczną naprawy metodami chemicznymi, której minimalny zakres określa załącznik nr 3 do rozporządzenia."
+            }
+          ],
+          "text": "Dokumentacja techniczna naprawy urządzeń ciśnieniowych metodami chemicznymi zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane techniczne, numer ewidencyjny i fabryczny urządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zakres naprawy oraz sposób i warunki jej wykonania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "technologie mające zastosowanie przy naprawie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "metody i zakres badań niszczących i nieniszczących, o ile mają zastosowanie, z określeniem kryteriów ich akceptacji."
+            }
+          ],
+          "text": "Dokumentacja techniczna naprawy elementów urządzenia obciążonych ciśnieniem zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dokumentację techniczną modernizacji urządzenia, o której mowa w ust. 1, oraz dokumentację techniczną, o której mowa w ust. 2 i 3, należy przedłożyć organowi właściwej jednostki dozoru technicznego w postaci papierowej w dwóch egzemplarzach albo w postaci elektronicznej wraz z wnioskiem o uzgodnienie modernizacji lub naprawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "złącza spajane urządzeń ciśnieniowych, przeróbkę plastyczną i obróbkę cieplną wykonuje się zgodnie z instrukcjami technologicznymi, uzgodnionymi z organem właściwej jednostki dozoru technicznego, na podstawie kwalifikowanej przez właściwą jednostkę dozoru technicznego technologii spajania, przeróbki plastycznej i obróbki cieplnej. zakres badań elementów próbnych i kryteria ich akceptacji powinny być zgodne z Polskimi Normami lub specyfikacjami technicznymi uzgodnionymi z organem właściwej jednostki dozoru technicznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział Vi Naprawa i modernizacja"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ac6cad6b38ce06e5fe8a2291a890f7045cfc3afd801e95b7de4e2d32a08886c0",
+      "key": "81",
+      "label": "§ 81.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po zakończeniu naprawy lub modernizacji urządzenia ciśnieniowego odpowiednio naprawiający lub modernizujący sporządza w postaci papierowej w dwóch egzemplarzach albo w postaci elektronicznej poświadczenie wykonania naprawy lub modernizacji tego urządzenia ciśnieniowego. Poświadczenie dołącza się do wniosku, o którym mowa w § 27.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wykaz materiałów i elementów wbudowanych w urządzenie techniczne wraz z dokumentami kontroli;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykaz zastosowanych instrukcji technologicznych wykonania połączeń nierozłącznych, obróbki cieplnej lub przeróbki plastycznej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykaz osób posiadających zaświadczenia kwalifikacyjne, wykonujących połączenia nierozłączne, przeróbkę plastyczną, obróbkę cieplną w ramach wykonanej naprawy lub modernizacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "protokoły wykonanych operacji obróbki cieplnej i przeróbki plastycznej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "protokoły przeprowadzonych badań nieniszczących lub niszczących;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "protokoły pomiarów początkowego położenia elementów urządzenia technicznego w przypadku jego użytkowania w warunkach pełzania materiału lub podwyższonych temperaturach, jeżeli wymaganie takie określono w projektowej dokumentacji technicznej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wykaz zamontowanego osprzętu ciśnieniowego i automatyki zabezpieczającej oraz wykaz i nastawy osprzętu zabezpieczającego i automatyki zabezpieczającej;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "protokoły pomiarów ochrony przeciwporażeniowej i ciągłości połączeń wyrównawczych, jeżeli modernizacja obejmowała ingerencję w układ połączeń elektrycznych lub wyrównawczych."
+            }
+          ],
+          "text": "Do poświadczenia wykonania naprawy lub modernizacji, o ile ma to zastosowanie, dołącza się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W trakcie uzgadniania modernizacji lub naprawy urządzenia ciśnieniowego organ właściwej jednostki dozoru technicznego może określić dodatkowe dokumenty niezbędne do oceny prawidłowości wykonania naprawy lub modernizacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział Vi Naprawa i modernizacja"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "57bce9de928e2ea89a28ad3967eef193dcfd97520f1303110c9a5875c253d6e1",
+      "key": "82",
+      "label": "§ 82.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po zakończeniu naprawy urządzenia ciśnieniowego metodami chemicznymi naprawiający sporządza w postaci papierowej w dwóch egzemplarzach albo w postaci elektronicznej poświadczenie wykonania naprawy zawierające ocenę stanu powierzchni po naprawie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sprawozdanie z uzgodnienia instrukcji technologicznej naprawy metodami chemicznymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "instrukcję technologiczną naprawy metodami chemicznymi."
+            }
+          ],
+          "text": "Wraz z poświadczeniem naprawy urządzenia ciśnieniowego metodami chemicznymi naprawiający przedkłada organowi właściwej jednostki dozoru technicznego dokumentację zawierającą:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział Vi Naprawa i modernizacja"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a88f289ce88ec045967b942c051d888ac197386b39743ed28454cd9d780feb33",
+      "key": "83",
+      "label": "§ 83.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział Vii Przepisy przejściowe i końcowe"
+      ],
+      "text": "Do postępowań wszczętych i niezakończonych przed dniem wejścia w życie niniejszego rozporządzenia stosuje się przepisy dotychczasowe."
+    },
+    {
+      "content_hash": "a70dc8a6d3843880b3c117489f45b39af1e761bd859742bd03ff06b2a244ef00",
+      "key": "84",
+      "label": "§ 84.",
+      "paragraphs": [],
+      "section_path": [
+        "Dział Vii Przepisy przejściowe i końcowe"
+      ],
+      "text": "Traci moc rozporządzenie Ministra Gospodarki, Pracy i Polityki Społecznej z dnia 9 lipca 2003 r. w sprawie warunków technicznych dozoru technicznego w zakresie eksploatacji niektórych urządzeń ciśnieniowych (Dz. U. poz. 1269)."
+    },
+    {
+      "content_hash": "88a6ba8a826a619866b73d5f2262cfd0391e81c868ae2ad3143ed5fce2280a82",
+      "key": "85",
+      "label": "§ 85.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zakres naprawy metodami chemicznymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę ostatniej naprawy metodami chemicznymi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "gatunki materiałów, z których zbudowane jest urządzenie lub jego element objęty naprawą;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wielkość oczyszczanej powierzchni i obliczenie ilości osadu do usunięcia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "obliczenia teoretycznego zapotrzebowania środka czyszczącego wynikające z wyliczenia stechiometrycznego dla poszczególnych składników osadu określonych analizą chemiczną badanej próbki osadu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "opis wykonania i wyniki prób rozpuszczania osadu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "pojemność czyszczonego układu (z uwzględnieniem instalacji pomocniczej) oraz wyliczenia zapotrzebowania środka czyszczącego na podstawie wykonanych prób rozpuszczania osadu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "wielkości spodziewanych ubytków materiałowych;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "harmonogram procesu z wyszczególnieniem następujących po sobie operacji z podaniem ich parametrów: składu chemicznego, stężenia, temperatury, ciśnienia oraz planowanego czasu trwania;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przygotowania urządzenia lub jego elementu do naprawy metodami chemicznymi oraz zabezpieczenia elementów urządzenia, które nie będą oczyszczane, poprzez, w szczególności, zaślepienie, odcięcie, demontaż, napełnienie wodą, utrzymywanie ustalonego poziomu kąpieli,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "możliwości uzyskania odpowiednich prędkości przepływu we wszystkich częściach czyszczonego urządzenia lub jego elementu, np. przez określenie stopnia drożności rur,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "sposobu podgrzewania roztworów,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "dawkowania inhibitorów,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "odpowietrzenia i odgazowania układu,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "usuwania chemikaliów,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "warunków bezpiecznej pracy urządzenia w czasie naprawy metodami chemicznymi, jeżeli jest przewidziana praca urządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "zastrzeżenia realizacyjnego o konieczności powtórzenia niektórych operacji w przypadku niecałkowitego usunięcia osadu;"
+                }
+              ],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "opis realizacji procesu ze szczególnym uwzględnieniem:"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "zakres, metody i częstotliwość kontroli w trakcie naprawy metodami chemicznymi, zapewniające utrzymanie parametrów procesu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "kontrolę dawkowania inhibitorów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kontrolę poszczególnych etapów procesu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "neutralizację i płukanie,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "pasywację,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "usunięcie środka pasywującego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "zabezpieczenie czasowe przed korozją atmosferyczną w okresie postoju, przed włączeniem do eksploatacji;"
+                }
+              ],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "opis działań zabezpieczających urządzenie albo element urządzenia przed korozją obejmujących:"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "oświadczenie osoby odpowiedzialnej za naprawę metodami chemicznymi oraz kontrolę jakości, że dokona pełnej i skutecznej neutralizacji i utylizacji stosowanych roztworów, zgodnie z obowiązującymi przepisami;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "oświadczenie osoby odpowiedzialnej za naprawę metodami chemicznymi oraz kontrolę jakości o znajomości wszystkich przepisów i warunków BHP przy prowadzeniu procesu oraz przepisów i warunków BHP obowiązujących w miejscu prowadzenia naprawy metodami chemicznymi;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rysunek czyszczonego lub trawionego urządzenia lub jego elementu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "istotne dla procesu szczegóły, takie jak: lokalizacja zaślepek, odpowietrzenia oraz doprowadzenie i odprowadzenie roztworów roboczych do neutralizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "skrócony opis podłączenia instalacji naprawy metodami chemicznymi do urządzenia, w tym: – typ pompy i jej parametry (wysokość podnoszenia, wydajność), – materiały instalacji (rodzaj i średnica rur), – materiał i wielkość zbiorników pomocniczych (rodzaj i pojemność), – sposób podłączenia instalacji do urządzenia (przy połączeniach nietypowych – opis szczegółowy)."
+                }
+              ],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "schemat technologiczny instalacji do naprawy metodami chemicznymi, który powinien zawierać:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Dział Vii Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Rozwoju i Technologii: P. Nowak FORMY DOzORU TECHNiCzNEGO i MaKSYMaLNE TERMiNY BaDaŃ TECHNiCzNYCH WzóR TRWałEGO OzNaCzENia Na zBiORNiKU PRzENOśNYM [O rr/mm RR] gdzie poszczególne symbole oznaczają: Ο – cechę inspektora, rr/mm – datę badania (rok – dwie ostatnie cyfry, miesiąc – dwie cyfry, oddzielone ukośną kreską), RR – datę następnego badania [dwie ostatnie cyfry roku]. Przy nanoszeniu oznaczenia należy zachować odstęp między „rr/mm” i „RR” co najmniej 12 mm. Odstęp ma zapewnić miejsce na umieszczenie cechy inspektora przy następnym badaniu. W przypadku technicznych trudności naniesienia oznaczenia w sposób określony powyżej (np. ograniczone miejsce) oznaczenie może być naniesione w następujący sposób: O rr/mm RR gdzie ostatnie dwie cyfry roku następnego badania RR są naniesione dokładnie pod ostatnimi dwiema cyframi roku badania rr. MiNiMaLNY zaKRES iNSTRUKCJi TECHNOLOGiCzNEJ NaPRaWY METODaMi CHEMiCzNYMi instrukcja technologiczna naprawy metodami chemicznymi powinna zawierać następujące informacje i dokumenty:"
+    }
+  ],
+  "content_hash": "41af4291a9375dd406ba1e763be0339f2c44b3e527be7e790ed333b6661cfddb",
   "eli": "DU/2022/68",
   "metadata": {
     "act_type": "Rozporządzenie",

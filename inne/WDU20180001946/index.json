@@ -1,7 +1,308 @@
 {
   "address": "WDU20180001946",
-  "articles": [],
-  "content_hash": "8e4fd03a3b694ea7d6210caf57616ec88d80eaa65cfd6470414314d8156fff1d",
+  "articles": [
+    {
+      "content_hash": "48d29c2c820d74229bfa8e230c5694288520ebc3a8a56f5da75d1c68b0ea234f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób sporządzania i przekazywania informacji o transakcjach oraz formularza identyfikującego, a także tryb ich przekazywania."
+    },
+    {
+      "content_hash": "a93394b65160aa33fc339084659c2fa6ad4ff464704e77d3aa7eef0483af6e5b",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Biuletynie Informacji Publicznej – rozumie się przez to stronę podmiotową urzędu obsługującego ministra właściwego do spraw finansów publicznych znajdującą się w Biuletynie Informacji Publicznej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ustawie – rozumie się przez to ustawę z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "formularzu identyfikującym – rozumie się przez to formularz, o którym mowa w art. 77 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Generalnym Inspektorze – rozumie się przez to Generalnego Inspektora Informacji Finansowej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "informacji o transakcjach – rozumie się przez to informacje, o których mowa w art. 72 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "systemie teleinformatycznym – rozumie się przez to system teleinformatyczny, o którym mowa w art. 12 ust. 4 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "d62a2280d2565184593926884f71182197c0c19a178d1e4eaa7fc323e7f63c72",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Informacja o transakcjach oraz formularz identyfikujący są przekazywane zgodnie z odpowiadającymi im wzorami dokumentów elektronicznych, o których mowa w art. 78 ust. 2 ustawy, opublikowanymi w centralnym repozytorium wzorów dokumentów elektronicznych."
+    },
+    {
+      "content_hash": "54729fa470e5f8e3ce5933f8fb708472c5fc8add51a8546c52b1bfa97331bcc1",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "strony internetowej, której identyfikator URI jest zamieszczony w Biuletynie Informacji Publicznej oraz na stronie internetowej w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oprogramowania interfejsowego umożliwiającego łączność z usługą sieciową systemu teleinformatycznego, której identyfikator URI i opis interfejsu jest zamieszczony w Biuletynie Informacji Publicznej oraz na stronie internetowej w systemie teleinformatycznym."
+            }
+          ],
+          "text": "Informacja o transakcjach oraz formularz identyfikujący są przekazywane za pośrednictwem:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pracownika, o którym mowa w art. 8 lub art. 77 ust. 2 pkt 6 ustawy, albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podmiotu pośredniczącego, o którym mowa w art. 73 ust. 1 ustawy, identyfikowanego za pomocą imienia, nazwiska i numeru PESEL – w przypadku gdy dane te zostały uprzednio przekazane w formularzu identyfikującym zgodnie z art. 77 ust. 2 pkt 7 ustawy, albo"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kwalifikowanym podpisem elektronicznym:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "instytucji obowiązanej albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podmiotu pośredniczącego, o którym mowa w art. 73 ust. 1 ustawy, identyfikowanego za pomocą nazwy (firmy) i NIP – w przypadku gdy dane te uprzednio zostały przekazane w formularzu identyfikującym zgodnie z art. 77 ust. 2 pkt 7 ustawy."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kwalifikowaną pieczęcią elektroniczną:"
+            }
+          ],
+          "text": "Informacja o transakcjach oraz formularz identyfikujący są opatrzone:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 1 pkt 1, instytucja obowiązana może przekazać informację o transakcjach oraz formularz identyfikujący nieopatrzone podpisem ani pieczęcią, o których mowa w ust. 2, jeżeli przekaże do Generalnego Inspektora papierową kopię odpowiednio informacji o transakcji albo formularza identyfikującego wydrukowaną za pośrednictwem strony internetowej, o której mowa w ust. 1 pkt 1, i podpisaną przez pracownika, o którym mowa w art. 8 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przez pracownika instytucji obowiązanej lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "za pośrednictwem operatora pocztowego w rozumieniu art. 3 pkt 12 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2017 r. poz. 1481 oraz z 2018 r. poz. 106, 138, 650, 1118 i 1629) przesyłką poleconą za zwrotnym potwierdzeniem odbioru – w zamkniętym opakowaniu z umieszczonym w widocznym miejscu dopiskiem „w kancelarii nie otwierać”."
+            }
+          ],
+          "text": "Papierowa kopia, o której mowa w ust. 3, jest doręczana:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Informacja o transakcjach i formularz identyfikujący przesyłane w sposób, o którym mowa w ust. 1, są zaszyfrowane. Opis sposobu szyfrowania jest udostępniany na stronie internetowej, której identyfikator URI jest zamieszczony w Biuletynie Informacji Publicznej oraz na stronie internetowej systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c5aef79f1423e7f66164d02986aacc6faaab2d7d1ae45052db7518d1efbd6443",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Urzędowe poświadczenie odbioru informacji o transakcjach i formularza identyfikującego jest wydawane za pomocą systemu teleinformatycznego po przeprowadzeniu z wynikiem pozytywnym weryfikacji struktury logicznej w zakresie zgodności ze wzorem dokumentu elektronicznego i spójności danych oraz ważności podpisu albo pieczęci, o których mowa w § 4 ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w § 4 ust. 3, urzędowe poświadczenie odbioru jest wydawane bez weryfikacji podpisu oraz pieczęci, o których mowa w § 4 ust. 2, po otrzymaniu przez Generalnego Inspektora papierowej kopii odpowiednio informacji o transakcjach albo formularza identyfikującego przekazanej zgodnie z § 4 ust. 3 i 4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Struktura logiczna urzędowego poświadczenia odbioru jest udostępniona w Biuletynie Informacji Publicznej oraz na stronie internetowej systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b188f9cdc21e08ab5f8a743db16b578b19d8bee46a362f69e32e31906b6db6ff",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku stwierdzenia przez instytucję obowiązaną błędu w przekazanej informacji o transakcjach albo formularzu identyfikującym oraz w przypadku aktualizacji formularza identyfikującego instytucja obowiązana przekazuje ich korektę."
+    },
+    {
+      "content_hash": "a76020f02c36ba09b5950fa2b9c642372c0c0ddb5ba3035562d7a44440dd5a2d",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przekazany dokument obejmujący informację o transakcjach lub formularz identyfikujący jest uszkodzony lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacja o transakcjach lub formularz identyfikujący zostały przekazane z naruszeniem art. 72 ust. 6, art. 73 ust. 1 lub art. 77 ust. 1 lub 2 ustawy, lub"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacja o transakcjach lub formularz identyfikujący zawiera błędy ‒ instytucja obowiązana przekazuje ponownie albo koryguje odpowiednio informację o transakcjach albo formularz identyfikujący, w terminie trzech dni roboczych od dnia wpływu albo udostępnienia tej instytucji żądania ponownego ich przekazania albo skorygowania."
+            }
+          ],
+          "text": "W przypadku stwierdzenia przez Generalnego Inspektora, że:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Żądanie, o którym mowa w ust. 1, jest przekazywane w formie pisemnej w postaci papierowej albo w postaci elektronicznej przy użyciu środków komunikacji elektronicznej w formie informacji dostępnej na stronie internetowej, o której mowa w § 4 ust. 1 pkt 1, lub za pośrednictwem oprogramowania interfejsowego, o którym mowa w § 4 ust. 1 pkt 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku udostępnienia żądania, o którym mowa w ust. 1, w postaci elektronicznej, system teleinformatyczny przesyła powiadomienie na adresy poczty elektronicznej wskazane Generalnemu Inspektorowi przez instytucję obowiązaną w formularzu identyfikującym. Za dzień udostępnienia tego żądania uznaje się datę przesłania powiadomienia na adresy poczty elektronicznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "419a1f5605c96fcbd965b13b556a9044a994e2bb5d5bcc308a59e8858ebb4bc0",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do korygowania i ponownego przekazywania informacji o transakcjach i formularza identyfikującego na podstawie § 6 i § 7 stosuje się przepisy § 3‒5."
+    },
+    {
+      "content_hash": "87938651c49751b9bca67fb920adfdbb0e8f038fed36af5c3ad9a0ca9e428907",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 13 października 2018 r. Minister Finansów: T. Czerwińska"
+    }
+  ],
+  "content_hash": "81962c3dd8c4111b3c3a3f4570bc8c03316577b68947ab8a0310744521d0b85e",
   "eli": "DU/2018/1946",
   "metadata": {
     "act_type": "Rozporządzenie",

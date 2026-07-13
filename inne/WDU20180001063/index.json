@@ -1,7 +1,344 @@
 {
   "address": "WDU20180001063",
-  "articles": [],
-  "content_hash": "efeb360d4a383ef0dc85d8333e74083baf7d8d0e58cb5a575cf253852090e1a5",
+  "articles": [
+    {
+      "content_hash": "5674d10c957e5ddcecad04159d8722af855a3db6c892d4cd78c6a50027d3d008",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot prowadzący Ogólnopolski Rejestr Ostrych Zespołów Wieńcowych, zwany dalej „rejestrem”, oraz sposób jego prowadzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "usługodawców obowiązanych do przekazywania danych do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób i termin przekazywania danych przez usługodawców do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres i rodzaj danych przetwarzanych w rejestrze spośród danych określonych w art. 4 ust. 3 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzaje identyfikatorów przetwarzanych w rejestrze spośród identyfikatorów określonych w art. 17c ust. 2–5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "781184cc611e20563d4650c9279fba3c2c88652dcda336e8309abc24e765ab35",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotem prowadzącym rejestr utworzony rozporządzeniem Ministra Zdrowia z dnia 17 października 2013 r. w sprawie Ogólnopolskiego Rejestru Ostrych Zespołów Wieńcowych (Dz. U. poz. 1234) jest Śląskie Centrum Chorób Serca w Zabrzu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rejestr jest prowadzony z wykorzystaniem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4642617e21fc34b00c4a09cdfb8648b9e0065b1997197ee5df066ac0df020dff",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do przekazywania danych do rejestru są obowiązani usługodawcy udzielający świadczeń zdrowotnych w zakresie diagnostyki i leczenia ostrych zespołów wieńcowych."
+    },
+    {
+      "content_hash": "8d3ff878aff907678a36a2966ef831f2cc78becbe5e9b80713a06c155f46b675",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przekazywanie danych przez usługodawców odbywa się za pomocą dedykowanego systemu informatycznego rejestru w terminie do 14 dni od dnia zakończenia hospitalizacji z powodu ostrego zespołu wieńcowego, z wyjątkiem danych w obserwacji odległej, które są przekazywane w terminie do 12 miesięcy od dnia zakończenia hospitalizacji z powodu ostrego zespołu wieńcowego."
+    },
+    {
+      "content_hash": "9abd91d5428c53696c8ed80a6808179981154e8f7238dc0948cd6125431702d1",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer PESEL, a w przypadku osób, które nie mają nadanego numeru PESEL – numer paszportu albo innego dokumentu stwierdzającego tożsamość,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "płeć,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę zgonu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane osobowe dotyczące usługobiorcy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę i godzinę przyjęcia do szpitala,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "informację skąd został przyjęty,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "informację o transporcie przez zespół ratownictwa medycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "informację o wykonaniu teletransmisji badania EKG,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wyniki badania fizykalnego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "numer w księdze głównej przyjęć i wypisów, pod którym dokonano wpisu o przyjęciu do szpitala,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "datę i godzinę wypisu lub przekazania do innego szpitala w trakcie hospitalizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "datę i godzinę wystąpienia objawów ostrego zespołu wieńcowego,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "rozpoznanie typu ostrego zespołu wieńcowego,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "informacje o czynnikach ryzyka,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "informacje o chorobach współistniejących,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "wykaz przewlekle przyjmowanych produktów leczniczych przed przyjęciem do szpitala,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "wyniki badań laboratoryjnych krwi,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "informacje o produktach leczniczych stosowanych w trakcie hospitalizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "informacje o zastosowanych badaniach diagnostycznych: – rodzaj, – datę wykonania, – wyniki,"
+                },
+                {
+                  "children": [],
+                  "key": "p",
+                  "kind": "litera",
+                  "label": "p)",
+                  "text": "informacje o wykonanych zabiegach terapeutycznych: – rodzaj, – datę i godzinę wykonania, – tryb przeprowadzenia, – wyniki,"
+                },
+                {
+                  "children": [],
+                  "key": "q",
+                  "kind": "litera",
+                  "label": "q)",
+                  "text": "szczegółowe informacje o zastosowanym postępowaniu inwazyjnym (procedury z zakresu kardiologii inwazyjnej, elektroterapii i kardiochirurgii): – typ i zakres wybranego postępowania inwazyjnego, – datę i godzinę wykonania zabiegu, – tryb przeprowadzenia zabiegu, – wyniki części diagnostycznej zabiegu, – wyniki części terapeutycznej zabiegu,"
+                },
+                {
+                  "children": [],
+                  "key": "r",
+                  "kind": "litera",
+                  "label": "r)",
+                  "text": "informacje o powikłaniach w trakcie hospitalizacji: – rodzaj, – datę wystąpienia, – zastosowane leczenie, – uzyskany efekt zastosowanego leczenia,"
+                },
+                {
+                  "children": [],
+                  "key": "s",
+                  "kind": "litera",
+                  "label": "s)",
+                  "text": "informacje o produktach leczniczych zleconych przy wypisie oraz o dalszych planach i zaleceniach po wypisie obejmujących diagnostykę, leczenie i rehabilitację,"
+                },
+                {
+                  "children": [],
+                  "key": "t",
+                  "kind": "litera",
+                  "label": "t)",
+                  "text": "informacje o rozpoznaniu przy wypisie,"
+                },
+                {
+                  "children": [],
+                  "key": "u",
+                  "kind": "litera",
+                  "label": "u)",
+                  "text": "informacje o czynnikach ryzyka, zdarzeniach sercowo-naczyniowych, rehospitalizacjach, opiece ambulatoryjnej, stosowanej farmakoterapii oraz rehabilitacji w obserwacji odległej po wypisie, w zakresie określonym w pkt 1 i 2;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jednostkowe dane medyczne dotyczące usługobiorcy:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "identyfikator usługodawcy, o którym mowa w art. 17c ust. 3 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator miejsca udzielania świadczenia opieki zdrowotnej, o którym mowa w art. 17c ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator pracownika medycznego wprowadzającego dane do rejestru, o którym mowa w art. 17c ust. 5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rejestrze przetwarza się dane i identyfikatory obejmujące:"
+    },
+    {
+      "content_hash": "0c505ad3337018e988d24a896317b7d0996dc4afd5fdda9b3c00818ad667af7f",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane przekazane do Śląskiego Centrum Chorób Serca w Zabrzu w okresie od dnia 1 stycznia 2018 r. do dnia wejścia w życie niniejszego rozporządzenia zgodnie z wymaganiami określonymi w rozporządzeniu Ministra Zdrowia z dnia 4 marca 2016 r. w sprawie Ogólnopolskiego Rejestru Ostrych Zespołów Wieńcowych (Dz. U. poz. 320) uważa się za przekazane w sposób zgodny z wymaganiami niniejszego rozporządzenia."
+    },
+    {
+      "content_hash": "b11c35aa0000b33e8fdee72a8e1b637a049b169a5d8a905f9964db33d2ebc4af",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: Ł. Szumowski"
+    }
+  ],
+  "content_hash": "c0ce0961a1c09dc2afbd17d3f9c81cfa65a71e96df1c40297197aedddbc83672",
   "eli": "DU/2018/1063",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,226 @@
 {
   "address": "WDU20260000764",
-  "articles": [],
-  "content_hash": "19ba34974505e1c56e72ffadcdf66e08a2c9f325208efeff14b49439a4e270e8",
+  "articles": [
+    {
+      "content_hash": "80a2abd5f3f1be676a6617c027eb2bde61160353cab5cc24da53be8236601190",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tryb nadawania użytkownikom indywidualnym dostępu do WUI oraz modyfikacji i cofania tego dostępu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wzór upoważnienia do dostępu do WUI, zwanego dalej „upoważnieniem”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "ad30fd41bb8ffd2beac930f652ca82f70bc92a3e56673d0da2132d2f68b634a5",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu nadania użytkownikowi indywidualnemu dostępu do WUI organ, o którym mowa w art. 4 ust. 1 ustawy z dnia 15 maja 2026 r. o udziale Rzeczypospolitej Polskiej w systemie Eurodac, zwany dalej „organem”, przesyła do zatwierdzenia przez Dyrektora Centralnego Laboratorium Kryminalistycznego Policji wniosek o nadanie użytkownikowi indywidualnemu dostępu do WUI, zwany dalej „wnioskiem o nadanie dostępu”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek o nadanie dostępu składa się w postaci papierowej w dwóch egzemplarzach albo w formie elektronicznej, wykorzystując wzór upoważnienia, który został określony w załączniku do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wniosek o nadanie dostępu po zatwierdzeniu przez Dyrektora Centralnego Laboratorium Kryminalistycznego Policji staje się upoważnieniem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Upoważnienie może być udzielone na czas oznaczony albo na czas nieoznaczony.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ee50105c61eabf7c635db8c15519679553551d31102d1c95e8ac81f2a4aa9430",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Policjant lub pracownik Policji wyznaczony w Centralnym Laboratorium Kryminalistycznym Policji do zarządzania dostępem użytkowników indywidualnych do WUI przeprowadza weryfikację przesłanego wniosku o nadanie dostępu w zakresie jego kompletności i prawidłowości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli w wyniku weryfikacji zostanie stwierdzona niekompletność lub nieprawidłowość wniosku o nadanie dostępu, Dyrektor Centralnego Laboratorium Kryminalistycznego Policji wzywa organ, który przesłał wniosek, do jego uzupełnienia lub poprawienia w terminie 7 dni roboczych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Po bezskutecznym upływie terminu, o którym mowa w ust. 2, wniosek o nadanie dostępu pozostawia się bez rozpatrzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "aa30fb320664b0e5b9b3872fc1508ea5d3ee06d400f8155f99a986780758a2de",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyrektor Centralnego Laboratorium Kryminalistycznego Policji zatwierdza wniosek o nadanie dostępu i nadaje użytkownikowi indywidualnemu uprawnienia dostępu do WUI w zakresie wskazanym we wniosku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po zatwierdzeniu wniosku o nadanie dostępu użytkownikowi indywidualnemu przydziela się identyfikator użytkownika indywidualnego i hasło do konta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w postaci papierowej – pierwszy egzemplarz upoważnienia przekazuje się użytkownikowi indywidualnemu za pośrednictwem organu, który wystąpił z wnioskiem, a drugi egzemplarz pozostaje w Centralnym Laboratorium Kryminalistycznym Policji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w formie elektronicznej – upoważnienie przesyła się na adres poczty elektronicznej wskazany we wniosku."
+            }
+          ],
+          "text": "W przypadku złożenia wniosku o nadanie dostępu:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "50e3731102e9702aa779632d22d30d51493d096a993dce608c3088c14541cc79",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli zachodzi potrzeba dokonania modyfikacji uprawnień nadanych użytkownikowi indywidualnemu organ występuje do Dyrektora Centralnego Laboratorium Kryminalistycznego Policji z wnioskiem o modyfikację upoważnienia do dostępu do WUI dla użytkownika indywidualnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek o modyfikację upoważnienia do dostępu do WUI dla użytkownika indywidualnego składa się z wykorzystaniem wzoru upoważnienia określonego w załączniku do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "We wniosku o modyfikację upoważnienia do dostępu do WUI dla użytkownika indywidualnego organ wskazuje nowy zakres uprawnień dostępu do WUI, które mają być nadane użytkownikowi indywidualnemu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Modyfikacja uprawnień dostępu do WUI dla użytkownika indywidualnego następuje po zatwierdzeniu wniosku o modyfikację upoważnienia do dostępu do WUI dla użytkownika indywidualnego przez Dyrektora Centralnego Laboratorium Kryminalistycznego Policji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "465ab3426d75f136db5a542b52b51c6593816c6a1c4a022295af999091c63710",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli ustanie zasadność dostępu do WUI, organ występuje do Dyrektora Centralnego Laboratorium Kryminalistycznego Policji z wnioskiem o cofnięcie upoważnienia do dostępu do WUI dla użytkownika indywidualnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek o cofnięcie upoważnienia do dostępu do WUI dla użytkownika indywidualnego składa się z wykorzystaniem wzoru upoważnienia określonego w załączniku do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Cofnięcie uprawnień dostępu do WUI dla użytkownika indywidualnego następuje po zatwierdzeniu wniosku o cofnięcie upoważnienia do dostępu do WUI dla użytkownika indywidualnego przez Dyrektora Centralnego Laboratorium Kryminalistycznego Policji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "816a5364f7d6b89e91cb7c16331577b0a0d66ab62c3b872ebb31f2410b829bba",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 12 czerwca 2026 r. Minister Spraw Wewnętrznych i Administracji: wz. T. Szymański Załącznik do rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 11 czerwca 2026 r. (Dz. U. poz. …) WZÓR WZÓR ZATWIERDZAM Egz. nr …. DYREKTOR …………………………………………. CENTRALNEGO LABORATORIUM KRYMINALISTYCZNEGO POLICJI (CLKP) …………………………………………. UPOWAŻNIENIE DO DOSTĘPU DO WUI NAZWISKO IMIĘ NUMER PESEL CZAS OZNACZONY DO RRRR-MM-DD CZAS NIEOZNACZONY ............................................................... ................................................................... OŚWIADCZENIE . ................................................................ NADANY IDENTYFIKATOR UŻYTKOWNIKA ......................................................................................."
+    }
+  ],
+  "content_hash": "256fef345aa955ec696ff02ccbafdc3d584cf2b62dd240eaac94380da934172d",
   "eli": "DU/2026/764",
   "metadata": {
     "act_type": "Rozporządzenie",

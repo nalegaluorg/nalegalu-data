@@ -1,7 +1,615 @@
 {
   "address": "WDU20250001030",
-  "articles": [],
-  "content_hash": "a3ebf725f139b85b2c54a961f4db255644c4b05d53e70375388f76beff6e9a69",
+  "articles": [
+    {
+      "content_hash": "bb0454d25ef5946a05b01342a5657c1e5d061223acda54a63b0741a9020c8cfc",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w dniu 28 września 1997 r. lub przed tą datą w zakładach wymienionych w załączniku nr 4 do ustawy z dnia 19 czerwca 1997 r. o zakazie stosowania wyrobów zawierających azbest, zwanej dalej „ustawą”, oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w zakładach, które, zgodnie z art. 1 ust. 3 ustawy, produkują wyroby zawierające azbest – zwanych dalej „osobami uprawnionymi”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa tryb kierowania na leczenie uzdrowiskowe oraz rozliczania przez instytucje powszechnego ubezpieczenia zdrowotnego kosztów z tytułu korzystania z leczenia uzdrowiskowego przez pracowników zatrudnionych:"
+    },
+    {
+      "content_hash": "3b87ea11cd9400abf0ad4c5de6e44c0471d4e2b12cc2e7898d08534223ca90dc",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Osoba uprawniona jest kierowana na leczenie uzdrowiskowe na podstawie wystawionego przez lekarza ubezpieczenia zdrowotnego skierowania na leczenie uzdrowiskowe, zwanego dalej „skierowaniem”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1a",
+          "label": "1a.",
+          "points": [],
+          "text": "Skierowanie jest wystawiane w postaci elektronicznej – w Systemie Informacji Medycznej, o którym mowa w art. 10 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2025 r. poz. 302 i 779), zwanym dalej „SIM”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wpisy dokonane w książeczce badań profilaktycznych oraz aktualny stan zdrowia osoby uprawnionej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "brak przeciwwskazań do leczenia uzdrowiskowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wpływ leczenia uzdrowiskowego, w szczególności warunków naturalnych (surowców leczniczych i klimatu) na stan zdrowia osoby uprawnionej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dotychczasowy przebieg i wyniki leczenia uzdrowiskowego, o ile osoba uprawniona z takiego leczenia korzystała."
+            }
+          ],
+          "text": "Lekarz ubezpieczenia zdrowotnego wystawia skierowanie, biorąc pod uwagę w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Skierowanie wystawione przez lekarza ubezpieczenia zdrowotnego jest przekazywane za pośrednictwem SIM do właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia z informacją „SKIEROWANIE NA LECZENIE UZDROWISKOWE (AZBEST)”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4a",
+          "label": "4a.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwę usługodawcy w rozumieniu art. 2 pkt 15 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia oraz identyfikator usługodawcy, o którym mowa w art. 17c ust. 3 tej ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwę zakładu leczniczego oraz 14-znakowy numer REGON zakładu leczniczego w strukturze organizacyjnej podmiotu leczniczego, jeżeli dotyczy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nazwę i niepowtarzalny kod identyfikujący jednostkę organizacyjną zakładu leczniczego w strukturze organizacyjnej podmiotu leczniczego stanowiący część V systemu resortowych kodów identyfikacyjnych, o którym mowa w przepisach wydanych na podstawie art. 105 ust. 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2025 r. poz. 450, 620 i 637), jeżeli dotyczy,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "nazwę i niepowtarzalny kod identyfikujący komórkę organizacyjną zakładu leczniczego podmiotu leczniczego w strukturze organizacyjnej podmiotu leczniczego stanowiący część VII systemu resortowych kodów identyfikacyjnych, o którym mowa w przepisach wydanych na podstawie art. 105 ust. 5 ustawy z dnia 15 kwietnia 2011 r."
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "kod charakteryzujący specjalność komórki organizacyjnej zakładu leczniczego podmiotu leczniczego stanowiący część VIII systemu resortowych kodów identyfikacyjnych, o którym mowa w przepisach wydanych na podstawie art. 105 ust. 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej, jeżeli dotyczy,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "adres miejsca wystawienia skierowania w postaci elektronicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "numer umowy zawartej przez świadczeniodawcę z Narodowym Funduszem Zdrowia;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oznaczenie świadczeniodawcy, w rozumieniu art. 5 pkt 41 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm. ), wystawiającego skierowanie w postaci elektronicznej obejmujące: o działalności leczniczej, jeżeli dotyczy,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer identyfikujący skierowanie w postaci elektronicznej, o którym mowa w art. 59aa ust. 4 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "datę wystawienia skierowania w postaci elektronicznej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona) i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "identyfikator usługobiorcy, o którym mowa w art. 17c ust. 2 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę urodzenia oraz płeć, jeżeli osobie uprawnionej nie nadano numeru PESEL,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "adres zamieszkania,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer telefonu lub adres poczty elektronicznej;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "oznaczenie osoby uprawnionej obejmujące:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "informacje, o których mowa w części I pkt 1–3 załącznika nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona) i nazwisko osoby wystawiającej skierowanie w postaci elektronicznej lub osoby upoważnionej do wystawienia skierowania w postaci elektronicznej, jeżeli dotyczy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kwalifikacje zawodowe osoby wystawiającej skierowanie w postaci elektronicznej, w tym posiadany tytuł zawodowy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "identyfikator pracownika medycznego, o którym mowa w art. 17c ust. 5 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, osoby wystawiającej skierowanie w postaci elektronicznej lub osoby upoważnionej do wystawienia skierowania w postaci elektronicznej, jeżeli dotyczy,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "podpis osoby wystawiającej skierowanie w postaci elektronicznej albo osoby upoważnionej do wystawienia skierowania w postaci elektronicznej;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "oznaczenie osoby wystawiającej skierowanie w postaci elektronicznej obejmujące:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "informację o sposobie powiadamiania osoby uprawnionej przez Narodowy Fundusz Zdrowia o kolejnych etapach przetwarzania skierowania w postaci elektronicznej."
+            }
+          ],
+          "text": "Skierowanie zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4b",
+          "label": "4b.",
+          "points": [],
+          "text": "W przypadku gdy dokumentacja zawierająca informacje, o których mowa w części I pkt 3 załącznika nr 1 do rozporządzenia, nie została wytworzona jako elektroniczna dokumentacja medyczna w rozumieniu art. 2 pkt 6 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, lekarz ubezpieczenia zdrowotnego przesyła jej kopię lub odwzorowanie cyfrowe do właściwego ze względu na miejsce zamieszkania osoby uprawnionej oddziału wojewódzkiego Narodowego Funduszu Zdrowia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4c",
+          "label": "4c.",
+          "points": [],
+          "text": "Osoba uprawniona otrzymuje informację o wystawionym skierowaniu na zasadach określonych w art. 59b ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4d",
+          "label": "4d.",
+          "points": [],
+          "text": "Osobę uprawnioną informuje się niezwłocznie także o dalszych etapach przetwarzania skierowania w postaci elektronicznej, w tym o jego rejestracji i potwierdzeniu, w formie powiadomień w Internetowym Koncie Pacjenta, o którym mowa w art. 7a ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, lub w formie wiadomości przekazanej na wskazany przez osobę uprawnioną numer telefonu lub adres poczty elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4e",
+          "label": "4e.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rejestracji skierowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "potwierdzeniu skierowania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przyczynie braku możliwości realizacji skierowania, o której mowa w § 5 ust. 1, i kolejności osoby uprawnionej na liście osób oczekujących na leczenie uzdrowiskowe."
+            }
+          ],
+          "text": "Osoba uprawniona, której wystawiono skierowanie w postaci elektronicznej, która złożyła dyspozycję przekazywania jej pisemnych powiadomień w postaci papierowej, otrzymuje od właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia powiadomienia o:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku braku dostępu do systemu teleinformatycznego, o którym mowa w art. 7 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, uniemożliwiającego wystawienie i prowadzenie skierowania w postaci elektronicznej, lekarz ubezpieczenia zdrowotnego wystawia skierowanie na formularzu, którego wzór jest określony w załączniku nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku skierowań w postaci papierowej potwierdzanie tych skierowań oraz prowadzenie list osób uprawnionych, które nie uzyskały potwierdzenia skierowania z powodu braku miejsc w odpowiednich zakładach lecznictwa uzdrowiskowego, dokonywane jest bez wykorzystania funkcjonalności SIM.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "lekarz ubezpieczenia zdrowotnego przesyła skierowanie do właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia, w zamkniętej kopercie opatrzonej napisem „SKIEROWANIE NA LECZENIE UZDROWISKOWE (AZBEST)” umieszczonym w lewym dolnym rogu koperty pod adresem odbiorcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po otrzymaniu skierowania przez oddział wojewódzki Narodowego Funduszu Zdrowia komórka organizacyjna właściwa w zakresie lecznictwa uzdrowiskowego dokonuje rejestracji tego skierowania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacje, o których mowa w części II załącznika nr 1 do rozporządzenia, lekarz specjalista zamieszcza w odpowiedniej części skierowania w postaci papierowej wystawionego zgodnie ze wzorem określonym w załączniku nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacje o potwierdzeniu skierowania, o którym mowa w § 3 ust. 2, osoba upoważniona zatrudniona we właściwej komórce organizacyjnej oddziału wojewódzkiego Narodowego Funduszu Zdrowia dokonująca potwierdzenia skierowania zamieszcza w części III skierowania w postaci papierowej wystawionego zgodnie ze wzorem określonym w załączniku nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "właściwy oddział wojewódzki Narodowego Funduszu Zdrowia niezwłocznie doręcza osobie uprawnionej potwierdzone skierowanie wystawione w postaci papierowej."
+            }
+          ],
+          "text": "Czynności, o których mowa w ust. 6, są realizowane na zasadach określonych w § 3–5, w następujący sposób:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Do powiadamiania osoby uprawnionej, której wystawiono skierowanie w postaci papierowej, stosuje się odpowiednio przepis § 2 ust. 4d i 4e.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b4ce78317b11e13919bf82b5462cdd88873c8b50d5d29ffd484d98a38f4bd214",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Oddział wojewódzki Narodowego Funduszu Zdrowia po otrzymaniu skierowania dokonuje jego rejestracji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po rejestracji skierowania lekarz specjalista w dziedzinie balneologii i medycyny fizykalnej lub rehabilitacji medycznej, zwany dalej „lekarzem specjalistą”, zatrudniony w oddziale wojewódzkim Narodowego Funduszu Zdrowia, dokonuje weryfikacji skierowania pod względem miejsca i rodzaju leczenia uzdrowiskowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Lekarz specjalista może zażądać od lekarza, o którym mowa w § 2, dostarczenia w wyznaczonym terminie dokumentacji medycznej niezbędnej do ustalenia rodzaju i zakresu leczenia uzdrowiskowego, uzupełnienia lub aktualizacji tej dokumentacji oraz przeprowadzenia dodatkowych badań.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5826286f1ecffe5fb0b9d282c5277c807d37d1c1aa284051695ab4b0688446b1",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Oddział wojewódzki Narodowego Funduszu Zdrowia przekazuje do SIM informację o potwierdzeniu skierowania, wskazując jednocześnie zakład lecznictwa uzdrowiskowego i określając rodzaj leczenia uzdrowiskowego, datę jego rozpoczęcia i czas trwania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oddział wojewódzki Narodowego Funduszu Zdrowia niezwłocznie zawiadamia osobę uprawnioną o potwierdzeniu skierowania i dokonuje w SIM odpowiedniej zmiany statusu tego skierowania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "adad857c978ae9ebfaa6999f5ccaedf3e65a5858e206e5e594c3098a26749998",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku gdy z powodu braku miejsc w odpowiednich zakładach lecznictwa uzdrowiskowego nie jest możliwa realizacja skierowania na leczenie uzdrowiskowe osoby uprawnionej w terminie 30 dni od wskazanej w skierowaniu daty rozpoczęcia leczenia, oddział wojewódzki Narodowego Funduszu Zdrowia wprowadza dane tej osoby na listę osób oczekujących na leczenie uzdrowiskowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię (imiona) i nazwisko osoby uprawnionej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikator usługobiorcy, o którym mowa w art. 17c ust. 2 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer skierowania nadany podczas rejestracji przez oddział wojewódzki Narodowego Funduszu Zdrowia."
+            }
+          ],
+          "text": "Lista, o której mowa w ust. 1, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Osoba uprawniona ma prawo do informacji o swojej kolejności na liście osób oczekujących oraz przewidywanym terminie podjęcia leczenia uzdrowiskowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oddział wojewódzki Narodowego Funduszu Zdrowia niezwłocznie powiadamia osobę uprawnioną o ustaleniu terminu leczenia uzdrowiskowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6dc5363cfe7d5248d27887fc142face5e318e4a0ed6035730b872816d8546900",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Oddział wojewódzki Narodowego Funduszu Zdrowia, w rozliczeniu z zakładem lecznictwa uzdrowiskowego, pokrywa koszty będące częściową odpłatnością za koszty wyżywienia i zakwaterowania, o których mowa w art. 33 ust. 3 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych."
+    },
+    {
+      "content_hash": "d429fb7505466496b1704422d800e8fbe23b41f30ecb452a19f115c97353b51d",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zwrot kosztów związanych z leczeniem uzdrowiskowym osób uprawnionych, poniesionych przez Narodowy Fundusz Zdrowia, następuje na podstawie zbiorczego zestawienia kosztów wyliczonych zgodnie z przepisami wydanymi na podstawie art. 33 ust. 5 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "do dnia 15 kwietnia za I kwartał;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "do dnia 15 lipca za II kwartał;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "do dnia 15 października za III kwartał;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "do dnia 20 grudnia za IV kwartał."
+            }
+          ],
+          "text": "Zestawienie, o którym mowa w ust. 1, sporządza raz na kwartał oddział wojewódzki Narodowego Funduszu Zdrowia na podstawie danych zebranych z zakładów lecznictwa uzdrowiskowego i przekazuje je ministrowi właściwemu do spraw zdrowia w terminach:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wzór zestawienia jest określony w załączniku nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zwrot poniesionych kosztów, o których mowa w ust. 1, po uprzednim sprawdzeniu i zaakceptowaniu jest dokonywany przez ministra właściwego do spraw zdrowia, w terminie nie dłuższym niż 15 dni, licząc od dnia otrzymania zestawienia, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a5968297b7317892e962a2624243a2827a8684c03c394202348ab7c1a96663da",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przepisy rozporządzenia mają zastosowanie do rozliczania kosztów poniesionych przez Narodowy Fundusz Zdrowia od dnia 1 stycznia 2004 r. z tytułu korzystania z leczenia uzdrowiskowego przez osoby uprawnione.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W terminie do dnia 30 listopada 2004 r. oddział wojewódzki Narodowego Funduszu Zdrowia przekaże ministrowi właściwemu do spraw zdrowia zestawienie, o którym mowa w § 7 ust. 1, za okres od dnia 1 stycznia 2004 r. do dnia wejścia w życie rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b8338e000d5f7e876bd67248b6f85bcda592ca72a54dbdc39e948668ff1706db",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . WZÓR WZÓR ……………………………………………………… ……………………………………………………… SKIEROWANIE NA LECZENIE UZDROWISKOWE (AZBEST) Część I DANE OSOBY UPRAWNIONEJ (wypełnia lekarz ubezpieczenia zdrowotnego) Nazwisko i imię: ………………………………………...………………………………………………..…...….….….….… Numer PESEL*: …………………….…………………………………………………….…………………..….….….….… Adres zamieszkania: ………………………………………………...………………………………..……….….….….….… …………………………………………………………………………………………………………………….….…….…. Adres do korespondencji (jeżeli jest inny niż adres zamieszkania): ……………………….….….….….….….….….….…... ……………………….……………..………………………………………………………………………….….….….….… ……………………….……………..………………………………………………………………………….….….….….… Numer telefonu: ………………………………...…………………………………………………..………………………… 1. WYWIAD (główne dolegliwości, początek i przebieg choroby, dotychczasowe leczenie): ……………………….……………..………………………………………………………………………….….….….….… ……………………….……………..………………………………………………………………………….….….….….… Przebyte leczenie onkologiczne w ciągu ostatnich 5 lat: TAK − zgodnie z załączoną dokumentacją medyczną NIE Przebyte leczenie uzdrowiskowe w ciągu ostatnich 3 lat (należy podać rok i uzdrowisko): ……………………….……………..………………………………………………………………………….….….….….… 2. BADANIE PRZEDMIOTOWE: Waga: ………, wzrost: ……………, RR: ..………./…………, tętno: ……../min Skóra i węzły chłonne obwodowe: .…………………………………………………………………………………………... ……………………….……………..………………………………………………………………………….….….….….… Układ oddechowy z oceną wydolności: ……………………………………………………………………………………… ……………………….……………..………………………………………………………………………….….….….….… ……………………….……………..………………………………………………………………………….….….….….… Układ krążenia z oceną wydolności według NYHA (jeżeli dotyczy): ………………………….…………….….….….….… ……………………….……………..………………………………………………………………………….….….….….… Układ trawienny: …………………………………………………………………………………………….….….….….….. ……………………….……………..………………………………………………………………………….….….….….… ……………………….……………..………………………………………………………………………….….….….….… Układ moczopłciowy z oceną wydolności nerek: ……………………………………………………….….….….….….…... ……………………….……………..………………………………………………………………………….….….….….… ……………………….……………..………………………………………………………………………….….….….….… Układ ruchu: …………………………………………………………………………………………………….….….….….. ……………………….……………..………………………………………………………………………….….….….….… ……………………….……………..………………………………………………………………………….….….….….… Zdolność do samoobsługi: TAK NIE Ocena sprawności ruchowej: samodzielnie poruszający się poruszający się przy pomocy: ……………………………………………. Układ nerwowy, narządy zmysłu: ……………………………………………………………………………………………. ……………………….……………..………………………………………………………………………….….….….….… Rozpoznanie: choroba zasadnicza będąca podstawą wystawienia skierowania w języku polskim ………………………………………………………………………………………………………… według ICD-10 Choroby współistniejące: ……………………………………………………………..……………… według ICD-10 ……………………………………………………………...……………………….....……………… według ICD-10 Przeciwwskazania do zabiegów z udziałem naturalnych surowców leczniczych**: TAK NIE Uzasadnienie skierowania na leczenie uzdrowiskowe: ………………………………..……………………..…..…..…..….. ……………………….……………..………………………………………………………………………….….….….….… 3. AKTUALNE WYNIKI BADAŃ LABORATORYJNYCH, DIAGNOSTYCZNYCH, KONSULTACJI SPECJALISTYCZNYCH: (w przypadku leczenia poszpitalnego dołączyć kopię karty informacyjnej ze szpitala) OB: ……….………………, morfologia krwi: …….……………………………………………………….……………….., badanie ogólne moczu: ………………………………………………………………………………………………………., RTG klatki piersiowej***: …………………………………………….…………………………………………………….., EKG: .…………………………………………….………………………………...………………………..………………., inne: …..………………………………………………….…………………………………………………………………… ……………………….……………..………………………………………………………………………….….….….….… ……………………………………………… Część II OCENA CELOWOŚCI SKIEROWANIA NA LECZENIE UZDROWISKOWE (wypełnia lekarz specjalista balneologii i medycyny fizykalnej lub rehabilitacji medycznej zatrudniony we właściwej komórce organizacyjnej oddziału wojewódzkiego Narodowego Funduszu Zdrowia) Leczenie uzdrowiskowe: wskazane przeciwwskazane brak wskazań Uzdrowisko: nadmorskie nizinne podgórskie górskie Rodzaj świadczenia: uzdrowiskowe leczenie szpitalne uzdrowiskowe leczenie sanatoryjne uzdrowiskowe leczenie ambulatoryjne uzdrowiskowa rehabilitacja w szpitalu uzdrowiskowym uzdrowiskowa rehabilitacja w sanatorium uzdrowiskowym Kierunek leczniczy uzdrowiska: …………………………….……………………………...………………………………… …………………………….…………………….."
+    }
+  ],
+  "content_hash": "96009dac6029d3499a21c04b0a3a0e29bc20f535d53434205d7ca02692983113",
   "eli": "DU/2025/1030",
   "metadata": {
     "act_type": "Obwieszczenie",

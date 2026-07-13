@@ -1,7 +1,226 @@
 {
   "address": "WDU20220000127",
-  "articles": [],
-  "content_hash": "1653d71b05b81eb766e11754d7e024503c38c4cdb0d0d43814eab9d64879c654",
+  "articles": [
+    {
+      "content_hash": "95fda5fd999a5dff4416c94b6c1d4b90aa06ba24d374469db4356c2adb54004b",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa zakres danych zawartych w zbiorczym zestawieniu świadczeń ratowniczych przyznanych w danym miesiącu."
+    },
+    {
+      "content_hash": "c5df726e25dc8833004dae62859c19315bbd1b11645c2a7c4ae01d9b7391efb1",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer świadczeniobiorcy w przekazywanym zestawieniu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pierwsze imię,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "drugie imię,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "datę urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "numer PESEL (jeśli nadano ten numer),"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "serię i numer dowodu osobistego lub numer paszportu (jeśli nie nadano numeru PESEL),"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "adres miejsca zamieszkania: – nazwę ulicy, – numer domu, – numer lokalu, – kod pocztowy, – miejscowość, – gminę/dzielnicę, – powiat, – województwo, – nazwę państwa zamieszkania świadczeniobiorcy,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "adres do korespondencji: – nazwę ulicy, – numer domu, – numer lokalu, – kod pocztowy, – miejscowość, – gminę/dzielnicę, – województwo, – nazwę państwa zamieszkania świadczeniobiorcy,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "informację o sposobie wypłaty świadczenia ratowniczego (w zależności od wyboru dokonanego przez świadczeniobiorcę: 1 – na rachunek bankowy, 2 – na adres zamieszkania, 3 – na adres do korespondencji),"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "numer konta bankowego,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "nazwę banku;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane dotyczące świadczeniobiorcy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwę,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "REGON,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "adres: – nazwę ulicy, – numer budynku, – numer lokalu, – kod pocztowy, – miejscowość,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "dane organu przyznającego świadczenie ratownicze: – imię, – nazwisko, – stanowisko służbowe;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane dotyczące organu przyznającego świadczenie ratownicze:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "kwotę przyznanego świadczenia ratowniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę złożenia wniosku o przyznanie świadczenia ratowniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer wniosku o przyznanie świadczenia ratowniczego nadany przez organ przyznający świadczenie ratownicze podczas rejestracji tego wniosku,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer decyzji w sprawie przyznania świadczenia ratowniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "datę wydania decyzji w sprawie przyznania świadczenia ratowniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "datę, od której przyznano prawo do świadczenia ratowniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "czas czynnego uczestnictwa w działaniach ratowniczych lub akcjach ratowniczych będącego podstawą przyznania świadczenia ratowniczego – podany w latach, miesiącach i dniach."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pozostałe dane:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Zbiorcze zestawienie świadczeń ratowniczych przyznanych w danym miesiącu zawiera:"
+    },
+    {
+      "content_hash": "2d14d1fc6f44e6f921eb07db8812ffd98176ac1c5532fdd35837d99d9ad3bc0a",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 lutego 2022 r. Minister Spraw Wewnętrznych i Administracji: M. Kamiński"
+    }
+  ],
+  "content_hash": "fee048993c7dc7917f65bd63cd39bdaaeb181b79d43d328327663eafff6eb343",
   "eli": "DU/2022/127",
   "metadata": {
     "act_type": "Rozporządzenie",

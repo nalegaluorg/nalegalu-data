@@ -1,7 +1,1967 @@
 {
   "address": "WDU20250000861",
-  "articles": [],
-  "content_hash": "da47030c0b0353280dbd1070e78a19f503142da17c83d10e3ad6588aa52a5f19",
+  "articles": [
+    {
+      "content_hash": "621fd08d3d71183bbff6c4bb864d77e017552ce8f2b6c172cdaac2b05f01022d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa wymagania techniczne dla kas rejestrujących mających postać oprogramowania, zwanych dalej „kasami”, oraz sposób ich używania, w tym sposób prowadzenia ewidencji sprzedaży przy ich użyciu, sposób zakończenia ich używania w przypadku zakończenia działalności gospodarczej lub pracy kas oraz sposób wystawiania dokumentów z kas i szczególne przypadki wydawania nabywcy dowodu sprzedaży."
+    },
+    {
+      "content_hash": "bab1ba65a07c04d4693ff1a707cc9e0bf2acc2debfe523103dc0ecf07ae9f3f5",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bazie danych kasy – rozumie się przez to bazę zawartą w kasie, w której są zapisywane i przechowywane dane określone w § 1 ust. 2 załącznika nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "certyfikacie kasy – rozumie się przez to unikatowy certyfikat klucza publicznego przydzielony danej kasie i w niej zawarty, wystawiany przez producenta tej kasy i podpisany certyfikatem producenta, zawierający numer unikatowy i numer identyfikacji podatkowej (NIP) podatnika;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "certyfikacie producenta – rozumie się przez to certyfikat nadrzędny, którym są podpisywane wyłącznie certyfikaty kas, zawierający dane umożliwiające weryfikację przynależności klucza publicznego do danego producenta;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dokumencie fiskalnym – rozumie się przez to dokument wystawiany przy użyciu kasy, zawierający w szczególności logo fiskalne i numer unikatowy, obejmujący paragon fiskalny, paragon fiskalny anulowany i raporty fiskalne;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dokumencie niefiskalnym – rozumie się przez to dokument wystawiany przy użyciu kasy, inny niż dokument fiskalny, zawierający w szczególności oznaczenie „NIEFISKALNY” i niezawierający logo fiskalnego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dokumencie w postaci elektronicznej – rozumie się przez to utworzony przez kasę zbiór ustrukturyzowanych i uporządkowanych danych z dokumentów fiskalnych i niefiskalnych, zapisywanych w bazie danych kasy, w formacie określonym w protokole komunikacyjnym przesyłania danych w przypadku dokumentów fiskalnych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "drukarce – rozumie się przez to urządzenie drukujące wszystkie dokumenty dopuszczone programem pracy kasy do druku przez kasę;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "ewidencji – rozumie się przez to ewidencję sprzedaży prowadzoną przy użyciu kasy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "fiskalizacji – rozumie się przez to jednokrotny i niepowtarzalny proces inicjujący pracę kasy, zakończony wystawieniem raportu fiskalnego fiskalizacji, pobraniem i zapisem w bazie danych kasy harmonogramu przesyłania danych oraz uruchomieniem trybu fiskalnego kasy;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "kluczu współdzielonym – rozumie się przez to klucz udostępniany przez urząd obsługujący ministra właściwego do spraw finansów publicznych, używany jako klucz wmieszany dla kodów uwierzytelniania wiadomości, opisany w protokole komunikacyjnym przesyłania danych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w przypadku dokumentów fiskalnych w postaci elektronicznej – oznaczenie „PLF”,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w przypadku dokumentów fiskalnych w postaci papierowej – symbol graficzny, którego wzór określa załącznik nr 2 do rozporządzenia;"
+                }
+              ],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "logo fiskalnym – rozumie się przez to:"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "numerze ewidencyjnym – rozumie się przez to indywidualny i niepowtarzalny numer nadawany kasie podczas fiskalizacji, zapisany w bazie danych kasy, identyfikujący kasę w Centralnym Repozytorium Kas;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "numerze unikatowym – rozumie się przez to indywidualny i niepowtarzalny numer nadawany kasie, zapisany w bazie danych kasy, identyfikujący jednoznacznie każdą kasę z przydzielonym jej certyfikatem kasy;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "paragonie fiskalnym – rozumie się przez to dokument fiskalny wystawiany przy użyciu kasy i wydawany nabywcy podczas sprzedaży, potwierdzający dokonanie sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "paragonie fiskalnym anulowanym – rozumie się przez to dokument fiskalny wystawiany przy użyciu kasy podczas sprzedaży, potwierdzający niedokonanie rozpoczętej sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "podatku – rozumie się przez to podatek od towarów i usług;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "podatniku – rozumie się przez to podatnika podatku od towarów i usług;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "podpisie cyfrowym – rozumie się przez to dane dołączone do danych lub ich przekształcenie kryptograficzne w rozumieniu normy ISO 7498-2:1989, które pozwalają odbiorcy danych potwierdzić pochodzenie danych i zabezpieczyć je przed fałszerstwem;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "producencie – rozumie się przez to producenta krajowego lub podmiot dokonujący wewnątrzwspólnotowego nabycia lub importu kas w celu wprowadzenia ich do obrotu;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "producencie krajowym – rozumie się przez to osobę prawną, jednostkę organizacyjną niemającą osobowości prawnej oraz osobę fizyczną mającą siedzibę lub miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej, która w zakresie prowadzonej działalności gospodarczej wytworzyła i wprowadza do obrotu kasy;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "programie pracy kasy – rozumie się przez to program odpowiedzialny za realizację funkcji kasy;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "przesyłaniu danych – rozumie się przez to przesyłanie dokumentów fiskalnych i niefiskalnych oraz innych danych zapisanych w bazie danych kasy do Centralnego Repozytorium Kas, a także przesyłanie z Centralnego Repozytorium Kas do kasy poleceń dotyczących pracy kas;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "raporcie fiskalnym dobowym, raporcie fiskalnym okresowym, w tym miesięcznym, raporcie fiskalnym rozliczeniowym, łącznym raporcie fiskalnym okresowym, w tym miesięcznym, i łącznym raporcie fiskalnym rozliczeniowym – rozumie się przez to odpowiednio pełny lub skrócony (łączny) raport fiskalny zawierający w szczególności dane sumaryczne o wartości sprzedaży i wysokości podatku należnego w ujęciu według poszczególnych stawek podatku oraz wartości sprzedaży zwolnionej od podatku odpowiednio za daną dobę, wybrany okres lub cały okres pracy kasy;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "raporcie fiskalnym fiskalizacji – rozumie się przez to raport fiskalny wystawiany przy użyciu kasy, potwierdzający dokonanie fiskalizacji i przesyłany do Centralnego Repozytorium Kas;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "raporcie fiskalnym zdarzeń – rozumie się przez to raport fiskalny wystawiany przy użyciu kasy zawierający dane o zdarzeniach;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "skrócie SHA2 – rozumie się przez to skrót kryptograficzny o długości 256 bitów wytworzony przy użyciu algorytmu kryptograficznego z rodziny SHA2, opisany w protokole komunikacyjnym przesyłania danych i umieszczany na wystawianych przy użyciu kasy dokumentach fiskalnych;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "sumie kontrolnej – rozumie się przez to unikalny ciąg znaków obliczony z zawartości programu przy użyciu algorytmu opisanego w protokole komunikacyjnym przesyłania danych;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "trybie fiskalnym – rozumie się przez to tryb pracy kasy obejmujący nieprzerwany okres od czasu dokonania fiskalizacji do czasu wystawienia raportu fiskalnego rozliczeniowego albo łącznego raportu fiskalnego rozliczeniowego;"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "trybie obsługi kasy – rozumie się przez to tryb pracy kasy, podczas którego kasa nie wystawia dokumentów fiskalnych, nie wykonuje zapisów w bazie danych kasy i zapewnia przesyłanie danych wyłącznie w celu sprawdzenia poprawności działania kasy, w tym jej komunikacji z Centralnym Repozytorium Kas;"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "trybie tylko do odczytu – rozumie się przez to tryb, w którym jest możliwy odczyt danych z bazy danych kasy zapisanych w okresie poprzedzającym przejście kasy w tryb tylko do odczytu oraz jest niemożliwy zapis kolejnych danych w bazie danych kasy, a także jest niemożliwa zmiana tego trybu na inny;"
+            },
+            {
+              "children": [],
+              "key": "31",
+              "kind": "punkt",
+              "label": "31)",
+              "text": "ustawie – rozumie się przez to ustawę z dnia 11 marca 2004 r. o podatku od towarów i usług;"
+            },
+            {
+              "children": [],
+              "key": "32",
+              "kind": "punkt",
+              "label": "32)",
+              "text": "wprowadzaniu do obrotu – rozumie się przez to wprowadzanie do obrotu na terytorium Rzeczypospolitej Polskiej;"
+            },
+            {
+              "children": [],
+              "key": "33",
+              "kind": "punkt",
+              "label": "33)",
+              "text": "wystawianiu dokumentu przy użyciu kasy – rozumie się przez to utworzenie i zapis dokumentu w bazie danych kasy, a w przypadku dokumentów w postaci papierowej – także jego wydruk;"
+            },
+            {
+              "children": [],
+              "key": "34",
+              "kind": "punkt",
+              "label": "34)",
+              "text": "zdarzeniach – rozumie się przez to zdarzenia mające znaczenie dla pracy kasy, które wystąpiły podczas używania kasy, określone w § 2 załącznika nr 1 do rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "814f1dfed5dbad2e133edb3e48d18fe9519dde32f5c451fe048947d7eee0167e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kasa posiada certyfikaty kasy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Certyfikaty kas są ważne nie krócej niż 5 lat i nie dłużej niż 10 lat od daty wystawienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania techniczne dla kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "41d6c4fcc73fe9b915dc8bec449b698f27b9640924005e0f36721ce018f4f18c",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kasy ogólne – kasy przeznaczone do prowadzenia ewidencji w sposób niewymagający stosowania specjalnych funkcji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przeznaczone do prowadzenia ewidencji przy świadczeniu usług przewozu osób samochodem osobowym, w tym taksówką, z wyjątkiem przewozu okazjonalnego, o którym mowa w art. 18 ust. 4b pkt 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r. poz. 1539, 1544 i 1855),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przeznaczone do prowadzenia ewidencji przy sprzedaży leków, z funkcją rozliczania recept refundowanych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "przeznaczone do prowadzenia ewidencji przy świadczeniu usług w zakresie transportu pasażerskiego, zwane dalej „kasami biletowymi”,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "rozliczające więcej niż jedną transakcję równocześnie,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "przeznaczone do prowadzenia ewidencji przy sprzedaży towarów i usług w wolnych obszarach celnych lub składach celnych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "umieszczane w urządzeniach do automatycznej sprzedaży towarów lub usług."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kasy o zastosowaniu specjalnym – kasy, które uwzględniają szczególne zastosowanie tych kas i odpowiadają szczególnym wymaganiom technicznym określonym w rozdziale 4 załącznika nr 1 do rozporządzenia, związanym ze szczególnymi formami prowadzenia ewidencji lub sprzedaży określonych towarów i usług lub potrzebą współpracy kasy z innymi urządzeniami niezbędnymi do stosowania w danym rodzaju działalności, obejmujące kasy:"
+            }
+          ],
+          "text": "Kasy, ze względu na przeznaczenie do prowadzenia ewidencji danego rodzaju sprzedaży lub w dany sposób, dzieli się na następujące kategorie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W kasie mogą być łączone różne kategorie kas, o których mowa w ust. 1, o ile kasa spełnia wymagania techniczne dla każdej z tych kategorii kas.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania techniczne dla kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4515043690070e03814e09a72cac798cb2bee85a8bbb4b165d12fbab4ed50b41",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wymagania techniczne dla kas"
+      ],
+      "text": "Wymagania techniczne dla kas dotyczące ich zawartości, zapisu i przechowywania danych, wystawianych dokumentów, pracy kasy oraz kas o zastosowaniu specjalnym określa załącznik nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "1f49ea3bda216e6b12031716f8b7e82a62eeb9e5db496d595a7cdbf7771ace93",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podatnicy prowadzą ewidencję każdej czynności sprzedaży, w tym sprzedaży zwolnionej od podatku, przy użyciu kas, które spełniają funkcje wymienione w art. 111 ust. 6a ustawy, wymagania techniczne określone w załączniku nr 1 do rozporządzenia i posiadają ważne certyfikaty kasy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podatnik zapewnia połączenie kasy z drukarką i jej konfigurację w sposób zapewniający poprawny wydruk zgodny z wymaganiami określonymi w § 1 ust. 6 załącznika nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podatnik zapewnia konfigurację urządzenia, na którym jest zainstalowana kasa, zgodnie z wymaganiami określonymi przez producenta kasy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W ewidencji nie ujmuje się zwrotów towarów i uznanych reklamacji towarów i usług.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "datę sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę towaru lub usługi pozwalającą na jednoznaczną ich identyfikację i ewentualnie opis towaru lub usługi stanowiący rozwinięcie tej nazwy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "termin dokonania zwrotu towaru lub reklamacji towaru lub usługi;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wartość z podatkiem (brutto) zwracanego towaru lub wartość brutto towaru lub usługi będących przedmiotem reklamacji oraz wysokość podatku należnego – w przypadku zwrotu całości należności z tytułu sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wysokość zwracanej należności (brutto) oraz odpowiadającą jej wysokość podatku należnego – w przypadku zwrotu części należności z tytułu sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dokument potwierdzający dokonanie sprzedaży, a w przypadku gdy dokonanie sprzedaży potwierdza paragon fiskalny w postaci elektronicznej – numer tego paragonu oraz numer unikatowy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "protokół przyjęcia zwrotu towaru lub reklamacji towaru lub usługi podpisany przez sprzedawcę i nabywcę albo notatkę służbową lub protokół z nabycia sprawdzającego."
+            }
+          ],
+          "text": "Zwroty towarów i uznane reklamacje towarów i usług, które skutkują zwrotem całości albo części należności (zapłaty) z tytułu sprzedaży, ujmuje się w odrębnej ewidencji zwrotów i uznanych reklamacji zawierającej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "błędnie ujętej w ewidencji sprzedaży (wartość sprzedaży brutto i wysokość podatku należnego);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "krótkiego opisu przyczyny i okoliczności wystąpienia oczywistej pomyłki oraz dołączenie paragonu fiskalnego potwierdzającego dokonanie sprzedaży, przy której wystąpiła oczywista pomyłka, a w przypadku gdy dokonanie sprzedaży potwierdza paragon fiskalny w postaci elektronicznej – podanie numeru tego paragonu oraz numeru unikatowego."
+            }
+          ],
+          "text": "W przypadku wystąpienia oczywistej pomyłki w ewidencji podatnik dokonuje niezwłocznie jej korekty przez ujęcie w odrębnej ewidencji oczywistych pomyłek:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 6, podatnik ewidencjonuje przy użyciu kasy sprzedaż w prawidłowej wysokości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f4fa109909f955011b65964c3b3dc72d25dc43505ca35c4f3dfa623e732dffa3",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": "Podatnicy, o których mowa w art. 111 ust. 5 ustawy, ujmują w ewidencji wartość sprzedaży jako sprzedaż zwolnioną od podatku."
+    },
+    {
+      "content_hash": "48b28e1939a5f6643f391bf5a6d0403d37ea2c5b9541ce5c02855ba129f2cc30",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wystawiają i wydają nabywcy, bez jego żądania, paragon fiskalny podczas dokonywania sprzedaży, nie później niż z chwilą przyjęcia należności, bez względu na formę płatności, z zastrzeżeniem § 17;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w gotówce – wystawiają i wydają nabywcy paragon fiskalny, bez jego żądania, z chwilą jej otrzymania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "za pośrednictwem poczty, banku lub spółdzielczej kasy oszczędnościowo-kredytowej, odpowiednio na rachunek bankowy podatnika lub na rachunek podatnika w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem – wystawiają i wydają nabywcy, bez jego żądania, paragon fiskalny niezwłocznie po jej uznaniu na rachunku podatnika, jednak nie później niż z końcem miesiąca, w którym została uznana na rachunku podatnika, a jeżeli przed końcem tego miesiąca dokonano sprzedaży, nie później niż z chwilą jej dokonania;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku otrzymania przed dokonaniem sprzedaży całości albo części należności (zapłaty):"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wystawiają raport fiskalny dobowy po zakończeniu sprzedaży za dany dzień, nie później niż przed dokonaniem pierwszej sprzedaży w dniu następnym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wystawiają raport fiskalny okresowy (miesięczny) albo łączny raport fiskalny okresowy (miesięczny) po zakończeniu sprzedaży za dany miesiąc, w terminie do 25. dnia miesiąca następującego po danym miesiącu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "literze „A” – jest przypisana podstawowa stawka podatku w wysokości 22 % albo 23 %,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "literze „B” – jest przypisana obniżona stawka podatku w wysokości 7 % albo 8 %,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "literze „C” – jest przypisana obniżona stawka podatku w wysokości 5 %,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "literze „D” – jest przypisana obniżona stawka podatku w wysokości 0 %,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "literze „E” – jest przypisane zwolnienie od podatku,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "literze „F” i „G” – są przypisane pozostałe stawki podatku, w tym wartość 0 % (zero techniczne) w przypadku sprzedaży opodatkowanej, o której mowa w art. 119 ust. 1 lub art. 120 ust. 4 ustawy;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przypisują oznaczenia literowe od „A” do „G” do stawek podatku lub zwolnienia od podatku, przypisanych do nazw towarów i usług, w następujący sposób:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "przedstawiają, na żądanie organu podatkowego, przypisanie odpowiednich oznaczeń literowych do danej stawki podatku lub zwolnienia od podatku;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "przechowują dokumenty fiskalne przez okres wymagany w ustawie oraz w ustawie z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, 497, 621, 622, 769 i 820), zgodnie z warunkami określonymi w ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863), i zapewniają do nich dostęp;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zapewniają czytelny wydruk paragonu fiskalnego w postaci papierowej, a w przypadku paragonu fiskalnego w postaci elektronicznej – jego czytelny widok, umożliwiający nabywcy sprawdzenie prawidłowości dokonanej sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "przed zatwierdzeniem paragonu fiskalnego, w celu wyeliminowania oczywistych pomyłek w ewidencji, sprawdzają poprawność wystawianego dokumentu."
+            }
+          ],
+          "text": "Podatnicy, prowadząc ewidencję:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podatnicy używający kas rozliczających więcej niż jedną transakcję równocześnie zamykają wszystkie rozpoczęte w ciągu danej doby transakcje przed wystawieniem raportu fiskalnego dobowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podatnik jest obowiązany zapoznać osobę prowadzącą u niego ewidencję, przed rozpoczęciem jej prowadzenia oraz bez względu na sposób i formę powierzenia tej osobie prowadzenia ewidencji, z informacją o zasadach ewidencji obejmującą podstawowe zasady prowadzenia ewidencji, wystawiania i wydawania paragonu fiskalnego oraz skutki ich nieprzestrzegania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Osoba, o której mowa w ust. 3, przed rozpoczęciem prowadzenia ewidencji składa podatnikowi oświadczenie o zapoznaniu się z informacją o zasadach ewidencji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Informacja o zasadach ewidencji, o której mowa w ust. 3, oraz oświadczenie, o którym mowa w ust. 4, są sporządzane w dwóch jednobrzmiących egzemplarzach, po jednym dla podatnika i dla osoby, o której mowa w ust. 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Wzór informacji o zasadach ewidencji, o której mowa w ust. 3, oraz oświadczenia, o którym mowa w ust. 4, określa załącznik nr 3 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "38c53f69117bb2d11d067c90955a2b98d57c7b6cf2c1e46535e9fdb70361d742",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podatnik może używać kasy, która łączy różne kategorie kas, o których mowa w § 4 ust. 1, o ile kasa spełnia wymagania techniczne dla każdej z tych kategorii kas.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku szczególnego rodzaju sprzedaży lub szczególnego sposobu prowadzenia ewidencji, dla którego jest wymagane prowadzenie ewidencji przy użyciu kas o zastosowaniu specjalnym, podatnicy są obowiązani używać tych kas.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0a2ffe354f25d03a7bde0861847114c38731a482a3fe2a87ee28e8716b23dc7e",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Paragon fiskalny wystawia się w sposób zapewniający czytelną treść, umożliwiający nabywcy sprawdzenie prawidłowości dokonanej sprzedaży.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Paragon fiskalny może zawierać w miejscu określonym dla nazwy towaru lub usługi pozwalającej na jednoznaczną ich identyfikację również opis towaru lub usługi stanowiący rozwinięcie tej nazwy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Do oznaczania skrótów nazw walut używa się oznaczeń skrótów nazw walut stosowanych przez Narodowy Bank Polski.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a9d5da20fd43d086dd8c89047d9ab427e72549b9642e91b88eac783d4fb5f2f2",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokonują sprawdzenia poprawności pracy kasy w zakresie prawidłowego zaprogramowania nazw towarów i usług, stawek podatku, waluty ewidencyjnej wraz z jej symbolem i wartością przelicznika, wskazań daty i czasu oraz właściwego przypisania do nazw towarów i usług stawek podatku lub zwolnienia od podatku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "udostępniają kasy wraz z urządzeniem, na którym kasa jest zainstalowana, do kontroli stanu oprogramowania i prawidłowości jej pracy na każde żądanie właściwych organów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": "Podatnicy używający kas:"
+    },
+    {
+      "content_hash": "b4f105d32fae563569d4cf52cba03e154cfc4334b19cedbcc2c72a25ff9496c0",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku awarii kasy związanej z wystąpieniem błędu weryfikacji danych w bazie danych kasy podatnik niezwłocznie, nie później niż w terminie 24 godzin od stwierdzenia awarii, powiadamia o tym właściwego dla podatnika naczelnika urzędu skarbowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku utraty kasy podatnik niezwłocznie, nie później niż w terminie 5 dni od powzięcia informacji o utracie, powiadamia o tym właściwego dla podatnika naczelnika urzędu skarbowego. W przypadku utraty kasy w wyniku kradzieży podatnik dołącza do powiadomienia potwierdzenie złożenia zawiadomienia o kradzieży wydane przez organ ścigania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Termin określony w ust. 2 jest liczony zgodnie z przepisami art. 12 § 1 i 5 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku odzyskania utraconej kasy podatnik niezwłocznie powiadamia o tym właściwego dla podatnika naczelnika urzędu skarbowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9b80eba4ba5976663956ccf86e61e8f2661094760bba553d58cda66c1822fefc",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przed rozpoczęciem prowadzenia ewidencji podatnik dokonuje fiskalizacji, zapewniając połączenie umożliwiające przesyłanie danych między kasą a Centralnym Repozytorium Kas, określone w art. 111a ust. 3 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Fiskalizacji dokonuje się wyłącznie w trybie obsługi kasy, gdy baza danych kasy nie zawiera danych, z wyjątkiem numeru unikatowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Fiskalizacja obejmuje czynności określone w § 17 załącznika nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "430b1ac66b0648b41edd33988db0c566a9e592b368c102d2d8f752f0a2f0ad93",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": "W przypadku przerwania fiskalizacji z powodu braku połączenia z Centralnym Repozytorium Kas podatnik zapewnia dokonanie ponownego uruchomienia fiskalizacji."
+    },
+    {
+      "content_hash": "83eabdab5911e71c4fd6d2d08f0a20a9d68ccf2119975918d11ad0a51f766d03",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podatnik po uruchomieniu trybu fiskalnego jest obowiązany zapewnić stałe połączenie umożliwiające automatyczne lub na żądanie przesyłanie danych między kasą a Centralnym Repozytorium Kas, zgodnie z harmonogramem przesyłania danych, w szczególności podczas prowadzenia ewidencji przy użyciu tej kasy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Automatycznemu przesyłaniu danych z kasy do Centralnego Repozytorium Kas podlegają dokumenty fiskalne i niefiskalne oraz inne dane związane z używaniem kasy, zapisane w bazie danych kasy od czasu poprzedniego automatycznego przesyłania danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f4aca96b04f403696d88d5accd275b34286b6f14b9fab4416dcf4f2dc87c4af9",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "paragony fiskalne i paragony fiskalne anulowane w postaci papierowej i w postaci elektronicznej, z zastrzeżeniem § 17 i § 18;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "raporty fiskalne dobowe w postaci elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "raporty fiskalne fiskalizacji w postaci papierowej i w postaci elektronicznej albo tylko w postaci elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "raporty fiskalne okresowe, w tym miesięczne, w postaci papierowej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "raporty fiskalne rozliczeniowe w postaci papierowej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "łączne raporty fiskalne okresowe, w tym miesięczne, w postaci papierowej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "łączne raporty fiskalne rozliczeniowe w postaci papierowej;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "raporty fiskalne zdarzeń w postaci papierowej;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "dokumenty niefiskalne w postaci papierowej i w postaci elektronicznej albo tylko w postaci elektronicznej."
+            }
+          ],
+          "text": "Podatnicy, prowadząc ewidencję, wystawiają:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku prowadzenia przez podatnika ewidencji przy użyciu kas o zastosowaniu specjalnym paragon fiskalny zawiera dane właściwe dla specyfiki danego rodzaju sprzedaży lub specyfiki prowadzonej ewidencji, określone i umieszczone we właściwej kolejności, zgodnie z § 3 załącznika nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku dokonywania rozliczania przy użyciu kasy wyłącznie opakowań zwrotnych podatnik wystawia dokument niefiskalny, który zawiera blok danych określających rozliczenie opakowań zwrotnych i dane dotyczące płatności za sprzedaż ujętą jak na paragonie fiskalnym, zawierające co najmniej oznaczenie odpowiednio „DO ZAPŁATY”, „DO ZWROTU” lub „CENA” wraz z wysokością należności po uwzględnieniu rozliczenia opakowań zwrotnych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7389e061f1102aa341ed926aebee9e8c0791944138c7faa7f90d55673b4556de",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nie zapewnia połączenia kasy z drukarką i jej konfiguracji w sposób zapewniający poprawny wydruk zgodny z wymaganiami określonymi w § 1 ust. 6 załącznika nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nie wystawia paragonu fiskalnego i paragonu fiskalnego anulowanego w postaci papierowej oraz zapewnia nabywcy możliwość zapoznania się z danymi o sprzedaży przez ich odpowiednie pokazanie zgodnie z § 53 ust. 2 pkt 3 załącznika nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "raportów fiskalnych dobowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "raportów fiskalnych okresowych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "raportu fiskalnego rozliczeniowego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "łącznych raportów fiskalnych okresowych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "łącznego raportu fiskalnego rozliczeniowego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "raportów fiskalnych zdarzeń,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "raportu fiskalnego fiskalizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "dokumentów niefiskalnych – w postaci papierowej;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nie wystawia:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykonuje raporty, o których mowa w pkt 3 lit. b–f, i bezpośrednio po ich wykonaniu przesyła je do komputerowych systemów ogólnodostępnych i dokonuje ich zapisu lub wydruku w tych systemach;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykonuje raporty fiskalne dobowe, raport fiskalny fiskalizacji i dokumenty niefiskalne w postaci elektronicznej i może przesłać je do komputerowych systemów ogólnodostępnych i dokonać ich zapisu lub wydruku w tych systemach."
+            }
+          ],
+          "text": "W przypadku prowadzenia przez podatnika ewidencji przy użyciu kasy, o której mowa w § 4 ust. 1 pkt 2 lit. f, gdy komponent komunikacyjny kasy nie umożliwia komunikacji kasy z drukarką, podatnik:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku prowadzenia ewidencji przy użyciu kasy, o której mowa w § 4 ust. 1 pkt 2 lit. f, gdy komponent komunikacyjny kasy umożliwia komunikację kasy z drukarką, podatnik może nie wystawiać paragonu fiskalnego i paragonu fiskalnego anulowanego w postaci papierowej, jeżeli zapewnia nabywcy możliwość zapoznania się z danymi o sprzedaży przez ich odpowiednie pokazanie zgodnie z § 53 ust. 3 załącznika nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "37c4b578b3424cce5a9d0dd105374646504f76fa7cbb330fc7ce181d3d0cefd6",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": "Podatnicy, prowadząc ewidencję, mogą wystawiać i wydawać nabywcy, za jego zgodą i w sposób z nim uzgodniony, paragon fiskalny w postaci elektronicznej. Jeżeli rozpoczęta sprzedaż nie zostanie dokonana, podatnik może wystawić paragon fiskalny anulowany w postaci elektronicznej."
+    },
+    {
+      "content_hash": "656e5a50d49f634170b8eac2264ff9fa6b82fd4b3f438e106624b0108cb194f8",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wystawia raport fiskalny dobowy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wystawia raport fiskalny rozliczeniowy albo łączny raport fiskalny rozliczeniowy i przesyła do Centralnego Repozytorium Kas informację o przejściu kasy w tryb tylko do odczytu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sporządza i składa, wraz z raportem, o którym mowa w pkt 2, w terminie 5 dni od dnia jego wystawienia, do właściwego dla podatnika naczelnika urzędu skarbowego wniosek o wyrejestrowanie kasy z ewidencji kas, według wzoru stanowiącego załącznik nr 4 do rozporządzenia."
+            }
+          ],
+          "text": "W przypadku zakończenia używania kas z powodu zakończenia działalności gospodarczej lub pracy tych kas w trybie fiskalnym, podatnik:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zakończenia używania kas podatnik zapewnia odczyt i zapis danych z kasy na zewnętrzny nośnik danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bbb18a5b8805c08d7ce736b651c380d59e830c349179a61219192faaa5fc9f9f",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": "W przypadku zakończenia przez kasę pracy w trybie fiskalnym podatnik nie może prowadzić ewidencji przy użyciu tej kasy."
+    },
+    {
+      "content_hash": "91b8ff13778795960fe5a38160e44ce4683f8945595870a5dd6334f461685759",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku wystąpienia klęski żywiołowej na skutek powodzi podatnikom używającym kas przedłuża się terminy, o których mowa w § 12 ust. 1 i 2 oraz § 19 ust. 1 pkt 3, do 30 dni od dnia zaistnienia zdarzeń określonych w tych przepisach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "są poszkodowanymi w rozumieniu ustawy z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2024 r. poz. 654, 1473, 1635 i 1717 oraz z 2025 r. poz. 620 i 680), zwanej dalej „ustawą o szczególnych rozwiązaniach”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mają siedzibę, zarząd lub miejsce zamieszkania na terenie gminy określonej w przepisach wydanych na podstawie art. 1 ust. 2 ustawy o szczególnych rozwiązaniach;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "prowadzą działalność gospodarczą na terenie gminy, o której mowa w pkt 2."
+            }
+          ],
+          "text": "Przedłużenie, o którym mowa w ust. 1, przysługuje podatnikom używającym kas, którzy łącznie spełniają następujące warunki:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przedłużenie, o którym mowa w ust. 1, stosuje się do terminów upływających w okresie od dnia wejścia w życie przepisów wydanych na podstawie art. 1 ust. 2 ustawy o szczególnych rozwiązaniach do końca miesiąca następującego po miesiącu, w którym weszły w życie te przepisy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób używania kas"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b98d7da6c27dcbc489db44bc41fe4266578047e7633942bb7fa6506e7f7f37a2",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko lub nazwę producenta oraz adres jego miejsca zamieszkania lub siedziby;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres do korespondencji, jeżeli jest inny niż adres, o którym mowa w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "oświadczenie producenta, że każda kasa wprowadzana do obrotu będzie identyczna funkcjonalnie i programowo z kasą wzorcową poddaną badaniom, która otrzymała potwierdzenie, o którym mowa w art. 111 ust. 6b ustawy, oraz spełnia funkcje, o których mowa w art. 111 ust. 6a ustawy, i wymagania techniczne dla kas;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "oświadczenie producenta o bezzwłocznym dostarczeniu do Głównego Urzędu Miar kasy wprowadzanej do obrotu, uruchomionej na urządzeniu przewidzianym dla danej kasy, na wezwanie tego urzędu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dane identyfikujące kasę, w tym typ i model (nazwę) kasy, kategorię kasy, nazwę i numer wersji oraz sumę kontrolną programu pracy kasy obliczoną z wszystkich plików wytworzonych dla kasy, stanowiących program pracy kasy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "algorytm obliczania sumy kontrolnej programu pracy kasy z wszystkich plików wytworzonych dla kasy, stanowiących program pracy kasy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "bazę danych kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "program pracy kasy, w tym: – komponent kryptograficzny, – komponent komunikacyjny, – inne komponenty, o ile występują – wraz z podaniem sum kontrolnych plików wytworzonych dla kasy, stanowiących program pracy kasy;"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wykaz plików wchodzących w skład kasy z podziałem na:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "obsługi kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "procedur konfigurowania kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "opisu środowiska, w tym sprzętu, z którym pracuje kasa,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "błędów mogących wystąpić podczas pracy kasy wraz z ich kodami, opisem oraz sposobem usunięcia;"
+                }
+              ],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "instrukcję obsługi kasy zawierającą w szczególności informacje dotyczące:"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wzory, w postaci elektronicznej, wszystkich dokumentów wystawianych przy użyciu kasy wraz z opisem sposobu ich wystawiania oraz zestaw poleceń protokołu komunikacyjnego przesyłania danych umożliwiającego wystawianie tych dokumentów, o ile występuje;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "opis wszystkich poleceń protokołu komunikacyjnego przesyłania danych umożliwiającego konfigurowanie i użytkowanie kasy w sposób inny niż przez interfejs użytkownika (klawiaturę i wyświetlacz) urządzenia, na którym jest uruchomiona kasa, o ile występuje, przy czym opisy poleceń zawierają opis ich przeznaczenia i pełny przykład składni;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "sposoby zabezpieczenia kasy przed nieuprawnioną zmianą, z uwzględnieniem sposobu kontroli oryginalności komponentów i modułów kasy;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "opis sposobu zabezpieczenia kasy przed uruchomieniem kasy na innym urządzeniu niż urządzenie, na którym dokonano fiskalizacji;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "opis sposobu weryfikacji integralności i niezaprzeczalności danych zapisanych w bazie danych kasy;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "wykaz urządzeń przewidzianych do pracy dla danej kasy wraz ze wskazaniem wymagań sprzętowych i systemowych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "identyfikację poszczególnych modułów programowych kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "schemat blokowy modułów programowych kasy wraz z ich charakterystyką funkcjonalną oraz ze wskazaniem sposobu i zakresu wymiany danych między modułami,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "sposób instalacji kasy na wszystkich urządzeniach przewidzianych do pracy dla danej kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "wskazanie warunków, w których występuje zapełnienie bazy danych kasy, z uwzględnieniem sposobu obsługi przez kasę sytuacji zapełnienia bazy danych kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "opis pól, relacji, struktury i silnika bazy danych kasy;"
+                }
+              ],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "opis kasy zawierający:"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "wykaz urządzeń dodatkowych, z którymi kasa może współpracować, obejmujący wszystkie przewidziane przez producenta urządzenia zewnętrzne dołączane do urządzenia, na którym jest uruchamiana kasa;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "opis sposobu zapisywania numeru unikatowego w bazie danych kasy;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "potwierdzenie umieszczenia w źródle aktualizacji programu pracy kasy do przeprowadzenia testu aktualizacji kasy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wykaz taksometrów lub aplikacji współpracujących z kasą,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "oświadczenie wnioskodawcy o poprawnej współpracy kasy z taksometrem lub aplikacją dla każdego taksometru lub aplikacji wymienionych w wykazie, o którym mowa w lit. a,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "kopię certyfikatu badania typu UE lub zatwierdzenia typu dla każdego taksometru wymienionego w wykazie, o którym mowa w lit. a;"
+                }
+              ],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "w przypadku kasy, o której mowa w § 4 ust. 1 pkt 2 lit. a:"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "podpis producenta albo osoby lub osób reprezentujących producenta."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Rodzaje danych zawartych we wniosku o wydanie potwierdzenia oraz rodzaje dokumentów i urządzeń niezbędnych do wydania potwierdzenia"
+      ],
+      "text": "Wniosek o wydanie potwierdzenia, o którym mowa w art. 111 ust. 6b ustawy, zawiera:"
+    },
+    {
+      "content_hash": "d13a91dd60171f7c200da1eb37f8ffe86670eccb7a03fd5743faf3482d228019",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "co najmniej trzy egzemplarze kasy zainstalowane na urządzeniach przewidzianych dla danej kasy wraz z wyposażeniem niezbędnym do pracy kasy, takim jak zasilacze, wyświetlacze, drukarki, przewody do współpracy z komputerem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "egzemplarz kasy zainstalowany na urządzeniu przewidzianym dla kasy, zawierający w bazie danych kasy zapisane 32 raporty fiskalne dobowe mniej od maksymalnej liczby raportów fiskalnych dobowych możliwych do zapisania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kasę w postaci przeznaczonej dla nabywcy kasy (w postaci instalacyjnej), na nośniku przekazywanym nabywcy bądź w dowolnej innej postaci przewidzianej do przekazywania nabywcy, przy czym kasa ta, jako kasa wzorcowa, pozostaje w Głównym Urzędzie Miar;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dodatkowe urządzenia i programy umożliwiające uruchomienie pełnej funkcjonalności kasy, w tym programy współpracujące z kasą, umożliwiające konfigurowanie kasy oraz przewidziane do stosowania w celach techniczno-serwisowych bądź diagnostyki kasy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "program wspomagający rejestrację cyklu transakcji testowych, o ile występuje;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w odniesieniu do taksometru współpracującego z kasą: – po 2 sztuki każdego z typów taksometrów przeznaczonych do współpracy z kasą, – generator impulsów napędu taksometru, – programator taksometru, – zasilacz umożliwiający zewnętrzne zasilanie urządzenia, na którym jest zainstalowana kasa, i taksometru z sieci energetycznej prądu zmiennego o napięciu 230 V,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w odniesieniu do aplikacji współpracującej z kasą – 2 egzemplarze aplikacji zainstalowanej na urządzeniu;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "w przypadku kas, o których mowa w § 4 ust. 1 pkt 2 lit. a, dodatkowo:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "oprogramowanie lub narzędzia umożliwiające zaprogramowanie kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zasilacz umożliwiający zewnętrzne zasilanie urządzenia, na którym jest zainstalowana kasa, z sieci energetycznej prądu zmiennego o napięciu 230 V, dla kas zasilanych z akumulatora pojazdu;"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "w przypadku kasy biletowej:"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "dodatkowe urządzenia, podzespoły i inne elementy niezbędne do oceny rozwiązań technicznych zastosowanych w kasie."
+            }
+          ],
+          "text": "Do wniosku, o którym mowa w § 22, dołącza się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do wniosku dołącza się opisy działania lub instrukcje obsługi wszystkich urządzeń dołączonych do kasy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W celu wykonania badań kasy producent udostępnia wszystkie mające zastosowanie narzędzia sprzętowe lub programowe, których potrzeba użycia wynika z przebiegu badań.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Rodzaje danych zawartych we wniosku o wydanie potwierdzenia oraz rodzaje dokumentów i urządzeń niezbędnych do wydania potwierdzenia"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "63f048950de94b3ff1c14dc0660048e3f71275570fb1d3b366e9d274fd7fea6c",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Potwierdzenie, o którym mowa w art. 111 ust. 6b ustawy, wydaje się na okres 5 lat, po upływie którego może ono być wydane na następny okres, po złożeniu wniosku wraz z wymaganymi dokumentami i urządzeniami oraz przeprowadzeniu badań.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przepisy, na podstawie których wydane zostało dotychczasowe potwierdzenie, nie uległy zmianie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nie wystąpiły zmiany w kasie."
+            }
+          ],
+          "text": "Potwierdzenie może być wydane na kolejnych 5 lat bez ponownych badań, w przypadku gdy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Potwierdzenie, o którym mowa w ust. 2, wydaje się na wniosek producenta złożony przed upływem okresu, na który wydano potwierdzenie dla danej kasy, jednak nie wcześniej niż po upływie 4 lat od dnia wydania potwierdzenia, o którym mowa w ust. 1. Przepisy § 22 i § 23 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Okres, na który jest wydawane potwierdzenie"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e2e3d65b6cf6e047afbe7882b69c59b07803c83989fb31eaf00684f485c397a1",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Okres, na który jest wydawane potwierdzenie"
+      ],
+      "text": "Po uzyskaniu potwierdzenia, o którym mowa w art. 111 ust. 6b ustawy, zmiany w kasie, przed ich wprowadzeniem, wymagają każdorazowo uzyskania nowego potwierdzenia."
+    },
+    {
+      "content_hash": "7b86815aecf244df68bbb9efa993f42bad2995f18ce3318c4a3eb426840c7dfe",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sprawdzenie poprawności i kompletności wniosku, o którym mowa w § 22;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "bezpieczeństwa kasy, w szczególności obsługi sytuacji awaryjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "poprawności realizacji funkcji kasy dostępnych dla użytkownika,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "protokołów komunikacyjnych kasy."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "badania w zakresie:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Zakres badań kasy oraz rodzaje danych zawartych w sprawozdaniu z badań kasy"
+      ],
+      "text": "Badania kasy obejmują:"
+    },
+    {
+      "content_hash": "bc75047cfb829b3edce61b291e3a8a7a09fd9f3b0c78bb9eef727ace935d372f",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "producenta,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "typ kasy oraz wersję i sumę kontrolną programu pracy kasy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane identyfikujące:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyniki badań;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stwierdzenie, czy kasa spełnia funkcje, o których mowa w art. 111 ust. 6a ustawy, i wymagania techniczne dla kas, a w przypadku ich niespełniania – wykaz niezgodności wraz z ich opisem;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę i czas trwania badań;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "poświadczenie imienne wykonawcy badań."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Zakres badań kasy oraz rodzaje danych zawartych w sprawozdaniu z badań kasy"
+      ],
+      "text": "Sprawozdanie z badań kasy zawiera:"
+    },
+    {
+      "content_hash": "38d3a7cb69d5a9353065beeee1990779f242847fd2a9c563e5ae06bbe02bd640",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kasa jest oznaczana numerem unikatowym przez producenta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Numer unikatowy składa się z trzyliterowego prefiksu oraz ciągu 10 cyfr.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Numery unikatowe są przydzielane wyłącznie dla kas posiadających potwierdzenie, o którym mowa w art. 111 ust. 6b ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określenie typu kas oraz celu wykorzystania wnioskowanych numerów unikatowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer i datę potwierdzenia, o którym mowa w art. 111 ust. 6b ustawy, wydanego dla typu kas objętego wnioskiem;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "określenie liczby numerów unikatowych, które powinny być przydzielone;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wskazanie ostatnio nadanego prefiksu dla danego typu kasy w przypadku kolejnego wniosku o przydzielenie numerów unikatowych dla tego typu kasy."
+            }
+          ],
+          "text": "Przydzielenie numerów unikatowych dla kas danego typu następuje na podstawie wniosku producenta zawierającego:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Sposób oznaczania kasy numerami unikatowymi i warunki ich przydzielania oraz dokumenty, które powinny być dołączone do kasy przy wprowadzaniu jej do obrotu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2288a92fa2e725c5b670b6e551f7d3d3b9f543c7cfd447e8b4496375fa1e3f52",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "instrukcję obsługi kasy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "deklarację o spełnieniu przez kasę funkcji, o których mowa w art. 111 ust. 6a ustawy, i wymagań technicznych dla kas oraz zgodności z kasą wzorcową, która była podstawą do wydania potwierdzenia, o którym mowa w art. 111 ust. 6b ustawy; deklarację sporządza się według wzoru stanowiącego załącznik nr 5 do rozporządzenia."
+            }
+          ],
+          "text": "Do każdej kasy wprowadzanej do obrotu producent dołącza:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obsługi kasy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "procedur konfigurowania kasy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opisu środowiska, w tym sprzętu, z którym pracuje kasa;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "błędów mogących wystąpić podczas pracy kasy wraz z ich kodami, opisem oraz sposobem usunięcia."
+            }
+          ],
+          "text": "Instrukcja obsługi kasy zawiera w szczególności informacje dotyczące:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Sposób oznaczania kasy numerami unikatowymi i warunki ich przydzielania oraz dokumenty, które powinny być dołączone do kasy przy wprowadzaniu jej do obrotu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4bbe810780cb626662ef3002c4e4474b58c9d75aaa3974805d0e74cd4cf58b16",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Przepis przejściowy i końcowy"
+      ],
+      "text": "Oświadczenia o zapoznaniu się z informacją o zasadach ewidencji złożone przed dniem wejścia w życie niniejszego rozporządzenia według dotychczasowego wzoru zachowują ważność."
+    },
+    {
+      "content_hash": "ef6d99b00761ccc70ec912d108005eab051ccfc3e60921783c087a43a4fdf391",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Przepis przejściowy i końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 lipca 2025 r. Minister Finansów: wz. H. Majszczyk"
+    }
+  ],
+  "content_hash": "40cd30060eb60ad50b55b9cb2b0f85bda00905b73d78eb2544576476e118c0c1",
   "eli": "DU/2025/861",
   "metadata": {
     "act_type": "Rozporządzenie",

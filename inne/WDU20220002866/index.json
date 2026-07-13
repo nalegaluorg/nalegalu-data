@@ -1,7 +1,486 @@
 {
   "address": "WDU20220002866",
-  "articles": [],
-  "content_hash": "08fae16fec2bc46c435f7591e4fb29f7f888a579ea3ccc2e306a97b12407bfcc",
+  "articles": [
+    {
+      "content_hash": "f4070566d0b9b1e6324643047c84075b568592447d3d91a61a12211688a44b57",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przypadki, w jakich uznaje się, że System jest niedostępny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szczegółowy sposób postępowania podmiotów wysyłających, podmiotów odbierających oraz organów podatkowych w przypadku niedostępności Systemu oraz po przywróceniu jego dostępności, w tym rodzaje dostarczanych dokumentów lub zakres dostarczanych informacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "organ podatkowy lub organy podatkowe właściwe do wykonywania określonych zadań w przypadku niedostępności Systemu oraz po przywróceniu jego dostępności i rodzaje tych zadań."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "5e63921d87f04835cb268a80cb9cee0771a90605c9b26b802524a96c2d40abfd",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stwierdzenia jego niedostępności przez podmiot wysyłający lub podmiot odbierający, jeżeli nie została ogłoszona niedostępność, o której mowa w pkt 2;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stwierdzenia oraz ogłoszenia jego niedostępności przez organ, o którym mowa w § 11 pkt 1, zwany dalej „właściwym organem”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "System jest niedostępny w przypadku:"
+    },
+    {
+      "content_hash": "e1cef7e9275e56b032acb3e0087369102e347bf5af42eb6cec3de9e3d3fd7c2a",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dwie godziny,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jedna godzina – w przypadku wyrobów akcyzowych, o których mowa w art. 32 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, zwanej dalej „ustawą” – odpowiednio podmiot wysyłający lub podmiot odbierający, który stwierdził niedostępność Systemu, informuje o tej niedostępności właściwy organ."
+            }
+          ],
+          "text": "W przypadku niedostępności Systemu, o której mowa w § 2 pkt 1, przez okres nie dłuższy niż:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 1, właściwy organ udziela zgody na zastosowanie procedury, o której mowa w § 4, zwanej dalej „zgodą”, i umieszcza informację o jej udzieleniu w Systemie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "O udzieleniu bądź odmowie udzielenia zgody podmiot, o którym mowa w ust. 1, jest informowany drogą elektroniczną.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cb14f70f7c5d4265b79d6796c852e088c4985acd56bf2a837cba58411173cf63",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot wysyłający, przed rozpoczęciem przemieszczania wyrobów akcyzowych z zastosowaniem procedury zawieszenia poboru akcyzy oraz poza tą procedurą z użyciem Systemu, umieszcza odpowiednio w dokumencie zastępującym e-AD, w dokumencie zastępującym e-DD albo dokumencie zastępującym e-SAD lokalny numer referencyjny;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nie dokonuje rozładunku odbieranych wyrobów akcyzowych do momentu przeprowadzenia kontroli celno-skarbowej, w przypadku gdy przed uzyskaniem tej zgody otrzymał informację o zamiarze przeprowadzenia przez naczelnika urzędu celno-skarbowego tej kontroli,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "informuje niezwłocznie właściwego naczelnika urzędu skarbowego o odbiorze wyrobów akcyzowych z zastosowaniem dokumentu zastępującego raport odbioru."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podmiot odbierający:"
+            }
+          ],
+          "text": "W przypadku uzyskania zgody:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "2 godzin albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "6 godzin, jeżeli wyroby akcyzowe przybywają poza godzinami pracy albo w dzień wolny od pracy urzędu celno-skarbowego − liczonych od momentu przybycia wyrobów akcyzowych."
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1 pkt 2 lit. a, podmiot odbierający dokonuje rozładunku odbieranych wyrobów akcyzowych po upływie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odbioru wyrobów akcyzowych − w przypadku gdy dokument zastępujący raport odbioru sporządza podmiot odbierający;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "potwierdzenia odbioru wyrobów akcyzowych − w przypadku gdy dokument zastępujący raport odbioru sporządza podmiot wysyłający."
+            }
+          ],
+          "text": "Podmiot wysyłający lub podmiot odbierający dostarcza naczelnikowi urzędu skarbowego właściwemu dla miejsca odbioru wyrobów akcyzowych czytelnie podpisany dokument zastępujący raport odbioru, w terminie 5 dni odpowiednio od dnia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Naczelnik urzędu skarbowego właściwy dla miejsca odbioru wyrobów akcyzowych przekazuje dokument, o którym mowa w ust. 3 pkt 1, naczelnikowi urzędu skarbowego właściwemu dla podmiotu wysyłającego, który przekazuje kopię tego dokumentu podmiotowi wysyłającemu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5b531b25669e8e0f1274ca7195364ca872f0a4511fcef28b27bef903769cc4c0",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "niepoinformowania przez podmiot wysyłający lub podmiot odbierający właściwego organu o niedostępności Systemu, o której mowa w § 2 pkt 1, albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "braku zgody – odpowiednio podmiot wysyłający lub podmiot odbierający może w czasie trwania niedostępności Systemu dostarczyć na dowolnym informatycznym nośniku danych, o którym mowa w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2021 r. poz. 2070 oraz z 2022 r. poz. 1087), do właściwego urzędu skarbowego wygenerowane dokumenty, o których mowa w art. 41a ust. 3 pkt 2, art. 41g ust. 1, art. 46c ust. 1 pkt 2, art. 46pb ust. 2 pkt 2 oraz art. 46v ust. 4 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku:"
+    },
+    {
+      "content_hash": "62302b421f0fee882468759eaeca6bb126f62d27f253cae3e3f58f3e38dfb198",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przekazuje właściwemu naczelnikowi urzędu skarbowego i naczelnikowi urzędu celno-skarbowego dokument zastępujący e-AD, dokument zastępujący e-DD lub dokument zastępujący e-SAD, w którym umieszczono lokalny numer referencyjny (LRN),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przekazuje właściwemu naczelnikowi urzędu skarbowego kopię dokumentu potwierdzającego złożenie zabezpieczenia akcyzowego, którym zostanie objęte zobowiązanie podatkowe albo zobowiązanie podatkowe oraz opłata paliwowa, dotyczące przemieszczanych wyrobów akcyzowych − w przypadku przemieszczania wyrobów akcyzowych z zastosowaniem procedury zawieszenia poboru akcyzy lub przemieszczania poza procedurą zawieszenia poboru akcyzy wyrobów akcyzowych zwolnionych od akcyzy ze względu na ich przeznaczenie,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "składa właściwemu naczelnikowi urzędu skarbowego: − oświadczenie w sprawie zabezpieczenia akcyzowego, którym zostanie objęte zobowiązanie podatkowe albo zobowiązanie podatkowe oraz opłata paliwowa, dotyczące przemieszczanych wyrobów akcyzowych, o terminie ważności i kwocie wolnej zabezpieczenia generalnego lub o wysokości i terminie ważności zabezpieczenia ryczałtowego − w przypadku przemieszczania wyrobów akcyzowych z zastosowaniem procedury zawieszenia poboru akcyzy lub przemieszczania poza procedurą zawieszenia poboru akcyzy wyrobów akcyzowych zwolnionych od akcyzy ze względu na ich przeznaczenie, − oświadczenie przewoźnika lub spedytora, który złożył zabezpieczenie generalne, albo podmiotu odbierającego o wyrażeniu zgody na objęcie zobowiązania podatkowego podmiotu wysyłającego albo zobowiązania podatkowego podmiotu wysyłającego oraz opłaty paliwowej, do której zapłaty może być on obowiązany, ich zabezpieczeniem akcyzowym − w przypadku przemieszczania wyrobów akcyzowych z zastosowaniem procedury zawieszenia poboru akcyzy, o którym mowa w art. 63 ust. 3 pkt 1 i ust. 4 ustawy, − oświadczenie podmiotu pośredniczącego o wyrażeniu zgody na objęcie zobowiązania podatkowego podmiotu wysyłającego, którym jest podmiot prowadzący skład podatkowy, albo zobowiązania podatkowego tego podmiotu wysyłającego oraz opłaty paliwowej, do której zapłaty może być on obowiązany, jego zabezpieczeniem akcyzowym − w przypadku przemieszczania poza procedurą zawieszenia poboru akcyzy wyrobów akcyzowych zwolnionych od akcyzy ze względu na ich przeznaczenie, o którym mowa w art. 63 ust. 4 ustawy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot wysyłający:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przekazuje właściwemu naczelnikowi urzędu skarbowego kopię dokumentu potwierdzającego złożenie zabezpieczenia akcyzowego, którym zostanie objęte zobowiązanie podatkowe albo zobowiązanie podatkowe oraz opłata paliwowa, dotyczące przemieszczonych wyrobów akcyzowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "składa właściwemu naczelnikowi urzędu skarbowego: − oświadczenie w sprawie zabezpieczenia akcyzowego, którym zostanie objęte zobowiązanie podatkowe albo zobowiązanie podatkowe oraz opłata paliwowa, dotyczące przemieszczonych wyrobów akcyzowych i o kwocie wolnej zabezpieczenia generalnego, − oświadczenie przewoźnika lub spedytora o wyrażeniu zgody na objęcie zobowiązania podatkowego uprawnionego odbiorcy na terytorium kraju albo jego zobowiązania podatkowego oraz opłaty paliwowej, do której zapłaty może być obowiązany, ich zabezpieczeniem akcyzowym, o którym mowa w art. 65 ust. 1a pkt 2 ustawy;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uprawniony odbiorca wraz z dokumentem zastępującym raport odbioru, gdy nie został jeszcze wypełniony obowiązek, o którym mowa odpowiednio w art. 78 ust. 1 pkt 3 ustawy lub art. 37o ust. 1 pkt 1a ustawy z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym (Dz. U. z 2022 r. poz. 2483 i 2707):"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "uprawniony odbiorca wraz z dokumentem zastępującym raport odbioru, gdy został wypełniony obowiązek, o którym mowa odpowiednio w art. 78 ust. 1 pkt 3 ustawy lub art. 37o ust. 1 pkt 1a ustawy z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym, składa właściwemu naczelnikowi urzędu skarbowego oświadczenie o jego wypełnieniu."
+            }
+          ],
+          "text": "W przypadku niedostępności Systemu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisu ust. 1 nie stosuje się w przypadku, o którym mowa w § 5.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "73117054403af2d36f9c5d0898a5fca7ef269b8e8a94d2128778e68613796d16",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dokumenty, o których mowa w § 6 ust. 1 pkt 1 lit. b i lit. c tiret pierwsze i drugie oraz pkt 2 lit. b oraz art. 41a ust. 3 pkt 2, art. 41g ust. 1, art. 46c ust. 1 pkt 2, art. 46pb ust. 2 pkt 2, art. 46v ust. 4 ustawy, przed przekazaniem do właściwego naczelnika urzędu skarbowego lub właściwego naczelnika urzędu celno-skarbowego, są podpisywane odpowiednio przez podmiot wysyłający lub podmiot odbierający."
+    },
+    {
+      "content_hash": "be112355dc2f2c21a10e3e8ff002e8bb5a51603e40708752df5401a1f8bc9e78",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku nabycia wewnątrzwspólnotowego wyrobów akcyzowych z zastosowaniem procedury zawieszenia poboru akcyzy naczelnik urzędu skarbowego właściwego dla podmiotu odbierającego przesyła dokument zastępujący raport odbioru władzom państwa członkowskiego Unii Europejskiej właściwym dla podmiotu wysyłającego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku nabycia wewnątrzwspólnotowego poza procedurą zawieszenia poboru akcyzy na podstawie e-SAD naczelnik urzędu skarbowego właściwego dla podmiotu odbierającego przesyła dokument zastępujący raport odbioru władzom państwa członkowskiego Unii Europejskiej właściwym dla podmiotu wysyłającego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9e50030a964b88e17d5cff5e35c1577b63ac22032e716c53efdd34710c703103",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zamieszczenie ogłoszenia w Systemie,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wprowadzenie informacji do Systemu CS/MISE;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "właściwy organ ogłasza niezwłocznie niedostępność Systemu poprzez:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "organ, o którym mowa w § 11 pkt 2, zamieszcza ogłoszenie o niedostępności Systemu na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych oraz Platformie Usług Elektronicznych Skarbowo-Celnych (PUESC);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przepisy § 4 ust. 1 pkt 1, pkt 2 lit. b, ust. 3 i 4 stosuje się odpowiednio."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku, o którym mowa w § 2 pkt 2:"
+    },
+    {
+      "content_hash": "1db00e3789b6c573e730b2a9905041346531960f755425ec6326494064120df3",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku przywrócenia dostępności Systemu podmiot przesyła do Systemu wymagane dokumenty lub informacje, które nie mogły być przesłane z powodu niedostępności Systemu."
+    },
+    {
+      "content_hash": "a3c3bbc6e7738a6e0d302fbc1e58f9d83a401fd8efc7129db6b55ac122733c8e",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "stwierdzenia oraz ogłoszenia niedostępności Systemu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "udzielenia zgody albo odmowy jej udzielenia;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Dyrektora Izby Administracji Skarbowej w Łodzi jako organ właściwy do:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Ministra Finansów jako organ właściwy do zamieszczenia na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych oraz na Platformie Usług Elektronicznych Skarbowo-Celnych (PUESC) ogłoszenia o niedostępności Systemu oraz przywróceniu jego dostępności."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wyznacza się:"
+    },
+    {
+      "content_hash": "65f1c98adec0c98c2f93844ebe8acaa8bbccc520dd8042bc2e6a3ad0e7fc1951",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przepisy § 4 ust. 1 pkt 1, § 5, § 6 ust. 1 pkt 1 lit. a, § 7 oraz § 8 ust. 2 w zakresie e-SAD oraz dokumentu zastępującego e-SAD stosuje się od dnia 13 lutego 2023 r."
+    },
+    {
+      "content_hash": "d0bd0f0a1e2aac1aa8b0bf6115ee6e22ee363c55fe6d9de7075391a74ef4f47e",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2023 r. Minister Finansów: wz. A. Soboń"
+    }
+  ],
+  "content_hash": "c5260c045ca69bfd0fedbaa08aff70caca75ba60faa9fe97399173183cdbb2ed",
   "eli": "DU/2022/2866",
   "metadata": {
     "act_type": "Rozporządzenie",

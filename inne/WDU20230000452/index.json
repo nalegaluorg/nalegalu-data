@@ -1,7 +1,138 @@
 {
   "address": "WDU20230000452",
-  "articles": [],
-  "content_hash": "138ad9b430ac5fc5a8a07952bacca6b58c2bee928cc01aea528f6b3bc14187cb",
+  "articles": [
+    {
+      "content_hash": "cf6649f2260ebca3bcdaec1744534fface8084283ff34bf95be6b475db87403c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa tryb i sposób dokonywania doręczeń elektronicznych."
+    },
+    {
+      "content_hash": "dbd5771332c5260e638e0278abf1996b42047dbd57b1ee21460f8ac0c6f9ccaf",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "użytkowniku konta – rozumie się przez to osobę fizyczną, dla której założono konto w systemie teleinformatycznym obsługującym postępowanie sądowe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "koncie – rozumie się przez to zbiór danych, które identyfikują użytkownika konta, wraz z przyporządkowanymi zasobami systemu teleinformatycznego, który obsługuje postępowanie sądowe;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "uwierzytelnieniu – rozumie się przez to proces elektroniczny, który umożliwia identyfikację elektroniczną użytkownika konta w systemie teleinformatycznym obsługującym postępowanie sądowe;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "odbiorze pisma – rozumie się przez to pierwsze uwierzytelnienie użytkownika na koncie po umieszczeniu doręczanego pisma w systemie teleinformatycznym obsługującym postępowanie sądowe, chyba że zapoznanie się z treścią pisma nie było możliwe z przyczyn związanych bezpośrednio z funkcjonowaniem tego systemu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "piśmie – rozumie się przez to dane z systemu teleinformatycznego obsługującego postępowanie sądowe obejmujące treść pisma procesowego lub sądowego oraz orzeczenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "1ea0bda4ccf62f17aacc6bb1f2fbe9d8ef7f11414e21381b48b445cf2505141c",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Pismo doręcza się za pośrednictwem systemu teleinformatycznego, który obsługuje postępowanie sądowe, zwanego dalej „systemem teleinformatycznym”, w taki sposób, że umieszcza się je na koncie, z którego adresat wniósł pierwsze pismo w sprawie, chyba że przepis szczególny stanowi inaczej."
+    },
+    {
+      "content_hash": "7cdd5d4986944fc72ca6eb9d979200b6ace9ce9aa08e4ef4bccd7c39744234cf",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po odbiorze pisma, na koncie, na którym umieszczono pismo, jest prezentowana data odbioru, a w przypadku nieodebrania pisma w terminie 14 dni od daty umieszczenia pisma na koncie – data, w której upłynął 14-dniowy termin, o którym mowa w art. 131 § 2 zdanie trzecie ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1a",
+          "label": "1a.",
+          "points": [],
+          "text": "Elektroniczne potwierdzenie odbioru korespondencji jest przekazywane do sądu automatycznie, za pośrednictwem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Elektroniczne potwierdzenie odbioru korespondencji zawiera: oznaczenie doręczonego pisma, informację o czasie jego odbioru, nazwę użytkownika konta, któremu doręczono pismo, albo – jeśli pismo nie zostanie odebrane – informację, że pismo uznano za doręczone w trybie art. 131 § 2 zdanie trzecie ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, informację o czasie umieszczenia pisma w systemie teleinformatycznym razem z oznaczeniem doręczonego pisma, a w przypadku postępowania rejestrowego – informację, że pismo zostało doręczone na wskazane przez użytkownika konto, inne niż konto, z którego wniesiono pismo.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1af961ad86c06f25e53270d3808c4efc36070c6e2e28c291df4fb37878a00f14",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przed uwierzytelnieniem użytkownika konta informuje się o sposobie i skutkach dokonywania doręczeń elektronicznych."
+    },
+    {
+      "content_hash": "02734fbfaa1cca653359ce8e853a01d8d91eed6cc35154b2e4de9b05748012c5",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W elektronicznym postępowaniu upominawczym pismo przeznaczone dla użytkownika konta może być doręczone użytkownikowi uprawnionemu do odbioru pism, który został wskazany przez użytkownika konta za pośrednictwem systemu teleinformatycznego."
+    },
+    {
+      "content_hash": "e868685a28ca1300beabcfe9489ad46f7357d3bd5c8b3eba510a1937df34f8b4",
+      "key": "6a",
+      "label": "§ 6a.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W postępowaniu rejestrowym pismo zostaje doręczone na inne konto niż to wskazane w § 3, jeżeli adresat w piśmie procesowym wskazał inne konto do doręczeń w systemie teleinformatycznym."
+    },
+    {
+      "content_hash": "7c69101f72e177fa030f539a044e053d9e6e803e276f3c1ef22d444ae98acb95",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 lipca 2016 r."
+    }
+  ],
+  "content_hash": "6f81aa075e1338aeec0ac857c8ba81a04740425ebae888dd653486846eea25e3",
   "eli": "DU/2023/452",
   "metadata": {
     "act_type": "Obwieszczenie",

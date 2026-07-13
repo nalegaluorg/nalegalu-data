@@ -1,7 +1,938 @@
 {
   "address": "WDU20230000220",
-  "articles": [],
-  "content_hash": "59c0e68a238f74b8724235a70c9296aed4a60060beb6c697cfcd946190be1363",
+  "articles": [
+    {
+      "content_hash": "9b1c15c396eaeadf3186d4a3e9a98b700aeada733598fe5f53cb5f37f8e309da",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowy tryb, sposób i zakres kontroli prawidłowości uiszczenia opłaty elektronicznej wykonywanej przez Głównego Inspektora Transportu Drogowego, zwanego dalej „kontrolującym”, w tym kontroli używanego w pojeździe urządzenia, o którym mowa w art. 13i ust. 3a oraz art. 16l ust. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych, zwanej dalej „ustawą”, wykorzystywanego na potrzeby pobierania opłaty elektronicznej."
+    },
+    {
+      "content_hash": "19e22be87f85c376770fa72768418c284ec67e6291282d1e95f1870bd87bded5",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "danych geolokalizacyjnych – rozumie się przez to dane wymienione w art. 13i ust. 3b ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "danych rejestrowych – rozumie się przez to dane wymienione w art. 13ia ust. 5 pkt 1–3 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dokumentach rejestrowych – rozumie się przez to odwzorowanie cyfrowe dokumentów i potwierdzenia, o których mowa w art. 13ia ust. 7 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "kategorii pojazdu – rozumie się przez to kategorię, o której mowa w art. 13ha ust. 3 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "karach pieniężnych – rozumie się przez to kary, o których mowa w art. 13k ust. 1–2d ustawy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "kontroli – rozumie się przez to kontrolę, o której mowa w art. 13l ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kontrolowanym – rozumie się przez to podmiot, o którym mowa w art. 13k ust. 4 i 5 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "numerze referencyjnym – rozumie się przez to numer referencyjny, o którym mowa w art. 13ia ust. 8 ustawy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "obowiązki, o których mowa w art. 13 ust. 1 pkt 3, art. 13i ust. 4a–4c, art. 13ia ust. 1, 8 i 10, art. 13ib ust. 2 i 4 oraz art. 13ic ust. 1 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "obowiązek podania danych rejestrowych, o którym mowa w art. 13ia ust. 5 pkt 1–3 ustawy, oraz uzupełnienia rejestru SPOE KAS, o którym mowa w art. 13ib ust. 1 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "obowiązek dołączenia dokumentów rejestrowych;"
+                }
+              ],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "obowiązku uiszczenia opłaty elektronicznej – rozumie się przez to:"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "opłacie elektronicznej – rozumie się przez to opłatę, o której mowa w art. 13 ust. 1 pkt 3 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "podmiocie zagranicznym – rozumie się przez to podmiot, o którym mowa w art. 13m ust. 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "rejestrze SPOE KAS – rozumie się przez to rejestr uiszczających opłatę elektroniczną, o którym mowa w art. 13ia ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "Systemie Poboru Opłaty Elektronicznej KAS – rozumie się przez to system teleinformatyczny, o którym mowa w art. 13hb ust. 1bb ustawy;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "urządzeniu do poboru opłaty elektronicznej – rozumie się przez to urządzenie mobilne, zewnętrzny system lokalizacyjny i urządzenie pokładowe, o których mowa w art. 13i ust. 3a ustawy, oraz urządzenie, o którym mowa w art. 16l ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "urządzeniu SPOE KAS – rozumie się przez to urządzenie mobilne, zewnętrzny system lokalizacyjny i urządzenie pokładowe, o których mowa w art. 13i ust. 3a ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "71c87df21c079f75f1fc9c56f4a7597a53bf8c83283910ca853d81e8302adb31",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kontroli podlega prawidłowość przestrzegania przez kontrolowanych obowiązków uiszczenia opłaty elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku użytkowników EETS kontrola obejmuje wyłącznie przestrzeganie przez nich obowiązków, o których mowa w art. 13 ust. 1 pkt 3 oraz art. 13i ust. 4a–4b ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f73e5bea3b5f4e29d79dbd873702cfe7c61a295ddae17ad0cc3e2c3d6e9d8dec",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dany pojazd podlega opłacie elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kontrolowany dokonał rejestracji w rejestrze SPOE KAS albo zawarł umowę o świadczenie usługi EETS z dostawcą EETS."
+            }
+          ],
+          "text": "W ramach kontroli prawidłowości przestrzegania poszczególnych obowiązków uiszczenia opłaty elektronicznej kontrolujący prowadzi czynności kontrolne mające na celu ustalenie, czy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pojazd został wyposażony w urządzenie do poboru opłaty elektronicznej funkcjonujące prawidłowo i przekazujące aktualne dane geolokalizacyjne podczas przejazdu drogą krajową lub jej odcinkiem, na których pobiera się opłatę elektroniczną;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla urządzenia SPOE KAS został uzyskany numer referencyjny;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wykreślone z rejestru SPOE KAS na podstawie art. 13ia ust. 15 ustawy – w przypadku urządzenia SPOE KAS,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zablokowane na podstawie art. 16l ust. 6 ustawy – w przypadku urządzenia, o którym mowa w art. 16l ust. 1 ustawy;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "urządzenie, w które został wyposażony pojazd, zostało:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wysokości nie niższej niż określona w przepisach wydanych na podstawie art. 13ha ust. 6 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "trybie, w sposób i w terminie określonych w przepisach wydanych na podstawie art. 40a ust. 5 ustawy, z uwzględnieniem art. 13k ust. 8a i 8b ustawy;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "opłata elektroniczna została wniesiona w:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "naruszenie nie jest wynikiem naruszenia przez kierującego pojazdem obowiązku, o którym mowa w art. 13i ust. 4a ustawy."
+            }
+          ],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek, o którym mowa w art. 13 ust. 1 pkt 3 ustawy, kontrolujący ustala, czy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kategorii pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczbie osi pojazdu, jeżeli stawki opłaty elektronicznej zostały zróżnicowane ze względu na liczbę osi."
+            }
+          ],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek, o którym mowa w art. 13i ust. 4a ustawy, kontrolujący ustala okoliczności wymienione w ust. 2 pkt 1–4 oraz ustala, czy do urządzenia do poboru opłaty elektronicznej zostały wprowadzone prawidłowe dane o:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek, o którym mowa w art. 13i ust. 4aa ustawy, kontrolujący ustala okoliczności wymienione w ust. 2 pkt 1–4 oraz ustala, czy urządzenie do poboru opłaty elektronicznej, w które jest wyposażony pojazd, działa prawidłowo.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4a",
+          "label": "4a.",
+          "points": [],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek, o którym mowa w art. 13i ust. 4ab ustawy, kontrolujący ustala okoliczności wymienione w ust. 2 pkt 1, 3 i 4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4b",
+          "label": "4b.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pojazd ma zakryte lub ozdobione tablice rejestracyjne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pojazd ma z przodu lub z tyłu pojazdu znaki, napisy lub przedmioty, które ograniczają czytelność tablic rejestracyjnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "tablice rejestracyjne zostały umieszczone na pojeździe w innych miejscach niż konstrukcyjnie do tego przeznaczone."
+            }
+          ],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek, o którym mowa w art. 13i ust. 4aba ustawy, kontrolujący ustala, czy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "urządzenie do poboru opłaty elektronicznej, w które został wyposażony pojazd, jest używane zgodnie z przeznaczeniem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stwierdzone naruszenie skutkuje uiszczeniem opłaty elektronicznej w niepełnej wysokości."
+            }
+          ],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek, o którym mowa w art. 13i ust. 4b ustawy, kontrolujący ustala okoliczności wymienione w ust. 2 pkt 1–4 oraz ustala, czy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "centralnej ewidencji pojazdów oraz innych rejestrach i bazach danych, do których dostęp ma kontrolujący,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dokumentach pojazdu i dokumentach identyfikujących kontrolowanego – w przypadku danych rejestrowych;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ich porównanie z danymi dostępnymi w:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ich porównanie z rzeczywistą kategorią pojazdu lub liczbą osi pojazdu wykonującego przejazd drogą krajową lub jej odcinkiem, na których pobiera się opłatę elektroniczną – w przypadku danych, o których mowa w art. 13ib ust. 1 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sprawdzenie, czy kontrolowany prawidłowo uzupełnił rejestr SPOE KAS o numer referencyjny – w przypadku, o którym mowa w art. 13ib ust. 1 pkt 3 ustawy."
+            }
+          ],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek podania danych rejestrowych oraz danych, o których mowa w art. 13ib ust. 1 ustawy, kontrolujący ustala, czy dane wprowadzone do rejestru SPOE KAS są zgodne ze stanem faktycznym przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane, o których mowa w art. 13ia ust. 5 pkt 3 ustawy, zostały zgłoszone do centralnej ewidencji pojazdów;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "prawidłowość danych, o których mowa w art. 13ia ust. 5 pkt 3 ustawy, w tym czy dokumenty te dotyczą rejestrowanego pojazdu i są odpowiednio czytelne, a ich prawdziwość nie budzi uzasadnionych wątpliwości,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "złożenie zabezpieczenia wnoszenia opłaty elektronicznej, chyba że prawidłowość złożenia tego zabezpieczenia została potwierdzona przez Szefa Krajowej Administracji Skarbowej."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokumenty rejestracyjne potwierdzają:"
+            }
+          ],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek wprowadzenia do rejestru odwzorowania cyfrowego dokumentów rejestrowych, kontrolujący ustala, czy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "W celu stwierdzenia, czy zostały naruszone obowiązki, o których mowa w art. 13ia ust. 10 lub art. 13ib ust. 2 ustawy, kontrolujący ustala okoliczności wymienione w ust. 6 pkt 1 oraz ustala, czy zawarte w rejestrze SPOE KAS dane rejestrowe oraz dane, o których mowa w art. 13ib ust. 1 ustawy, zostały zaktualizowane nie później niż przed rozpoczęciem przejazdu drogą krajową lub jej odcinkiem, na których pobiera się opłatę elektroniczną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8a",
+          "label": "8a.",
+          "points": [],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek, o którym mowa w art. 13ib ust. 4 ustawy, kontrolujący ustala okoliczności, o których mowa w ust. 2 pkt 1–3 i ust. 6 pkt 3, a także ustala, czy kierujący pojazdem przed rozpoczęciem przejazdu po drodze krajowej lub jej odcinku, na których pobiera się opłatę elektroniczną, otrzymał numer referencyjny, zgodnie z art. 13ib ust. 3 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "długość przerwy w nadawaniu sygnału pozycjonowania satelitarnego lub transmisji danych, o których mowa w art. 13i ust. 3a ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "czy kontrolowany niezwłocznie zatrzymał się na najbliższym parkingu samochodowym lub w najbliższej zatoce postojowej albo opuścił niezwłocznie drogę krajową lub jej odcinek, na których pobiera się opłatę elektroniczną;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "czy przerwa w nadawaniu sygnału pozycjonowania satelitarnego lub transmisji danych nie była spowodowana niedostępnością Systemu Poboru Opłaty Elektronicznej KAS;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "czy wznowienie przejazdu drogą krajową lub jej odcinkiem, na których pobiera się opłatę elektroniczną, nastąpiło po przywróceniu sygnału pozycjonowania satelitarnego lub transmisji danych."
+            }
+          ],
+          "text": "W celu stwierdzenia, czy został naruszony obowiązek, o którym mowa w art. 13ic ust. 1 ustawy, kontrolujący ustala okoliczności, o których mowa w ust. 2 pkt 1–4 i ust. 4, a także ustala:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "27745532d1005188305862b05778e9947686aab9311bc6fd7d4969a26ac40ccc",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stacjonarnym, zwanym dalej „kontrolą stacjonarną”, przez pracowników Głównego Inspektoratu Transportu Drogowego lub"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "Głównego Inspektora Transportu Drogowego albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wojewódzkiego inspektora transportu drogowego – w przypadku, o którym mowa w art. 51 ust. 7 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2022 r. poz. 2201)."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mobilnym, zwanym dalej „kontrolą mobilną”, przez inspektorów Inspekcji Transportu Drogowego działających z upoważnienia:"
+            }
+          ],
+          "text": "Kontrola jest prowadzona w trybie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kontrolę stacjonarną mogą również prowadzić inspektorzy Inspekcji Transportu Drogowego w zakresie obejmującym rejestrowanie naruszeń obowiązku uiszczenia opłaty elektronicznej za pomocą urządzeń, o których mowa w § 7 ust. 1 pkt 1 lit. b.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Prawidłowość przestrzegania obowiązków, o których mowa w art. 13i ust. 4aa–4aba, art. 13ib ust. 4 oraz art. 13ic ust. 1 ustawy, jest kontrolowana wyłącznie w ramach kontroli mobilnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Inspektorzy Inspekcji Transportu Drogowego, zatrzymując pojazd w związku z prowadzeniem kontroli mobilnej, każdorazowo kontrolują prawidłowość przestrzegania obowiązków podania danych rejestrowych oraz dołączenia dokumentów rejestrowych, jeżeli posiadają dostęp online do danych lub dokumentów zawartych w rejestrze SPOE KAS.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c8148456853005c05a871d1ee8f8ea808d521b12aa486f386d28d16e64b99ba1",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rejestrze SPOE KAS,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "centralnej ewidencji pojazdów oraz innych rejestrach i bazach danych, do których dostęp posiada kontrolujący,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dokumentach pojazdu i dokumentach identyfikujących kontrolowanego oraz na innych nośnikach informacji;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "analizę danych rejestrowych oraz danych, o których mowa w art. 13ib ust. 1 ustawy, zawartych w:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "analizę danych geolokalizacyjnych przekazywanych do Systemu Poboru Opłaty Elektronicznej KAS przez urządzenie do poboru opłaty elektronicznej, zainstalowane lub przewożone w pojeździe podlegającym opłacie elektronicznej podczas przejazdu drogą krajową lub jej odcinkiem, na których pobiera się opłatę elektroniczną;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "z centralnej ewidencji pojazdów i centralnej ewidencji kierowców, rejestru dowodów osobistych oraz rejestru SPOE KAS,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zawartych w dokumentach pojazdu oraz innych dokumentach okazanych przez kontrolowanego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zapisów tachografu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "pozyskanych od organów rejestrujących pojazd,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "z wyjaśnień kontrolowanego."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ustalenie podmiotu odpowiedzialnego za naruszenie obowiązku uiszczenia opłaty elektronicznej na podstawie danych i informacji:"
+            }
+          ],
+          "text": "Kontrola może obejmować następujące czynności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W ramach prowadzenia kontroli stacjonarnej kontrolujący analizuje dane zarejestrowane przez urządzenia, o których mowa w § 7 ust. 1 pkt 1, oraz dane geolokalizacyjne zarejestrowane przez System Poboru Opłaty Elektronicznej KAS i w uzasadnionych przypadkach weryfikuje ich prawidłowość przez porównanie z danymi, o których mowa w ust. 1 pkt 1 i 2, lub występuje do Szefa Krajowej Administracji Skarbowej o udzielenie niezbędnych wyjaśnień.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W ramach prowadzenia kontroli mobilnej inspektorzy Inspekcji Transportu Drogowego wykonują czynności kontrolne bezpośrednio na drodze na zasadach określonych w ustawie z dnia 6 września 2001 r. o transporcie drogowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zatrzymywanie pojazdów w celu przeprowadzenia kontroli;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "legitymowanie kierowców;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "badanie dokumentów i innych nośników informacji objętych zakresem kontroli;"
+            },
+            {
+              "children": [],
+              "key": "3a",
+              "kind": "punkt",
+              "label": "3a)",
+              "text": "badanie czytelności tablic rejestracyjnych pojazdu oraz ich umieszczenia na pojeździe;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "żądanie udzielenia przez kontrolowanego ustnych lub pisemnych wyjaśnień;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sporządzanie kopii dokumentów, o których mowa w pkt 3;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sporządzanie dokumentacji fotograficznej, jeżeli może ona stanowić dowód lub przyczynić się do utrwalenia dowodu w sprawie będącej przedmiotem kontroli;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "badanie urządzeń do poboru opłaty elektronicznej, w które są wyposażone pojazdy podlegające kontroli;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "sporządzanie protokołu kontroli w przypadku stwierdzenia naruszenia obowiązku uiszczenia opłaty elektronicznej uzasadniającego nałożenie kary pieniężnej albo grzywny, o której mowa w art. 13na ust. 1 i art. 13naa ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wprowadzanie informacji o ujawnionych naruszeniach obowiązku uiszczenia opłaty elektronicznej do Systemu Poboru Opłaty Elektronicznej KAS;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "podejmowanie czynności określonych w art. 13m ust. 2–10 ustawy wobec podmiotów zagranicznych."
+            }
+          ],
+          "text": "Czynności kontrolne wykonywane w ramach kontroli mobilnej mogą obejmować:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c28f0c6e581d705320a7ec276fe740ff5caf9399e4f4383e5255bc635f775ce8",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "stacjonarne i przenośne, o których mowa w art. 13o ust. 1 ustawy, zainstalowane w pasie drogowym dróg krajowych lub ich odcinków, na których pobiera się opłatę elektroniczną,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zainstalowane w pojazdach służbowych kontrolującego – zwane dalej „urządzeniami kontrolnymi”;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "urządzenia:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "System Poboru Opłaty Elektronicznej KAS."
+            }
+          ],
+          "text": "Do prowadzenia kontroli stacjonarnej wykorzystuje się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obrazy pojazdu będącego przedmiotem kontroli, w tym jego numer rejestracyjny;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "czy podlega on opłacie elektronicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kategorii pojazdu, a także liczby osi pojazdu, jeżeli stawki opłaty elektronicznej zostały zróżnicowane ze względu na liczbę osi;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wymiary i parametry pojazdu umożliwiające ustalenie:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "czas i datę przeprowadzonej kontroli;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator urządzenia kontrolnego, który zarejestrował obraz pojazdu, o którym mowa w pkt 1."
+            }
+          ],
+          "text": "Urządzenia kontrolne mogą rejestrować:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane, o których mowa w ust. 2, jeżeli zawierają obraz pojazdu będącego przedmiotem kontroli, lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane geolokalizacyjne rejestrowane przez System Poboru Opłaty Elektronicznej KAS."
+            }
+          ],
+          "text": "W przypadku danych rejestrowanych w ramach kontroli stacjonarnej, do formułowania wniosków o wszczęcie postępowań w sprawie nałożenia kar pieniężnych mogą być wykorzystywane:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do prowadzenia kontroli mobilnej mogą być wykorzystywane przyrządy ujawniające informacje o podejrzeniu naruszenia obowiązku uiszczenia opłaty elektronicznej zainstalowane w pojazdach służbowych kontrolującego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W wyniku przeprowadzenia kontroli mobilnej z wykorzystaniem przyrządów, o których mowa w ust. 4, rejestracji mogą podlegać dane wymienione w ust. 2 oraz identyfikator przyrządu kontrolnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Na podstawie danych zarejestrowanych przez przyrządy, o których mowa w ust. 4, kontrolujący zatrzymuje pojazdy w celu podjęcia dalszych czynności kontrolnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Kontrolę stacjonarną z wykorzystaniem urządzeń kontrolnych oraz kontrolę mobilną przeprowadza się w odpowiednim miejscu i czasie tak, aby utrudnić kierującym pojazdami omijanie miejsc, w których są prowadzone czynności kontrolne. Kontrola mobilna ma w szczególności na celu kontrolę prawidłowości uiszczenia opłaty elektronicznej przez podmioty zagraniczne.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "10e8771afc640cbf3cfeec598e3ee3207e9906f201647948d664d3b69d53feb7",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W okresie do dnia wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych wydanym na podstawie art. 9 ust. 2 ustawy z dnia 6 maja 2020 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw (Dz. U. poz. 1087 oraz z 2021 r. poz. 1005) do kontroli prawidłowości uiszczenia opłaty elektronicznej w systemie, o którym mowa w art. 13i ust. 1 pkt 3 ustawy, stosuje się przepisy dotychczasowe. Kontrolą są objęte prawidłowość wyposażenia pojazdów w urządzenia, o których mowa w art. 13i ust. 3 ustawy, oraz sposób ich wykorzystywania."
+    },
+    {
+      "content_hash": "75ce4f007eec435dbab9c7fdf7b575d700c0f81d8e1333db567671d4276f7516",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przepisy rozporządzenia stosuje się od dnia uruchomienia SPOE KAS określonego w obwieszczeniu ministra właściwego do spraw finansów publicznych wydanym na podstawie art. 9 ust. 4 ustawy z dnia 6 maja 2020 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw."
+    },
+    {
+      "content_hash": "c4bf94d97c08017e2b0bc6ebedbcca9f155cd43dcccb9a06078341d647e62743",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie pięciu dni od dnia ogłoszenia ."
+    }
+  ],
+  "content_hash": "b6d1f98be1cc3be56d207bc04ed06766ec22764f707aa92f75563e29f4ed2aa1",
   "eli": "DU/2023/220",
   "metadata": {
     "act_type": "Obwieszczenie",

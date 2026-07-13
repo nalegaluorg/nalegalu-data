@@ -1,7 +1,284 @@
 {
   "address": "WDU20250000665",
-  "articles": [],
-  "content_hash": "b3cd4c30702e684e60f86cf457557fff82ccad4b677b988d46a900e6e33b543c",
+  "articles": [
+    {
+      "content_hash": "1eb17f86b861c51956b9711e85c471b9428150eb3cf29fd5848a5ebd5a6ce43c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "terminy uiszczania, wysokość i sposób obliczania wpłat wnoszonych przez biura usług płatniczych na pokrycie kosztów nadzoru nad biurami usług płatniczych, zwanych dalej „kosztami nadzoru”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób i terminy rozliczenia należności z tytułu wpłat, o których mowa w pkt 1."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "56072529d9cff453d83ee99eb6b019676abb44db6567c8b8494c8f6d7c29d43f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wysokość należnej wpłaty wnoszonej przez biuro usług płatniczych na pokrycie kosztów nadzoru za dany rok kalendarzowy, zwanej dalej „należną wpłatą”, oblicza się według wzoru: Kb = Tb × S gdzie: Kb – oznacza należną wpłatę, Tb – oznacza całkowitą kwotę transakcji płatniczych wykonanych przez biuro usług płatniczych, w tym przez jego agentów, w poprzednim roku kalendarzowym; do wskazania całkowitej kwoty transakcji płatniczych należy przyjąć dane przekazane Komisji Nadzoru Finansowego na podstawie art. 128 ust. 1 pkt 2 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, S – oznacza stawkę obowiązującą w danym roku kalendarzowym, obliczaną zgodnie z ust. 2 i 5.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Stawkę (S) oblicza się według wzoru: K S = × 100 % T gdzie: K – oznacza koszty nadzoru do pokrycia w danym roku kalendarzowym, obliczane zgodnie z ust. 3, T – oznacza kwotę transakcji płatniczych wykonanych przez wszystkie biura usług płatniczych, które prowadziły działalność w ostatnim dniu roku poprzedzającego dany rok kalendarzowy, w tym przez ich agentów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Koszty nadzoru do pokrycia w danym roku kalendarzowym (K) oblicza się według wzoru: = − ( − ) gdzie: 𝐾 𝑃𝐾 𝑃𝐾 𝑊𝐾 PK – oznacza planowane koszty nadzoru, o których mowa w art. 19a ust. 2 pkt 1 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 640), zwanej dalej „ustawą o nadzorze”, ujęte w planie finansowym Urzędu Komisji Nadzoru Finansowego na dany rok kalendarzowy, w części przypadającej na koszty nadzoru, PK – oznacza planowane koszty nadzoru, o których mowa w art. 19a ust. 2 pkt 1 ustawy o nadzorze, ujęte w planie finansowym Urzędu Komisji Nadzoru Finansowego na poprzedni rok kalendarzowy, w części przypadającej na koszty nadzoru, WK – oznacza wykonane koszty nadzoru, o których mowa w art. 19a ust. 2 pkt 1 ustawy o nadzorze, ujęte w planie finansowym Urzędu Komisji Nadzoru Finansowego na poprzedni rok kalendarzowy, w części przypadającej na koszty nadzoru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do ustalenia stawki przyjmuje się dane za poprzedni rok kalendarzowy przekazane Komisji Nadzoru Finansowego na podstawie art. 128 ust. 1 pkt 2 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, które Komisja Nadzoru Finansowego posiada w dniu 31 marca danego roku kalendarzowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Jeżeli wysokość stawki obliczona zgodnie z ust. 2 przekracza 0,023 %, do obliczenia należnej wpłaty przyjmuje się stawkę w wysokości 0,023 %.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "49083ed0d5f5520551ae8bf9f8fd9db405b24746948b1746eab0e55ecafcacf6",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wysokość stawki obowiązującej w danym roku kalendarzowym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wysokość kosztów nadzoru do pokrycia w danym roku kalendarzowym, ze wskazaniem wartości poszczególnych zmiennych, o których mowa w § 2 ust. 3."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do dnia 30 kwietnia każdego roku kalendarzowego Przewodniczący Komisji Nadzoru Finansowego podaje do publicznej wiadomości, w drodze komunikatu ogłaszanego w Dzienniku Urzędowym Komisji Nadzoru Finansowego:"
+    },
+    {
+      "content_hash": "029d206f8e218cb907a2ffc1e1e1e788488b7835c0a6923bea4e5ee11b754d66",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Należną wpłatę biuro usług płatniczych uiszcza w terminie do dnia 31 maja danego roku kalendarzowego na rachunek bankowy Urzędu Komisji Nadzoru Finansowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę i numer identyfikacji podatkowej (NIP) biura usług płatniczych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wysokość całkowitej kwoty transakcji płatniczych wykonanych przez biuro usług płatniczych, w tym przez jego agentów, w poprzednim roku kalendarzowym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wysokość stawki obowiązującej w danym roku kalendarzowym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wysokość należnej wpłaty;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kwotę wpłaty dokonanej na rachunek bankowy Urzędu Komisji Nadzoru Finansowego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "datę wpłaty, o której mowa w pkt 5."
+            }
+          ],
+          "text": "W terminie nie dłuższym niż 10 dni od dnia upływu terminu uiszczenia należnej wpłaty biuro usług płatniczych przekazuje Urzędowi Komisji Nadzoru Finansowego deklarację o wysokości należnej wpłaty zawierającą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Deklaracja, o której mowa w ust. 2, jest składana w postaci dokumentu elektronicznego przez system teleinformatyczny udostępniony nieodpłatnie za pośrednictwem strony internetowej Urzędu Komisji Nadzoru Finansowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Deklarację, o której mowa w ust. 2, sporządza się na formularzu, którego wzór określa załącznik do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c79195c5c135214b45a9dc7455dced40b0b9a43c23488f1bc35f1b81cffe46ff",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Biuro usług płatniczych rozpoczynające działalność pierwszą należną wpłatę uiszcza za rok kalendarzowy następujący po roku, w którym biuro rozpoczęło działalność."
+    },
+    {
+      "content_hash": "5ccc6c676a829d6152a9781b7a0fbd9f6a45ff9b417f361ac16e03cb94fd953c",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Koszty nadzoru do pokrycia w roku 2019 przyjmuje się w wysokości planowanych kosztów nadzoru, o których mowa w art. 19a ust. 2 pkt 1 ustawy o nadzorze, ujętych w planie finansowym Urzędu Komisji Nadzoru Finansowego na rok 2019, w części przypadającej na koszty nadzoru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wysokość stawki obowiązującej w roku 2019;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "koszty nadzoru do pokrycia w roku 2019."
+            }
+          ],
+          "text": "Do dnia 31 sierpnia 2019 r. Przewodniczący Komisji Nadzoru Finansowego podaje do publicznej wiadomości, w drodze komunikatu ogłaszanego w Dzienniku Urzędowym Komisji Nadzoru Finansowego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Należną wpłatę za rok 2019 biuro usług płatniczych uiszcza do dnia 30 września 2019 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zaliczkę na poczet pokrycia kosztów nadzoru w roku 2019, wpłaconą przez biuro usług płatniczych przed dniem wejścia w życie rozporządzenia, zalicza się na poczet należnej wpłaty za rok 2019.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Jeżeli wysokość zaliczki na poczet pokrycia kosztów nadzoru w roku 2019, wpłaconej przez biuro usług płatniczych przed dniem wejścia w życie rozporządzenia, przewyższa wysokość należnej wpłaty za rok 2019, nadwyżka wpłaty podlega zwrotowi na jego rzecz do dnia 30 września 2019 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Zaliczka na poczet pokrycia kosztów nadzoru w roku 2019, wpłacona przed dniem wejścia w życie rozporządzenia przez biuro usług płatniczych, które rozpoczęło działalność w roku 2019, podlega zwrotowi na jego rzecz do dnia 30 września 2019 r. Zaliczek należnych od tych biur, a nieuiszczonych, nie wpłaca się.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9a0345a9a65fcf4151779dda7f8cdaed88de64d5c9dded2671ed4161f064f803",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Prezesa Rady Ministrów z dnia 16 lipca 2012 r. w sprawie wpłat na pokrycie kosztów nadzoru nad biurami usług płatniczych (Dz. U. poz. 844)."
+    },
+    {
+      "content_hash": "2c887bed3be9c48cef7db262b4a9d6f2e4c49783bd3c58f813d28592a7b94b79",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia . Załącznik Prezesa Rady Ministrów z dnia 28 sierpnia 2019 r. (Dz. U. z 2025 r. poz. ) WZÓR WZÓR DEKLARACJA O WYSOKOŚCI NALEŻNEJ WPŁATY OD BIURA USŁUG PŁATNICZYCH NA POKRYCIE KOSZTÓW NADZORU ZA ROK … Nazwa biura usług płatniczych: ………………………………….. ………………………………….. NIP: ………………………………….. Dane, w tym kwoty Poz. Wyszczególnienie zaokrąglone do pełnych złotych 1 Wysokość całkowitej kwoty transakcji płatniczych wykonanych przez biuro usług płatniczych, w tym przez jego agentów, w poprzednim roku kalendarzowym 2 Wysokość stawki obowiązującej w danym roku kalendarzowym 3 Wysokość należnej wpłaty 4 Kwota wpłaty dokonanej na rachunek bankowy Urzędu Komisji Nadzoru Finansowego 5 Data wpłaty, o której mowa w poz. 4"
+    }
+  ],
+  "content_hash": "153be190f6b5f2ddc79713b3009ef9a4c183df6f6803c6fb39f210660561428b",
   "eli": "DU/2025/665",
   "metadata": {
     "act_type": "Obwieszczenie",

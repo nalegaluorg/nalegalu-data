@@ -1,7 +1,738 @@
 {
   "address": "WDU20200002045",
-  "articles": [],
-  "content_hash": "6eafd5948b6312fb1fb07ad9a6c41358a40f68a516a7338daa5144bba4885836",
+  "articles": [
+    {
+      "content_hash": "5b14439ad96ab278cd97fb7c2970dc4742c92f2a6edef085803a794d490465ba",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa zalecenia dotyczące standardu rachunku kosztów u świadczeniodawców, o których mowa w art. 31lc ust. 6 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, zwanych dalej „świadczeniodawcami”."
+    },
+    {
+      "content_hash": "883bdfea8ebb83b438e12b1fa05dc6fa71d6adb1daa10a0aaa8c80ed2568f691",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Agencja – Agencja Oceny Technologii Medycznych i Taryfikacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "działalność komercyjna – działalność gospodarcza finansowana ze środków innych niż publiczne;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "działalność podstawowa – działalność lecznicza świadczeniodawcy lub inna działalność świadczeniodawcy wynikająca z celu działalności świadczeniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "działalność pomocnicza – działalność wspomagająca działalność podstawową świadczeniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "jednostka kalkulacyjna – wartość kosztów pośrednich procedury medycznej przypadająca na jednostkę kosztu normatywnego tej procedury;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "klucz podziałowy – wielkość wyrażona ilościowo lub wartościowo służąca jako podstawa rozliczania kosztów OPK, przy uwzględnieniu zależności przyczynowo-skutkowej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "koszty poniesione w okresie rozliczeniowym, które w sposób jednoznaczny, na podstawie dowodów księgowych, można przypisać do OPK, oraz"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pozostałe koszty bezpośrednie, przypisane do OPK według przyjętych rozdzielników kosztów wspólnych;"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "koszty bezpośrednie OPK:"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "koszt bezpośredni procedury medycznej – łączny koszt zasobów zużywanych podczas wykonywania procedury medycznej, zgodnie z przyjętym przez świadczeniodawcę sposobem wyceny;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "koszty pośrednie OPK – alokowane koszty innych OPK działalności podstawowej i pomocniczej, rozliczone według przyjętych kluczy podziałowych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "koszt pośredni procedury medycznej – pozostałe koszty OPK proceduralnego niebędące kosztem bezpośrednim procedury medycznej, przypadające na jedną procedurę medyczną;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "koszty wytworzenia OPK – suma kosztów bezpośrednich i pośrednich, o których mowa w pkt 7 i 9;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "koszt wytworzenia procedury medycznej – suma kosztów bezpośrednich i pośrednich, o których mowa w pkt 8 i 10;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "OPK (ośrodek powstawania kosztów) – wyodrębniona przez świadczeniodawcę jednostka organizacyjna lub komórka organizacyjna, zespół jednostek organizacyjnych lub komórek organizacyjnych, ich część lub wyodrębniony zakres działalności świadczeniodawcy, dla których jest prowadzona ewidencja kosztów;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "OPK proceduralny – OPK działalności podstawowej, w którym są realizowane wyłącznie procedury medyczne;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "procedura medyczna – procedura medyczna w rozumieniu art. 5 pkt 42 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, zwanej dalej „ustawą”, wyodrębniona na potrzeby kalkulacji kosztów;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "rozdzielnik kosztów wspólnych – jednostka miary umożliwiająca przypisanie pierwotnie zgrupowanych kosztów bezpośrednich do OPK;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "świadczenie zdrowotne rzeczowe – świadczenie w rozumieniu art. 5 pkt 37 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "zarząd – działalność generująca koszty związane z zarządzaniem podmiotem leczniczym jako całością."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "a0a79ef93d6250b501b92b0a8cfc74471a2046626ca8480a1605730aff33d2a9",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "U świadczeniodawcy wyodrębnia się OPK działalności podstawowej, działalności pomocniczej i zarządu, zgodnie z kodami funkcji ośrodków powstawania kosztów określonymi w załączniku nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Szczegółowy wykaz OPK ustala świadczeniodawca, biorąc pod uwagę swoją strukturę organizacyjną i zasady wyodrębniania OPK określone w załączniku nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W celu rozdzielenia poszczególnych rodzajów działalności świadczeniodawcy, świadczeniodawca prowadzi ewidencję kosztów OPK w układzie podmiotowo-funkcjonalnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przekazując do Agencji dane, o których mowa w art. 31lc ust. 2 ustawy, dla każdego wyodrębnionego OPK świadczeniodawca przypisuje właściwy kod funkcji zgodnie z kodami funkcji ośrodków powstawania kosztów, o których mowa w ust. 1, oraz kody charakteryzujące specjalność komórki organizacyjnej zakładu leczniczego zawarte w zasadach przypisywania kodów charakteryzujących funkcje i specjalność komórki organizacyjnej do rodzajów działalności, określonymi w załączniku nr 3 do rozporządzenia, w układzie zgodnym ze wzorem przypisania OPK świadczeniodawcy w układzie podmiotowo-funkcjonalnym (konta zespołu 5) do kodów funkcji oraz kodów charakteryzujących specjalności komórki organizacyjnej, określonym w załączniku nr 4 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Kod syntetyczny konta OPK w systemie finansowo-księgowym może być tożsamy z kodem funkcji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ea118828614280e283353ba5388eb3a91fc0ca1fd735e9025bf5cfce0f52f65f",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "etap I – ewidencja kosztów bezpośrednich OPK, prowadzona zgodnie z § 5;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "etap II – alokacja kosztów pośrednich, wynikająca z kosztów OPK działalności pomocniczej na rzecz innych OPK, prowadzona zgodnie z § 6;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "etap III – alokacja pozostałych kosztów pośrednich, wynikająca z kosztów OPK działalności podstawowej, w tym kosztów OPK proceduralnych na rzecz OPK, dla których realizowały usługi, prowadzona zgodnie z § 7."
+            }
+          ],
+          "text": "Kalkulacja kosztu wytworzenia OPK, z uwzględnieniem rodzajów prowadzonych działalności, obejmuje następujące etapy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Poszczególne etapy alokacji kosztów między OPK mogą być przeprowadzane w jednym lub kilku podetapach, w zależności od złożoności zidentyfikowanych relacji między OPK.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "35e2aa64bf94a51e3c54c553e1a22a83177313e15130acde70ff7176fd380fba",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu ustalenia kosztów OPK dokonuje się ewidencji kosztów bezpośrednich tego OPK.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Ewidencją kosztów obejmuje się wszystkie ponoszone przez świadczeniodawcę koszty, z uwzględnieniem kryterium rodzajowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Ewidencja kosztów według kryterium rodzajowego – zespół kont 4 jest prowadzona zgodnie z załącznikiem nr 5 do rozporządzenia. Szczegółowa ewidencja kosztów w układzie rodzajowym jest prowadzona na kolejnych poziomach kont analitycznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Ewidencjonowanie kosztów świadczeń zdrowotnych rzeczowych następuje w momencie najbliższym rzeczywistemu ich zużyciu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Wszystkie koszty przypisuje się do tych OPK, w których są realizowane świadczenia opieki zdrowotnej lub czynności, z którymi koszty te są związane. Koszty osobowe są ujmowane proporcjonalnie do pracy wykonywanej na rzecz poszczególnych OPK.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Koszty bezpośrednie, których nie można przypisać do OPK w sposób jednoznaczny na podstawie dokumentów źródłowych, są przypisywane według standardowych rozdzielników kosztów wspólnych, określonych w załączniku nr 6 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Dopuszcza się stosowanie u świadczeniodawcy rozdzielnika kosztów innego niż określony w załączniku nr 6 do rozporządzenia, jeżeli zasadność jego zastosowania jest uzasadniona możliwością dokładniejszej alokacji kosztów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "W przypadku grup kosztów wspólnych niewyszczególnionych w załączniku nr 6 do rozporządzenia świadczeniodawca stosuje własne rozdzielniki kosztów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Świadczeniodawca przekazuje Agencji wykaz stosowanych rozdzielników kosztów w ramach udostępnienia danych, o których mowa w art. 31lc ust. 2 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3260a37f6bb8133db1b0f759de123a59dd335c52b5794bc86606d5007c048d66",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu określenia kosztów pośrednich OPK dokonuje się alokacji kosztów OPK działalności pomocniczej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "koszty bezpośrednie poniesione w tym OPK;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "koszty pośrednie przypisane z innych OPK działalności podstawowej i pomocniczej, wykonujących usługi na rzecz tego OPK."
+            }
+          ],
+          "text": "Na koszty OPK działalności pomocniczej składają się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Alokacja kosztów OPK działalności pomocniczej, o których mowa w ust. 2, na rzecz innych OPK, dla których świadczy usługi, jest dokonywana w taki sposób, aby wszystkie koszty działalności pomocniczej zostały alokowane na te OPK.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dla każdego OPK działalności pomocniczej ustala się klucz podziałowy, zgodnie ze standardowymi kluczami podziałowymi służącymi rozliczaniu kosztów działalności pomocniczej, które zostały określone w załączniku nr 7 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dopuszcza się stosowanie przez świadczeniodawcę klucza podziałowego innego niż określony w załączniku nr 7 do rozporządzenia, jeżeli jest to uzasadnione możliwością dokładniejszej alokacji kosztów OPK działalności pomocniczej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku rodzajów działalności pomocniczej niewyszczególnionej w załączniku nr 7 do rozporządzenia świadczeniodawca stosuje własne klucze podziałowe, które odzwierciedlają zależność przyczynowo-skutkową powstawania kosztów w OPK działalności pomocniczej i umożliwiają dokładniejszą alokację kosztów niż przy zastosowaniu kluczy podziałowych wskazanych w załączniku nr 7 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Świadczeniodawca przekazuje Agencji wykaz stosowanych kluczy podziałowych w ramach udostępnienia danych, o których mowa w art. 31lc ust. 2 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Stawka kosztów na jednostkę przyjętą jako klucz podziałowy stanowi iloraz całkowitych kosztów OPK działalności pomocniczej i całkowitej liczby jednostek przyjętego klucza podziałowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Wysokość kosztów usług realizowanych przez OPK działalności pomocniczej na rzecz innych OPK ustala się jako iloczyn liczby jednostek klucza podziałowego przypisanych do danego OPK i ustalonej stawki kosztów na jednostkę przyjętego klucza podziałowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "417bfaf65f6484fbd0e2135454ca54ce6922fe9e03f280c33bc931a4e6bb5f54",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Alokacja kosztów OPK działalności podstawowej, w tym OPK proceduralnych, świadczących usługi na rzecz innych OPK, jest dokonywana w taki sposób, aby wszystkie koszty OPK zostały alokowane na rzecz OPK, dla których były świadczone usługi, przy zastosowaniu kluczy podziałowych zgodnych ze standardowymi kluczami podziałowymi służącymi rozliczaniu kosztów działalności podstawowej, w tym OPK proceduralnych, określonymi w załączniku nr 8 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "koszty bezpośrednie poniesione w tym OPK;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "koszty pośrednie przypisane z innych OPK działalności pomocniczej i podstawowej, wykonujących usługi na rzecz tego OPK."
+            }
+          ],
+          "text": "Na koszty OPK proceduralnego składają się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Do alokacji kosztów OPK proceduralnych stosuje się koszty wytworzenia procedur medycznych, które wycenia się według rzeczywistych kosztów zużytych zasobów. W przypadku braku możliwości zastosowania wyceny według rzeczywistych kosztów zużytych zasobów stosuje się wycenę na podstawie kosztów typowo zużywanych zasobów materiałowych i osobowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "proporcjonalnie do czasu trwania procedur medycznych lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "na podstawie jednostki kalkulacyjnej."
+            }
+          ],
+          "text": "Sposób wyceny procedur medycznych na podstawie kosztów typowo zużywanych zasobów materiałowych i osobowych jest uzależniony od sposobu naliczania kosztów pośrednich procedury medycznej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Sposoby wyceny procedur medycznych zostały określone w załączniku nr 9 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Dla każdego OPK proceduralnego świadczeniodawca sporządza wykaz procedur w nim wykonywanych, w sposób wyczerpujący całokształt jego działalności, przy wykorzystaniu aktualnego Słownika Procedur Medycznych (ICD-9 PL) ogłaszanego w formie komunikatu przez Narodowy Fundusz Zdrowia. W przypadku procedur, które nie posiadają kodu w klasyfikacji ICD-9 PL lub jeżeli kod własny doprecyzowuje informacje o procedurze, jest dopuszczalne użycie własnego kodu. W przypadku wykazania kodów własnych świadczeniodawca przekazuje Agencji słownik kodów własnych z przyporządkowaniem kodu ze słownika ICD-9 PL, w ramach udostępnienia danych, o których mowa w art. 31lc ust. 2 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Dla wszystkich procedur realizowanych w OPK proceduralnym świadczeniodawca prowadzi ilościową ewidencję ich wykonań.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Dla każdej z procedur umieszczonych w wykazie OPK proceduralnego świadczeniodawca sporządza ilościowe zestawienie zasobów materiałowych zużywanych podczas jej wykonywania, zgodnie z przyjętym przez świadczeniodawcę sposobem wyceny, o którym mowa w ust. 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Przy alokacji kosztów OPK proceduralnego przyjmuje się, że przypisane bezpośrednio do świadczeniobiorcy koszty świadczeń zdrowotnych rzeczowych przenosi się na OPK odpowiednio do miejsca ujęcia przychodu i nie stanowią one kosztu wytworzenia procedury medycznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Koszty osobowe personelu zaangażowanego w wykonanie procedury medycznej ustala się na podstawie czasu trwania procedury oraz stawki wynagrodzeń tego personelu wraz z pochodnymi od wynagrodzeń, zgodnie z metodyką określoną w pkt 3 załącznika nr 9 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Koszt pośredni procedury medycznej jest wyliczany zgodnie z przyjętym sposobem wyceny wskazanym w ust. 4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "Jednostkowy koszt wytworzenia procedury medycznej stanowi suma jego jednostkowego kosztu bezpośredniego oraz kosztu pośredniego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Świadczeniodawca przekazuje Agencji informacje o przyjętym sposobie wyceny procedur medycznych w ramach udostępnienia danych, o których mowa w art. 31lc ust. 2 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3cf9a058e88af1571a33653ca62f93a1a4cb9af5c557050df9999b9c6a142c5c",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Koszty zarządu gromadzi się na OPK zarządu i stanowią one sumę kosztów bezpośrednich tych OPK i kosztów alokowanych z innych OPK.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kierownictwo świadczeniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kancelaria (w tym dziennik podawczy i kancelaria tajna);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dział finansowo-księgowy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dział ekonomiczny, kontroli, controllingu, statystyki, rozliczeń;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dział kadr i płac;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dział organizacyjny, dział prawny – radcowie prawni, dział inwentaryzacji;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "dział bezpieczeństwa i higieny pracy, przeciwpożarowy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "kontrola wewnętrzna, kontrola zarządcza, audyt;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "pełnomocnicy, rzecznicy;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "dział zamówień publicznych;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "dział marketingu i promocji;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "ubezpieczenie od odpowiedzialności z tytułu cyberprzestępstw;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "ubezpieczenie odpowiedzialności zarządu;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "kaplica, kapelan."
+            }
+          ],
+          "text": "Do kosztów zarządu zalicza się koszty komórek organizacyjnych realizujących działalność o następującym charakterze:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ubezpieczenia odpowiedzialności cywilnej i majątkowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "całkowitej wartości amortyzacji budynków;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "całkowitych energii elektrycznej, cieplnej i innych mediów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "usług sprzątania;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "usług dozoru;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wywozu odpadów;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "działu informatyki."
+            }
+          ],
+          "text": "Do kosztów zarządu nie zalicza się kosztów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Koszty, o których mowa w ust. 3, są alokowane na OPK rozdzielnikiem kosztów, zgodnie z warunkami określonymi",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    }
+  ],
+  "content_hash": "c9f2d352b073b335c748f1d6f5df847ac22a1536d76a9c089a3dbd47d5cf5bf2",
   "eli": "DU/2020/2045",
   "metadata": {
     "act_type": "Rozporządzenie",

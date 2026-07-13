@@ -1,7 +1,575 @@
 {
   "address": "WDU20210001345",
-  "articles": [],
-  "content_hash": "d89bb377d5f74e81058b496dbc339892ad98435c6945add234e6e68cc6de1cf7",
+  "articles": [
+    {
+      "content_hash": "0b4d828175512e3698660ae60fc076562fe2b68af9c7a5a0a55581135da3c653",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób przesyłania, uzupełniania i aktualizacji zgłoszenia oraz sposób uwierzytelniania zarejestrowanego użytkownika Platformy Usług Elektronicznych Skarbowo-Celnych, zwanej dalej „PUESC”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób postępowania podmiotów wysyłających, podmiotów odbierających i przewoźników, podmiotów sprzedających i podmiotów nabywających oraz terminy przesłania zgłoszeń albo uzupełniania zgłoszeń o informację o odbiorze towarów, w przypadku niedostępności rejestru zgłoszeń;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przypadki, w których jest dokonywane zgłoszenie obejmujące więcej niż jedną przesyłkę;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "organ Krajowej Administracji Skarbowej, do którego jest przesyłane zgłoszenie w przypadku niedostępności rejestru zgłoszeń;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wzór dokumentu zastępującego zgłoszenie, wraz z objaśnieniami."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "18d7699e161b7eb3a108e6db55f90507d10d019466f9d16ccfa2d6b4e96ac3d5",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenie „klucz” oznacza elektroniczny kod zabezpieczający dostęp do zgłoszenia służący odpowiednio podmiotowi wysyłającemu, podmiotowi odbierającemu, przewoźnikowi, podmiotowi sprzedającemu i podmiotowi nabywającemu, umożliwiający dokonanie uzupełnienia zgłoszenia lub aktualizacji danych zawartych w zgłoszeniu."
+    },
+    {
+      "content_hash": "e11237ede39b7444eea684571987d30c4dc813a246701a1b71df0ba6f29adff2",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przy użyciu formularza elektronicznego udostępnionego na PUESC albo"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "poczty elektronicznej na adres puesc@mf.gov.pl albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "usług sieciowych do komunikacji niewizualnej udostępnionych na PUESC, albo"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "funkcji pozwalającej na zaimportowanie tego dokumentu elektronicznego, udostępnionej na PUESC."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z wykorzystaniem dokumentu elektronicznego, zapisanego w formacie XML, zgodnego ze specyfikacją techniczną tego dokumentu udostępnioną na PUESC, przekazanego przy użyciu:"
+            }
+          ],
+          "text": "Zgłoszenie, uzupełnienie lub aktualizację zgłoszenia przesyła się do rejestru zgłoszeń:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku przewozu paliw opałowych uzupełnienie zgłoszenia przez podmiot odbierający o informacje, o których mowa w art. 5 ust. 6 albo art. 6 ust. 5 ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi, zwanej dalej „ustawą”, może odbyć się również z wykorzystaniem kodów transakcyjnych generowanych za pośrednictwem PUESC.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "07c5208f3b68a0544ef2551605787401bf069c29ac4caae3327279112c28282d",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jeden jest przeznaczony dla podmiotu wysyłającego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "drugi jest przeznaczony dla przewoźnika;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "trzeci jest przeznaczony dla podmiotu odbierającego – w przypadku gdy miejsce dostarczenia towarów znajduje się na terytorium kraju."
+            }
+          ],
+          "text": "Podmiot wysyłający, z zastrzeżeniem § 7 ust. 4, po dokonaniu zgłoszenia otrzymuje wraz z numerem referencyjnym z rejestru zgłoszeń trzy klucze, z których odpowiednio:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jeden jest przeznaczony dla podmiotu odbierającego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "drugi jest przeznaczony dla przewoźnika."
+            }
+          ],
+          "text": "Podmiot odbierający po dokonaniu zgłoszenia otrzymuje wraz z numerem referencyjnym z rejestru zgłoszeń dwa klucze, z których odpowiednio:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przewoźnik po dokonaniu zgłoszenia otrzymuje wraz z numerem referencyjnym z rejestru zgłoszeń klucz.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jeden jest przeznaczony dla podmiotu sprzedającego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "drugi jest przeznaczony dla podmiotu nabywającego."
+            }
+          ],
+          "text": "Podmiot sprzedający po dokonaniu zgłoszenia otrzymuje wraz z numerem referencyjnym z rejestru zgłoszeń dwa klucze, z których odpowiednio:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Podmiot sprzedający albo podmiot nabywający, o których mowa w art. 6b ust. 1 ustawy, po dokonaniu zgłoszenia otrzymują wraz z numerem referencyjnym z rejestru zgłoszeń klucz.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1dcdbb9379ef284d24372fcbc3b249538b5d56428a5a52bec3d99ee18bffd2a9",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Uwierzytelnienie zarejestrowanego użytkownika PUESC w celu przesyłania, uzupełnienia lub aktualizacji zgłoszenia polega na podaniu identyfikatora użytkownika (login) i hasła.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Uwierzytelnienie podmiotu wysyłającego, podmiotu odbierającego, podmiotu sprzedającego albo podmiotu nabywającego, w celu przesyłania lub aktualizacji zgłoszenia polega również na podaniu unikatowego, 17-znakowego numeru identyfikacyjnego nadawanego użytkownikowi PUESC.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Uwierzytelnienie podmiotu odbierającego albo podmiotu nabywającego w celu uzupełniania zgłoszenia o informację o odbiorze towaru polega również na podaniu unikatowego, 17-znakowego numeru identyfikacyjnego nadawanego użytkownikowi PUESC.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zużywającym podmiotem olejowym nieprowadzącym działalności gospodarczej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "osobą fizyczną, osobą prawną lub jednostką organizacyjną nieposiadającą osobowości prawnej, prowadzącą działalność gospodarczą, dokonującą wewnątrzwspólnotowego nabycia towarów, importu towarów lub nabycia towarów w przypadku dostawy towarów w rozumieniu ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2021 r. poz. 685, 694, 802, 1163 i 1243) – jeżeli uzupełnienie zgłoszenia, o którym mowa w § 3 ust. 2, o informację o odbiorze towaru odbywa się z wykorzystaniem kodów transakcyjnych generowanych za pośrednictwem PUESC."
+            }
+          ],
+          "text": "Przepisu ust. 3 nie stosuje się do podmiotu odbierającego będącego:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c4dc96962c13631dc4e662497f1935eb941d4abde3c1384cccf14fc0b77c3eda",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku gdy zgłoszenia, uzupełnienia lub aktualizacji dokonuje osoba działająca w imieniu odpowiednio podmiotu wysyłającego, podmiotu odbierającego, przewoźnika, podmiotu sprzedającego albo podmiotu nabywającego, osoba ta, dokonując tych czynności, oświadcza, że działa w imieniu i na rzecz odpowiednio podmiotu wysyłającego, podmiotu odbierającego, przewoźnika, podmiotu sprzedającego albo podmiotu nabywającego."
+    },
+    {
+      "content_hash": "438d4b121669cd740e7f0f1e8780695a1937a38b3b35a96bb30c9a6a44085e27",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "CN 2710 załadowanych w składzie podatkowym,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "CN ex 2711 ‒ propan, butan albo mieszaniny propanu-butanu, załadowanych w składzie podatkowym albo przewożonych bezpośrednio po ich objęciu procedurą celną dopuszczenia do obrotu,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "paliw opałowych, o których mowa w art. 3 ust. 2 pkt 1a ustawy, załadowanych w składzie podatkowym – może przesłać do rejestru zgłoszeń w sposób zbiorczy zgłoszenia, które zawierają dane, o których mowa w art. 5 ust. 2 i ust. 4 pkt 1 ustawy, dla każdego podmiotu odbierającego i miejsca dostarczenia towaru, oraz łączną ilość, masę brutto lub objętość towaru będącego przedmiotem przewozu."
+            }
+          ],
+          "text": "Podmiot wysyłający, który jest jednocześnie przewoźnikiem albo dokonuje czynności, o której mowa w art. 5 ust. 4 pkt 1 ustawy, w imieniu przewoźnika i dokonuje jednym środkiem transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy, przewozu towarów będących przedmiotem co najmniej dwóch dostaw towarów albo jednej dostawy towarów, w rozumieniu ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, do co najmniej dwóch miejsc dostarczenia towaru, w przypadku przewozu towarów objętych pozycją:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zgłoszeń, o których mowa w ust. 1 pkt 1 i 2, związanych z dostawą, o której mowa w art. 7 ust. 8 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, pierwszy podmiot, który dokonuje dostawy towarów, przesyła te zgłoszenia do rejestru zgłoszeń, a ostatni w kolejności nabywca towaru uzupełnia zgłoszenie o informacje o odbiorze towaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku zgłoszeń przesyłanych w sposób zbiorczy, o których mowa w ust. 1, dane dotyczące ilości, masy lub objętości towaru uważa się za prawidłowe, jeżeli stwierdzone rozbieżności w stosunku do łącznej ilości, masy lub objętości towaru wskazanej w zgłoszeniach, wynoszą nie więcej niż 10% tej ilości, masy lub objętości powiększonej o różnicę między ilością, masą lub objętością towaru wskazaną w tych zgłoszeniach dla każdego podmiotu odbierającego a ilością, masą lub objętością towaru odebranego przez podmiot odbierający.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dwa klucze przeznaczone dla podmiotu wysyłającego, który jest jednocześnie przewoźnikiem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "klucze, w liczbie odpowiadającej liczbie dokonanych zgłoszeń, przeznaczone po jednym dla każdego podmiotu odbierającego."
+            }
+          ],
+          "text": "Podmiot wysyłający po dokonaniu zgłoszenia w sposób, o którym mowa w ust. 1, otrzymuje wraz z numerem referencyjnym z rejestru zgłoszeń:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0c896f035df448863dffaaa7bc0ac5e8f3b5d66794118e2d6980399b9cb9332b",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku gdy przewóz jednego rodzaju towaru jest realizowany więcej niż jednym środkiem transportu, o którym mowa w art. 2 pkt 11 lit. b ustawy, jednym pociągiem, od jednego nadawcy towaru do jednego odbiorcy towaru, do jednego miejsca dostarczenia towaru, odpowiednio podmiot wysyłający, podmiot odbierający lub przewoźnik może przesłać do rejestru jedno zgłoszenie. Przepisu nie stosuje się do produktów leczniczych, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, o których mowa w art. 3 ust. 2 pkt 3a ustawy."
+    },
+    {
+      "content_hash": "21daf8971548408db8f4351ca8fd25eb7d20018e9bef4d6f9933f819b5f2d282",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer identyfikacji podatkowej albo numer, za pomocą którego ten podmiot jest zidentyfikowany na potrzeby podatku od towarów i usług albo podatku od wartości dodanej,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer własny tego dokumentu – oddzielone separatorem „##”."
+            }
+          ],
+          "text": "W przypadku niedostępności rejestru zgłoszeń z powodu awarii lub przerwy technicznej rejestru zgłoszeń odpowiednio podmiot wysyłający, podmiot odbierający albo przewoźnik, w zakresie zgłaszanych przez siebie danych, dokonuje zgłoszenia, przesyłając dokument zastępujący zgłoszenie na adres awaria.sent@mf.gov.pl, podając w tytule wiadomości, w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokument zastępujący zgłoszenie, o którym mowa w ust. 1, zawiera odpowiednio dane, o których mowa w art. 5 ust. 2 i 3, art. 6 ust. 2 albo art. 7 ust. 2 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przewoźnik uzupełnia zgłoszenie, przesyłając dokument zastępujący zgłoszenie zawierający numer referencyjny zgłoszenia i dane, o których mowa w art. 5 ust. 4 i 4a albo art. 6 ust. 3 ustawy,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podmiot odbierający uzupełnia zgłoszenie, przesyłając dokument zastępujący zgłoszenie zawierający numer referencyjny zgłoszenia i dane, o których mowa w art. 5 ust. 5, art. 5a ust. 3 albo art. 6 ust. 4 ustawy,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "odpowiednio podmiot wysyłający, podmiot odbierający albo przewoźnik aktualizuje zgłoszenie, przesyłając dokument zastępujący zgłoszenie zawierający numer referencyjny zgłoszenia i dane wskazane przez niego w zgłoszeniu – na adres awaria.sent@mf.gov.pl, podając w tytule wiadomości numer referencyjny zgłoszenia, numer identyfikacji podatkowej albo numer, za pomocą którego ten podmiot jest zidentyfikowany na potrzeby podatku od towarów i usług albo podatku od wartości dodanej, oraz numer własny tego dokumentu – oddzielone separatorem „##”."
+            }
+          ],
+          "text": "W przypadku niedostępności rejestru zgłoszeń z powodu awarii lub przerwy technicznej rejestru zgłoszeń po dokonaniu zgłoszenia, o którym mowa w § 3 ust. 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dokument zastępujący zgłoszenie może zostać przesłany w formacie PDF albo XML zgodnym ze specyfikacją techniczną tego dokumentu udostępnioną na PUESC, jeżeli zawiera dane określone we wzorze, o którym mowa w ust. 6.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku gdy dokument zastępujący zgłoszenie przesyła osoba działająca w imieniu odpowiednio podmiotu wysyłającego, podmiotu odbierającego albo przewoźnika, przepis § 6 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Wzór dokumentu zastępującego zgłoszenie stanowi załącznik do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b567e9c003c34d59b5c3aa9709c106b5448e1bbe798bd9375b012008d7b6dcde",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot wysyłający, który przesyła zgłoszenia w sposób określony w § 3 ust. 1 pkt 2 lit. b z wykorzystaniem systemu teleinformatycznego funkcjonującego automatycznie bez udziału osób fizycznych, po nieudanych próbach uzyskania numeru referencyjnego, których liczba bądź czas oczekiwania na uzyskanie numeru referencyjnego wynika z rejestru zgłoszeń, może przesłać dokument zastępujący zgłoszenie, który nie zawiera oświadczenia, że posiada upoważnienie do złożenia, uzupełnienia albo aktualizacji w imieniu i na rzecz podmiotu wysyłającego, podmiotu odbierającego albo przewoźnika, zawartego we wzorze, o którym mowa w § 9 ust. 6.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot wysyłający przekazuje przewoźnikowi dokument zastępujący zgłoszenie w postaci wizualizacji pliku XML zgodnej ze wzorem, o którym mowa w § 9 ust. 6;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacja o potwierdzeniu przyjęcia dokumentu zastępującego zgłoszenie może być zawarta w dokumencie, o którym mowa w pkt 1."
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot wysyłający zapewnia udokumentowanie prób, o których mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Podmiot wysyłający przesyła zgłoszenie, o którym mowa w ust. 1, na adres awaria.sent.ws@mf.gov.pl.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0b3a902da351db6552e97cfaeecfb734e3d8a06f5ce928b5471ca5644181b6ef",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Organem właściwym, do którego jest przesyłane zgłoszenie w przypadku niedostępności rejestru zgłoszeń, jest Dyrektor Izby Administracji Skarbowej w Zielonej Górze."
+    },
+    {
+      "content_hash": "2b56676210ab897f4d103b5c290c6cb17b17c44cf2325f99146671edcdf2d6a7",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku niedostępności rejestru zgłoszeń z powodu awarii lub przerwy technicznej rejestru zgłoszeń, jeżeli przedmiotem przewozu są paliwa opałowe, podmiot odbierający uzupełnia zgłoszenie o dane, o których mowa w art. 5 ust. 6, art. 5a ust. 3 albo art. 6 ust. 5 ustawy, w dokumencie zastępującym zgłoszenie w postaci papierowej, i w przypadku, o którym mowa w art. 5 ustawy, bezzwłocznie przekazuje go podmiotowi wysyłającemu."
+    },
+    {
+      "content_hash": "f45331bbe26f377d24422fdfedc46e1fd3d4abadf53458b84d3617a032974fec",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku niedostępności rejestru zgłoszeń z powodu awarii lub przerwy technicznej rejestru zgłoszeń, jeżeli przedmiotem obrotu są paliwa opałowe, odpowiednio podmiot sprzedający albo podmiot nabywający przesyła lub uzupełnia zgłoszenie, o którym mowa w art. 6a, art. 6b i art. 6c ustawy, po przywróceniu dostępności tego rejestru, nie później niż w trzecim dniu roboczym."
+    },
+    {
+      "content_hash": "c22cd74c4cad19688f76ef3299a267b372c33e3f2185da86bd93ce3ce5d54555",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane podmiotu wysyłającego – w przypadku przewozu towaru rozpoczynającego się na terytorium kraju (dostawy towarów, wewnątrzwspólnotowej dostawy towarów albo eksportu towarów w rozumieniu ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2021 r. poz. 685, z późn. zm.)),"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane nadawcy towaru – w przypadku przewozu towaru z terytorium państwa członkowskiego albo z terytorium państwa trzeciego na terytorium kraju albo w przypadku przewozu towaru z terytorium jednego państwa członkowskiego na terytorium drugiego państwa członkowskiego albo państwa trzeciego. W części II należy wpisać:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane podmiotu odbierającego w przypadku dostawy towarów w rozumieniu ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług albo w przypadku przewozu towaru z terytorium państwa członkowskiego albo z terytorium państwa trzeciego na terytorium kraju,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane odbiorcy towaru w przypadku wewnątrzwspólnotowej dostawy towarów albo eksportu towarów w rozumieniu ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług albo w przypadku przewozu towaru z terytorium jednego państwa członkowskiego na terytorium drugiego państwa członkowskiego albo państwa trzeciego. W części IV w przypadku potrzeby zgłoszenia różnych rodzajów towaru należy wypełnić załącznik B. W części X w przypadku potrzeby zgłoszenia więcej niż jednego numeru pojazdu kolejowego bez napędu (wagonu) należy wypełnić załącznik C. W polu 1A należy wpisać własny unikatowy numer dokumentu nadany przez podmiot, który dokonuje zgłoszenia przewozu towaru, uzupełnia je i aktualizuje. W polu 1B należy wpisać numer referencyjny zgłoszenia, jeżeli został nadany dla tego zgłoszenia będącego przedmiotem uzupełnienia lub aktualizacji. W polach 2 i 10 należy wpisać unikatowy 17-znakowy numer identyfikacyjny nadawany podmiotom i osobom podczas procesu rejestracji na Platformie Usług Elektronicznych Skarbowo-Celnych. Odpowiednio podmiot wysyłający albo podmiot odbierający wypełnia pole 2 albo pole 10 w celu przesyłania lub aktualizacji zgłoszenia. Od dnia 1 sierpnia 2020 r. podmiot odbierający wypełnia pole 10 w celu uzupełniania zgłoszenia o informację o odbiorze towarów objętych pozycją CN ex 2711 – propan, butan albo mieszaniny propanu-butanu. W polu 4 należy wpisać numer identyfikacji podatkowej albo numer, za pomocą którego podmiot wysyłający jest zidentyfikowany na potrzeby podatku od towarów i usług albo podatku od wartości dodanej. W polu 12 należy wpisać numer identyfikacji podatkowej podmiotu odbierającego albo numer, za pomocą którego podmiot odbierający albo odbiorca towaru jest identyfikowany na potrzeby podatku od towarów i usług albo podatku od wartości dodanej. W przypadku osób fizycznych nieprowadzących działalności gospodarczej należy wpisać numer PESEL, a jeżeli nie został nadany, nazwę i numer dokumentu stwierdzającego tożsamość tej osoby. W polu 19 należy wpisać numer identyfikacji podatkowej przewoźnika albo numer, za pomocą którego jest zidentyfikowany na potrzeby podatku od towarów i usług albo podatku od wartości dodanej. W polu 26 należy wpisać 4-cyfrową pozycję CN. pola 30 i 31 należy wypełnić w przypadku wywozu produktów leczniczych, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych. pole 32 należy wypełnić tylko w przypadku przewozu towaru rozpoczynającego się na terytorium RP. pola 32–34 i 74 należy wypełnić w formacie DD.MM.RRRR. W polu 34 należy wpisać datę dostarczenia towaru na terytorium kraju do miejsca wskazanego w zgłoszeniu albo datę objęcia na terytorium RP procedurą celną towaru będącego przedmiotem przewozu albo datę wywozu towaru z terytorium kraju. pola 35–40, 43 i 44 należy wypełnić tylko w przypadku przewozu towaru rozpoczynającego się na terytorium RP, w przypadku przewozu po krajowej sieci kolejowej należy dodatkowo wypełnić pole 41. W polach 41 i 51 należy wpisać nazwę stacji kolejowej. pola 41, 42, 51, 52, 58 i 63 wypełnia się w przypadku przewozu po krajowej sieci kolejowej. W polach 42 i 52 można wpisać inne dane, np. bocznicę kolejową, nr toru ogólnoładunkowego, adres rampy ładunkowej. pola 45–50, 53 i 54 należy wypełnić w przypadku, gdy miejsce dostarczenia towaru znajduje się na terytorium RP, w przypadku przewozu po krajowej sieci kolejowej należy dodatkowo wypełnić pole 51. W polu 55 należy podać numer identyfikacyjny miejsca (adresu), o którym mowa w art. 16b ust. 3 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, gdzie znajdują się urządzenia grzewcze – w przypadku urządzeń grzewczych stacjonarnych. Wypełnia się w przypadku braku podania danych adresowych miejsca dostarczenia towaru (pola 45–52). W polu 56 należy podać numer lub numery urządzeń grzewczych, o których mowa w art. 16b ust. 3 pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, dla każdego urządzenia grzewczego – w przypadku urządzeń grzewczych niestacjonarnych. pole 57 albo 58 i 59–61 należy wypełnić w przypadku wjazdu na terytorium RP, odpowiednio dla przewozu po drodze publicznej albo przewozu po krajowej sieci kolejowej. pole 62 albo 63 i 64–66 należy wypełnić w przypadku wyjazdu z terytorium RP, odpowiednio dla przewozu po drodze publicznej albo przewozu po krajowej sieci kolejowej. W polu 68 należy wpisać numer zezwolenia, zaświadczenia lub licencji w rozumieniu przepisów ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2021 r. poz. 919, z późn. zm.), o ile są wymagane. W polu 73 należy wpisać numer lokalizatora albo numer urządzenia przekazującego dane geolokalizacyjne środka transportu. W przypadkach wyłączenia z obowiązku, o którym mowa w art. 10a ust. 1 i 2 ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi, zgodnie z przepisami wydanymi na podstawie art. 7b ust. 2 tej ustawy, należy wpisać NIE DOTYCZY. W pole 75 w przypadku odmowy przyjęcia towaru należy wpisać informacje o przyczynach odmowy, a w przypadku odbioru towaru można wpisać uwagi związane z odbiorem/towarem."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 września 2019 r., z wyjątkiem § 5 ust. 3, który wchodzi w życie z dniem 1 lutego 2020 r., i § 7 ust. 1 pkt 2, który wchodzi w życie z dniem 1 grudnia 2019 r. Załącznik do rozporządzenia Ministra Finansów z dnia 28 sierpnia 2019 r. WZÓR WZÓR DOKUMENT ZASTĘPUJĄCY ZGŁOSZENIE 1A. Numer własny dokumentu: 1B. Numer referencyjny: I. DANE PODMIOTU 2. Id SISC : WYSYŁAJĄCEGO/NADAWCY TOWARU: 3. Imię i nazwisko albo nazwa: 4. NIP/nr innego identyfikatora: 5. Ulica: 6. Nr budynku/nr lokalu: 7. Miejscowość: 8. Kod pocztowy: 9. Kraj: II. DANE PODMIOTU 10. Id SISC : ODBIERAJĄCEGO/ODBIORCY TOWARU: 11. Imię i nazwisko albo nazwa: 12. Numer identyfikacji podmiotu: 13. Ulica: 14. Nr budynku/nr lokalu: 15. Miejscowość: 16. Kod pocztowy: 17. Kraj: III. DANE PRZEWOŹNIKA: 18. Imię i nazwisko albo nazwa: 19. NIP/nr innego identyfikatora: 20. Ulica: 21. Nr budynku/nr lokalu: 22. Miejscowość: 23. Kod pocztowy: 24. Kraj: IV. DANE DOTYCZĄCE TOWARU : 25. Rodzaj towaru: 26. Pozycja CN: 27. Ilość towaru: 28. Masa brutto towaru: 29. Objętość towaru: 30. Nr zezwolenia/pozwolenia uprawniającego do 31. Nazwa organu wydającego obrotu produktami leczniczymi: zezwolenie/pozwolenie: V. DATY ROZPOCZĘCIA I ZAKOŃCZENIA PRZEWOZU NA TERYTORIUM RP: 32. Planowana data 33. Data rozpoczęcia 34. Planowana data zakończenia rozpoczęcia przewozu: przewozu: przewozu: VI. MIEJSCE ZAŁADUNKU TOWARU: 35. Ulica: 36. Nr budynku/nr lokalu: 37. Miejscowość: 38. Kod pocztowy: 39. Województwo: 40. Kraj: 41. Stacja kolejowa: 42. Inne dane: 43. Współrzędne geograficzne (długość): 44. Współrzędne geograficzne (szerokość): VII. MIEJSCE DOSTARCZENIA TOWARU: 45. Ulica: 46. Nr budynku/nr lokalu: 47. Miejscowość: 48. Kod pocztowy: 49. Województwo: 50. Kraj: 51. Stacja kolejowa: 52. Inne dane: 53. Współrzędne geograficzne (długość): 54. Współrzędne geograficzne (szerokość): 55. Numer identyfikacyjny miejsca : 56. Numer lub numery identyfikacyjne urządzeń grzewczych niestacjonarnych : VIII. MIEJSCE ROZPOCZĘCIA PRZEWOZU NA TERYTORIUM RP: 57. Miejscowość/przejście 58. Miejscowość/stacja 59. Województwo: graniczne/nr drogi: kolejowa graniczna: 60. Współrzędne geograficzne (długość): 61. Współrzędne geograficzne (szerokość): IX. MIEJSCE ZAKOŃCZENIA PRZEWOZU NA TERYTORIUM RP: 62. Miejscowość/przejście 63. Miejscowość/stacja 64. Województwo: graniczne/nr drogi: kolejowa graniczna: 65. Współrzędne geograficzne (długość): 66. Współrzędne geograficzne (szerokość): X. ŚRODEK TRANSPORTU: 67. Nr rejestracyjne: 68. Nr zezwolenia 69. Nr dokumentu przewozowego drogowego: (drogowego): 70. Nr pociągu: 71. Nr pojazdu kolejowego 72. Nr dokumentu przewozowego bez napędu : (kolejowego): 73. Numer lokalizatora albo numer urządzenia: XI. ODBIÓR/ODMOWA ODBIORU TOWARU INNEGO NIŻ PALIWO OPAŁOWE : 74. Data odbioru towaru: 75. Uwagi/przyczyny odmowy przyjęcia towaru: XII. DODATKOWE DANE/ INFORMACJE/OŚWIADCZENIA 76. Dodatkowe dane : 77. Informuję, że : □ jestem zużywającym podmiotem olejowym □ jestem pośredniczącym podmiotem olejowym □ dostawa jest realizowana w ramach umowy, o której mowa w art. 89 ust. 5e albo 5f ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2020 r. poz. 722, z późn. zm.). 78. Oświadczam, że : □ przywożone wyroby zużyję do celów opałowych. Za zmianę przeznaczenia przywożonych wyrobów i przez to narażenie na uszczuplenie podatku akcyzowego grozi odpowiedzialność przewidziana w art. 73a Kodeksu karnego skarbowego □ przywożone wyroby sprzedam z przeznaczeniem do celów opałowych. Za zmianę przeznaczenia przywożonych wyrobów i przez to narażenie na uszczuplenie podatku akcyzowego grozi odpowiedzialność przewidziana w art. 73a Kodeksu karnego skarbowego. 79. Oświadczam, że posiadam upoważnienie do złożenia/uzupełnienia/aktualizacji zgłoszenia w imieniu i na rzecz: □ podmiotu wysyłającego □ podmiotu odbierającego □ przewoźnika [Dane oświadczającego] Załącznik A WZÓR DANE DOTYCZĄCE ODBIORU PALIWA OPAŁOWEGO II. DANE PODMIOTU ODBIERAJĄCEGO: 11. Imię i nazwisko albo nazwa: 12 Numer identyfikacji podmiotu: 13. Ulica: 14. Nr budynku/nr lokalu: 15. Miejscowość: 16. Kod pocztowy: 17. Kraj: XI. ODBIÓR/ODMOWA ODBIORU PALIWA OPAŁOWEGO: 74. Data odbioru towaru: 75. Uwagi/przyczyny odmowy przyjęcia towaru: 76. Informacja o ilości odebranego towaru: XII. INFORMACJE/OŚWIADCZENIA 77. Informuję, że : □ jestem zużywającym podmiotem olejowym □ jestem pośredniczącym podmiotem olejowym 78. Oświadczam, że : □ nabywane wyroby zużyję do celów opałowych. Za zmianę przeznaczenia nabywanych wyrobów i przez to narażenie na uszczuplenie podatku akcyzowego grozi odpowiedzialność przewidziana w art. 73a Kodeksu karnego skarbowego □ nabywane wyroby sprzedam do celów opałowych. Za zmianę przeznaczenia nabywanych wyrobów i przez to narażenie na uszczuplenie podatku akcyzowego grozi odpowiedzialność przewidziana w art. 73a Kodeksu karnego skarbowego. [Czytelny podpis podmiotu odbierającego albo osoby upoważnionej]: 79. Oświadczam, że posiadam upoważnienie do uzupełnienia zgłoszenia w imieniu i na rzecz podmiotu odbierającego: [Dane oświadczającego] Załącznik B WZÓR DANE DOTYCZĄCE TOWARU IV. DANE DOTYCZĄCE TOWARU: 25. Rodzaj towaru: 26. Pozycja CN: 27. Ilość towaru: 28. Masa brutto towaru: 29. Objętość towaru: 30. Nr zezwolenia/pozwolenia 31. Nazwa organu wydającego uprawniającego do obrotu produktami zezwolenie/pozwolenie: leczniczymi: 76. Dodatkowe dane : IV. DANE DOTYCZĄCE TOWARU: 25. Rodzaj towaru: 26. Pozycja CN: 27. Ilość towaru: 28. Masa brutto towaru: 29. Objętość towaru: 30. Nr zezwolenia/pozwolenia 31. Nazwa organu wydającego uprawniającego do obrotu produktami zezwolenie/pozwolenie: leczniczymi: 76. Dodatkowe dane : IV. DANE DOTYCZĄCE TOWARU: 25. Rodzaj towaru: 26. Pozycja CN: 27. Ilość towaru: 28. Masa brutto towaru: 29. Objętość towaru: 30. Nr zezwolenia/pozwolenia 31. Nazwa organu wydającego uprawniającego do obrotu produktami zezwolenie/pozwolenie: leczniczymi: 76. Dodatkowe dane : Załącznik C WZÓR DANE DOTYCZĄCE ŚRODKA TRANSPORTU X. ŚRODEK TRANSPORTU: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego 71. Nr pojazdu kolejowego bez bez napędu: bez napędu: napędu: OBJAŚNIENIA Dokument zastępujący zgłoszenie należy wypełnić drukowanymi literami. W części I należy wpisać:"
+    }
+  ],
+  "content_hash": "b522b75b3faa211cbd0694e533b8628406668d8bfcd0b05975edc46c417d97a2",
   "eli": "DU/2021/1345",
   "metadata": {
     "act_type": "Obwieszczenie",

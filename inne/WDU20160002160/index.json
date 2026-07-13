@@ -1,7 +1,84 @@
 {
   "address": "WDU20160002160",
-  "articles": [],
-  "content_hash": "4457753dd0415603c552ddeac066a82502af886e18d3f90ec92acf22c82ca000",
+  "articles": [
+    {
+      "content_hash": "c12d7b07ad2cf9ef2fc7d753035ed4cadd1881f78ec16fa1fbb5aedcd100cc06",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa zakres danych przekazywanych w kwartalnych raportach, o których mowa w art. 78 ust. 1 pkt 6b ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne, zwanej dalej „ustawą”, oraz sposób i format przekazywania tych danych."
+    },
+    {
+      "content_hash": "1b086e6a193a43b24179e2dbc78fe609c1765e7a28fbf4b1e7d3ee3d9d0aa1ab",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kod opakowania produktu leczniczego weterynaryjnego, zwanego dalej „produktem”, zbytego podmiotowi uprawnionemu do zakupu produktu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "całkowitą ilość zbytego produktu w danym kwartale."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dane zawarte w raportach, o których mowa w art. 78 ust. 1 pkt 6b ustawy, zwanych dalej „kwartalnymi raportami”, obejmują:"
+    },
+    {
+      "content_hash": "09f206d2b38427a0fb3088572ee85ad2aaa8ff8280fb77c07cecbb33aa63f1da",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W kwartalnych raportach przedsiębiorca prowadzący działalność polegającą na prowadzeniu hurtowni farmaceutycznej produktów leczniczych weterynaryjnych przekazuje ministrowi właściwemu do spraw rolnictwa dane, o których mowa w § 2, przez ich umieszczenie w pliku w systemie teleinformatycznym administrowanym przez Państwowy Instytut Weterynaryjny – Państwowy Instytut Badawczy w Puławach, zwany dalej „administratorem”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kwartalne raporty są przesyłane w formacie pliku tekstowego CSV, w terminie miesiąca po upływie kwartału, którego dotyczą te raporty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przedsiębiorcy, o których mowa w ust. 1, którzy zbyli produkty innym przedsiębiorcom prowadzącym działalność polegającą na prowadzeniu hurtowni farmaceutycznej produktów leczniczych weterynaryjnych lub nie wykazali obrotu w danym kwartale, potwierdzają w systemie teleinformatycznym, o którym mowa w ust. 1, że w danym kwartale nie zbyli produktów innym podmiotom uprawnionym do ich zakupu lub nie wykazali obrotu w danym kwartale.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku wykrycia błędów w danych przekazanych w kwartalnym raporcie przedsiębiorca, o którym mowa w ust. 1, który wprowadził błędne dane, informuje o tym fakcie, drogą elektroniczną, administratora i niezwłocznie dokonuje korekty tych danych w tym raporcie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    }
+  ],
+  "content_hash": "d936bf1e5934b9940810ef80a6f08e9b4b685cdcc34394a293a3739b2c2d46be",
   "eli": "DU/2016/2160",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,414 @@
 {
   "address": "WDU20180001766",
-  "articles": [],
-  "content_hash": "6fa59bbf29cf21b6c435528272405abe2abc01c2197ba05d7988672619e03980",
+  "articles": [
+    {
+      "content_hash": "9408416d9954154a553c7d6d53766dfcb2e8e52515200235d038f189c37ea957",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa wysokość i tryb przyznawania oraz sposób wypłacania należności pieniężnych przysługujących funkcjonariuszowi Straży Marszałkowskiej, zwanemu dalej „funkcjonariuszem”, z tytułu podróży służbowej na obszarze kraju, zwanej dalej „podróżą krajową”, lub podróży służbowej poza granicami kraju, zwanej dalej „podróżą zagraniczną”."
+    },
+    {
+      "content_hash": "7100d7b4bbe4bd2df42c042641d337b3856ced86a204f4b3dcc799250c0c70d5",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Należności pieniężne przysługujące funkcjonariuszowi z tytułu podróży służbowej są rozliczane nie później niż w terminie 14 dni od dnia zakończenia tej podróży.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Celem rozliczenia należności funkcjonariusz dołącza dokumenty w postaci rachunków, faktur lub biletów potwierdzających poszczególne wydatki, z wyjątkiem dokumentów dotyczących diet oraz wydatków objętych ryczałtami. Jeżeli przedstawienie dokumentu nie jest możliwe, funkcjonariusz składa pisemne oświadczenie o poniesieniu wydatku i przyczynach braku jego udokumentowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W uzasadnionych przypadkach funkcjonariusz składa pisemne oświadczenie o okolicznościach mających wpływ na prawo do należności oraz na wysokość tych należności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "78e2eadc75976e682e1c68699ece70281dbf20bce1a48bce78cd6043cf4512ab",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Funkcjonariuszowi przysługuje zwrot kosztów przejazdu w wysokości udokumentowanej biletami lub fakturami obejmującymi cenę biletu na dany środek transportu, wraz z opłatami dodatkowymi, w tym opłatami za miejscówki, z uwzględnieniem posiadanej przez funkcjonariusza ulgi na dany środek transportu, bez względu na to, z jakiego tytułu ulga przysługuje.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku korzystania przez funkcjonariusza w czasie podróży służbowej z samochodu osobowego, motocykla lub motoroweru niebędącego własnością Kancelarii Sejmu kwotę zwrotu kosztów przejazdu stanowi iloczyn przejechanych kilometrów i stawki za jeden kilometr przebiegu, która jest określona w przepisach wydanych na podstawie art. 34a ust. 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2017 r. poz. 2200, z późn. zm. ).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "683cf15a2c199acfa4a632f98a7a214d893be9e5fa1d52ab4a91fe8cd2e48bfb",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kwotę diety, stanowiącej ekwiwalent pieniężny na pokrycie kosztów wyżywienia w czasie podróży służbowej, w podróży krajowej ustala się w wysokości określonej w przepisach o wysokości oraz warunkach ustalania należności przysługujących pracownikowi z tytułu podróży służbowej na obszarze kraju, wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2018 r. poz. 917, 1000, 1076, 1608 i 1629).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "mniej niż 8 godzin – dieta nie przysługuje,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "od 8 do 12 godzin – przysługuje 50% diety,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ponad 12 godzin – przysługuje dieta w pełnej wysokości;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jeżeli podróż trwa nie dłużej niż dobę i jej czas wynosi:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do 8 godzin – przysługuje 50% diety,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ponad 8 godzin – przysługuje dieta w pełnej wysokości."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jeżeli podróż krajowa trwa dłużej niż dobę, za każdą dobę przysługuje dieta w pełnej wysokości, a za niepełną, ale rozpoczętą dobę:"
+            }
+          ],
+          "text": "Należność z tytułu diet, stanowiących ekwiwalent pieniężny na pokrycie kosztów wyżywienia w czasie podróży służbowej, oblicza się za czas od rozpoczęcia podróży krajowej (wyjazdu) do powrotu po wykonaniu zadania służbowego (przyjazdu) w następujący sposób:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "śniadanie – 25% diety;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "obiad – 50% diety;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kolacja – 25% diety."
+            }
+          ],
+          "text": "Kwotę diety, o której mowa w ust. 1, zmniejsza się o koszt otrzymanego bezpłatnego wyżywienia, przyjmując, że każdy bezpłatny posiłek stanowi odpowiednio:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku korzystania przez funkcjonariusza z usługi hotelarskiej, w ramach której zapewniono wyżywienie, przepisy ust. 3 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "fef3dbf23501f1b1195ed88e428be4f0f60ab0fd71aa2238c6c20a6ca3b046e8",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Za nocleg podczas podróży krajowej w obiekcie świadczącym usługi hotelarskie funkcjonariuszowi przysługuje zwrot kosztów w wysokości potwierdzonej rachunkiem, jednak nie wyższej za jedną dobę hotelową niż dwudziestokrotność stawki diety.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Funkcjonariuszowi, któremu nie zapewniono bezpłatnego noclegu i który nie przedłożył rachunku, o którym mowa w ust. 1, za każdy nocleg przysługuje ryczałt w wysokości 150% diety.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Ryczałt za nocleg przysługuje, jeżeli nocleg trwa co najmniej 6 godzin między godzinami 21.00 i 7.00.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4ed5ae030c7ea3233722e7449102de51ac2e081cdf90745de9fa46b7ce4ccb45",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Na wniosek funkcjonariusza wypłaca mu się zaliczkę na niezbędne koszty podróży krajowej w wysokości wynikającej ze wstępnej kalkulacji tych kosztów."
+    },
+    {
+      "content_hash": "eb801ca3c12454b7243e8fbc9eb13431602288aa858040cd0d434f6fcc5090d2",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dieta, stanowiąca ekwiwalent pieniężny na pokrycie kosztów wyżywienia w czasie podróży służbowej, w podróży zagranicznej przysługuje w wysokości obowiązującej dla docelowego państwa podróży.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "za każdą dobę podróży zagranicznej przysługuje dieta w pełnej wysokości;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do 8 godzin – przysługuje 1/3 diety,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "od 8 do 12 godzin – przysługuje 50% diety,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ponad 12 godzin – przysługuje dieta w pełnej wysokości."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "za niepełną dobę podróży zagranicznej:"
+            }
+          ],
+          "text": "Należność z tytułu diet, stanowiących ekwiwalent pieniężny na pokrycie kosztów wyżywienia w czasie podróży służbowej, w podróży zagranicznej oblicza się w następujący sposób:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "83200d8db23525a8fb16f41719da76f0ff5a7d24426f5d29b1a2df9241922958",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Funkcjonariuszowi, któremu zapewniono w czasie podróży zagranicznej bezpłatne, całodzienne wyżywienie, przysługuje 25% diety stanowiącej ekwiwalent pieniężny na pokrycie kosztów wyżywienia w czasie podróży służbowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "śniadanie – 15% diety;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "obiad – 30% diety;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kolacja – 30% diety."
+            }
+          ],
+          "text": "Kwotę diety, o której mowa w ust. 1, zmniejsza się o koszt zapewnionego bezpłatnego wyżywienia, przyjmując, że każdy posiłek stanowi odpowiednio:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku korzystania przez funkcjonariusza z usługi hotelarskiej, w ramach której zapewniono wyżywienie, przepis ust. 2 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "85eb72dcf189fb5480dc99ac108ee7e134c11c51dc8efd40c4a28b93afcd29d6",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Za nocleg podczas podróży zagranicznej funkcjonariuszowi przysługuje zwrot kosztów w wysokości potwierdzonej rachunkiem, w granicach określonego limitu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W razie nieprzedłożenia rachunku za nocleg funkcjonariuszowi przysługuje ryczałt w wysokości 25% limitu, o którym mowa w ust. 1. Ryczałt ten nie przysługuje za czas przejazdu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przepisów ust. 1 i 2 nie stosuje się, jeżeli Komendant Straży Marszałkowskiej lub strona zagraniczna zapewniają funkcjonariuszowi bezpłatny nocleg.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1b77f731581b4f9bf8cf6bb17ec2fcf35e6c5bf7a64d41f4e22923191b31eca0",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wysokość diet, o których mowa w § 7, oraz limitów na pokrycie kosztów noclegu, o których mowa w § 9, ustala się w wysokości określonej w przepisach dotyczących wysokości oraz warunków ustalania należności przysługujących pracownikowi z tytułu podróży służbowej poza granicami kraju, wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy."
+    },
+    {
+      "content_hash": "c0747d9abeab17498d8305220e8eebdd33139955b873f14f28784234bcd785e5",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Funkcjonariusz otrzymuje zaliczkę w walucie obcej na niezbędne koszty podróży zagranicznej, w wysokości wynikającej ze wstępnej kalkulacji tych kosztów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Za zgodą funkcjonariusza zaliczka może być wypłacona w walucie polskiej, w wysokości stanowiącej równowartość przysługującej funkcjonariuszowi zaliczki w walucie obcej, według średniego kursu złotego w stosunku do walut obcych określonego przez Narodowy Bank Polski z dnia wypłaty zaliczki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Rozliczenie kosztów podróży zagranicznej jest dokonywane w walucie otrzymanej zaliczki, w walucie wymienialnej albo w walucie polskiej, według średniego kursu z dnia jej wypłacenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3ad3e41829d58563d2d8373b32922a0eb7a749ec34589d7721fa44e696553caa",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku odbywania podróży zagranicznej w połączeniu z przejazdem na obszarze kraju przepisy § 4–6 stosuje się odpowiednio."
+    },
+    {
+      "content_hash": "e8fbd077737b51ee547e9e80ae0a4322b677b2942aaef421d8bdfd82fd59c002",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia."
+    }
+  ],
+  "content_hash": "f20bbcd24e76d7c71d38299eeb0bb28ab78ed23cd9e9daba78e0fc122b13573c",
   "eli": "DU/2018/1766",
   "metadata": {
     "act_type": "Rozporządzenie",

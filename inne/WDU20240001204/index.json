@@ -1,7 +1,641 @@
 {
   "address": "WDU20240001204",
-  "articles": [],
-  "content_hash": "4959ef9b85fe179f76c05e33a8bc826d089a4436f4d6e67dbe18f50d5bf6a54f",
+  "articles": [
+    {
+      "content_hash": "250f396763f0041b53fd2fe1d409b8611d344da4702b89ceade0281a95e9915e",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowe dane i informacje, o których mowa w art. 27a ust. 2 pkt 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków, zwanej dalej „ustawą”, gromadzone w centralnej ewidencji emisyjności budynków, o której mowa w art. 27a ust. 1 ustawy, zwanej dalej „ewidencją”, przekazywane przez osoby uprawnione, o których mowa w art. 27b ust. 1 ustawy, oraz uzupełniane automatycznie przez system teleinformatyczny obsługujący ewidencję."
+    },
+    {
+      "content_hash": "6831e0a7e80edc1e18865e7fceea07c97bf16f8a9ca345826bf5cd3e20eef7a7",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rodzaj,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "moc nominalną,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "rodzaj paliwa i jego roczne zużycie,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "rok montażu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "rok produkcji,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "przeznaczenie (charakter produkowanego ciepła),"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "potwierdzenie spełnienia wymagań standardów niskoemisyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "klasę kotła na paliwo stałe lub innego urządzenia grzewczego,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "sposób podawania paliwa w kotle na paliwo stałe,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "sprawność przy mocy nominalnej kotła na paliwo stałe lub innego urządzenia grzewczego,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "bufor ciepła lub ciepłej wody użytkowej,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "urządzenie odpylające i jego sprawność w kotle na paliwo stałe lub w innym urządzeniu grzewczym,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "zbiornik akumulacyjny i jego pojemność,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "źródło danych (tabliczka znamionowa, dokumentacja techniczno-ruchowa lub inne),"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "informacja o planowanej wymianie źródła ciepła lub źródła spalania paliw;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "źródła ciepła, źródła energii elektrycznej i źródła spalania paliw, o których mowa w art. 27a ust. 2 pkt 1 lit. a–c ustawy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "tiret pierwsze–trzecie oraz szóste ustawy: – datę, – uczestników, – zakres i wynik,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "tiret czwarte ustawy: – numer świadectwa charakterystyki energetycznej budynku lub części budynku, – datę sporządzenia świadectwa charakterystyki energetycznej budynku lub części budynku, – współczynnik przenikania ciepła przegród U, – system ogrzewania, w tym wytwarzania ciepła, przesyłu ciepła, akumulacji ciepła, regulacji i wykorzystania ciepła, – system przygotowania ciepłej wody użytkowej, w tym wytwarzania ciepła, przesyłu ciepła, akumulacji ciepła, – powierzchnię pomieszczeń o regulowanej temperaturze powietrza,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "tiret piąte ustawy: – datę przeprowadzonej kontroli, – powierzchnię całkowitą budynku, – rodzaje źródeł ciepła występujących w budynku, – rodzaj paliwa, – rok montażu źródła ciepła, – rok produkcji kotła, – całkowitą nominalną moc zainstalowanych źródeł ciepła, – moc nominalną, – rok wykonania systemu ogrzewania, – przeznaczenie źródła ciepła, – sprawność przy mocy nominalnej, – sprawność obliczoną kotła,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "tiret siódme ustawy: – datę, – uczestników, – wynik;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przeprowadzonej kontroli lub czynności, o których mowa w art. 27a ust. 2 pkt 1 lit. d:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rodzaj,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kwotę,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "całkowity koszt przedsięwzięcia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "przedmiot i źródło,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "okres trwałości przedsięwzięcia,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "adres budynku lub lokalu;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przekazanej premii termomodernizacyjnej, przekazanej premii remontowej, przekazanej premii MZG, przekazanego grantu termomodernizacyjnego, przekazanego grantu MZG i przekazanego grantu OZE, o których mowa w art. 27a ust. 2 pkt 1 lit. e ustawy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "kwotę zwrotu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "adres budynku lub lokalu;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zwrotu środków, o których mowa w art. 27a ust. 2 pkt 1 lit. e ustawy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rok podatkowy, za który dokonano odliczenia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kwotę,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "adres budynku lub lokalu;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ulgi, o której mowa w art. 27a ust. 2 pkt 1 lit. f ustawy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rodzaj,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kwotę,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "całkowity koszt przedsięwzięcia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "przedmiot i źródło,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "okres trwałości przedsięwzięcia,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "adres budynku lub lokalu;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "udzielonego ze środków publicznych finansowania albo dofinansowania, o których mowa w art. 27a ust. 2 pkt 1 lit. g ustawy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę przyznania świadczenia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "formę,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "kwotę,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "szczegółowy cel przyznanego świadczenia (opał, gaz, energię elektryczną, ciepło z sieci ciepłowniczej), o ile został określony,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "adres budynku lub lokalu."
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "przyznanych świadczeń, o których mowa w art. 27a ust. 2 pkt 1 lit. h ustawy:"
+            }
+          ],
+          "text": "W ewidencji gromadzi się następujące dane i informacje o budynkach i lokalach w zakresie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "adres;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikator infrastruktury informacji przestrzennej (IdIIP), o którym mowa w przepisach wydanych na podstawie art. 47b ust. 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczbę kondygnacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "obwód budynku;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "funkcję ogólną;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "rok budowy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wysokość kondygnacji ogrzewanych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "powierzchnię pomieszczeń ogrzewanych;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "stopień ocieplenia ścian zewnętrznych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "obliczony współczynnik przenikania ciepła U;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "średnią temperaturę pomieszczeń ogrzewanych w sezonie grzewczym;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "grubość ocieplenia podłogi na gruncie lub stropu nad piwnicą lub garażem;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "grubość ocieplenia stropodachu;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "grubość ocieplenia dachu;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "grubość ocieplenia ścian zewnętrznych;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "kształt budynku;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "liczbę lokali;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "typ budynku;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "informację o ociepleniu stropów;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "stan instalacji centralnego ogrzewania oraz ciepłej wody użytkowej;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "stan stolarki okiennej;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "rodzaj stolarki okiennej;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "stan stolarki drzwi zewnętrznych;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "informację o wymaganej termomodernizacji budynku;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "rodzaj wentylacji."
+            }
+          ],
+          "text": "W ewidencji gromadzi się również następujące dane i informacje o budynkach i lokalach w zakresie przeprowadzonej kontroli lub czynności, o których mowa w art. 27a ust. 2 pkt 1 lit. d ustawy, w przypadku ich pozyskania w toku tych kontroli lub czynności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b4d6957fe036256d5f8ae0301551fe6829f4d9d1e4ad54629e73244faceacda5",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 1–4 ustawy – wprowadzają do ewidencji dane, o których mowa w § 2 ust. 1 pkt 1 i pkt 2 lit. a;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 5 ustawy – wprowadzają do ewidencji dane, o których mowa w § 2 ust. 1 pkt 3 i 4;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pkt 6 ustawy – wprowadzają do ewidencji dane, o których mowa w § 2 ust. 1 pkt 5;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pkt 7 ustawy – wprowadzają do ewidencji dane, o których mowa w § 2 ust. 1 pkt 6;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pkt 8 ustawy – wprowadzają do ewidencji dane, o których mowa w § 2 ust. 1 pkt 7;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "pkt 9 ustawy – wprowadzają do ewidencji dane, o których mowa w § 2 ust. 1 pkt 1 i pkt 2 lit. d."
+            }
+          ],
+          "text": "Osoby uprawnione, o których mowa w art. 27b ust. 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Osoby uprawnione, o których mowa w art. 27b ust. 1 pkt 1–4 i 9 ustawy, wprowadzają do ewidencji również dane i informacje, o których mowa w § 2 ust. 2 pkt 1 i 6–25, w przypadku pozyskania tych danych w toku kontroli lub czynności, o których mowa w art. 27a ust. 2 pkt 1 lit. d ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "068de7be7213058433e1f69274b737e49545144d503fd2df423141659a016242",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane, o których mowa w § 2 ust. 1 pkt 2 lit. b i c oraz ust. 2 pkt 2–5, są pozyskiwane automatycznie przez system teleinformatyczny obsługujący ewidencję. W przypadku braku możliwości pozyskania automatycznie tych danych, dane te są wprowadzane przez osoby uprawnione, o których mowa w art. 27b ust. 1 pkt 1–4 i 9 ustawy."
+    },
+    {
+      "content_hash": "0661f9735de5810bdb3d5308d5d586ee9b9203c583645d6356ef311b77ab0889",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Rozwoju i Technologii: K. Paszyk"
+    }
+  ],
+  "content_hash": "b2bafea3ac76a2deb0a1dc93c08ac2404177c3c73708bec712251e66fd28cdfe",
   "eli": "DU/2024/1204",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,586 @@
 {
   "address": "WDU20230001180",
-  "articles": [],
-  "content_hash": "5b2ccf64e6800682acfe06acd538efe7880013685494a3d9bd1698503d43ebaa",
+  "articles": [
+    {
+      "content_hash": "d28aa3ce85f4ea6b1371c7239b735ab06b5d03f072e47f450ae11ec0816f0a49",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "medycznych czynności ratunkowych, które mogą być udzielane przez ratownika medycznego samodzielnie lub na zlecenie lekarza;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "świadczeń zdrowotnych innych niż medyczne czynności ratunkowe, które mogą być udzielane przez ratownika medycznego samodzielnie lub na zlecenie lekarza w jednostkach wymienionych w art. 36 pkt 1–5 i 12–15 ustawy z dnia 1 grudnia 2022 r. o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych, z wyłączeniem podmiotów leczniczych będących jednostkami budżetowymi i jednostkami wojskowymi, dla których podmiotem tworzącym jest Minister Obrony Narodowej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowy zakres:"
+    },
+    {
+      "content_hash": "7f22b0ef98418ae17d3360379fcba6d114a90be8aa9b6de6c861f45125220aaa",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Medyczne czynności ratunkowe, które mogą być udzielane przez ratownika medycznego samodzielnie, określa załącznik nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "4f98ad84ee5ca0ad9559680705de85941fdc90d5690f449e5fe47710d17528e0",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Medyczne czynności ratunkowe, które mogą być udzielane przez ratownika medycznego na zlecenie lekarza, określa załącznik nr 2 do rozporządzenia."
+    },
+    {
+      "content_hash": "b65cd7b61370fbb6de4c4bfd00d62efc5856833e0d9f78438417cf476863f7d7",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Świadczenia zdrowotne inne niż medyczne czynności ratunkowe, które mogą być udzielane przez ratownika medycznego samodzielnie, określa załącznik nr 3 do rozporządzenia."
+    },
+    {
+      "content_hash": "8bff6b082ded3ff25eacd85f09f7c21f322f9dc96e80198c77fba12422bfd545",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Świadczenia zdrowotne inne niż medyczne czynności ratunkowe, które mogą być udzielane przez ratownika medycznego na zlecenie lekarza, określa załącznik nr 4 do rozporządzenia."
+    },
+    {
+      "content_hash": "8853cfceadb8182d96f4c886644fc09e9b45ebe4a0c3f0e42af794f6d75836cd",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rurki ustno-gardłowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rurki nosowo-gardłowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przyrządów nadgłośniowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "konikopunkcji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Odsysanie treści z dróg oddechowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Podjęcie tlenoterapii czynnej lub wspomagania oddechu lub sztucznej wentylacji płuc metodami bezprzyrządowymi i przyrządowymi, z użyciem tlenu lub powietrza, w tym z użyciem respiratora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Wykonanie intubacji dotchawiczej w nagłym zatrzymaniu krążenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Wykonanie defibrylacji manualnej na podstawie oceny zapisu EKG lub oceny zapisu kardiomonitora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Wykonanie defibrylacji zautomatyzowanej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Wykonanie przezskórnej elektrostymulacji serca w bradyarytmiach w przypadku pacjentów niestabilnych hemodynamicznie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "Wykonanie kardiowersji w tachyarytmiach w przypadku pacjentów niestabilnych hemodynamicznie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Wykonanie i ocena zapisu EKG.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [],
+          "text": "Monitorowanie czynności układu oddechowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "15",
+          "label": "15.",
+          "points": [],
+          "text": "Monitorowanie czynności układu krążenia metodami nieinwazyjnymi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "16",
+          "label": "16.",
+          "points": [],
+          "text": "Wykonanie kaniulacji żył obwodowych oraz żyły szyjnej zewnętrznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "17",
+          "label": "17.",
+          "points": [],
+          "text": "Wykonanie dojścia doszpikowego przy użyciu gotowego zestawu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "18",
+          "label": "18.",
+          "points": [],
+          "text": "Podawanie produktów leczniczych drogą dożylną, domięśniową, podskórną, doustną, podjęzykową, wziewną, dotchawiczą, doodbytniczą oraz doszpikową.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "19",
+          "label": "19.",
+          "points": [],
+          "text": "Odbarczenie odmy prężnej drogą nakłucia jamy opłucnowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "20",
+          "label": "20.",
+          "points": [],
+          "text": "Oznaczanie parametrów krytycznych z użyciem dostępnego sprzętu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "21",
+          "label": "21.",
+          "points": [],
+          "text": "Opatrywanie ran.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "22",
+          "label": "22.",
+          "points": [],
+          "text": "Tamowanie krwawień zewnętrznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "23",
+          "label": "23.",
+          "points": [],
+          "text": "Unieruchamianie złamań, zwichnięć i skręceń.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "24",
+          "label": "24.",
+          "points": [],
+          "text": "Unieruchamianie kręgosłupa ze szczególnym uwzględnieniem odcinka szyjnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "25",
+          "label": "25.",
+          "points": [],
+          "text": "Przyjęcie porodu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "26",
+          "label": "26.",
+          "points": [],
+          "text": "Wykonanie segregacji medycznej pierwotnej i wtórnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "27",
+          "label": "27.",
+          "points": [],
+          "text": "Przygotowanie pacjenta do transportu i opieka medyczna podczas transportu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "28",
+          "label": "28.",
+          "points": [],
+          "text": "Wykonanie pomiaru temperatury głębokiej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "29",
+          "label": "29.",
+          "points": [],
+          "text": "Podawanie koncentratów czynników krzepnięcia oraz desmopresyny w stanach nagłego zagrożenia zdrowotnego, z zasobów własnych chorego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "30",
+          "label": "30.",
+          "points": [],
+          "text": "Pobieranie materiału z górnych dróg oddechowych od pacjenta oraz wykonywanie testu antygenowego na obecność wirusa SARS-CoV-2 w okresie ogłoszenia stanu epidemii lub stanu zagrożenia epidemicznego wywołanych tym wirusem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "31",
+          "label": "31.",
+          "points": [],
+          "text": "Podawanie produktów leczniczych wymienionych w tabeli. Lp. Nazwa międzynarodowa produktu leczniczego Postać 1 Acidum acetylsalicylicum tabletki 2 Adenosinum roztwór do wstrzykiwań 3 Amiodaroni hydrochloridum roztwór do wstrzykiwań 4 Atropini sulfas roztwór do wstrzykiwań 5 Isosorbidi mononitras tabletki 6 Budesonidum zawiesina do nebulizacji 7 Captoprilum tabletki 8 Clemastinum roztwór do wstrzykiwań 9 Clonazepamum roztwór do wstrzykiwań 10 Clopidogrelum (po teletransmisji EKG i konsultacji z lekarzem oceniają- tabletki cym zapis EKG) 11 Dexamethasoni phosphas roztwór do wstrzykiwań 12 Diazepamum tabletki, roztwór do wstrzykiwań, wlewka doodbytnicza 13 Drotaverini hydrochloridum roztwór do wstrzykiwań 14 Epinephrinum roztwór do wstrzykiwań 15 Fentanylum roztwór do wstrzykiwań 16 Flumazenilum roztwór do wstrzykiwań 17 Furosemidum roztwór do wstrzykiwań 18 Glyceroli trinitras tabletki, aerozol do stosowania podjęzykowego 19 Glucagoni hydrochloridum roztwór do wstrzykiwań 20 Glucosum 5% roztwór do wlewu dożylnego 21 Glucosum 20% roztwór do wstrzykiwań 22 Heparinum natricum roztwór do wstrzykiwań 23 Hydrocortisonum roztwór do wstrzykiwań 24 Hydroxyzinum tabletki, roztwór do wstrzykiwań 25 Ibuprofenum tabletki 26 Ketoprofenum tabletki, roztwór do wstrzykiwań 27 Lidocaini hydrochloridum roztwór do wstrzykiwań, żel 28 Magnesii sulfas roztwór do wstrzykiwań 29 Mannitolum – 15% roztwór do wlewu dożylnego 30 Metamizolum natricum roztwór do wstrzykiwań 31 Metoclopramidum roztwór do wstrzykiwań 32 Metoprololi tartras roztwór do wstrzykiwań 33 Midazolamum roztwór do wstrzykiwań 34 Morphini sulfas roztwór do wstrzykiwań 35 Naloxoni hydrochloridum roztwór do wstrzykiwań 36 Natrii chloridum 0,9% roztwór do wlewu dożylnego 37 Natrii hydrogenocarbonas 8,4% roztwór do wstrzykiwań 38 Papaverini hydrochloridum roztwór do wstrzykiwań 39 Paracetamolum czopki, tabletki, roztwór do wstrzykiwań 40 Płyn fizjologiczny wieloelektrolitowy izotoniczny roztwór do wlewu dożylnego 41 Płyny koloidowe niewymagające pobierania przed iniekcją krwi na grupę roztwór do wlewu dożylnego oraz próby krzyżowej (skrobia hydroksyetylowana, żelatyna modyfikowana) 42 Salbutamolum roztwór do wstrzykiwań, roztwór do nebulizacji 43 Solutio Ringeri/zbilansowany roztwór elektrolitowy roztwór do wlewu dożylnego 44 Thiethylperazinum czopki, roztwór do wstrzykiwań 45 Ticagrelor (po teletransmisji EKG i konsultacji z lekarzem oceniającym za- tabletki pis EKG) 46 Tlen medyczny gaz 47 Urapidilum roztwór do wstrzykiwań MEDYCZNE CZYNNOŚCI RATUNKOWE, KTÓRE MOGĄ BYĆ UDZIELANE PRZEZ RATOWNIKA MEDYCZNEGO NA ZLECENIE LEKARZA",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Medyczne czynności ratunkowe wymienione w załączniku nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wykonanie intubacji dotchawiczej z użyciem środków zwiotczających.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Cewnikowanie pęcherza moczowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zakładanie sondy żołądkowej i płukanie żołądka, po zabezpieczeniu drożności dróg oddechowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Asystowanie przy innych medycznych czynnościach ratunkowych niewymienionych w załączniku nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Podawanie produktów leczniczych. ŚWIADCZENIA ZDROWOTNE INNE NIŻ MEDYCZNE CZYNNOŚCI RATUNKOWE, KTÓRE MOGĄ BYĆ UDZIELANE PRZEZ RATOWNIKA MEDYCZNEGO SAMODZIELNIE",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ocena stanu pacjenta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Układanie pacjenta w pozycji właściwej dla stanu pacjenta lub odniesionych obrażeń.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podjęcie i prowadzenie podstawowej i zaawansowanej resuscytacji krążeniowo-oddechowej zgodnie z aktualną wiedzą medyczną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Bezprzyrządowe przywracanie drożności dróg oddechowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rurki ustno-gardłowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rurki nosowo-gardłowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przyrządów nadgłośniowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "konikopunkcji."
+            }
+          ],
+          "text": "Przyrządowe przywracanie i zabezpieczanie drożności dróg oddechowych z zastosowaniem w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Odsysanie treści z dróg oddechowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Podjęcie tlenoterapii czynnej lub wspomagania oddechu lub sztucznej wentylacji płuc metodami bezprzyrządowymi i przyrządowymi, z użyciem tlenu lub powietrza, w tym z użyciem respiratora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Wykonanie intubacji dotchawiczej w nagłym zatrzymaniu krążenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Wykonanie defibrylacji manualnej na podstawie oceny zapisu EKG lub oceny zapisu kardiomonitora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Wykonanie defibrylacji zautomatyzowanej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Wykonanie i ocena zapisu EKG.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "Monitorowanie czynności układu oddechowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Monitorowanie czynności układu krążenia metodami nieinwazyjnymi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [],
+          "text": "Wykonanie kaniulacji żył obwodowych oraz żyły szyjnej zewnętrznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "15",
+          "label": "15.",
+          "points": [],
+          "text": "Wykonanie dojścia doszpikowego przy użyciu gotowego zestawu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "16",
+          "label": "16.",
+          "points": [],
+          "text": "Podawanie produktów leczniczych drogą dożylną, domięśniową, podskórną, doustną, podjęzykową, wziewną, dotchawiczą, doodbytniczą i wziewną oraz doszpikową.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "17",
+          "label": "17.",
+          "points": [],
+          "text": "Odbarczenie odmy prężnej drogą nakłucia jamy opłucnowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "18",
+          "label": "18.",
+          "points": [],
+          "text": "Oznaczanie parametrów krytycznych z użyciem dostępnego sprzętu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "19",
+          "label": "19.",
+          "points": [],
+          "text": "Pobieranie krwi żylnej i włośniczkowej do badań diagnostycznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "20",
+          "label": "20.",
+          "points": [],
+          "text": "Opatrywanie ran.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "21",
+          "label": "21.",
+          "points": [],
+          "text": "Tamowanie krwawień zewnętrznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "22",
+          "label": "22.",
+          "points": [],
+          "text": "Unieruchamianie złamań, zwichnięć i skręceń.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "23",
+          "label": "23.",
+          "points": [],
+          "text": "Unieruchamianie kręgosłupa ze szczególnym uwzględnieniem odcinka szyjnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "24",
+          "label": "24.",
+          "points": [],
+          "text": "Przyjęcie porodu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "25",
+          "label": "25.",
+          "points": [],
+          "text": "Wykonanie segregacji medycznej pierwotnej i wtórnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "26",
+          "label": "26.",
+          "points": [],
+          "text": "Przygotowanie pacjenta do transportu i opieka medyczna podczas transportu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "27",
+          "label": "27.",
+          "points": [],
+          "text": "Wykonanie pomiaru temperatury głębokiej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "28",
+          "label": "28.",
+          "points": [],
+          "text": "Cewnikowanie pęcherza moczowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "29",
+          "label": "29.",
+          "points": [],
+          "text": "Podawanie produktów leczniczych wymienionych w tabeli w załączniku nr 1 do rozporządzenia. ŚWIADCZENIA ZDROWOTNE INNE NIŻ MEDYCZNE CZYNNOŚCI RATUNKOWE, KTÓRE MOGĄ BYĆ UDZIELANE PRZEZ RATOWNIKA MEDYCZNEGO NA ZLECENIE LEKARZA",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Świadczenia zdrowotne wymienione w załącznikach nr 1–3 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Asystowanie przy drobnych zabiegach chirurgicznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem ogłoszenia. Minister Zdrowia: A. Niedzielski MEDYCZNE CZYNNOŚCI RATUNKOWE, KTÓRE MOGĄ BYĆ UDZIELANE SAMODZIELNIE PRZEZ RATOWNIKA MEDYCZNEGO 1. Ocena stanu pacjenta. 2. Układanie pacjenta w pozycji właściwej dla stanu pacjenta lub odniesionych obrażeń. 3. Podjęcie i prowadzenie podstawowej i zaawansowanej resuscytacji krążeniowo-oddechowej zgodnie z aktualną wiedzą medyczną. 4. Bezprzyrządowe przywracanie drożności dróg oddechowych. 5. Przyrządowe przywracanie i zabezpieczanie drożności dróg oddechowych z zastosowaniem w szczególności:"
+    }
+  ],
+  "content_hash": "a7c28d76b4651afd459f248846c94d668a27f69134f5f64bb661cd179b919fd8",
   "eli": "DU/2023/1180",
   "metadata": {
     "act_type": "Rozporządzenie",
@@ -17,7 +596,7 @@
     "pos": 1180,
     "publisher": "DU",
     "repealed_date": null,
-    "source": "isap-pdf",
+    "source": "pdf",
     "status": "akt posiada tekst jednolity",
     "text_type": null,
     "valid_from": null,
