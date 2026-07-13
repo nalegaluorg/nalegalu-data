@@ -1,7 +1,496 @@
 {
   "address": "WDU20250000978",
-  "articles": [],
-  "content_hash": "0c8a616e7b9bb530e729c7ef7295b5967aa0514d4c1b54e12bdab7c33a8bfed4",
+  "articles": [
+    {
+      "content_hash": "ee65eb12d0a7165adff4f5c66254c75cbe1cdd32555d8607e28b7d3f7bb9e986",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób obliczania składek należnych od poszczególnych kas;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dobór wskaźników określających profil ryzyka kasy i sposób ich wykorzystania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "metody określania profilu ryzyka kasy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zasady stosowania składek minimalnych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zasady oraz tryb dokonywania korekt określonych składek do wysokości łącznej kwoty składek w danym roku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób określania profilu ryzyka kas objętych obowiązkowym systemem gwarantowania depozytów wnoszących składki na fundusz gwarancyjny kas, o którym mowa w art. 272 ust. 2 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, zwanej dalej „ustawą”, i sposób uwzględnienia tego profilu w wyznaczaniu składek na ten fundusz:"
+    },
+    {
+      "content_hash": "35c0aaaa62d2093e1786913dfe758c03ff6fe3479ce13c69dc4e8632a8befd37",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kasie – należy przez to rozumieć spółdzielczą kasę oszczędnościowo-kredytową w rozumieniu ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2025 r. poz. 379 i 820);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "łącznej kwocie składek – należy przez to rozumieć łączną kwotę składek na fundusz gwarancyjny kas na dany rok kalendarzowy, określoną przez Radę Funduszu zgodnie z art. 293 ust. 1 pkt 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "łącznej kwocie składek nadzwyczajnych – należy przez to rozumieć łączną kwotę składek nadzwyczajnych na fundusz gwarancyjny kas, określoną przez Radę Funduszu zgodnie z art. 293 ust. 3 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "metodzie wyznaczania składek – należy przez to rozumieć metodę wyznaczania składek, o których mowa w art. 286 ust. 1 oraz art. 292 ust. 1 ustawy, na obowiązkowy system gwarantowania depozytów w kasach, opracowaną przez Fundusz zgodnie z przepisami rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "składce – należy przez to rozumieć środki należne od kas zgodnie z art. 286 ust. 3 ustawy, w tym środki należne tytułem składek kwartalnych lub tytułem składek nadzwyczajnych, o których mowa w art. 292 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "środkach gwarantowanych – należy przez to rozumieć środki deponenta objęte ochroną gwarancyjną do wysokości, o której mowa w art. 24 ust. 1 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "d0d6a4f682f2c543a240323dfea35d415f79660cf868fa5748c73d2822165fe1",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskaźnik dźwigni;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "współczynnik wypłacalności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wskaźnik rezerwy płynnej do limitu 10 % funduszu oszczędnościowo-pożyczkowego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wskaźnik kredytów ogółem do depozytów ogółem;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wskaźnik jakości kredytów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wskaźnik 20-krotności wymogów kapitałowych do aktywów ogółem;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wskaźnik stopy zwrotu z aktywów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Bankowy Fundusz Gwarancyjny, zwany dalej „Funduszem”, w zakresie oceny profilu ryzyka kasy stosuje następujące wskaźniki ryzyka:"
+    },
+    {
+      "content_hash": "dd5c277d5d19e2de81a1eb1e3892739f19e5c23d2f72ddc46b8c38214cc22ccd",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Suma wag przypisanych wszystkim wskaźnikom ryzyka wynosi 100 %.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskaźnik dźwigni – 15 %;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "współczynnik wypłacalności – 15 %;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wskaźnik rezerwy płynnej do limitu 10 % funduszu oszczędnościowo-pożyczkowego – 15 %;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wskaźnik kredytów ogółem do depozytów ogółem – 15 %;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wskaźnik jakości kredytów – 20 %;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wskaźnik 20-krotności wymogów kapitałowych do aktywów ogółem – 10 %;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wskaźnik stopy zwrotu z aktywów – 10 %."
+            }
+          ],
+          "text": "Fundusz stosuje następujące wagi w odniesieniu do wskaźników ryzyka:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "47924bcfd3f20c4007c36d5a0ea441661ebf96a6f62aeef60a63d95cf4a1ad4f",
+      "key": "4a",
+      "label": "§ 4a.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Szczegółowy sposób obliczania składek należnych od kas określa załącznik do rozporządzenia."
+    },
+    {
+      "content_hash": "66277c2357a9c8ed5b683e96c912d2605736f70bf1a8db03bf804efc3fd9a7b0",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Fundusz stosuje mnożnik dodatkowej korekty ryzyka dla każdej kasy (całkowita waga ryzyka) jako funkcję wskaźników ryzyka, o których mowa w § 3, określoną zgodnie z częścią A pkt 1–4 lub częścią B pkt 1 załącznika do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Składka dla każdej kasy jest ustalana według odpowiedniej metody wyznaczania składek, opracowanej przez Fundusz, zgodnie z częścią A pkt 5 lub częścią B pkt 2 załącznika do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Fundusz określa zakres całkowitej wagi ryzyka jednakowy dla wszystkich kas, przy czym jej dolny zakres mieści się w przedziale od 50 % do 75 %, a górny – w przedziale od 150 % do 200 %.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Fundusz może rozszerzyć zakres całkowitej wagi ryzyka, uwzględniając różnice w zakresie modeli prowadzenia działalności i profilu ryzyka występujących pomiędzy kasami.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "459cdfb19397362755e983a5e478a716eeef896ef4118fe5102ecb10496ce375",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Fundusz może zastosować składki minimalne, niezależne od kwoty środków gwarantowanych zgromadzonych w kasie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jako kwota doliczana do kwoty składki kwartalnej uzależnionej od ryzyka albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jako dolny poziom kwoty składki kwartalnej."
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1, składka minimalna ma zastosowanie do wszystkich kas i jest uwzględniana przy wyliczaniu składki zgodnie z częścią A pkt 5 ppkt 4 załącznika do rozporządzenia:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "dabee017de4ba47fe40ce835c7643eb0ab80af2b1af4c678b50f90035daa3751",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Fundusz określa całkowitą wagę ryzyka kasy na podstawie danych pochodzących z jej ostatniego rocznego zatwierdzonego sprawozdania finansowego, które było dostępne w dniu 31 grudnia roku poprzedzającego rok kalendarzowy, na który są należne składki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Za dane, o których mowa w ust. 1, przyjmuje się dane przekazane zgodnie z przepisami wykonawczymi wydanymi na podstawie art. 62c ust. 4 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych, które były dostępne w dniu 31 grudnia roku poprzedzającego rok kalendarzowy, na który są należne składki.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "546fbb61a367a8e276b18ebccf80ef07d09e30674315e0dcec5c4dd59e5e66c2",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Fundusz przypisuje indywidualne punktowe oceny ryzyka (IRS) wszystkim wskaźnikom dla każdej kasy. Dla każdego wskaźnika ryzyka indywidualne punktowe oceny ryzyka mieszczą się w przedziale między 0 a 100, gdzie 0 oznacza najniższe ryzyko, a 100 – najwyższe ryzyko."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Fundusz przypisuje indywidualne punktowe oceny ryzyka przy użyciu metody skali ruchomej. W metodzie skali ruchomej w odniesieniu do każdej kasy „i” jest obliczana indywidualna punktowa ocena ryzyka IRS , dla każdego wskaźnika ryzyka A , . Każdy wskaźnik ma zdefiniowaną górną i dolną granicę a i b . W przypadku gdy wyższa wartość wskaźnika wskazuje na podmiot większego ryzyka i wskaźnik przyjmuje wartość powyżej górnej granicy, IRS , przyjmuje wartość równą 100. W przypadku gdy wartość wskaźnika znajduje się poniżej dolnej granicy, IRS , przyjmuje wartość 0. W przypadku gdy wartość wskaźnika znajduje się pomiędzy zdefiniowanymi granicami, IRS , przyjmuje wartość z przedziału (0, 100). W przypadku każdego wskaźnika ryzyka A , jego wartość będzie odpowiadała punktacji wyjściowej (IRS , ): 100 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝐴𝐴 > 𝑎𝑎 0 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝐴𝐴 < 𝑏𝑏 𝐼𝐼𝐼𝐼𝐼𝐼 = 𝐴𝐴 −𝑏𝑏 × 100, 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝑏𝑏 ≤ 𝐴𝐴 ≤ 𝑎𝑎 gdzie: { 𝑎𝑎 −𝑏𝑏 j = 1…n, n – liczba stosowanych wskaźników ryzyka. W przypadku gdy niższa wartość wskaźnika wskazuje na podmiot większego ryzyka, a wskaźnik znajduje się poniżej dolnej granicy, IRS , przyjmuje wartość równą 100. W przypadku gdy wartość wskaźnika kształtuje się powyżej górnej granicy, IRS , przyjmuje wartość 0. W przypadku gdy wartość wskaźnika znajduje się pomiędzy zdefiniowanymi granicami, IRS , przyjmuje wartość z przedziału (0, 100). W przypadku każdego wskaźnika ryzyka A , jego wartość będzie odpowiadała punktacji wyjściowej (IRS , ): 0 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝐴𝐴 > 𝑎𝑎 100 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝐴𝐴 < 𝑏𝑏 𝐼𝐼𝐼𝐼𝐼𝐼 = 𝑎𝑎 −𝐴𝐴 gdzie: × 100, 𝑗𝑗𝑗𝑗ż𝑗𝑗𝑒𝑒𝑒𝑒 𝑏𝑏 ≤ 𝐴𝐴 ≤ 𝑎𝑎 { 𝑎𝑎 −𝑏𝑏 j = 1…n, n – liczba stosowanych wskaźników ryzyka."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Obliczenie całkowitej oceny punktowej ryzyka (ARS) dla każdej kasy Ocena ARS jest ważoną sumą wszystkich punktowych ocen ryzyka kasy obliczaną według wzoru: 𝐴𝐴𝐼𝐼𝐼𝐼 = ∑𝐼𝐼𝐼𝐼 ×𝐼𝐼𝐼𝐼𝐼𝐼 gdzie: IWj = waga j-tej oceny, . ∑ 𝐼𝐼𝐼𝐼 = 100 %",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przypisanie każdej kasie całkowitej wagi ryzyka (ARW) Fundusz przypisuje kasom ich całkowite wagi ryzyka (ARW) na podstawie ich całkowitych ocen punktowych ryzyka (ARS) przy użyciu metody skali ruchomej. W metodzie skali ruchomej ARS jest przeliczana na całkowitą wagę ryzyka (ARW ) na podstawie wzoru funkcji wykładniczej. ARW związana z ARS ma charakter wykładniczy, z górną i dolną granicą  i , określonymi przez Fundusz zgodnie z § 5 ust. 3 i 4 rozporządzenia. Przeliczenie ARS na ARW metodą funkcji wykładniczej jest dokonywane według wzoru: . 𝐴𝐴𝐴𝐴𝐴𝐴 = 𝛽𝛽 ×( )",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Składki kwartalne na fundusz gwarancyjny kas wnoszone przez poszczególne kasy są obliczane według wzoru: C (t) = CR(t) × ARW × CD (t-1) × μ gdzie: C (t) = składka kwartalna kasy „i” w kwartale t, CR(t) = stawka (taka sama dla wszystkich kas w danym kwartale), ARW = całkowita waga ryzyka dla kasy „i”, CD (t-1) = środki gwarantowane zgromadzone w kasie „i” na koniec kwartału t-1, μ = współczynnik korekty (taki sam dla wszystkich kas w danym kwartale)."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Stawka jest określana jako iloraz jednej czwartej łącznej kwoty składek (CL) i sumy środków gwarantowanych wszystkich kas: 0,25×𝐶𝐶𝐶𝐶"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Współczynnik korekty (µ) 𝐶𝐶𝐴𝐴(𝑡𝑡) jest wyznaczany = ∑ 𝐶𝐶𝐶𝐶 (𝑡𝑡−1) według wzoru: ∑ 𝐶𝐶𝐶𝐶 (𝑡𝑡−1)"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w przypadku gdy składka minimalna jest uwzględniana jako kwota doliczona do kwoty składki kwartalnej uzależnionej od ryzyka – według wzoru: 0,25×𝐶𝐶𝐶𝐶−𝑛𝑛 ×𝑀𝑀𝐶𝐶 gdzie: 𝐶𝐶 (t) = 𝑀𝑀𝐶𝐶 +( × 𝐴𝐴𝐴𝐴𝐴𝐴 × 𝐶𝐶𝐶𝐶 (𝑡𝑡−1) × µ) ∑ 𝐶𝐶𝐶𝐶 (𝑡𝑡−1) C (t) = składka kwartalna kasy „i” w kwartale t w przypadku stosowania składek minimalnych, n = liczba kas, MC = składka minimalna,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w przypadku gdy składka minimalna jest uwzględniana jako dolny poziom kwoty składki kwartalnej: − kasy, w przypadku których kwota składki minimalnej jest wyższa niż kwota wyznaczona zgodnie z ppkt 1, wnoszą składkę w wysokości odpowiadającej składce minimalnej, − kwoty składek pozostałych kas są wyznaczane zgodnie z ppkt 1, przy czym stawka oraz współczynnik korekty są wyznaczane wyłącznie z uwzględnieniem całkowitych wag ryzyka i środków gwarantowanych tych kas, a podziałowi podlega ¼ łącznej kwoty składek pomniejszona o sumę składek kas wnoszących składki w kwocie minimalnej."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Jeżeli Fundusz dopuści μ wnoszenie = ∑ 𝐴𝐴𝐴𝐴𝐴𝐴 składek × 𝐶𝐶𝐶𝐶 (𝑡𝑡−1) minimalnych, o których mowa w § 6 rozporządzenia, składki kwartalne są wyznaczane w jeden z dwóch sposobów: B. SZCZEGÓŁOWY SPOSÓB OBLICZANIA SKŁADEK NADZWYCZAJNYCH NALEŻNYCH OD KAS"
+            }
+          ],
+          "text": "Obliczenie składek uzależnionych od ryzyka dla każdej kasy",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przypisanie każdej kasie całkowitej wagi ryzyka (ARW) Przypisanie każdej kasie całkowitej wagi ryzyka ARW następuje zgodnie z częścią A pkt 1–4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Składki nadzwyczajne na fundusz gwarancyjny kas wnoszone przez kasę są obliczane według wzoru: CN (t) = CR × ARW × CD (t-1) × μ gdzie: CN (t) = składka nadzwyczajna kasy „i”, CR = stawka (taka sama dla wszystkich kas), ARW = całkowita waga ryzyka dla kasy „i”, CD (t-1) = środki gwarantowane zgromadzone w kasie „i” na koniec kwartału t-1, μ = współczynnik korekty (taki sam dla wszystkich kas)."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Stawka jest określana jako iloraz łącznej kwoty składek nadzwyczajnych (CLN) i sumy środków gwarantowanych wszystkich kas: 𝐶𝐶𝐶𝐶𝐶𝐶"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Współczynnik korekty (µ) jest 𝐶𝐶𝐶𝐶 wyznaczany = ∑ 𝐶𝐶𝐶𝐶 (𝑡𝑡−1) według wzoru: ∑ 𝐶𝐶𝐶𝐶 (𝑡𝑡−1) μ = ∑ 𝐴𝐴𝐶𝐶𝐴𝐴 × 𝐶𝐶𝐶𝐶 (𝑡𝑡−1)"
+            }
+          ],
+          "text": "Obliczenie składek uzależnionych od ryzyka dla każdej kasy",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia . Załącznik do rozporządzenia Ministra Finansów z dnia 6 grudnia 2023 r. (Dz. U. poz. …) SZCZEGÓŁOWY SZCZEGÓŁOWY SPOSÓB SPOSÓB OBLICZANIA OBLICZANIA SKŁADEK SKŁADEK NALEŻNYCH NALEŻNYCH OD KAS OD KAS A. SZCZEGÓŁOWY SPOSÓB OBLICZANIA SKŁADEK KWARTALNYCH NALEŻNYCH OD KAS 1. Obliczanie wartości wskaźników ryzyka, o których mowa w § 3 rozporządzenia Nazwa wskaźnika Wzór/opis Znak Wskaźnik dźwigni (-) Fundusze własne Wyższa wartość – fundusze własne, Aktywa o których ogółem mowa oznacza niższe ryzyko w art. 24 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych – aktywa ogółem – suma aktywów określana zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863) Współczynnik Współczynnik wypłacalności, o którym (-) wypłacalności mowa w przepisach wydanych na podstawie Wyższa wartość art. 24 ust. 6 ustawy z dnia 5 listopada oznacza niższe ryzyko 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych Wskaźnik rezerwy (-) płynnej do limitu Rezerwa płynna Wyższa wartość 10 % funduszu Limit 10 % funduszu oznacza niższe ryzyko Wskaźnik oszczędnościowo‑pożyczkowego rezerwy płynnej do limitu 10 % oszczędnościowofunduszu oszczędnościowo-pożyczkowego, -pożyczkowego o którym mowa w art. 38 ust. 1 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych Wskaźnik kredytów (+) ogółem do depozytów Kredyty ogółem Wyższy wskaźnik ogółem – kredyty ogółem Depozyty – kredyty ogółem i pożyczki oznacza wyższe ryzyko członkowskie wykazane w sprawozdaniu sporządzonym zgodnie z przepisami wydanymi na podstawie art. 62c ust. 4 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych w wartości bilansowej brutto – depozyty ogółem – depozyty członkowskie wykazane w sprawozdaniu sporządzonym zgodnie z przepisami wydanymi na podstawie art. 62c ust. 4 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych w wartości bilansowej Wskaźnik (+) jakości kredytów Kredyty zagrożone Wyższa wartość kredyty zagrożone Kredyty – kredyty ogółem i pożyczki oznacza wyższe ryzyko członkowskie przeterminowane powyżej 3 miesięcy w wartości bilansowej brutto Wskaźnik 20-krotności (+) wymogów kapitałowych 20‑krotność wymogów kapitałowych Wyższa wartość do aktywów ogółem licznik wskaźnika Aktywa – suma ogółem wymogów oznacza wyższe ryzyko kapitałowych z tytułu ryzyka kredytowego, ryzyka operacyjnego oraz ryzyka walutowego, obliczanych zgodnie z przepisami wydanymi na podstawie art. 24 ust. 6 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych, pomnożona przez 20 Wskaźnik (+)/(-) stopy zwrotu z aktywów Wynik netto Wartości ujemne (ROA) wynik netto – Aktywa zysk albo ogółem strata netto oznaczają wyższe wykazane w sprawozdaniu sporządzonym ryzyko, przy czym zbyt zgodnie z przepisami wydanymi na wysokie wartości mogą podstawie art. 62c ust. 4 ustawy z dnia również wskazywać na 5 listopada 2009 r. o spółdzielczych kasach zwiększone ryzyko oszczędnościowo-kredytowych 2. Przypisanie indywidualnych punktowych ocen ryzyka (IRS) wszystkim wskaźnikom dla każdej kasy"
+    }
+  ],
+  "content_hash": "44bbfcd7cefe4158a4607733851e0eab8a41f3cc90a7a44186b8f6514d33397b",
   "eli": "DU/2025/978",
   "metadata": {
     "act_type": "Obwieszczenie",

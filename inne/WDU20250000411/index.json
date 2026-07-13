@@ -1,7 +1,279 @@
 {
   "address": "WDU20250000411",
-  "articles": [],
-  "content_hash": "438867f94d2cad1a7903ae08f21daa8232199ebb72ffd2f99fa97d54dde758d5",
+  "articles": [
+    {
+      "content_hash": "c006860ff229f647de356dba023b182229d8f3fcbe3106dfeb8b5288653b5472",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób wykorzystywania Krajowego Systemu Informatycznego do spraw Systemu Wjazdu/Wyjazdu, zwanego dalej „KSI EES”, jako krajowego interfejsu Systemu Wjazdu/Wyjazdu, zwanego dalej „EES”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "warunki techniczne przetwarzania danych EES przez KSI EES."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "9ebfa59ac4a4027d4e4f73aa38616131afb948304242b2d612e23fbd68a50588",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "brzegowym urządzeniu sieciowym – należy przez to rozumieć urządzenie typu firewall pełniące funkcję urządzenia dostępowego do KSI EES, terminujące tunel VPN IPsec;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "certyfikacie – należy przez to rozumieć elektroniczne zaświadczenie, zapewniające poufność przesyłanych danych oraz bezpieczeństwo procesu uwierzytelniania użytkownika instytucjonalnego, będące elementem Infrastruktury Klucza Publicznego (PKI), czyli kryptosystemu, w którego skład wchodzą urzędy certyfikacyjne, urzędy rejestracyjne, użytkownicy certyfikatów (subskrybenci), oprogramowanie i sprzęt, wydane zgodnie z obowiązującą w Straży Granicznej Polityką Certyfikacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "TLS (Transport Layer Security) – należy przez to rozumieć protokół służący do szyfrowania transmisji danych w sieci;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "VPN (Virtual Private Network) – należy przez to rozumieć wirtualną sieć prywatną jako sieć przekazu danych korzystającą z publicznej infrastruktury telekomunikacyjnej, która dzięki stosowaniu protokołów tunelowania i procedur bezpieczeństwa zachowuje poufność danych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wydzielonej sieci teleinformatycznej – należy przez to rozumieć niepubliczną sieć telekomunikacyjną, która dzięki zastosowaniu rozwiązań sprzętowych lub programowych zapewnia możliwość logicznej separacji od powszechnie dostępnej infrastruktury telekomunikacyjnej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "certyfikacie X.509 – należy przez to rozumieć standard opisujący sposób użycia asymetrycznych algorytmów kryptograficznych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "325550284a71c2d558753dcaefe35560495ebe02d9b60b5e0409f29c4c02f91b",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku użytkownika indywidualnego – przez aplikację WWW EES lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku użytkownika końcowego – przez system teleinformatyczny użytkownika instytucjonalnego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "KSI EES wykorzystuje się jako krajowy interfejs EES przez zapewnienie połączenia:"
+    },
+    {
+      "content_hash": "3fff8db01f0ca17fca139fe1368628bce64c5a92fd575cdce39283079f00bad0",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapewnienie bezpieczeństwa własnej sieci teleinformatycznej podłączonej do KSI EES;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewnienie połączenia z KSI EES za pośrednictwem wydzielonej sieci teleinformatycznej z wykorzystaniem protokołu https oraz VPN;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykorzystanie protokołu TLS i certyfikatu X.509 w celu zabezpieczenia dostępu do KSI EES;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "certyfikatu dla brzegowego urządzenia sieciowego wydawanego przez Centralny Organ Techniczny KSI EES,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "parametrów konfiguracji brzegowego urządzenia sieciowego określanych przez Centralny Organ Techniczny KSI EES."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "uzyskanie:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Warunki techniczne przetwarzania danych EES obejmują:"
+    },
+    {
+      "content_hash": "fcfa0e951c6537720e29ef7d2abe195dc0f6651f615a40e5d4ae45a84b7b48ab",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Warunki techniczne przetwarzania danych EES przez użytkownika indywidualnego obejmują dodatkowo uwierzytelnienie się w KSI EES spersonalizowanym identyfikatorem użytkownika indywidualnego oraz hasłem, wydanymi zgodnie z art. 17 ust. 5 ustawy z dnia 18 października 2024 r. o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/ Wyjazdu, zwanej dalej „ustawą”."
+    },
+    {
+      "content_hash": "a4e5395f28c63eb8f631ee84eccfe3afb0ef718b0fd75a4c93fd9035a717e150",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uzyskanie certyfikatu uwierzytelniającego zgodnie z przepisami wydanymi na podstawie art. 17 ust. 18 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewnienie uwierzytelnienia użytkownika końcowego we własnym systemie teleinformatycznym i przetwarzania przez niego danych EES na podstawie przydzielonych uprawnień;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "indywidualny identyfikator użytkownika końcowego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę i godzinę dokonania czynności,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dane, których dotyczyła czynność,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "określenie rodzaju czynności wykonanej za pośrednictwem KSI EES,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "w przypadku czynności polegającej na dokonaniu wpisu – niepowtarzalny identyfikator wpisu danych EES nadany przez KSI EES."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewnienie odnotowywania przez własny system teleinformatyczny informacji obejmujących:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Warunki techniczne przetwarzania danych EES przez użytkownika instytucjonalnego obejmują dodatkowo:"
+    },
+    {
+      "content_hash": "f48b6404601f4b910dfddfef5e13ad19da89f4cff7929490d0a8814b481b113c",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem określonym w decyzji Komisji Europejskiej, zgodnie z art. 66 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/2226 z dnia 30 listopada 2017 r. ustanawiającego system wjazdu/wyjazdu (EES) w celu rejestrowania danych dotyczących wjazdu i wyjazdu obywateli państw trzecich przekraczających granice zewnętrzne państw członkowskich i danych dotyczących odmowy wjazdu w odniesieniu do takich obywateli oraz określającego warunki dostępu do EES na potrzeby ochrony porządku publicznego i zmieniającego konwencję wykonawczą do układu z Schengen i rozporządzenia (WE) nr 767/2008 i (UE) nr 1077/2011 (Dz. Urz. UE L 327 z 09.12.2017, str. 20, z późn. zm. ). Minister Spraw Wewnętrznych i Administracji: wz. T. Szymański"
+    }
+  ],
+  "content_hash": "c84969cdef45c43f398cf9168e591eab9a34c060e4d2ea6227a50704e6a5e0e0",
   "eli": "DU/2025/411",
   "metadata": {
     "act_type": "Rozporządzenie",

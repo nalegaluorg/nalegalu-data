@@ -1,7 +1,485 @@
 {
   "address": "WDU20240000995",
-  "articles": [],
-  "content_hash": "52901ba67277a0127c35fe3dde8ad0c69a45ef1ed2124b5cad24cc8f8bd7c104",
+  "articles": [
+    {
+      "content_hash": "f35572b4b737e10d309ad1fa59108a16f552cdba0c4fca9705a5040ca70ebdf7",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób przeprowadzenia sprzedaży ruchomości w drodze licytacji elektronicznej oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób wykorzystania systemu teleinformatycznego obsługującego licytację elektroniczną do czynności, o których mowa w art. 879 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "57447f85c50ce3612a4e51e295a207992554ead3a88c5b981f1c53ba7bf86dbd",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "systemie teleinformatycznym – rozumie się przez to system teleinformatyczny obsługujący licytację elektroniczną;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "użytkowniku – rozumie się przez to osobę fizyczną posiadającą konto w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "operatorze – rozumie się przez to Krajową Radę Komorniczą;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "komorniku – rozumie się przez to komornika i asesora komorniczego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "aktach sprawy – rozumie się przez to zbiór dokumentów dotyczących licytacji elektronicznej utrwalonych wyłącznie w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "loginie – rozumie się przez to niepowtarzalne i przyporządkowane do użytkownika dane wykorzystywane przez użytkownika do uwierzytelnienia w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "haśle – rozumie się przez to poufne dane wykorzystywane przez użytkownika do uwierzytelnienia w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "uwierzytelnieniu – rozumie się przez to proces elektroniczny, który umożliwia identyfikację elektroniczną użytkownika w systemie teleinformatycznym, przy czym proces ten może nastąpić także przy wykorzystaniu węzła krajowego, o którym mowa w art. 21a ust. 2 ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 422);"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "koncie – rozumie się przez to zbiór danych określających użytkownika wraz z zasobami systemu teleinformatycznego przyporządkowanymi do tego użytkownika."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "1607f0b7ab21747fb168b26c176ef013455a5a7d9525b13f9292ba94921b5e7b",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Licytacja elektroniczna jest dostępna w systemie teleinformatycznym wyłącznie dla komornika oraz użytkowników biorących w niej udział.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Obwieszczenie o licytacji elektronicznej udostępnia się za pośrednictwem strony internetowej operatora. Zapoznanie się z obwieszczeniem nie wymaga uwierzytelnienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1431eaa7dc33a1de99e0ddedd0aefb27bb432cc49a79f6c9fc8d3144abff0135",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imiona i nazwisko wnioskodawcy, numer PESEL, o ile został mu nadany, a w przypadku osoby nieposiadającej numeru PESEL – serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, w którym wydano ten dokument;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres poczty elektronicznej oraz adres do korespondencji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wskazanie hasła umożliwiającego uwierzytelnienie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wskazanie adresu poczty elektronicznej lub numeru telefonu komórkowego, na które mają być wysyłane powiadomienia o zamieszczeniu pisma, o ile wnioskodawca chce otrzymywać takie powiadomienia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "oświadczenie wnioskodawcy, że dane, o których mowa w pkt 1 i 2, są prawdziwe oraz że zapoznał się z pouczeniem co do sposobu i skutków doręczeń dokonywanych zgodnie z § 9a."
+            }
+          ],
+          "text": "Konto zakłada się w systemie teleinformatycznym po złożeniu wniosku o założenie konta użytkownika. Wniosek ten zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek o założenie konta użytkownika składa się za pośrednictwem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Osoba nieposiadająca numeru PESEL składa wniosek za pośrednictwem wybranego komornika sądowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Warunki dotyczące hasła, o którym mowa w ust. 1 pkt 3, w szczególności liczba, rodzaj i wielkość znaków, są udostępniane przed złożeniem wniosku o założenie konta użytkownika za pośrednictwem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Imiona, nazwisko oraz numer PESEL podlegają automatycznej weryfikacji w rejestrze PESEL.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W razie negatywnego wyniku weryfikacji zawiadamia się osobę składającą wniosek o odmowie założenia konta. W zawiadomieniu podaje się przyczynę tej odmowy i poucza o możliwości złożenia ponownego wniosku za pośrednictwem wybranego komornika sądowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W przypadkach, o których mowa w ust. 3 i 6, komornik zakłada osobie składającej wniosek konto w systemie teleinformatycznym, po przeprowadzeniu weryfikacji jej tożsamości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Osobę składającą wniosek zawiadamia się o założeniu konta w systemie teleinformatycznym; w zawiadomieniu podaje się login.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Zawiadomienia, o których mowa w ust. 6 i 8, doręcza się wnioskodawcy na podany, we wniosku, adres poczty elektronicznej lub numer telefonu komórkowego wnioskodawcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Użytkownik ma obowiązek niezwłocznie aktualizować dane, o których mowa w ust. 1 pkt 1, o czym należy pouczyć użytkownika w zawiadomieniu o założeniu konta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Użytkownik jest uprawniony do zmiany hasła za pośrednictwem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ac69be725c6d1a7fa2624502e2a8689f9765dd1665a081f1c43c04cafac71da5",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Konto użytkownika jest udostępniane wyłącznie po uwierzytelnieniu, które następuje za pomocą loginu i hasła."
+    },
+    {
+      "content_hash": "ac4bd32a38c7fac2566ebd62ff89d36cd0d51043d42658a85d991db12bd4ee68",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Użytkownik może brać udział w nieograniczonej liczbie licytacji za pośrednictwem konta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W razie braku uwierzytelnienia użytkownika w okresie roku, jego konto w systemie teleinformatycznym może być usunięte, o czym należy pouczyć użytkownika w zawiadomieniu o założeniu konta.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c51ccb356f7ff3bcd180d6e59b1eac02736c84c4f2c9e7b56e76e3ff71032e9d",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Użytkownik zgłasza przystąpienie do przetargu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Użytkownik, wraz z przystąpieniem do przetargu, składa oświadczenie, że nie zachodzą wobec niego podstawy do wyłączenia od udziału w przetargu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W momencie zgłoszenia przez użytkownika przystąpienia do przetargu dochodzi do przypisania użytkownikowi unikalnego identyfikatora licytanta.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "fa7069360505238faf9cf9693e57424582aeae6cd7433e5f2b284d1529377dc2",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Użytkownik będący pełnomocnikiem, przedstawicielem ustawowym albo osobą uprawnioną do działania w imieniu osoby prawnej albo innej jednostki organizacyjnej posiadającej zdolność prawną, przystępując do przetargu, oświadcza, że występuje w imieniu osoby trzeciej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oświadczenie, o którym mowa w ust. 1, składa się za pośrednictwem systemu teleinformatycznego. Do oświadczenia załącza się w systemie teleinformatycznym utrwalone w postaci elektronicznej kopie dokumentów potwierdzających uprawnienie do występowania w imieniu osoby trzeciej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Komornik potwierdza w systemie teleinformatycznym uprawnienia pełnomocnika, przedstawiciela ustawowego albo osoby uprawnionej do działania w imieniu osoby prawnej albo innej jednostki organizacyjnej posiadającej zdolność prawną.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e52e57fe3bc8c199c6192bfb0e6ae7653bb7a80cebd6bf5f4fdddb2d906d0d6f",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "a8023c9882a8889fbb4e7da950cf664b9a55f4cf3f50f5a66cef86a72376d524",
+      "key": "9a",
+      "label": "§ 9a.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wezwanie do uzupełnienia danych, złożenia rękojmi lub przedłożenia dokumentów oraz zawiadomienie o odmowie dopuszczenia do przetargu uważa się za doręczone z dniem zamieszczenia ich w systemie teleinformatycznym. Powiadomienie o zamieszczeniu wezwania lub zawiadomienia doręcza się wnioskodawcy na podany przez niego adres poczty elektronicznej lub numer telefonu komórkowego, o których mowa w § 4 ust. 1 pkt 4."
+    },
+    {
+      "content_hash": "1d035d603d11457ae24cf40f1363cd868894eedbb341f944802aa38406dbd56f",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uwierzytelnienia się na koncie użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "utworzenia oświadczenia o postąpieniu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zatwierdzenia oświadczenia o postąpieniu."
+            }
+          ],
+          "text": "Dokonanie postąpienia wymaga:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Niezwłocznie po dokonaniu postąpienia w aktach sprawy jest automatycznie umieszczane potwierdzenie dokonania postąpienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W trakcie licytacji w systemie teleinformatycznym ujawnia się licytantom najwyższą aktualną cenę i unikalny identyfikator licytanta, który ją ofiaruje, oraz czas pozostały do zakończenia licytacji. Każdemu postąpieniu przypisuje się inny numer porządkowy. Dane osobowe licytanta przed zakończeniem licytacji są ujawniane wyłącznie komornikowi sądowemu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "873a4b0671eea94bfb03a82f649903205c435480775e47c2d3e5d83eb95184ed",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zakończenie licytacji elektronicznej następuje automatycznie w chwili wskazanej w obwieszczeniu o licytacji, a jeżeli doszło do jej automatycznego odroczenia, z momentem wskazanym w art. 879 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W chwili zakończenia licytacji następuje automatyczne ustalenie licytanta, który zaofiarował najwyższą cenę.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "36baf2792fe8d613d45a79867e4df533b73d4e03f0d9f12eb105b2d937fce74f",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wniosek o dokonanie wyboru przedsiębiorcy albo przedsiębiorstwa, o których mowa w art. 879 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, może być złożony przez wierzyciela będącego użytkownikiem."
+    },
+    {
+      "content_hash": "4fac774370d68820198e250e342acdd1ae9bd338833f6c485e4352732593639a",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Komornik ogłasza za pośrednictwem systemu teleinformatycznego o zamiarze dokonania czynności, o których mowa w art. 879 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Użytkownik składa ofertę nabycia ruchomości za pośrednictwem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do złożenia oferty, o której mowa w ust. 1, stosuje się odpowiednio przepis § 10 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "96e3b161064e8315b8defc1ff66dfdc4a784408cb9470bb81b8630300774ab63",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 marca 2017 r."
+    }
+  ],
+  "content_hash": "3be3b43aa96b531757082fc216c7a0ece36531dff7ac30d91d43f5de31b25055",
   "eli": "DU/2024/995",
   "metadata": {
     "act_type": "Obwieszczenie",

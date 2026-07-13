@@ -1,7 +1,515 @@
 {
   "address": "WDU20180000491",
-  "articles": [],
-  "content_hash": "3dd3e69d4d33e7e29a7a9fb4481197fcb0da43d94b39369fac848f8a2cc7343d",
+  "articles": [
+    {
+      "content_hash": "7756f58ca71b921a8cfd6b01ef75778f265b9a92be1bc596d537703a4f0d4562",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wzór i szczegółowy zakres informacji uzyskiwanej z systemu teleinformatycznego ministra właściwego do spraw finansów publicznych, o której mowa w art. 213 § 1a ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego, zwanej dalej „kodeksem”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób postępowania w celu uzyskania informacji, o której mowa w art. 213 § 1a kodeksu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "efa763241f37c0ba4b53955a73f24035e9d83fb3f5c45c91ba071ab124a39e05",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawa – ustawę z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2017 r. poz. 570);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacja – informację z systemu teleinformatycznego ministra właściwego do spraw finansów publicznych, o której mowa w art. 213 § 1a kodeksu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "system – system teleinformatyczny ministra właściwego do spraw finansów publicznych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "podmiot publiczny – podmiot publiczny, w rozumieniu ustawy, będący jednostką organizacyjną prokuratury lub sądem, prowadzący lub nadzorujący postępowanie karne;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pismo ogólne – formularz na platformie ePUAP do tworzenia pism w postaci elektronicznej, wnoszonych za pomocą elektronicznej skrzynki podawczej lub doręczanych za potwierdzeniem doręczenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Określenia użyte w rozporządzeniu oznaczają:"
+    },
+    {
+      "content_hash": "bbbe21b14f4d3ea8ce94e4a944b011eeed92f6a5fa26cef97f4b97845aa49f48",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "za pośrednictwem elektronicznej aplikacji dostępowej udostępnionej przez Ministra Sprawiedliwości i Prokuratora Generalnego, zwanej dalej „aplikacją dostępowąˮ;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "za pośrednictwem elektronicznej platformy usług administracji publicznej w rozumieniu ustawy, zwanej dalej „platformą ePUAP”."
+            }
+          ],
+          "text": "W toku postępowania karnego podmiot publiczny uzyskuje informację z systemu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Uzyskanie informacji z systemu w sposób, o którym mowa w ust. 1 pkt 1, następuje bezpośrednio z systemu przy użyciu aplikacji dostępowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Uzyskanie informacji z systemu w sposób, o którym mowa w ust. 1 pkt 2, może nastąpić tylko wówczas, gdy podmiot publiczny nie ma dostępu do tego systemu za pośrednictwem aplikacji dostępowej, z zastrzeżeniem § 4 ust. 2 i § 6.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c0f374ea32eb0f8a360cbe6ed6e4391f51413a15dac7095c696a7a253a070b13",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pierwsze imię;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwisko;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer PESEL;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rok podatkowy będący ostatnim okresem rozliczeniowym, za który dane określone w § 5 ust. 1 pkt 2 znajdują się w systemie."
+            }
+          ],
+          "text": "Podmiot publiczny wysyła żądanie pobrania informacji o dochodach osoby z systemu przy użyciu aplikacji dostępowej, które obejmuje następujące dane:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli w postępowaniu karnym nie ustalono którejkolwiek z wymaganych danych dotyczących oskarżonego, o których mowa w ust. 1 pkt 1–3, informację uzyskuje się w sposób wskazany w § 3 ust. 1 pkt 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "278770a4579273e004f793ac8e027c7603b1375cb4b36630ede050904c631c2d",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "status odpowiedzi, który stanowi odpowiednią cyfrę zawierającą zakodowaną informację o zidentyfikowaniu osoby i udostępnieniu danych, nieznalezieniu osoby objętej żądaniem, braku deklaracji podatkowych za podany okres, znalezieniu niezatwierdzonej deklaracji, wydaniu decyzji wymiarowej, nieobsługiwaniu roku objętego żądaniem przez usługę, złożeniu przez podatnika więcej niż jednej deklaracji tego samego typu w jednym okresie lub rozliczaniu się osoby wspólnie z małżonkiem;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dochodzie oskarżonego, w tym dochodzie jego małoletniego dziecka, który oskarżony wykazał w zeznaniu rocznym PIT-36,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "składkach na ubezpieczenia społeczne,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "należnym podatku,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "kodzie formularza."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane o:"
+            }
+          ],
+          "text": "Po weryfikacji i przyjęciu żądania pobrania informacji o dochodach na aplikację dostępową z systemu jest przekazywana informacja, która obejmuje następujące pozycje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzór informacji uzyskiwanej w sposób, o którym mowa w § 3 ust. 1 pkt 1, określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W wypadku nieotrzymania żądanych danych uznaje się, że w uzyskanej informacji stwierdza się brak dostępu w systemie do danych o dochodach oskarżonego. W takim wypadku nie ponawia się żądania i stosuje przepis § 11.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0170c338d638a3ff7d43a38408343001df619fa1bdc83f8a257f72bd838cd714",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Jeżeli po weryfikacji i przyjęciu żądania pobrania informacji o dochodach na elektroniczną aplikację dostępową otrzymano komunikat o błędzie w żądaniu, podmiot publiczny niezwłocznie wysyła poprawione żądanie. Jeżeli treść komunikatu nie pozwala na ustalenie rodzaju błędu lub podmiot publiczny nie posiada danych pozwalających na usunięcie błędu albo ponownie otrzymano komunikat o błędzie, informację uzyskuje się w sposób, o którym mowa w § 3 ust. 1 pkt 2."
+    },
+    {
+      "content_hash": "840587afc8dab5b1b9b2a59db6cb8cd01e39e5d54f27fc2382b5e087f9c63267",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zapytanie o udzielenie informacji oraz uzyskiwanie informacji z systemu za pośrednictwem platformy ePUAP następuje przy wykorzystaniu elektronicznych skrzynek podawczych podmiotu publicznego i naczelnika właściwego urzędu skarbowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Identyfikacja na podstawie profilu zaufanego jest dopuszczalna tylko w wypadku nieposiadania kwalifikowanego certyfikatu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3e36eba80ab45aa2ae73809661a73cb41eef1040482251c530f14ec781df3a66",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "naczelnika urzędu skarbowego właściwego ze względu na ostatnie miejsce zamieszkania oskarżonego ustalone w postępowaniu karnym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Naczelnika Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, jeżeli w postępowaniu karnym nie ustalono miejsca zamieszkania oskarżonego na terenie Polski."
+            }
+          ],
+          "text": "Podmiot publiczny zwraca się przy wykorzystaniu pisma ogólnego z zapytaniem o udzielenie informacji z systemu w sposób, o którym mowa w § 3 ust. 1 pkt 2, do:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imiona i nazwisko oskarżonego oraz poprzednio używane przez niego nazwiska lub imiona;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "imiona rodziców oskarżonego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "datę i miejsce urodzenia oskarżonego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ostatnie miejsce zamieszkania oskarżonego ustalone w postępowaniu karnym albo informację, że nie ustalono miejsca zamieszkania oskarżonego na terenie Polski;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer PESEL lub NIP oskarżonego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sygnaturę akt sprawy oraz nazwę organu prowadzącego postępowanie karne;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "imię i nazwisko oraz stanowisko służbowe zwracającego się z zapytaniem o udzielenie informacji."
+            }
+          ],
+          "text": "Do pisma ogólnego załącza się zapytanie o udzielenie informacji w formacie DOC lub DOCX, obejmujące następujące dane:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli podmiot publiczny stosuje kwalifikowany certyfikat, pismo ogólne kierujące zapytanie o udzielenie informacji opatruje się podpisem elektronicznym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Jeżeli niektóre z danych określonych w ust. 2 nie zostały ustalone w postępowaniu karnym, zaznacza się to w zapytaniu o udzielenie informacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "30fd3154b009959afca818206db97a128e8b41f926dd3e2efad70390aed7bc5a",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Naczelnik urzędu skarbowego udziela informacji z systemu za pośrednictwem platformy ePUAP niezwłocznie, nie później jednak niż w terminie 7 dni od wpłynięcia zapytania, wypełniając otrzymany załącznik w formacie DOC lub DOCX, który zapisuje się w formacie PDF i przesyła do podmiotu publicznego, który wystąpił z zapytaniem o udzielenie informacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W razie niemożności udzielenia informacji w terminie, o którym mowa w ust. 1, naczelnik urzędu skarbowego, przed upływem tego terminu, wskazuje przyczynę opóźnienia oraz przewidywany termin udzielenia informacji, w sposób określony w § 7 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "22a1f489092556408f2c55b6589a00950e548ad47bacd2577043287b2977355e",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dochodzie oskarżonego lub jego przychodzie objętym zryczałtowanym podatkiem dochodowym, z wyłączeniem przychodów objętych zryczałtowanym podatkiem dochodowym w formie karty podatkowej,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tym, czy oskarżony osiąga przychody objęte zryczałtowanym podatkiem dochodowym w formie karty podatkowej,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "należnych składkach na ubezpieczenia społeczne,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "należnym podatku dochodowym od osób fizycznych lub należnym ryczałcie od przychodów ewidencjonowanych,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "prowadzonych i zakończonych postępowaniach podatkowych – za ostatni okres rozliczeniowy tego podatku, za który te dane znajdują się w systemie, a jeżeli okres rozliczeniowy jest krótszy niż 12 miesięcy – za okresy rozliczeniowe obejmujące ostatnie 12 miesięcy, za które te dane znajdują się w systemie."
+            }
+          ],
+          "text": "Informacja uzyskana z systemu za pośrednictwem platformy ePUAP obejmuje dane o:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzór informacji uzyskiwanej w sposób, o którym mowa w § 3 ust. 1 pkt 2, określa załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli osoba, której dotyczy zapytanie, nie figuruje w systemie lub nie wskazano wystarczających danych pozwalających na ustalenie osoby, której dotyczy zapytanie o udzielenie informacji, naczelnik urzędu skarbowego zaznacza ten fakt w przekazywanej informacji. W takim przypadku uznaje się, że uzyskana informacja nie zawiera danych o dochodach oskarżonego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2a3df39d2caf91027118bfa1098b96bc41a67c02f8d2675f4d136c7704915d39",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot publiczny sporządza wydruk informacji uzyskanej w sposób określony w § 3 ust. 1. Za zgodność z treścią informacji wydruk potwierdza sędzia lub prokurator.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wydruk załącza się lub przekazuje do materiałów postępowania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ee1cb8744c316e05711b96c8085076439abaf3a8d1fccff02894080dc7967101",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 lipca 2015 r."
+    }
+  ],
+  "content_hash": "17f225d7a41de545873d2ac7f4859a0d0d7e68fb7b2d5d11c375a799a06a5855",
   "eli": "DU/2018/491",
   "metadata": {
     "act_type": "Obwieszczenie",

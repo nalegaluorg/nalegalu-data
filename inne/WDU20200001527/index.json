@@ -1,7 +1,356 @@
 {
   "address": "WDU20200001527",
-  "articles": [],
-  "content_hash": "51408044db7cdb0150d28c258e3b389aca5eb2f214188820e18940894bdebccc",
+  "articles": [
+    {
+      "content_hash": "8893fe0de36f4769bfc50ed57df1a392bccda223daffa7550ce867ea0a22ac5c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób i tryb współpracy dyrektora Rządowego Centrum Bezpieczeństwa, zwanego dalej „Centrum”, z operatorem ruchomej publicznej sieci telekomunikacyjnej, w rozumieniu przepisów ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne (Dz. U. z 2019 r. poz. 2460 oraz z 2020 r. poz. 374, 695 i 875), zwanym dalej „operatorem”, w celu powiadamiania użytkowników końcowych o zagrożeniu, które może skutkować wystąpieniem sytuacji kryzysowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "niezbędne elementy komunikatu, o którym mowa w art. 21a ust. 3 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym, zwanego dalej „komunikatem”, oraz sposób jego przekazywania użytkownikom końcowym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "de6270e7f568b61513b203428f2512908b164b79045284628fa7375f30f50c7a",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyrektor Centrum przekazuje operatorowi dane teleadresowe punktu kontaktowego Centrum.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Operator przekazuje dyrektorowi Centrum dane teleadresowe punktu kontaktowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "eb83b05339f3432b2ced976e6565318be89de475975eab7b411739cd47303ad5",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyrektor Centrum sporządza komunikat, z wykorzystaniem podstawowego zestawu znaków, zgodnie z normą GSM7-bit, w języku polskim, bez znaków diakrytycznych, o długości nieprzekraczającej 306 znaków.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Na potrzeby użytkowników końcowych przebywających na terytorium Rzeczypospolitej Polskiej korzystających z roamingu międzynarodowego operatorów komunikat jest sporządzany w języku angielskim.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określenie rodzaju zagrożenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zalecenia dla wszystkich lub określonych grup użytkowników końcowych na zagrożonym obszarze;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "inne informacje niezbędne w zależności od rodzaju zagrożenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wyrażenie „ALERT RCB” w przypadku, o którym mowa w ust. 5 pkt 2 i 3."
+            }
+          ],
+          "text": "Treść komunikatu obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Komunikat opatruje się identyfikatorem nadawcy, który operator uwzględnia przy wysyłaniu komunikatu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyrażenie „ALERT RCB” w przypadku komunikatu przeznaczonego do wysłania lub wysyłania użytkownikom końcowym przebywającym na terytorium Rzeczypospolitej Polskiej, wyposażonym w karty SIM operatorów oraz korzystającym z roamingu krajowego zalogowanym w sieci operatora;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer z puli numerów abonenckich w ruchomej publicznej sieci telekomunikacyjnej w przypadku komunikatu przeznaczonego do wysłania lub wysyłania użytkownikom końcowym przebywającym na terytorium Rzeczypospolitej Polskiej korzystającym z roamingu międzynarodowego operatorów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer kontaktowy do komórki organizacyjnej urzędu obsługującego ministra właściwego do spraw zagranicznych pełniącej całodobowy dyżur w celu zapewnienia przepływu informacji na potrzeby zarządzania kryzysowego w przypadku komunikatu przeznaczonego do wysłania lub wysyłania użytkownikom końcowym przebywającym poza terytorium Rzeczypospolitej Polskiej, wyposażonym w karty SIM operatorów."
+            }
+          ],
+          "text": "Identyfikatorem nadawcy jest:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "fa85a54c46e1add85798de2ef7ec01a19a1c08a4eeab2f78399a6157522e1ece",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na terytorium Rzeczypospolitej Polskiej – z uwzględnieniem identyfikatorów i nazw jednostek podziału terytorialnego kraju, o których mowa w przepisach wydanych na podstawie art. 49 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2020 r. poz. 443 i 1486);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "poza terytorium Rzeczypospolitej Polskiej – z uwzględnieniem kodów nazw państw, o których mowa w normie ITU-T E.212."
+            }
+          ],
+          "text": "Określenie obszaru w żądaniu wysłania komunikatu następuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dyrektor Centrum w przypadku żądania wysłania lub wysyłania komunikatu na terytorium Rzeczypospolitej Polskiej określa obszar przez wskazanie identyfikatora województwa albo identyfikatora powiatu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "351abc7bfd1c125c766b3530291aaef35db96d13e9b4399f968378094cbb5d56",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dyrektor Centrum wskazuje czas ważności komunikatu. Czas ważności komunikatu wskazywany jest w postaci daty i godziny."
+    },
+    {
+      "content_hash": "8e53b7cfa83df1ee0542aa57dbbf2660c83fe5f2ca64beeb45b6be4937dd9d58",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Punkt kontaktowy Centrum przekazuje punktowi kontaktowemu operatora w postaci elektronicznej komunikat wraz z żądaniem jego wysłania lub wysyłania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przekazanie komunikatu wraz z żądaniem jego wysłania lub wysyłania może nastąpić za pośrednictwem oprogramowania interfejsowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Punkt kontaktowy Centrum potwierdza telefonicznie przekazanie komunikatu do punktu kontaktowego operatora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku braku możliwości przekazania komunikatu w postaci elektronicznej komunikat wraz z żądaniem jego wysłania lub wysyłania jest przekazywany w postaci papierowej bezpośrednio punktowi kontaktowemu operatora.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "78afcb959c96d2b27f2c85184c40129c00316b5cca1f66297d96a0de38699707",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Komunikat jest wysyłany przez operatora użytkownikom końcowym w postaci krótkiej wiadomości tekstowej (sms). Użytkownikom końcowym przebywającym na terytorium Rzeczypospolitej Polskiej korzystającym z roamingu międzynarodowego operatorów komunikat jest wysyłany wyłącznie w języku angielskim.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Ustalenie kraju sieci macierzystej użytkowników końcowych korzystających z roamingu operatorów odbywa się z uwzględnieniem kodów nazw państw, o których mowa w normie ITU-T E.212.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6922cb0fdb9985fe445595245869ee727654a31246f923b5b7af2f9501b60993",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zasady niezbędnego rozszerzenia wskazanego obszaru lub zjawiska niechcianego roamingu przygranicznego w Rzeczypospolitej Polskiej w odniesieniu do użytkowników końcowych przebywających na terytorium Rzeczypospolitej Polskiej wyposażonych w karty SIM operatorów oraz użytkowników końcowych przebywających na terytorium Rzeczypospolitej Polskiej korzystających z roamingu operatorów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zjawiska niechcianego roamingu przygranicznego w danym państwie w przypadku użytkowników końcowych przebywających poza terytorium Rzeczypospolitej Polskiej, wyposażonych w karty SIM operatorów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wysyłanie komunikatu przez operatora odbywa się z uwzględnieniem:"
+    },
+    {
+      "content_hash": "166008da6ec0040084ea93864dffb0a84013538a537a5a8600599bedfe5bb5cf",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dyrektor Centrum może żądać zaprzestania wysłania lub wysyłania komunikatu przez operatora. Przepisy § 6 stosuje się odpowiednio."
+    },
+    {
+      "content_hash": "bcacd05d8bba769f4b09a556e91787e905a7b0189798fe303d0b812894d7b14f",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku gdy obowiązek powiadamiania polega na jednokrotnym wysłaniu komunikatu, operator po wysłaniu komunikatu, za pośrednictwem punktu kontaktowego niezwłocznie przekazuje punktowi kontaktowemu Centrum informację o liczbie kart SIM użytkowników końcowych, do których komunikat został wysłany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy obowiązek powiadamiania polega na wysyłaniu komunikatu przez wskazany przez dyrektora Centrum okres, operator, po zakończeniu tego okresu, za pośrednictwem punktu kontaktowego niezwłocznie przekazuje punktowi kontaktowemu Centrum informację o liczbie kart SIM użytkowników końcowych, do których komunikat był wysłany.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d005fe58f1ba3443234ffbc9cb8a20d4b279896841c4f7c48638f571f847fdd2",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku gdy na obszarze zagrożenia znajdującym się poza terytorium Rzeczypospolitej Polskiej mogą znajdować się użytkownicy końcowi wyposażeni w karty SIM operatorów, dyrektor Centrum może żądać od operatora informacji o liczbie kart SIM użytkowników końcowych, którym komunikat ma być wysłany lub wysyłany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Operator niezwłocznie przekazuje dyrektorowi Centrum informację, o której mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6d168e82ce5103e738c1b6681114c6ea29b4701c08ddbfcc4fdb3201dc49356a",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 8 września 2020 r."
+    }
+  ],
+  "content_hash": "f852628f290431a313d8910e89f96366e74d16e684cf0d5a213eb546c79dafdc",
   "eli": "DU/2020/1527",
   "metadata": {
     "act_type": "Rozporządzenie",

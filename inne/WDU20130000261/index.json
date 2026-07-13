@@ -1,7 +1,180 @@
 {
   "address": "WDU20130000261",
-  "articles": [],
-  "content_hash": "f7cf8e36d1c8d77424ebb211d34b0c3f613324b0ca225207b36bbce147674bf3",
+  "articles": [
+    {
+      "content_hash": "f871e956a4684b99b29024d75d3fe3653be09ac3b3d9f53352b10b434f54bbb9",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowy zakres danych podawanych przez zarządzającego na dokumencie płatniczym w przypadku przekazywania do Zakładu Ubezpieczeń Społecznych 30% sumy składek podstawowych wpłaconych do pracowniczego programu emerytalnego oraz sposób i tryb przeliczania kwoty przekazanych składek na podstawę wymiaru świadczenia, jeżeli emerytura uczestnika lub osoby uprawnionej ma być obliczona od podstawy wymiaru."
+    },
+    {
+      "content_hash": "0c78a175bcc3510efa23cdf2c488e8b1ea6be0f84fb50c31cb28b0fada1b759e",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zarządzającym – należy przez to rozumieć zarządzającego określonego w art. 2 pkt 9 ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych, zwanej dalej „ustawą”, lub likwidatora tego zarządzającego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oddziale Zakładu – należy przez to rozumieć terenową jednostkę organizacyjną Zakładu Ubezpieczeń Społecznych właściwą ze względu na miejsce zamieszkania uczestnika;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "uczestniku – należy przez to rozumieć osobę fizyczną określoną w art. 2 pkt 11 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "kwocie składki – należy przez to rozumieć 30% sumy składek podstawowych wpłaconych do pracowniczego programu emerytalnego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "b31653f91176e99c352ace515dc7138469c3d55536adb4cfd1fcbcda243ad725",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w polu „nazwa odbiorcy” – nazwę oddziału Zakładu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w polu „nr rachunku odbiorcy” – numer rachunku bankowego wskazany przez oddział Zakładu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w polu „kwota” – kwotę składki;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w polu „nr rachunku zleceniodawcy” – numer rachunku bankowego zarządzającego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "w polu „nazwa zleceniodawcy” – nazwę, numer identyfikacji podatkowej (NIP) oraz adres zarządzającego;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko, numer PESEL uczestnika, a jeżeli uczestnikowi nie nadano tego numeru, podaje się serię i numer dowodu osobistego lub paszportu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "identyfikator płatności – PPE."
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "w polu „tytułem”:"
+            }
+          ],
+          "text": "Zarządzający przekazujący do Zakładu Ubezpieczeń Społecznych kwotę składki podaje na dokumencie płatniczym „Polecenie przelewu/wpłata gotówkowa” następujące dane:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Potwierdzoną za zgodność z oryginałem kopię dokumentu płatniczego, o którym mowa w ust. 1, zarządzający przekazuje uczestnikowi listem poleconym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "11ad898356a307938e6ad4927da2f1770491d6117fd3cefed7442705239fba81",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kwotę składki przelicza się przez podzielenie jej przez 19,52%. Uzyskaną kwotę zaokrągla się w górę do pełnych groszy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kwotę składki podlegającą przeliczeniu ustala się na podstawie dokumentu płatniczego, o którym mowa w § 3 ust. 1, dołączonego przez uczestnika do wniosku o emeryturę, której wysokość zgodnie z odrębnymi przepisami obliczana jest od podstawy wymiaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kwotę uzyskaną w wyniku przeliczenia, o którym mowa w ust. 1, uwzględnia się przy ustalaniu podstawy wymiaru emerytury przez doliczenie tej kwoty do podstawy wymiaru składek na ubezpieczenie emerytalne za miesiąc, w którym kwota składki przekazana została do oddziału Zakładu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "aa5b930d304a5efc15a41bf465c55172ec03ce3d1be44b4c7f0e335106e86504",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 czerwca 2004 r."
+    }
+  ],
+  "content_hash": "d8480eb42057dd66cde8dd1dccfab6f2c9872fdc6f84c2cdb413566bc623722a",
   "eli": "DU/2013/261",
   "metadata": {
     "act_type": "Obwieszczenie",

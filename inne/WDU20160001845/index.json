@@ -1,7 +1,275 @@
 {
   "address": "WDU20160001845",
-  "articles": [],
-  "content_hash": "e096e1af3c2db1477c69f37be8ca52fdc797798acc2b8065219d425e4ae4fa2a",
+  "articles": [
+    {
+      "content_hash": "782aeb85c17d4c07442fc9d17656c22de6eab92a8e99092c9860ce9d05a5322f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób tworzenia niepowtarzalnego oznakowania umożliwiającego identyfikację jednostek organizacyjnych publicznej służby krwi, o których mowa w art. 4 ust. 3 pkt 2–4 ustawy z dnia 22 sierpnia 1997 r. o publicznej służbie krwi, zwanych dalej „jednostkami”, dawcy krwi oraz sposób oznaczania krwi i jej składników za pomocą tego oznakowania."
+    },
+    {
+      "content_hash": "6300a00eecf4dd2e9f2b3f345f1a3f251cc37c16cf991f24913e4695b5c76ce3",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Niepowtarzalne oznakowanie umożliwiające identyfikację jednostek, dawcy krwi oraz uzyskanej krwi i jej składników, zwane dalej „niepowtarzalnym oznakowaniem”, jest tworzone przez sukcesywne dodawanie, w miarę wykonywanych czynności i procesów, w określonej kolejności, oznaczeń stanowiących ich odzwierciedlenie."
+    },
+    {
+      "content_hash": "9fd40094f6bb76157345b3a05b1484c72971380cd6dc546fa650f715334985b7",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pięcioznakowego kodu alfanumerycznego, identyfikującego państwo i jednostkę organizacyjną publicznej służby krwi, w której pobrano krew lub jej składniki,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dwuznakowego kodu numerycznego, określającego rok pobrania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "sześciocyfrowego kodu, określającego kolejny numer pobrania w danym roku dla danego miejsca pobrania;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "trzynastoznakowy numer pobranej krwi (numer donacji) składający się z trzech części:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dwucyfrowy kod służący zidentyfikowaniu konkretnej etykiety i ułatwieniu kontroli oraz znak kontrolny, który jest przypisywany automatycznie przez system i służy sprawdzeniu poprawności ręcznie wpisywanego kodu numeru pobrania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "datę pobrania zapisaną w formacie RRRR-MM-DD albo DD-MMM-RRRR;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę preparatyki zapisaną w formacie RRRR-MM-DD albo DD-MMM-RRRR;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rodzaj składnika krwi,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "objętość składnika krwi,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "typ pobrania (donacji),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "informacje dla odbiorcy na temat specyficznego postępowania ze składnikiem krwi i ewentualnie warunków przechowywania;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer i opis krwi lub jej składników, zgodny z międzynarodowym systemem znakowania ISBT 128, uwzględniający:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "grupę krwi ABO i RhD (słownie „RhD + (dodatni)” / „RhD – (ujemny)”);"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "datę ważności, zapisaną w formacie RRRR-MM-DD albo DD-MMM-RRRR, a w przypadku, gdy jest to wymagane, także zapisanie godziny ważności w formacie gg:mm;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "wyniki badań dodatkowych, jeżeli dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "informacje dodatkowe, jeżeli dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "przeznaczenie składnika krwi, jeżeli dotyczy."
+            }
+          ],
+          "text": "Niepowtarzalne oznakowanie obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kod, o którym mowa w ust. 1 pkt 1 lit. a, jest tworzony z uwzględnieniem numeru rejestracji w bazie danych międzynarodowego systemu znakowania ISBT 128.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kody, o których mowa w ust. 1 pkt 1 lit. b i c, są przypisane przez jednostki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Numer, o którym mowa w ust. 1 pkt 1, jest nadawany dawcy krwi lub kandydatowi na dawcę krwi w chwili jego rejestracji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6ca2816de4fe6fb319f457ec2a4835c7fcb71520a3da6ad6ebb490d93db97de6",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "„Pobranie autologiczne przeznaczone dla: .................................................. (imię i nazwisko, data urodzenia lub numer PESEL dawcy/biorcy krwi, nazwa jednostki lub komórki organizacyjnej zakładu podmiotu leczniczego przetaczających krew lub jej składniki)”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku obecności markerów biologicznych czynników chorobotwórczych przenoszonych drogą krwi – widoczną informację „Ryzyko zakażenia”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku pobrania autologicznego niepowtarzalne oznakowanie składnika krwi zawiera dodatkowe informacje umieszczone bezpośrednio pod oznakowaniem grupy krwi ABO i RhD, o których mowa w § 3 ust. 1 pkt 6:"
+    },
+    {
+      "content_hash": "e26d5a841869bda4bc2f5728cab9813490bfea9cc5c7055926cfa408fee19a49",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wszystkie czynności i procesy związane z krwią i jej składnikami w jednostkach wykonuje się z wykorzystaniem niepowtarzalnego oznakowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokumentacja dotycząca dawcy krwi oraz czynności i procesów, o których mowa w ust. 1, zawiera niepowtarzalne oznakowanie, o którym mowa w § 3 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9423cdc6c85dad0053f0c78b8571520350f3b6b8f7edcb3e0edf3805d6359449",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Niepowtarzalne oznakowanie umieszcza się na etykiecie w formie opisowej, z wyjątkiem danej, o której mowa w § 3 ust. 1 pkt 5 lit. c, która jest uwidaczniana na etykiecie tylko w postaci kodu kreskowego lub kodu dwuwymiarowego. Zamieszczenie na etykiecie danych, o których mowa w § 3 ust. 1 pkt 2 i 3, nie jest obowiązkowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane, o których mowa w § 3 ust. 1 pkt 1, pkt 5 lit. a oraz pkt 6–8, są dodatkowo uwidocznione na etykiecie w postaci kodu kreskowego lub kodu dwuwymiarowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Etykieta z naniesionym niepowtarzalnym oznakowaniem musi być trwała i odporna na zniszczenie pod wpływem warunków, w jakich jest przeprowadzane pobieranie, preparatyka, przechowywanie, wydawanie i przetaczanie krwi i jej składników. Etykieta jest naklejana na pojemniku z krwią lub jej składnikiem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "109047f82c1d2772dfd092df7ab63dd7ea5ca462ca67532b579a4b44da66c8af",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: K. Radziwiłł"
+    }
+  ],
+  "content_hash": "3e55596e3d59cae88dcaa31a975247274e0229c3d570a70780e28405547382c9",
   "eli": "DU/2016/1845",
   "metadata": {
     "act_type": "Rozporządzenie",

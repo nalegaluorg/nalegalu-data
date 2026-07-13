@@ -1,7 +1,412 @@
 {
   "address": "WDU20170002419",
-  "articles": [],
-  "content_hash": "9a3e08e46139bad78176c7a7065822bf440b0ed8c103c6f10e2db92fe0a0c3fa",
+  "articles": [
+    {
+      "content_hash": "1e12312170653414c025947d6bc5058794ed31e2b2945b7b5aea0062d0666aa1",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób prowadzenia Centralnego Rejestru Operatorów dla urządzeń, zawierających co najmniej 3 kg substancji kontrolowanych lub co najmniej 5 ton ekwiwalentu CO fluorowanych gazów cieplarnianych, zwanego dalej „Centralnym Rejestrem Operatorów”, o którym mowa w art. 19 ust. 1 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób gromadzenia danych w Centralnym Rejestrze Operatorów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób udostępniania danych gromadzonych w Centralnym Rejestrze Operatorów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób zabezpieczenia danych gromadzonych w Centralnym Rejestrze Operatorów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wzór formularza rejestracyjnego, o którym mowa w art. 14 ust. 6 ustawy, zwanego dalej „formularzem rejestracyjnym”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "466d6f15079061e1fbcdd82adc44eccb21c9742e1aec4ca023af8ca3b1aeebc3",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Centralny Rejestr Operatorów jest prowadzony w systemie teleinformatycznym w rozumieniu art. 3 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2017 r. poz. 570)."
+    },
+    {
+      "content_hash": "47fc8b5fec2a4308d38cc9c5668f6edd1bb9a8eb02ff88053495cc04f89c1308",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "utrzymywanie Centralnego Rejestru Operatorów w stanie gotowości do przyjmowania danych przekazywanych do tego rejestru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "monitorowanie wdrożonych zabezpieczeń Centralnego Rejestru Operatorów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "automatyczne sygnalizowanie w Centralnym Rejestrze Operatorów każdego sporządzenia Karty Urządzenia lub Karty Systemu Ochrony Przeciwpożarowej oraz każdego wpisu dokonanego w tych kartach."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Centralny Rejestr Operatorów jest prowadzony w sposób zapewniający:"
+    },
+    {
+      "content_hash": "a8e90154655430d7c954d1b3397a9e1046c6da05d668796ac3e607da70144d9f",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane, o których mowa w art. 14 ust. 3 ustawy, zawarte w Kartach Urządzenia oraz w Kartach Systemu Ochrony Przeciwpożarowej, są gromadzone automatycznie w Centralnym Rejestrze Operatorów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W celu gromadzenia danych w Centralnym Rejestrze Operatorów, operator urządzenia, o którym mowa w art. 14 ust. 1 ustawy, zwany dalej ,,operatorem urządzenia”, uzyskuje dostęp do Centralnego Rejestru Operatorów po utworzeniu konta na podstawie wypełnionego formularza rejestracyjnego, którego wzór określa załącznik do rozporządzenia. Formularz rejestracyjny jest wypełniany w postaci elektronicznej na stronie internetowej Centralnego Rejestru Operatorów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Osoba wypełniająca formularz rejestracyjny w imieniu operatora urządzenia staje się administratorem konta tego operatora, zwanym dalej „administratorem konta”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy umocowanie do reprezentowania operatora urządzenia przez osobę wypełniającą formularz rejestracyjny nie wynika z informacji zawartych w Krajowym Rejestrze Sądowym (KRS), Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG) lub z informacji dostępnych w Biuletynie Informacji Publicznej na stronie podmiotowej operatora, do formularza tego dołącza się elektroniczną kopię pełnomocnictwa podpisanego zgodnie z zasadami reprezentacji lub innego dokumentu stanowiącego podstawę do podejmowania czynności w imieniu lub na rzecz określonego operatora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Na podstawie danych zawartych w formularzu rejestracyjnym administratorowi konta zostają nadane w Centralnym Rejestrze Operatorów identyfikator (login), którym jest adres poczty elektronicznej administratora konta, i hasło.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Po sprawdzeniu zgodności danych zawartych w formularzu rejestracyjnym z załączonym dokumentem lub informacjami, o których mowa w ust. 4, na adres poczty elektronicznej administratora konta jest przesyłana informacja o dalszej procedurze aktywacji konta. Aktywacja konta następuje po potwierdzeniu otrzymania wiadomości, poprzez otwarcie linku aktywującego konto.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Po aktywacji konta administrator konta może dodawać lub usuwać dostęp do konta jednej lub więcej osobom kontaktowym poprzez dodawanie lub usuwanie osób kontaktowych w Centralnym Rejestrze Operatorów, podając następujące dane osoby kontaktowej: imię i nazwisko, adres poczty elektronicznej oraz numer telefonu komórkowego, a w przypadku jego braku numer telefonu stacjonarnego. Do każdej z Kart Urządzenia oraz Kart Systemu Ochrony Przeciwpożarowej dostęp może być udzielony najwyżej trzem osobom kontaktowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "W przypadku dodawania dostępu do konta, na podany adres poczty elektronicznej osoby kontaktowej, który jest jej identyfikatorem (loginem) w Centralnym Rejestrze Operatorów, jest przesyłane automatycznie generowane hasło dostępu do konta, które wymaga zmiany po pierwszym zalogowaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Uprawnionym do zmiany danych, o których mowa w ust. 7, jest administrator konta oraz osoba kontaktowa w zakresie swoich danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Zmiana administratora konta następuje poprzez aktualizację danych administratora podanych w formularzu rejestracyjnym, z wyjątkiem danych dotyczących adresu operatora urządzenia, oraz przekazanie dokumentu, o którym mowa w ust. 4, w przypadku określonym w tym przepisie. Po sprawdzeniu zgodności zaktualizowanych danych administratora konta z przekazanym dokumentem lub informacjami, o których mowa w ust. 4, na adres poczty elektronicznej nowego administratora konta jest przesyłana informacja o aktywacji jego dostępu do konta. Aktywacja konta następuje po potwierdzeniu otrzymania wiadomości, poprzez otwarcie linku aktywującego konto. Przepis ust. 5 stosuje się.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Zmiana następujących danych operatora urządzenia: nazwy operatora urządzenia oraz adresu miejsca zamieszkania albo adresu siedziby, albo adresu wykonywania działalności gospodarczej następuje poprzez ich aktualizację przez administratora konta w Centralnym Rejestrze Operatorów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "Zamknięcia konta operatora urządzenia dokonuje administrator konta w Centralnym Rejestrze Operatorów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Czynności, o których mowa w ust. 7, 11 i 12, są dokonywane po zalogowaniu się do Centralnego Rejestru Operatorów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [],
+          "text": "W przypadku utraty hasła do konta na stronie logowania do Centralnego Rejestru Operatorów należy podać adres poczty elektronicznej, który jest identyfikatorem (loginem) do konta, do którego utracono dostęp. Na podany adres poczty elektronicznej zostanie wysłana wiadomość zawierająca link umożliwiający zmianę hasła do konta.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "65544e052220c620d9139be76f4651fc77325cd4af6f5b4c3bb10bbb28db8f84",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Osoby wykonujące czynności, o których mowa w art. 14 ust. 3 pkt 4 ustawy, mogą, po uprzednim zgłoszeniu, otrzymywać automatyczne wiadomości wysyłane na ich pocztę elektroniczną z Centralnego Rejestru Operatorów informujące o podaniu przy wpisie do Karty Urządzenia lub Karty Systemu Ochrony Przeciwpożarowej ich numeru certyfikatu dla personelu oraz o numerze identyfikacji podatkowej (NIP), o ile został nadany, danego operatora urządzenia i dacie dokonania wpisu do tych kart.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W zgłoszeniu, o którym mowa w ust. 1, należy podać imię i nazwisko, numer certyfikatu dla personelu oraz adres poczty elektronicznej. Po jego dokonaniu jest przesyłana na adres poczty elektronicznej automatyczna wiadomość, w której należy potwierdzić zgłoszenie albo je anulować, jeżeli nie zostało ono dokonane przez właściciela poczty elektronicznej. Po potwierdzeniu zgłoszenia są wysyłane wiadomości, o których mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Adres poczty elektronicznej można zmienić, ponownie dokonując zgłoszenia. Po jego dokonaniu jest przesyłana na adres poczty elektronicznej automatyczna wiadomość, w której należy potwierdzić zmianę adresu poczty elektronicznej. Wiadomość informująca o zmianie adresu poczty elektronicznej, zawierająca link do anulowania zmiany adresu poczty elektronicznej, jest przesyłana również na wcześniej podany adres poczty elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zgłoszenia są dokonywane na stronie internetowej Centralnego Rejestru Operatorów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "852b175bbb466bd0a7947ec400d92fa0dc45a1ce4788b6d9943eb2dc1dc7d2de",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Administrator konta lub osoby kontaktowe udostępniają dane zawarte w Karcie Urządzenia lub Karcie Systemu Ochrony Przeciwpożarowej danego operatora urządzenia innym osobom w zakresie niezbędnym do dokonania przez te osoby wpisów w tych kartach zgodnie z przepisami ustawy, nie udostępniając jednak tym osobom loginu i hasła.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Administrator konta ma dostęp do danych zawartych we wszystkich Kartach Urządzenia lub Kartach Systemu Ochrony Przeciwpożarowej danego operatora urządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Osoba kontaktowa ma dostęp do danych zawartych w Karcie Urządzenia lub Karcie Systemu Ochrony Przeciwpożarowej sporządzonych przez siebie lub do których dostęp został jej udzielony przez administratora konta, po zalogowaniu się do Centralnego Rejestru Operatorów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Centralny Rejestr Operatorów sygnalizuje automatycznie administratorowi konta i osobie kontaktowej, która ma dostęp do danej Karty Urządzenia lub Karty Systemu Ochrony Przeciwpożarowej, na adresy ich poczty elektronicznej, każde sporządzenie Karty Urządzenia lub Karty Systemu Ochrony Przeciwpożarowej oraz każdy wpis dokonany w tych kartach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Każdy wpis do Karty Urządzenia lub Karty Systemu Ochrony Przeciwpożarowej jest sprawdzany automatycznie pod względem kompletności wprowadzonych danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4a98498a098b2415a238431a2952c411ccfa0830693d3d273e3abd920acfd086",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ochrony przed nieuprawnionym dostępem, w szczególności przez zastosowanie zapory sieciowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ochrony przed oprogramowaniem złośliwym, w szczególności przez zastosowanie oprogramowania antywirusowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewnienia dostępności danych, w szczególności przez automatyczne tworzenie w odstępach nie dłuższych niż 24 godziny kopii informacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zapewnienia poufności danych, w szczególności przez przechowywanie informacji, w tym także loginów i haseł osób mających dostęp do danych, w formie zaszyfrowanej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rozliczalności działań, w szczególności przez odnotowywanie w Centralnym Rejestrze Operatorów każdego zalogowania do Centralnego Rejestru Operatorów z zaznaczeniem dokładnego czasu zalogowania i wylogowania, zbiorów danych, jakie były przeglądane, i danych osoby, która się logowała;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "monitorowania dostępu do Centralnego Rejestru Operatorów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykrywania incydentów,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "podejmowania działań związanych z wyjaśnianiem zaistniałych incydentów,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "przywracania Centralnego Rejestru Operatorów do stanu niezakłóconego funkcjonowania po zaistniałym incydencie."
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "reagowania na incydenty związane z bezpieczeństwem danych, w szczególności mechanizmów:"
+            }
+          ],
+          "text": "Dane gromadzone w Centralnym Rejestrze Operatorów są chronione poprzez zastosowanie mechanizmów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "działaniem osób lub oprogramowania, których celem jest uzyskanie nieuprawnionego dostępu do tego rejestru lub nieuprawniona zmiana zawartości tego rejestru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "utratą danych, wywołaną w szczególności awarią zasilania lub zakłóceniami w sieci zasilającej."
+            }
+          ],
+          "text": "Centralny Rejestr Operatorów jest zabezpieczony w szczególności przed:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9ff77dc745ffda97cc1a320beeba36dff23d4cee4f573918d3624e24e383f349",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 23 grudnia 2017 r. Minister Środowiska: J. Szyszko Załącznik do rozporządzenia grudnia 2017 r. (poz. …) WZÓR WZÓR FORMULARZ REJESTRACYJNY FORMULARZ REJESTRACYJNY (W CENTRALNYM REJESTRZE OPERATORÓW) (W CENTRALNYM REJESTRZE OPERATORÓW) Operator : Osoba fizyczna Osoba prawna, jednostka organizacyjna nieprowadząca niebędąca osobą prawną albo osoba fizyczna działalności prowadząca działalność gospodarczą gospodarczej Nazwa operatora Imię Nazwisko albo operatora operatora Numer identyfikacji podatkowej Adres miejsca zamieszkania albo adres siedziby albo adres wykonywania działalności gospodarczej operatora Ulica Nr domu Nr lokalu Miejscowość Kod pocztowy Województwo Administrator konta Należy zaznaczyć właściwe. Należy podać nazwę operatora albo imię i nazwisko operatora, w zależności od wyboru dokonanego w pozycji ,,Operator”. O ile został nadany. Należy podać „adres miejsca zamieszkania” w przypadku osoby fizycznej nieprowadzącej działalności gospodarczej, „adres siedziby” w przypadku osoby prawnej, jednostki organizacyjnej niebędącej osobą prawną, „adres wykonywania działalności gospodarczej” w przypadku osoby fizycznej prowadzącej działalność gospodarczą. Wybierane z listy: dolnośląskie, kujawsko-pomorskie, lubelskie, lubuskie, łódzkie, małopolskie, mazowieckie, opolskie, podkarpackie, podlaskie, pomorskie, śląskie, świętokrzyskie, warmińsko-mazurskie, wielkopolskie, zachodniopomorskie. Administratorem konta jest osoba wypełniająca formularz. Imię Nazwisko Numer telefonu komórkowego Adres poczty elektronicznej Hasło Elektroniczna kopia pełnomocnictwa W przypadku braku numeru telefonu komórkowego należy podać numer telefonu stacjonarnego. W przypadku gdy jest to wymagane."
+    }
+  ],
+  "content_hash": "d602fe36db4332a2a3e67d98cfd79f1565e9966b0aafceffe0d441f36eb73763",
   "eli": "DU/2017/2419",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,1368 @@
 {
   "address": "WDU20160001225",
-  "articles": [],
-  "content_hash": "ed6f049e6e6e66767f4e394560a4ec5ecbc6f11282bf738e71d286775ba1cb35",
+  "articles": [
+    {
+      "content_hash": "64247604a3c88bb956ca8b839577b2dcbc10bffde73faea23d87facc4e28ac99",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa dane, których podanie jest wymagane do udostępnienia poszczególnych danych z centralnej ewidencji kierowców, zwanej dalej „ewidencją”, oraz szczegółowy zakres udostępnianych danych."
+    },
+    {
+      "content_hash": "1627e3a221083b383b24898bf1a81faaba628632b12f7119113f814efacbd8d2",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "data i miejsce urodzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer ewidencyjny Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), a w przypadku osoby nieposiadającej numeru PESEL – seria, numer i nazwa dokumentu potwierdzającego tożsamość oraz nazwa państwa, które wydało ten dokument;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "adres zamieszkania;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer profilu kandydata na kierowcę i data jego utworzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "oznaczenie podmiotu, który utworzył profil kandydata na kierowcę,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "kategoria, której dotyczy profil kandydata na kierowcę,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "powód wygenerowania profilu kandydata na kierowcę,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wskazanie, czy wniosek dotyczy: – wydania prawa jazdy lub pozwolenia na kierowanie tramwajem, – przywrócenia cofniętego uprawnienia, – wymiany wydanego za granicą prawa jazdy nieokreślonego w konwencjach o ruchu drogowym, – zwrotu zatrzymanego prawa jazdy, – skierowania na kontrolne sprawdzenie kwalifikacji;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "o profilu kandydata na kierowcę:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer ewidencyjny podmiotu przeprowadzającego szkolenie,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer ewidencyjny instruktora przeprowadzającego szkolenie,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer ewidencyjny wykładowcy przeprowadzającego szkolenie,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "data rozpoczęcia i zakończenia szkolenia;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "o szkoleniu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "data przeprowadzenia egzaminu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "rodzaj egzaminu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wynik egzaminu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "nazwa ośrodka egzaminującego (wojewódzkiego ośrodka ruchu drogowego),"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer ewidencyjny egzaminatora przeprowadzającego egzamin;"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "o egzaminie:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rodzaj oraz zakres uzyskanego uprawnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data uzyskania uprawnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data ważności uprawnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "data i przyczyna cofnięcia, data przywrócenia uprawnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "data rozpoczęcia i zakończenia zawieszenia uprawnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "oznaczenie organu dokonującego czynności odnotowania uzyskania, zawieszenia cofnięcia lub przywrócenia uprawnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "o ograniczeniu uprawnienia;"
+                }
+              ],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "o uprawnieniach:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer i data wydania dokumentu stwierdzającego uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "seria i numer blankietu dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oznaczenie organu, który wydał dokument stwierdzający uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "data i przyczyna zatrzymania dokumentu stwierdzającego uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "data i przyczyna wydania decyzji lub postanowienia o zatrzymaniu dokumentu stwierdzającego uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "data wydania decyzji o przedłużeniu zatrzymania dokumentu stwierdzającego uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "data końca okresu zatrzymania dokumentu stwierdzającego uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "data zwrócenia dokumentu stwierdzającego uprawnienie osobie,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "okres zatrzymania – w przypadkach wydania decyzji o zatrzymaniu na z góry określony czas,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "dotyczące zatrzymanego dokumentu stwierdzającego uprawnienie wydanego przez państwo inne niż Rzeczpospolita Polska: – nazwa państwa wydania dokumentu, – oznaczenie organu wydającego dokument stwierdzający uprawnienie, – numer dokumentu stwierdzającego uprawnienie, – seria i numer blankietu dokumentu stwierdzającego uprawnienie, – data wydania oraz data ważności dokumentu stwierdzającego uprawnienie, – rodzaj i zakres uprawnień zawartych w dokumencie, – wymagania lub ograniczenia zamieszczone w dokumencie, – rodzaj dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "data utraty, zniszczenia, odnalezienia dokumentu i ich zgłoszenia,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "przyczyna utraty dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "przyczyna wydania wtórnika dokumentu stwierdzającego uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "data odbioru dokumentu stwierdzającego uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "data zwrócenia dokumentu stwierdzającego uprawnienie do organu wydającego – w przypadku powstania obowiązku jego zwrotu związanego z decyzją o zatrzymaniu dokumentu, postanowieniem o zatrzymaniu dokumentu lub orzeczeniem zakazu prowadzenia pojazdów,"
+                },
+                {
+                  "children": [],
+                  "key": "p",
+                  "kind": "litera",
+                  "label": "p)",
+                  "text": "rodzaj dokumentu stwierdzającego uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "q",
+                  "kind": "litera",
+                  "label": "q)",
+                  "text": "kategorie uprawnień i daty ich ważności,"
+                },
+                {
+                  "children": [],
+                  "key": "r",
+                  "kind": "litera",
+                  "label": "r)",
+                  "text": "wymagania lub ograniczenia zamieszczone w dokumencie stwierdzającym uprawnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "s",
+                  "kind": "litera",
+                  "label": "s)",
+                  "text": "data ważności dokumentu stwierdzającego uprawnienie,"
+                },
+                {
+                  "children": [],
+                  "key": "t",
+                  "kind": "litera",
+                  "label": "t)",
+                  "text": "data unieważnienia dokumentu stwierdzającego uprawnienie i przyczyna unieważnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "u",
+                  "kind": "litera",
+                  "label": "u)",
+                  "text": "informacja o wszczęciu w innym państwie członkowskim Unii Europejskiej postępowania w sprawie wymiany polskiego dokumentu stwierdzającego uprawnienie na krajowy dokument stwierdzający uprawnienie wydane w tym państwie,"
+                },
+                {
+                  "children": [],
+                  "key": "v",
+                  "kind": "litera",
+                  "label": "v)",
+                  "text": "informacje o wymianie w innym państwie członkowskim Unii Europejskiej polskiego dokumentu stwierdzającego uprawnienie na krajowy dokument stwierdzający uprawnienie wydane w tym państwie;"
+                }
+              ],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "o dokumentach stwierdzających uprawnienia lub ich wtórnikach:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "data rozpoczęcia obowiązywania zakazu i data zakończenia obowiązywania zakazu albo informacja o orzeczeniu obowiązywania zakazu dożywotnio,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "okres, na jaki został orzeczony zakaz,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "kategorie uprawnień, w tym uprawnienie do kierowania tramwajem, na które orzeczono zakaz, odpowiednie do rodzaju pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "sposób wykonania zakazu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "data ustanowienia i uchylenia wykonania zakazu z blokadą alkoholową oraz oznaczenie organu, który wydał orzeczenie,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "data zakończenia wykonania zakazu w związku z orzeczeniem o uznaniu środka karnego za wykonany i oznaczenie organu, który wydał orzeczenie,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "oznaczenie organu orzekającego zakaz,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "sygnatura akt sprawy, w ramach której orzeczono zakaz, data uprawomocnienia się orzeczenia oraz data wydania orzeczenia;"
+                }
+              ],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "o zastosowaniu środka karnego w postaci zakazu prowadzenia pojazdów:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "data uprawomocnienia się rozstrzygnięcia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "liczba punktów odpowiadających popełnionym naruszeniom,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nazwa naruszenia przepisów ruchu drogowego – kod, podstawa prawna, rodzaj czynu i oznaczenie wskazujące na czyn przeciwko bezpieczeństwu w komunikacji, data, godzina i miejsce jego popełnienia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "dane pojazdu, którym popełniono naruszenie – rodzaj, marka, model, numer rejestracyjny oraz – w przypadku pojazdów zarejestrowanych za granicą – kraj rejestracji pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "oznaczenie organu, który stwierdził popełnienie wykroczenia albo przestępstwa,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "seria i numer mandatu, data jego wystawienia,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "dane niezbędne do realizacji płatności wynikającej z wystawionego mandatu obejmujące numer konta bankowego, na który należy uiścić należność, oraz nazwę podmiotu, na którego rzecz należy uiścić należność, oraz termin płatności,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "informacja, czy płatność zrealizowano za pośrednictwem systemu teleinformatycznego ewidencji, wysokość nałożonej grzywny oraz termin dokonania płatności – w przypadku naruszenia rozstrzygniętego w postępowaniu mandatowym,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "sygnatura akt sprawy, data wydania orzeczenia, data uprawomocnienia się orzeczenia oraz wysokość nałożonej grzywny – w przypadku naruszenia rozstrzygniętego orzeczeniem w sprawie o naruszenie przepisów w ruchu drogowym,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "łączna liczba punktów przypisanych kierowcy,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "informacja o kierowaniu pojazdem w stanie nietrzeźwości, w stanie po użyciu alkoholu lub środka działającego podobnie do alkoholu;"
+                }
+              ],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "o wykroczeniach lub przestępstwach stanowiących naruszenia przepisów ruchu drogowego i przypisanych im punktach:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zakres i numer zaświadczenia ADR,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data ważności zaświadczenia ADR,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data wydania zaświadczenia ADR,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "oznaczenie podmiotu wydającego zaświadczenie ADR,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "przyczyna wydania zaświadczenia ADR;"
+                }
+              ],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "o zaświadczeniach ADR:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zakres i numer świadectwa kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data wydania świadectwa kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data ważności,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "data przeprowadzenia testu kwalifikacyjnego,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "oznaczenie podmiotu wprowadzającego (wydającego) świadectwo kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "data przekazania do ewidencji świadectwa kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "przyczyna wydania duplikatu świadectwa kwalifikacji zawodowej;"
+                }
+              ],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "o świadectwach kwalifikacji zawodowej potwierdzających uzyskanie kwalifikacji wstępnej, kwalifikacji wstępnej przyspieszonej, kwalifikacji wstępnej uzupełniającej lub kwalifikacji wstępnej uzupełniającej przyspieszonej, o których mowa w art. 39c ust. 1 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2013 r. poz. 1414, z późn. zm. ), oraz o ich wtórnikach:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zakres i numer świadectwa kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data wydania świadectwa kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data ważności świadectwa kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "oznaczenie podmiotu wydającego świadectwo kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "oznaczenie podmiotu wprowadzającego świadectwo kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "data przekazania do ewidencji świadectwa kwalifikacji zawodowej,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "przyczyna wydania wtórnika świadectwa kwalifikacji zawodowej;"
+                }
+              ],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "o świadectwach kwalifikacji zawodowej potwierdzających ukończenie szkolenia okresowego, o których mowa w art. 39e ust. 1 ustawy z dnia 6 września 2001 r. o transporcie drogowym, oraz o ich wtórnikach:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zakres i numer zezwolenia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data wydania zezwolenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data odbioru zezwolenia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "data ważności zezwolenia,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "oznaczenie organu wydającego zezwolenie;"
+                }
+              ],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "o zezwoleniach na kierowanie pojazdami uprzywilejowanymi lub przewożącymi wartości pieniężne albo inne przedmioty wartościowe lub niebezpieczne, o których mowa w ustawie z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (Dz. U. z 2014 r. poz. 1099, z 2015 r. poz. 1505 oraz z 2016 r. poz. 65 i 904):"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zakres orzeczenia obejmujący kategorie uprawnień, co do których stwierdzono istnienie przeciwwskazań do kierowania, oraz ograniczenia uprawnień, numer i data wydania orzeczenia lekarskiego o braku lub istnieniu przeciwwskazań zdrowotnych do kierowania pojazdem, data ponownego badania, data wydania, data doręczenia i przyczyna wydania skierowania na badanie lekarskie, oznaczenie organu wydającego skierowanie na badanie lekarskie, numer ewidencyjny lekarza wydającego orzeczenie,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zakres orzeczenia obejmujący kategorie uprawnień, co do których stwierdzono istnienie przeciwskazań do kierowania, numer i data wydania orzeczenia psychologicznego o braku lub istnieniu przeciwwskazań psychologicznych do kierowania pojazdem, data ważności orzeczenia, data wydania, data doręczenia i przyczyna wydania skierowania na badanie psychologiczne w zakresie psychologii transportu o braku lub istnieniu przeciwwskazań do kierowania pojazdami, nazwa organu wydającego skierowanie na badanie psychologiczne, numer ewidencyjny psychologa wydającego orzeczenie;"
+                }
+              ],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "o orzeczeniach dotyczących przeciwwskazań do kierowania pojazdami:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "data ustanowienia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "termin obowiązywania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data i przyczyna przedłużenia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "oznaczenie organu ustanawiającego lub przedłużającego okres próbny;"
+                }
+              ],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "o okresach próbnych:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "data wydania skierowania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data doręczenia skierowania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "przyczyna wydania skierowania,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "oznaczenie organu kierującego na kursy reedukacyjne,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "data odbycia kursu reedukacyjnego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "rodzaj kursu reedukacyjnego,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "numer zaświadczenia o odbyciu kursu reedukacyjnego,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "numer porządkowy wojewódzkiego ośrodka ruchu drogowego prowadzącego kurs reedukacyjny."
+                }
+              ],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "o skierowaniu na kurs reedukacyjny:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który uwierzytelnił się w systemie teleinformatycznym ewidencji za pomocą profilu zaufanego ePUAP, zwanego dalej „profilem zaufanym”, są udostępniane następujące dane, które dotyczą tego użytkownika:"
+    },
+    {
+      "content_hash": "7cc92fe1806da60aecfa707b330ca9152cf41a9c403170ea4344befa5bea6206",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "data uprawomocnienia się rozstrzygnięcia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczba punktów odpowiadających popełnionym naruszeniom;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwa naruszenia przepisów ruchu drogowego – podstawa prawna, rodzaj czynu, data, godzina i miejsce jego popełnienia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "oznaczenie organu, który stwierdził popełnienie wykroczenia albo przestępstwa;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dane pojazdu, którym popełniono naruszenie – rodzaj, marka, model, numer rejestracyjny oraz – w przypadku pojazdów zarejestrowanych za granicą – kraj rejestracji pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "łączna liczba punktów przypisanych kierowcy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który uwierzytelnił się w systemie teleinformatycznym ewidencji za pomocą profilu zaufanego, są udostępniane następujące dane o wykroczeniach lub przestępstwach, stanowiących naruszenia przepisów ruchu drogowego popełnionych przez tego użytkownika i przypisanych im punktach:"
+    },
+    {
+      "content_hash": "66deb40a9c640bc696a8353fcd053510ffe6df7edb0b02900a32fc6a8898b4d7",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaj oraz zakres uzyskanego uprawnienia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "data ważności uprawnienia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "data ważności dokumentu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "seria i numer blankietu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który uwierzytelnił się w systemie teleinformatycznym ewidencji, podając imię i nazwisko oraz numer blankietu dokumentu stwierdzającego posiadanie uprawnienia do kierowania pojazdem lub tramwajem, są udostępniane następujące dane:"
+    },
+    {
+      "content_hash": "c35a5d7f5fce33ee02b2869a27f3436fa778f526531d7d849a34270d3521e9d5",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer ewidencyjny instruktora;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zakres posiadanych uprawnień instruktora;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacja o liczbie osób przeszkolonych przez instruktora;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacja o średnim czasie, jaki upłynął od zakończenia kursu do przekazania do ewidencji informacji o pozytywnym wyniku egzaminu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "informacja o zdawalności egzaminów przez kursantów przeszkolonych przez instruktora."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który podał w systemie teleinformatycznym ewidencji numer ewidencyjny instruktora, są udostępniane następujące dane:"
+    },
+    {
+      "content_hash": "27d10a6179e34ffe32ade00a7cf38a385a739fae7c1dc6486a73147760e0324d",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa ośrodka szkolenia kierowców lub innej jednostki prowadzącej szkolenie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "siedziba ośrodka szkolenia kierowców lub innej jednostki prowadzącej szkolenie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer ewidencyjny ośrodka szkolenia kierowców lub innej jednostki prowadzącej szkolenie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres szkoleń przeprowadzanych przez ośrodek szkolenia kierowców lub inną jednostkę prowadzącą szkolenie;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "data wpisu do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców lub data wpisu do ewidencji jednostek prowadzących szkolenie;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "liczba przeszkolonych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "liczba szkód lub wypadków spowodowanych przez osoby przeszkolone w ośrodku szkolenia kierowców lub innej jednostce prowadzącej szkolenie;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "statystyki dotyczące liczby wykroczeń popełnianych przez osoby przeszkolone w ośrodku szkolenia kierowców lub innej jednostce prowadzącej szkolenie;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zdawalność egzaminów w danym ośrodku szkolenia kierowców lub innej jednostce prowadzącej szkolenie;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "średni czas, jaki upłynął od zakończenia kursu do przekazania do ewidencji informacji o pozytywnym wyniku egzaminu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który podał w systemie teleinformatycznym ewidencji numer ewidencyjny ośrodka szkolenia kierowców lub innej jednostki prowadzącej szkolenie, są udostępniane następujące informacje:"
+    },
+    {
+      "content_hash": "fe6497cb5a8ea1710fe9fcc3b3d9754d66511217359043cf5f0d1456fbc1faae",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Użytkownik, który uwierzytelnił się w systemie teleinformatycznym ewidencji za pomocą profilu zaufanego, może wyrazić zgodę na udostępnienie swoich danych osobie trzeciej, podając adres poczty elektronicznej tej osoby.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Użytkownik może cofnąć zgodę, o której mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wyrażając zgodę, o której mowa w ust. 1, użytkownik określa okres, w którym dane będą udostępniane osobie trzeciej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaju i numeru dokumentu stwierdzającego uprawnienie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rodzaju oraz zakresu uzyskanego uprawnienia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "daty ważności uprawnienia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "imienia i nazwiska;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numeru ewidencyjnego PESEL, a w przypadku osoby nieposiadającej numeru PESEL – serii, numeru i nazwy dokumentu potwierdzającego tożsamość oraz nazwy państwa, które wydało ten dokument;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "daty uzyskania uprawnienia, a w przypadku jego cofnięcia także daty przywrócenia uprawnienia;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "ograniczeń dotyczących uprawnienia;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zatrzymania dokumentu stwierdzającego uprawnienie oraz jego zwrócenia – datę zatrzymania oraz datę zwrócenia osobie dokumentu stwierdzającego uprawnienie;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "daty wydania decyzji lub postanowienia o zatrzymaniu dokumentu stwierdzającego uprawnienie, a także daty decyzji o przedłużeniu zatrzymania dokumentu stwierdzającego uprawnienie;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "zawieszenia uprawnienia – daty rozpoczęcia i zakończenia zawieszenia uprawnienia;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "daty utraty, zniszczenia, odnalezienia dokumentu i ich zgłoszenia;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "daty unieważnienia dokumentu;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "zastosowania środka karnego w postaci zakazu prowadzenia pojazdów – daty rozpoczęcia zakazu, daty zakończenia zakazu i sposobu wykonania zakazu;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "zakresu i numeru zaświadczenia ADR, daty ważności i daty wydania;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "zakresu, numeru i daty wydania oraz daty ważności świadectwa kwalifikacji zawodowej potwierdzającego uzyskanie kwalifikacji wstępnej, kwalifikacji wstępnej przyspieszonej, kwalifikacji wstępnej uzupełniającej lub kwalifikacji wstępnej uzupełniającej przyspieszonej, o którym mowa w art. 39c ust. 1 ustawy z dnia 6 września 2001 r. o transporcie drogowym;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "zakresu, numeru i daty wydania oraz daty ważności świadectwa kwalifikacji zawodowej potwierdzającego ukończenie szkolenia okresowego, o którym mowa w art. 39e ust. 1 ustawy z dnia 6 września 2001 r. o transporcie drogowym;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "zezwolenia na pojazdy uprzywilejowane i przewożące wartości pieniężne – zakresu, numeru, daty wydania, daty ważności;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "okresów próbnych – daty ustanowienia, terminu obowiązywania, daty i przyczyny przedłużenia."
+            }
+          ],
+          "text": "Wyrażając zgodę, o której mowa w ust. 1, użytkownik określa zakres udostępnianych osobie trzeciej informacji spośród swoich danych dotyczących:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dane, o których mowa w ust. 4 pkt 1 i 2, udostępnia się łącznie z danymi określonymi w ust. 4 pkt 8–13, jeśli wystąpiły zdarzenia, których te dane dotyczą.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Osobie trzeciej, o której mowa w ust. 1, udostępnia się także informacje o zmianach, jakie zaszły w danych, o których mowa w ust. 4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Osoba trzecia, aby uzyskać dostęp do danych udostępnionych przez użytkownika, o którym mowa w ust. 1, uwierzytelnia się w systemie teleinformatycznym ewidencji za pomocą profilu zaufanego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7ab3f774473e7a1083adabc6a058356556672299c999e67b4aae4901cb5846f6",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ważności dokumentu potwierdzającego uprawnienia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ważności badań lekarskich;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "popełnionych naruszeniach w ruchu drogowym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "mandatach karnych i terminach ich płatności;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "końcu okresu próbnego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "terminach związanych z uprawnieniami użytkownika."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który uwierzytelnił się w systemie teleinformatycznym ewidencji za pomocą profilu zaufanego i podał swój adres poczty elektronicznej oraz wyraził zgodę na przesyłanie powiadomień, są przesyłane powiadomienia dotyczące jego danych o:"
+    },
+    {
+      "content_hash": "b2f1412078e8d0d01a57ac97f5f78f57c9a5959bc58b2bf671af65c574661eac",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2017 r., z tym że dane, o których mowa w § 3, udostępnia się od dnia 1 marca 2017 r., dane, o których mowa w § 2 i § 7, udostępnia się od dnia 1 kwietnia 2017 r., a dane, o których mowa w § 5, § 6 i w § 8, udostępnia się od dnia 1 września 2017 r. Minister Cyfryzacji: wz. P. Woźny"
+    }
+  ],
+  "content_hash": "e3d33b987121dc31183d5d4e48e90747f21a4ee503c25af25835f05ac1008748",
   "eli": "DU/2016/1225",
   "metadata": {
     "act_type": "Rozporządzenie",

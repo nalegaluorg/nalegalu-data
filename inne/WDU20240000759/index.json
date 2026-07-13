@@ -1,7 +1,934 @@
 {
   "address": "WDU20240000759",
-  "articles": [],
-  "content_hash": "c9c7d8773d412f99ac6ccefae02442c84abebf51acc6a8df9e50797b27ab76b4",
+  "articles": [
+    {
+      "content_hash": "4a09eae709d24e64be6cc9f9176d50848a4394f90d3cc1ca41176f8781668e80",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szczegółowy tryb ustalania okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby i chorób powstałych w związku ze szczególnymi właściwościami lub warunkami służby w Służbie Więziennej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przełożonych właściwych do ustalania okoliczności i przyczyn wypadków;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "szczegółowe obowiązki przełożonego i funkcjonariusza, który uległ wypadkowi;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób powoływania, skład i tryb postępowania, a także właściwość komisji powypadkowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "tryb zgłaszania i rozpatrywania zastrzeżeń do ustaleń komisji powypadkowej oraz zatwierdzania tych ustaleń;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wzory rejestru wypadków, protokołu powypadkowego oraz innych dokumentów sporządzanych w toku postępowania;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sposób postępowania w przypadku podejrzenia choroby pozostającej w związku z pełnieniem służby, wzory dokumentów stosowanych w postępowaniu oraz podmioty właściwe w tych sprawach;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "sposób dokumentowania chorób pozostających w związku z pełnieniem służby i ich skutków oraz prowadzenia ich rejestru."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "3d4004ffc35ca1a93bd836755efb2e1a4df1a9871056b9c3da2938ab9506cd79",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Kierownikiem jednostki organizacyjnej Służby Więziennej, zwanym dalej „kierownikiem”, jest Dyrektor Generalny Służby Więziennej, zwany dalej „Dyrektorem Generalnym”, Szef Inspektoratu Wewnętrznego Służby Więziennej, zwany dalej „Szefem IWSW”, dyrektor okręgowy, Rektor-Komendant uczelni Służby Więziennej, zwany dalej „Rektorem”, Komendant Centralnego Ośrodka Szkolenia Służby Więziennej, dyrektor zakładu karnego i aresztu śledczego oraz komendant ośrodka szkolenia Służby Więziennej i komendant ośrodka doskonalenia kadr Służby Więziennej."
+    },
+    {
+      "content_hash": "ca98e1958eeb202c1aab6face301bc7a41e56233a596e05e9d795026a972344c",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Szef IWSW, dyrektor zakładu karnego i aresztu śledczego, Rektor, Komendant Centralnego Ośrodka Szkolenia Służby Więziennej, komendant ośrodka szkolenia Służby Więziennej i komendant ośrodka doskonalenia kadr Służby Więziennej – w odniesieniu odpowiednio do zastępców kierowników jednostek organizacyjnych Służby Więziennej, funkcjonariuszy pełniących służbę w tych jednostkach oraz prorektora uczelni Służby Więziennej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dyrektor okręgowy – na terenie jego działania – w odniesieniu do zastępcy dyrektora okręgowego, dyrektora zakładu karnego i aresztu śledczego oraz komendanta ośrodka doskonalenia kadr Służby Więziennej i funkcjonariuszy pełniących służbę w okręgowym inspektoracie Służby Więziennej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Dyrektor Generalny – w odniesieniu do zastępcy Dyrektora Generalnego, dyrektorów okręgowych, Komendanta Centralnego Ośrodka Szkolenia Służby Więziennej, komendanta ośrodka szkolenia Służby Więziennej oraz komendanta ośrodka doskonalenia kadr Służby Więziennej bezpośrednio mu podległego i funkcjonariuszy pełniących służbę w Centralnym Zarządzie Służby Więziennej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Minister Sprawiedliwości – w odniesieniu do Dyrektora Generalnego i Szefa IWSW;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "Senat uczelni Służby Więziennej – w odniesieniu do Rektora."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Przełożonymi właściwymi do ustalania okoliczności i przyczyn wypadków oraz właściwymi do skierowania do komisji lekarskiej są:"
+    },
+    {
+      "content_hash": "2b2a660bbc1efbe8a1bec71f59d8b2dbcacb52ab97ca159253d616accbd1e66f",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Postępowanie w sprawie ustalenia okoliczności i przyczyn wypadku toczy się na wniosek albo z urzędu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W razie niemożności złożenia przez funkcjonariusza, który uległ wypadkowi, zwanego dalej „poszkodowanym”, pisemnego powiadomienia o wypadku kierownik niezwłocznie po wiadomości o wypadku wszczyna z urzędu postępowanie w sprawie ustalenia okoliczności i przyczyn wypadku.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "285cd72f5f1effd215e0fd0fda973c0233ea7497322600a20a9c003bc13621ae",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zabezpiecza miejsce wypadku przed ewentualnymi dalszymi następstwami zdarzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podejmuje działania eliminujące lub ograniczające zagrożenie, w wyniku którego funkcjonariusz uległ wypadkowi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "udziela niezwłocznie pomocy poszkodowanym lub osobom, którym zagraża niebezpieczeństwo."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": "Do czasu ustalenia okoliczności i przyczyn wypadku kierownik podejmuje następujące działania:"
+    },
+    {
+      "content_hash": "5f6dd5ed367251f567ee275eaed5e7b1cd75f16b104de5a1ccb9407132b7fe60",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu ustalenia okoliczności i przyczyn wypadku kierownik powołuje komisję powypadkową, zwaną dalej „komisją”, spośród funkcjonariuszy i pracowników jednostki organizacyjnej Służby Więziennej, zwanej dalej „jednostką organizacyjną”, w której poszkodowany pełni służbę na stałe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kierownik jest obowiązany do udostępnienia informacji i materiałów niezbędnych do ustalenia okoliczności i przyczyn wypadku oraz udzielania wszechstronnej pomocy komisji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "funkcjonariusz Służby Więziennej, zwany dalej „funkcjonariuszem”, lub pracownik, któremu powierzono wykonywanie zadań z zakresu bezpieczeństwa i higieny pracy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "społeczny inspektor pracy lub przedstawiciel funkcjonariuszy i pracowników, posiadający aktualne zaświadczenie o ukończeniu szkolenia w zakresie bezpieczeństwa i higieny pracy, zgodnie z przepisami dotyczącymi szkolenia w dziedzinie bezpieczeństwa i higieny pracy."
+            }
+          ],
+          "text": "W skład komisji wchodzą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W skład komisji nie mogą wchodzić osoby zainteresowane wynikiem działania komisji, zwłaszcza gdy może mieć to wpływ na ich odpowiedzialność, oraz osoby będące świadkami wypadku.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3d3b651fbd88bf0d21fedfcb64da831be865c4ca9af631e6eebd5a74fb5291a6",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokonanie oględzin miejsca wypadku, stanu technicznego maszyn i innych urządzeń, stanu urządzeń ochronnych oraz zbadanie warunków pełnienia służby, a także innych okoliczności, które mogły mieć wpływ na powstanie wypadku lub mają z nim związek;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wysłuchanie wyjaśnień złożonych przez poszkodowanego, jeżeli stan jego zdrowia na to pozwala;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "odebranie informacji, które mogą mieć znaczenie dla ustalenia okoliczności i przyczyn wypadku, uzyskanych od świadków wypadku oraz innych osób;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zapoznanie się z przekazaną przez poszkodowanego, na potrzeby prowadzonego postępowania powypadkowego, dokumentacją medyczną;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zbieranie innych dowodów dotyczących wypadku, uznanych za niezbędne, a w szczególności sporządzanie szkicu lub wykonywanie fotografii miejsc wypadku, zasięganie opinii lekarza oraz w razie potrzeby opinii innych specjalistów lub biegłych, w zakresie niezbędnym do oceny rodzaju i skutków wypadku;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "ustalanie związku wypadku z pełnieniem służby przez poszkodowanego."
+            }
+          ],
+          "text": "Do zadań komisji należy ustalenie czasu, miejsca oraz okoliczności i przyczyn wypadku, a w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Komisja wykorzystuje materiały udostępnione przez organy prowadzące postępowanie karne lub inne postępowanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli wydanie opinii lekarza lub biegłego, o której mowa w ust. 1 pkt 5, wymaga przeprowadzenia badania poszkodowanego, a ten odmawia poddania się temu badaniu lub w inny sposób utrudnia jego przeprowadzenie, lekarz lub biegły ograniczają swoje czynności do możliwych w tej sytuacji, dokonując odpowiedniej adnotacji w opinii.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "protokół wyjaśnień złożonych przez poszkodowanego, którego wzór stanowi załącznik nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "protokół informacji uzyskanych od świadka, którego wzór stanowi załącznik nr 2 do rozporządzenia."
+            }
+          ],
+          "text": "Po dokonaniu czynności, o których mowa w ust. 1, komisja sporządza:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "345880b0301d2bc105aa081a263aa0208d996660c2af4961f57032dd32dea790",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ustalenia okoliczności i przyczyn wypadku, któremu uległ poszkodowany w czasie wykonywania obowiązków służbowych poza stałym miejscem pełnienia służby, dokonuje komisja jednostki organizacyjnej, w której poszkodowany pełni służbę na stałe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Na wniosek przełożonego, o którym mowa w § 3 pkt 1–4, kierownik jednostki, w której miał miejsce wypadek, ustala okoliczności i przyczyny wypadku, a zgromadzoną w toku postępowania dokumentację przesyła przełożonemu właściwemu do ustalania okoliczności i przyczyn wypadków w celu zatwierdzenia w trybie określonym w § 16.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bf1e424490d46642aa03134ed2eed2494e804073c8b664826d2c5baf3396fede",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po ustaleniu okoliczności i przyczyn wypadku komisja, nie później niż w ciągu 14 dni od dnia uzyskania zawiadomienia o wypadku, sporządza protokół ustalenia okoliczności i przyczyn wypadku, zwany dalej „protokołem powypadkowym”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane dotyczące obrażeń ciała doznanych przez poszkodowanego wpisuje się do protokołu powypadkowego na podstawie dokumentacji medycznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy postępowanie powypadkowe nie może być zakończone w terminie określonym w ust. 1, przyczyny opóźnienia podaje się w treści protokołu powypadkowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Komisja sporządza protokół powypadkowy w czterech jednobrzmiących egzemplarzach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Wzór protokołu powypadkowego stanowi załącznik nr 3 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "33672770810477920cd84b5efad5e60cc79824cb7c22aab7ba139ad70fb20e9d",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": "Jeżeli w sprawie wypadku, któremu uległ poszkodowany, są prowadzone postępowanie karne lub inne postępowanie, a wynik postępowania może mieć wpływ na uprawnienia poszkodowanego lub członka jego rodziny do odszkodowania, kierownik, który powołał komisję, może przedłużyć czas prowadzenia postępowania powypadkowego lub zawiesić to postępowanie do chwili zakończenia właściwego postępowania prowadzonego przez organy."
+    },
+    {
+      "content_hash": "1cde7f25b523501fed64fb8802a8960d38940addc8b317ee525023e2b1c4eeb4",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przepis lub rozkaz, które zostały przez poszkodowanego naruszone;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "czy i w jaki sposób przełożeni poszkodowanego zapewnili warunki odpowiadające tym przepisom i czy sprawowali właściwy nadzór nad ich przestrzeganiem, a także czy poszkodowany był przeszkolony w zakresie znajomości tych przepisów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "czy poszkodowany posiadał umiejętności niezbędne do wykonywania czynności związanych z wypadkiem."
+            }
+          ],
+          "text": "W razie ustalenia, że wyłączną przyczyną wypadku było umyślne lub rażąco niedbałe działanie albo zaniechanie poszkodowanego, naruszające obowiązujące przepisy lub rozkazy, należy to szczegółowo uzasadnić oraz wskazać:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W razie ustalenia, że przyczyną wypadku było zachowanie poszkodowanego spowodowane użyciem alkoholu lub środka odurzającego albo uraz lub śmierć poszkodowanego zostały spowodowane przez niego z winy umyślnej, należy to szczegółowo uzasadnić.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Stwierdzenie w protokole powypadkowym, że wypadek nie jest wypadkiem w związku z pełnieniem służby albo że zachodzą okoliczności, które mogą mieć wpływ na prawo poszkodowanego lub członków jego rodziny uprawnionych do świadczeń przysługujących z tytułu wypadku, wymaga wydania szczegółowego uzasadnienia i wskazania dowodów stanowiących podstawę takiego stwierdzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4477c35ded2bc82c54f3dabe09de55e06deab23a5b2d80eab86330a5cd966cef",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Członek komisji ma prawo złożyć do protokołu powypadkowego zdanie odrębne wraz z uzasadnieniem własnego stanowiska.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku rozbieżności stanowisk członków komisji co do okoliczności lub przyczyn wypadku o treści protokołu powypadkowego decyduje kierownik.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5df10ef2a9d16625a5f3f4894714c988fe5df9fadadb41fb0cdc810d411a5274",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jakie przedmioty zostały przez poszkodowanego utracone, czy też uległy zniszczeniu lub uszkodzeniu i w jakim stopniu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stan (stopień zużycia) i przybliżoną wartość tych przedmiotów przed wypadkiem;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w jakich okolicznościach te przedmioty zostały utracone lub zniszczone."
+            }
+          ],
+          "text": "Jeżeli w związku z wypadkiem poszkodowany poniósł szkodę wskutek utraty, całkowitego zniszczenia lub uszkodzenia przedmiotów osobistego użytku albo przedmiotów służących do wykonywania obowiązków służbowych, z wyjątkiem pojazdów samochodowych oraz wartości pieniężnych, komisja ustala i wpisuje do protokołu powypadkowego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Poszkodowany jest obowiązany okazać komisji uszkodzone przedmioty osobistego użytku w celu ustalenia stopnia ich zużycia i uszkodzenia oraz przedstawić inne dowody będące w jego posiadaniu, umożliwiające ustalenie rozmiaru poniesionej szkody.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Do protokołu powypadkowego załącza się opinię rzeczoznawcy, jeżeli jej zasięgnięcie było niezbędne do oceny stopnia zniszczenia lub uszkodzenia przedmiotów osobistego użytku lub z uwagi na okoliczności towarzyszące powstaniu szkody.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "88ba04d34391d6e31bd84a89480bddcd5a71cfd910f61e43f1640571ba14aea8",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Poszkodowany lub członkowie jego rodziny mają prawo zgłaszania uwag i zastrzeżeń do ustaleń zawartych w protokole powypadkowym w terminie 7 dni od dnia zapoznania się z materiałami i treścią protokołu powypadkowego, o czym komisja jest obowiązana ich pouczyć.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Osoby, o których mowa w ust. 1, mają prawo do wglądu w akta sprawy na każdym etapie postępowania oraz do sporządzania z nich notatek i odpisów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "42f7a6d306273a62e54e4992a270541748f331667f9ec218b7e049912a4a0891",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": "Do protokołu powypadkowego dołącza się całość materiałów zebranych w toku postępowania powypadkowego, w szczególności wyjaśnienia złożone przez poszkodowanego, informacje uzyskane od świadków wypadku, pisemne opinie lekarzy, specjalistów, biegłych, szkice lub fotografie miejsc wypadku oraz inne dokumenty wskazujące okoliczności i przyczyny wypadku, a także zdanie odrębne złożone przez członka komisji oraz uwagi i zastrzeżenia, jeżeli zostały złożone przez poszkodowanego lub członków jego rodziny."
+    },
+    {
+      "content_hash": "be5fd8031c55f90e1648d60afd12c11f0c7d01dfb5b2696eb3ff3bee40971537",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Protokół powypadkowy wraz z całością dokumentacji komisja przedstawia niezwłocznie kierownikowi, który zatwierdza protokół nie później niż w terminie 3 dni od dnia upływu terminu określonego w § 14 ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uzna, że okoliczności i przyczyny wypadku nie zostały dostatecznie wyjaśnione;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "do treści protokołu powypadkowego zostały zgłoszone zastrzeżenia przez poszkodowanego lub członków jego rodziny;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "protokół powypadkowy nie odpowiada warunkom określonym w rozporządzeniu."
+            }
+          ],
+          "text": "Kierownik zwraca niezatwierdzony protokół powypadkowy w celu wyjaśnienia i uzupełnienia go przez komisję, jeżeli:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadkach, o których mowa w ust. 2, komisja sporządza, nie później niż w ciągu 7 dni od dnia otrzymania niezatwierdzonego protokołu powypadkowego, nowy protokół powypadkowy, który następnie przedstawia kierownikowi do zatwierdzenia w terminie określonym w ust. 1. Poprzedni protokół powypadkowy dołącza się do materiałów postępowania powypadkowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a4e240f0f07bd80a015638a93edf08a3d498f26db3b539da78022ae3149413b8",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "poszkodowanemu, a jeżeli poszkodowany poniósł śmierć w wypadku – członkowi jego rodziny, za pisemnym potwierdzeniem odbioru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "właściwej komisji lekarskiej podległej ministrowi właściwemu do spraw wewnętrznych i administracji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kierownikowi poszkodowanego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "właściwej komórce kadrowej."
+            }
+          ],
+          "text": "Zatwierdzony protokół powypadkowy przekazuje się po jednym egzemplarzu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli w protokole są zawarte dane stanowiące tajemnicę państwową lub służbową, poszkodowanemu lub osobie uprawnionej doręcza się wyciąg z protokołu z pominięciem tych danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a4c5164b5fc3b32a63597e694c8c8c56f3f768341ff5e437b2a0b3381e3688d6",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": "Kopię protokołu powypadkowego dotyczącego wypadku ze skutkiem śmiertelnym, wypadku ciężkiego lub wypadku zbiorowego, przekazuje się niezwłocznie po zatwierdzeniu przez kierownika do Dyrektora Generalnego oraz do dyrektora okręgowego, na którego terenie działania funkcjonariusz pełni lub pełnił służbę."
+    },
+    {
+      "content_hash": "102dc80c89bf5d8906ae6a8fad864069af489ad1fc12241a8d03dfe8c9f3a3dd",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kierownik jest obowiązany prowadzić rejestr wypadków pozostających w związku z pełnieniem służby, którego wzór stanowi załącznik nr 4 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kierownik jest obowiązany przechowywać protokół powypadkowy wraz z pozostałą dokumentacją powypadkową przez 10 lat od dnia wypadku.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Ustalanie okoliczności i przyczyn wypadków pozostających w związku z pełnieniem służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0d05a0e1b4c6131a3938468c977519115776e8fa92b96ed6c3b69e86cd7de561",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podejrzenie związku choroby ze służbą zgłasza kierownikowi lekarz medycyny pracy Służby Więziennej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "funkcjonariusz oraz funkcjonariusz, którego stosunek służbowy ustał;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "bezpośredni przełożony funkcjonariusza."
+            }
+          ],
+          "text": "Podejrzenie związku choroby ze służbą mogą zgłosić kierownikowi:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zgłoszenie, o którym mowa w ust. 2, następuje za pośrednictwem lekarza służby medycyny pracy na druku, którego wzór stanowi załącznik nr 5 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Ustalanie okoliczności i przyczyny chorób powstałych w związku ze szczególnymi właściwościami lub warunkami służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3834e361b24ac812a33e7bde64868afc1cda7e8fc179a57f8a1f23afdbb5f276",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po przeprowadzeniu badania lekarz medycyny pracy wydaje funkcjonariuszowi lub funkcjonariuszowi, którego stosunek służbowy ustał, zaświadczenie zawierające informację o konieczności skierowania na komisję lekarską podległą ministrowi właściwemu do spraw wewnętrznych w celu rozpoznania i stwierdzenia związku poszczególnych chorób ze służbą lub braku podstaw do takiego rozpoznania i stwierdzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzór zaświadczenia, o którym mowa w ust. 1, stanowi załącznik nr 6 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Ustalanie okoliczności i przyczyny chorób powstałych w związku ze szczególnymi właściwościami lub warunkami służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0ec57bc933a3c5e7e636cf48fc8e15ecd146e1c57f80d479910e814fd81eac0a",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Skierowanie na komisję lekarską funkcjonariuszowi wystawia przełożony, o którym mowa w § 3 pkt 1–4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Skierowanie na komisję lekarską funkcjonariusza, którego stosunek służbowy ustał, wystawia kierownik jednostki, w której funkcjonariusz pełnił służbę przed ustaniem stosunku służbowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Skierowanie na komisję lekarską funkcjonariusza, którego stosunek służbowy ustał, a jednostka organizacyjna, w której pełnił służbę przed ustaniem stosunku służbowego, została zlikwidowana, wystawia kierownik nadrzędnej jednostki organizacyjnej nad tą, w której funkcjonariusz pełnił służbę przed ustaniem stosunku służbowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Ustalanie okoliczności i przyczyny chorób powstałych w związku ze szczególnymi właściwościami lub warunkami służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f65f8ecfaa204652aee7da734b81cddde71a4d8110035e9857225beb96dc0db7",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Ustalanie okoliczności i przyczyny chorób powstałych w związku ze szczególnymi właściwościami lub warunkami służby"
+      ],
+      "text": "Jednostkami orzeczniczymi właściwymi do wydania orzeczenia o rozpoznaniu i stwierdzeniu związku poszczególnych chorób ze służbą lub braku podstaw do rozpoznania i stwierdzenia związku chorób ze służbą, zwanego dalej „orzeczeniem”, są komisje lekarskie podległe ministrowi właściwemu do spraw wewnętrznych."
+    },
+    {
+      "content_hash": "dea61c9cd2514d97f2a1c36b88882002ab78059429576b82af3b9ac5d14c0cae",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Orzeczenie, o którym mowa w § 23, otrzymuje na podstawie odrębnych przepisów przełożony, o którym mowa w § 3 pkt 1–4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kierownik przesyła kopię orzeczenia do właściwej jednostki służby medycyny pracy Służby Więziennej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Ustalanie okoliczności i przyczyny chorób powstałych w związku ze szczególnymi właściwościami lub warunkami służby"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "482c1beb043a91aaf39e9ff3efb086c5ee8ad79738416de926563db4a3033531",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Ustalanie okoliczności i przyczyny chorób powstałych w związku ze szczególnymi właściwościami lub warunkami służby"
+      ],
+      "text": "Podstawowa jednostka służby medycyny pracy Służby Więziennej prowadzi rejestr podejrzeń, rozpoznań i stwierdzeń związku poszczególnych chorób ze służbą, którego wzór stanowi załącznik nr 7 do rozporządzenia."
+    },
+    {
+      "content_hash": "c7a5464f664c0712cf7ef3eb8add5a13e1efad098a4f269d1de58c9a87941b65",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Ustalanie okoliczności i przyczyny chorób powstałych w związku ze szczególnymi właściwościami lub warunkami służby"
+      ],
+      "text": "Podstawowa jednostka służby medycyny pracy Służby Więziennej przesyła informację o podejrzeniu, rozpoznaniu i stwierdzeniu związku poszczególnych chorób ze służbą do Dyrektora Generalnego, sporządzoną według wzoru stanowiącego załącznik nr 8 do rozporządzenia."
+    },
+    {
+      "content_hash": "4104b152b32a64c2dedea6da663912bdf5061d2d4f411004477f34d8a08a5fbe",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Do spraw wszczętych i niezakończonych przed dniem wejścia w życie rozporządzenia stosuje się dotychczasowe przepisy."
+    },
+    {
+      "content_hash": "7f2ff8eb3aa002f20ba83221d966515d1516c30c19d90f54306cf06f2bb875b6",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 13 sierpnia 2010 r."
+    }
+  ],
+  "content_hash": "eb7fb96b75e2f1312913d0d30c0de45556bb8db712316dfb63f2991a2b596cba",
   "eli": "DU/2024/759",
   "metadata": {
     "act_type": "Obwieszczenie",

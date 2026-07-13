@@ -1,7 +1,848 @@
 {
   "address": "WDU20240000353",
-  "articles": [],
-  "content_hash": "689d2604341719c52b36fdfc33f7b220e1211ab2ef3d0cc632e63fd3b745e694",
+  "articles": [
+    {
+      "content_hash": "f0b70922f90fd4870c3363b658c381397bf7dd8ec612d8d580fe3b68991bb11f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tryb przyznawania dotacji, o których mowa w art. 63 ust. 2 pkt 3 ustawy z dnia 21 lutego 2019 r. o Sieci Badawczej Łukasiewicz, zwanej dalej „ustawą”, w tym szczegółowy zakres informacji zawartych we wniosku o ich przyznanie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób ustalania wysokości dotacji, o których mowa w art. 63 ust. 2 pkt 3 ustawy, zwanych dalej „dotacjami”;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "warunki i tryb rozliczania dotacji, w tym szczegółowy zakres informacji zawartych w raporcie rocznym z ich wykorzystania, zwanym dalej „raportem rocznym”, i w raporcie końcowym z ich wykorzystania, zwanym dalej „raportem końcowym”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "4e2a8522a44d92b2d7ac4e0341e468d555355932b9628d67a3933f381e0c5266",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Prezes Centrum Łukasiewicz, zwany dalej „Prezesem”, co najmniej raz w roku, nie później niż do dnia 30 listopada, ogłasza w Biuletynie Informacji Publicznej na stronie podmiotowej Centrum Łukasiewicz nabór wniosków o przyznanie dotacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W ogłoszeniu o naborze wniosków o przyznanie dotacji określa się termin składania tych wniosków i rok, na który jest przyznawana dotacja.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d8d9aa3c529718d939e3c5eb983499612adba158eecce3d112186889833f776d",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "za pośrednictwem systemu teleinformatycznego wskazanego przez Prezesa w Biuletynie Informacji Publicznej na stronie podmiotowej Centrum Łukasiewicz, a jeżeli system ten nie został wskazany – na elektroniczną skrzynkę podawczą Centrum Łukasiewicz albo na adres do doręczeń elektronicznych w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2023 r. poz. 285, 1860 i 2699);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w formie dokumentu elektronicznego opatrzonego kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wniosek o przyznanie dotacji dyrektor instytutu działającego w ramach Sieci Badawczej Łukasiewicz, zwanego dalej „instytutem Sieci”, składa do Prezesa:"
+    },
+    {
+      "content_hash": "adfba87dc17c28e0aafaa564ad342296a9522fc03ae1ee90fbcb4709d86d8d51",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwę,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "adres,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "imię, nazwisko i funkcję osoby wskazanej do kontaktu w postępowaniu o przyznanie dotacji na projekt badawczy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane instytutu Sieci:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tytuł i tematykę projektu badawczego zgodną z 4-letnimi i 10-letnimi strategiami działalności Sieci Badawczej Łukasiewicz, zwanej dalej „Siecią”, oraz z kierunkami jej działalności wyznaczonymi przez Radę Centrum Łukasiewicz;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opis zadań planowanych do realizacji w ramach projektu badawczego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "planowane efekty realizacji projektu badawczego, w tym prognozowane przychody z jego wdrożenia, oraz znaczenie tych efektów dla realizacji celu Sieci, o którym mowa w art. 1 ust. 2 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "okres realizacji projektu badawczego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "koszt realizacji projektu badawczego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wnioskowaną wysokość dotacji na projekt badawczy w poszczególnych latach oraz wskazanie planowanych wydatków na realizację poszczególnych zadań, o których mowa w pkt 3, wraz z uzasadnieniem;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "harmonogram rzeczowo-finansowy realizacji projektu badawczego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "liczbę pracowników, w przeliczeniu na pełny wymiar czasu pracy, zatrudnionych w instytucie Sieci, którzy będą zaangażowani w realizację projektu badawczego;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "informację, czy projekt badawczy będzie współfinansowany z innych środków krajowych lub ze środków pochodzących ze źródeł zagranicznych, niepodlegających zwrotowi, oraz informację o wysokości tych środków."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wniosek o przyznanie dotacji, o której mowa w art. 63 ust. 2 pkt 3 lit. a ustawy, zwanej dalej „dotacją na projekt badawczy”, zawiera:"
+    },
+    {
+      "content_hash": "927114a7c8cc5404e9b33faed4c341dfd648c77264aa8a3b8baa5f0893d13876",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwę,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "adres,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "imię, nazwisko i funkcję osoby wskazanej do kontaktu w postępowaniu o przyznanie dotacji na inwestycję;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane instytutu Sieci:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rodzaj inwestycji określony zgodnie z art. 64 pkt 2 lit. b ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwę i lokalizację inwestycji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "okres realizacji inwestycji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskazanie projektu badawczego, którego realizacji będzie dotyczyła inwestycja, i jego znaczenia dla realizacji celu Sieci, o którym mowa w art. 1 ust. 2 pkt 1 ustawy, oraz dla realizacji działań ujętych w 4-letnich i 10-letnich strategiach działalności Sieci,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "opis zadań planowanych do realizacji w ramach inwestycji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "określenie wkładu inwestycji w rozwój potencjału badawczego instytutu Sieci;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zakres rzeczowy i opis inwestycji, w tym:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wnioskowaną wysokość dotacji na inwestycję w poszczególnych latach oraz wskazanie planowanych wydatków na realizację poszczególnych zadań, o których mowa w pkt 5 lit. b, wraz z uzasadnieniem;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "źródła finansowania inwestycji, w tym informację, czy inwestycja będzie współfinansowana z innych środków krajowych lub ze środków pochodzących ze źródeł zagranicznych, niepodlegających zwrotowi, oraz informację o wysokości tych środków;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "harmonogram rzeczowo-finansowy realizacji inwestycji;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "sposób zagospodarowania infrastruktury planowanej do sfinansowania z dotacji na inwestycję po zakończeniu realizacji projektu badawczego, o którym mowa w pkt 5 lit. a."
+            }
+          ],
+          "text": "Wniosek o przyznanie dotacji, o której mowa w art. 63 ust. 2 pkt 3 lit. b ustawy, zwanej dalej „dotacją na inwestycję”, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do wniosku o przyznanie dotacji na inwestycję, o której mowa w art. 64 pkt 2 lit. b tiret drugie ustawy, dołącza się oświadczenie o rodzaju posiadanego tytułu prawnego do nieruchomości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "003829de063f7a497ba67cac4da01f58c3185d3324e584e3092b68d4c76d7b52",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozpatrzeniu podlegają wnioski o przyznanie dotacji złożone w terminie określonym w ogłoszeniu o ich naborze i spełniające wymagania, o których mowa w § 3 oraz odpowiednio w § 4 albo w § 5. W przypadku złożenia wniosku niespełniającego tych wymagań Prezes wzywa dyrektora instytutu Sieci w sposób, o którym mowa w § 3 pkt 1, do usunięcia braków w terminie 14 dni od dnia otrzymania wezwania, z pouczeniem, że ich nieusunięcie spowoduje pozostawienie wniosku bez rozpoznania."
+    },
+    {
+      "content_hash": "59e8d5bf749d4c21395ed4e97a5334799bf8333e8f7c27bb9f4d3c534e6af086",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wysokość środków finansowych zaplanowanych w budżecie państwa i w rocznym planie finansowym Centrum Łukasiewicz na projekty badawcze realizowane przez instytuty Sieci w roku, na który jest przyznawana dotacja,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "koszt realizacji projektu badawczego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "potencjał wdrożeniowy wyników projektu badawczego ustalany na podstawie planowanych przychodów z jego wdrożenia;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dotacji na projekt badawczy uwzględnia się:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wysokość środków finansowych zaplanowanych w budżecie państwa i w rocznym planie finansowym Centrum Łukasiewicz na inwestycje realizowane przez instytuty Sieci w roku, na który jest przyznawana dotacja,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "koszty realizacji inwestycji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "znaczenie inwestycji dla osiągania celów wskazanych w 4-letnich i 10-letnich strategiach działalności Sieci oraz dla realizacji kierunków działalności Sieci wyznaczonych przez Radę Centrum Łukasiewicz na rok, na który jest przyznawana dotacja."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dotacji na inwestycję uwzględnia się:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Przy ustalaniu wysokości:"
+    },
+    {
+      "content_hash": "9f55bbe090cde8f375f53ccc951e018f1c31f0f43c4f93082ab66056b5480717",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Prezes przekazuje w sposób i w formie, o których mowa w § 3, dyrektorowi instytutu Sieci informację o przyznaniu dotacji i o jej wysokości albo o odmowie przyznania dotacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Prezes może przyznać dotację w wysokości niższej niż wnioskowana. Przed przyznaniem dotacji w wysokości niższej niż wnioskowana Prezes, wskazując proponowaną wysokość dotacji, występuje w sposób i w formie, o których mowa w § 3, do dyrektora instytutu Sieci o informację, czy projekt badawczy albo inwestycja będą mogły zostać zrealizowane mimo przyznania dotacji w wysokości niższej niż wnioskowana.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy projekt badawczy albo inwestycja będą współfinansowane z innych środków krajowych lub ze środków pochodzących ze źródeł zagranicznych, niepodlegających zwrotowi, przed przekazaniem informacji o przyznaniu dotacji i o jej wysokości Prezes wzywa dyrektora instytutu Sieci do złożenia w sposób i w formie, o których mowa w § 3, kopii dokumentów potwierdzających przyznanie tych środków albo przyrzeczenie ich przyznania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wystąpienia o informację, o której mowa w ust. 2, dyrektor instytutu Sieci nie potwierdzi możliwości zrealizowania projektu badawczego albo inwestycji przy obniżeniu kwoty dotacji w stosunku do kwoty wnioskowanej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wezwania, o którym mowa w ust. 3, dyrektor instytutu Sieci nie złoży kopii dokumentów, o których mowa w ust. 3."
+            }
+          ],
+          "text": "Prezes odmawia przyznania dotacji w przypadku, gdy w terminie 14 dni od dnia otrzymania:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "04b95aa657c19a1a0747834535ae93ef9134c7c22f789f1ccf20479ff0f648e7",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyrektor instytutu Sieci, któremu została przyznana dotacja, składa Prezesowi raport roczny w terminie do dnia 31 marca roku następującego po roku przekazania dotacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dotacja na projekt badawczy – składa Prezesowi raport końcowy w terminie 60 dni od dnia zakończenia okresu realizacji projektu badawczego, o którym mowa w § 4 pkt 5;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dotacja na inwestycję – składa Prezesowi raport końcowy w terminie 60 dni od dnia zakończenia okresu realizacji inwestycji, o którym mowa w § 5 ust. 1 pkt 4."
+            }
+          ],
+          "text": "Dyrektor instytutu Sieci, któremu została przyznana:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Raport roczny nie jest wymagany, jeżeli przed upływem terminu na jego złożenie został złożony raport końcowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Raporty roczne i raporty końcowe składa się w sposób i w formie, o których mowa w § 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwę instytutu Sieci,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "tytuł projektu badawczego albo nazwę inwestycji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer umowy, o której mowa w art. 68 ust. 3 ustawy, zwanej dalej „umową dotacyjną”;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "część ogólną zawierającą:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zrealizowanych w okresie objętym raportem,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "niezrealizowanych w okresie objętym raportem wraz z uzasadnieniem ich niezrealizowania;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "część opisową zawierającą opis poszczególnych zadań, na które została przyznana dotacja:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wydatkach poniesionych w okresie objętym raportem na realizację poszczególnych zadań, na które została przyznana dotacja,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wysokości środków finansowych pochodzących z dotacji, które nie zostały wykorzystane w okresie objętym raportem, wraz z uzasadnieniem ich niewykorzystania."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "część finansową zawierającą informację o:"
+            }
+          ],
+          "text": "Raporty roczne i raporty końcowe obejmują:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku niezłożenia raportu rocznego zgodnie z ust. 1 albo raportu końcowego zgodnie z ust. 2 Prezes wzywa w sposób i w formie, o których mowa w § 3, dyrektora instytutu Sieci, któremu została przyznana dotacja, do złożenia odpowiedniego raportu w terminie 14 dni od dnia otrzymania wezwania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Niezłożenie raportu rocznego w terminie, o którym mowa w ust. 6, stanowi podstawę do odstąpienia przez Prezesa od umowy dotacyjnej z wezwaniem do zwrotu przyznanej dotacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Niezłożenie raportu końcowego w terminie, o którym mowa w ust. 6, stanowi podstawę do żądania przez Prezesa zwrotu przyznanej dotacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5f1bf434b115515282fd61b7cf74d7bd43572c291d80f582b97976f4f9c277fe",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zatwierdzenie rozliczenia dotacji następuje na podstawie raportu rocznego i raportu końcowego spełniających wymagania, o których mowa w § 9 ust. 4 i 5, oraz sporządzonych prawidłowo pod względem merytorycznym i finansowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku złożenia raportu rocznego albo raportu końcowego niespełniającego wymagań, o których mowa w § 9 ust. 4 i 5, Prezes wzywa dyrektora instytutu Sieci, któremu została przyznana dotacja, do usunięcia braków w wyznaczonym terminie, nie krótszym niż 5 dni i nie dłuższym niż 21 dni, z pouczeniem, że ich nieusunięcie w terminie spowoduje nieprzyjęcie raportu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy złożony raport roczny albo raport końcowy został sporządzony nieprawidłowo pod względem merytorycznym lub finansowym, Prezes wzywa dyrektora instytutu Sieci, któremu została przyznana dotacja, do uzupełnienia lub poprawienia raportu w wyznaczonym terminie, z pouczeniem, że niezłożenie w terminie uzupełnionego lub poprawionego raportu spowoduje jego nieprzyjęcie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "raportu rocznego przepis § 9 ust. 7,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "raportu końcowego przepis § 9 ust. 8 – stosuje się odpowiednio."
+            }
+          ],
+          "text": "W przypadku nieprzyjęcia przez Prezesa:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ad2a652e9949b475281ef8ccec1c19059ec7d1f9fab5509f6d86a73b909a0566",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgodność zrealizowanego zakresu zadań, na które została przyznana dotacja, z umową dotacyjną;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "prawidłowość wydatkowania środków finansowych pochodzących z dotacji, z uwzględnieniem ujętych w umowie dotacyjnej planowanych wydatków i źródeł finansowania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Warunkami rozliczenia dotacji są:"
+    },
+    {
+      "content_hash": "4cbdf734fc29f29b600173dd4bdadc4d64b2f1cb8732c88c9165d3a6442e5277",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zrealizowane;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zrealizowane nienależycie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "niezrealizowane."
+            }
+          ],
+          "text": "Prezes informuje dyrektora instytutu Sieci o zatwierdzeniu albo o niezatwierdzeniu rozliczenia dotacji i o uznaniu projektu badawczego albo inwestycji za:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 2 – Prezes wzywa dyrektora instytutu Sieci do zwrotu przyznanej dotacji w całości albo w części;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 3 – Prezes wzywa dyrektora instytutu Sieci do zwrotu przyznanej dotacji."
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Informacje, o których mowa w ust. 1, oraz wezwania, o których mowa w ust. 2, Prezes przekazuje w sposób i w formie, o których mowa w § 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zwrotu dotacji dokonuje się na rachunek bankowy Centrum Łukasiewicz wraz z odsetkami w wysokości określonej jak dla zaległości podatkowych naliczonymi za okres od dnia przekazania dotacji do dnia jej zwrotu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ef4028d38a2c09f12697c1549a4d6e38b8489caa55e22c61f9cd54aeef81d597",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "do dnia 15 stycznia roku następującego po roku przyznania dotacji – jeżeli realizacja projektu badawczego albo inwestycji nie zakończyła się w danym roku budżetowym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "15 dni od dnia zakończenia realizacji projektu badawczego albo inwestycji – jeżeli nastąpiło ono przed końcem roku budżetowego."
+            }
+          ],
+          "text": "Niewykorzystana część dotacji podlega zwrotowi na rachunek bankowy Centrum Łukasiewicz w terminie określonym w umowie dotacyjnej, nie dłuższym niż:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Niezwrócenie niewykorzystanej części dotacji w terminach, o których mowa w ust. 1, powoduje naliczenie odsetek w wysokości określonej jak dla zaległości podatkowych od dnia następującego po dniu, w którym dany termin upłynął, do dnia zwrotu niewykorzystanej części dotacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "629c08c0162a1d650f775ff33fb6718a23bd03103ca151d6b91660281ff6f39d",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do wniosków o przyznanie dotacji, złożonych i nierozpatrzonych przed dniem wejścia w życie rozporządzenia oraz do rozliczeń dotacji, niezatwierdzonych przed dniem wejścia w życie rozporządzenia stosuje się przepisy dotychczasowe."
+    },
+    {
+      "content_hash": "7488b37afa9fc9cb3090dce662ea0c6c33f35b52d3c9a159e07aa7f8093b1106",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 6 września 2019 r. w sprawie dotacji celowych przyznawanych instytutom działającym w ramach Sieci Badawczej Łukasiewicz (Dz. U. poz. 1761)."
+    },
+    {
+      "content_hash": "15256756ca26ef055f3bb9d6e67dfe5ce630be0a5550fbd78b38ea86e391015c",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Nauki: D. Wieczorek"
+    }
+  ],
+  "content_hash": "5630dc8b4b61087bf11cd623e94e83520bb42bc79e0045efeddc21d8f8be4c4f",
   "eli": "DU/2024/353",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,304 @@
 {
   "address": "WDU20230000184",
-  "articles": [],
-  "content_hash": "9a31b772e7148700177aed99624587789d4a641bde49c711bc798757a4c32889",
+  "articles": [
+    {
+      "content_hash": "55539eac9f2d7ec4be176bc0391a987fa27d8b6e4102f9d52cf0cae4284aaa58",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa środki techniczne służące do przekazywania przez podmioty podlegające nadzorowi Komisji Nadzoru Finansowego, zwane dalej „podmiotami nadzorowanymi”, informacji w ramach wykonywania obowiązków informacyjnych i sprawozdawczych określonych w ustawach, o których mowa w art. 2 pkt 1–4a ustawy z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym, w przepisach wykonawczych wydanych na ich podstawie oraz w bezpośrednio stosowanych aktach prawa Unii Europejskiej, zwanych dalej „informacjami”, oraz techniczne warunki przekazywania informacji przy użyciu tych środków."
+    },
+    {
+      "content_hash": "8d7202bbcb3e0e06fa4081ef65af012a6cad3d74aa869b347d4dc284f29acef4",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Informacje, z wyłączeniem informacji, o których mowa w § 7, przekazuje się za pomocą urządzeń teletransmisji danych w sposób zapewniający bezpieczeństwo teleinformatyczne i bezpieczeństwo przekazywanych informacji, z wykorzystaniem Elektronicznego Systemu Przekazywania Informacji, zwanego dalej „ESPI”, administrowanego przez Urząd Komisji Nadzoru Finansowego."
+    },
+    {
+      "content_hash": "1b4dca8037d6092fb723666cd5342f0edd31f8be7602ba46a8d57465f4bdaec5",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Informacja jest przekazywana przez sieć Internet, z wykorzystaniem protokołu komunikacyjnego HTTP oraz protokołu TLS zgodnie z aktualnymi standardami opracowanymi przez Internet Engineering Task Force (IETF), opublikowanymi w postaci Request For Comments (RFC), stosowanymi adekwatnie do potrzeb w zakresie bezpieczeństwa transmisji danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przed przekazaniem informacja podlega kompresji GZIP według opisu zawartego w standardzie RFC 1952.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Czynności związane z przekazaniem informacji wykonują osoby uprawnione do reprezentacji podmiotu nadzorowanego lub osoby będące upoważnionymi pracownikami podmiotu nadzorowanego, zwane dalej „operatorami”. O udzieleniu upoważnienia podmiot nadzorowany zawiadamia Urząd Komisji Nadzoru Finansowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Operator potwierdza posiadanie uprawnień do przekazywania informacji przez podanie swojego identyfikatora i hasła.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f4d3919ddb1da90a0ff880b06af047c0cf1464fba6b36adc0db7a33961e26692",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Informacja jest przekazywana na formularzu elektronicznym ESPI, właściwym dla określonego zdarzenia podlegającego obowiązkowi informacyjnemu, po uprzednim wpisaniu jej w odpowiednie pola formularza oraz załączeniu dokumentu elektronicznego, jeżeli jego przekazanie jest konieczne do prawidłowej realizacji obowiązku informacyjnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Rich Text Format (RTF);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Adobe Portable Document Format (PDF), z wyłączeniem dokumentów elektronicznych szyfrowanych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Comma Separated Value (CSV) – w oparciu o plik wzorcowy udostępniony wraz ze specyfikacją techniczną na stronie internetowej Komisji Nadzoru Finansowego, zwanej dalej „Komisją”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Extensible Markup Language (XML);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "Extensible HyperText Markup Language (XHTML), w tym z zastosowaniem specyfikacji Inline Extensible Business Reporting Language (Inline XBRL)."
+            }
+          ],
+          "text": "Dokumenty elektroniczne załączane do formularza elektronicznego ESPI mogą być sporządzane w następujących formatach:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dokumenty elektroniczne załączane do formularza elektronicznego ESPI mogą podlegać kompresji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "aca3e989c567fca32ed0b6d3a1cc6039af038cc68157dd8572d699d645388aea",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku awarii ESPI lub zaistnienia zdarzeń uniemożliwiających przekazanie informacji przy zastosowaniu tego systemu informacje przekazuje się na informatycznym nośniku danych w rozumieniu art. 3 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2023 r. poz. 57) zawierającym jedną informację i zapewniającym jej przekazanie w całości lub za pomocą środków komunikacji elektronicznej w rozumieniu art. 3 pkt 4 tej ustawy. Przepisy § 4 ust. 2 i 3 stosuje się.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pełną nazwę podmiotu nadzorowanego zgodną z identyfikacją w ESPI;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "określenie rodzaju przekazywanej informacji oraz nazw dokumentów elektronicznych wchodzących w jej skład;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwę (symbol, typ) formularza;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwę kancelarii systemu, do której powinna zostać przekazana informacja;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "imię i nazwisko oraz podpis operatora."
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1, do informacji dołącza się opis zawierający:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bezpośrednio przez pracownika podmiotu nadzorowanego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "za pośrednictwem przedsiębiorcy posiadającego koncesję na prowadzenie działalności gospodarczej w zakresie usług ochrony osób i mienia, wydaną na podstawie przepisów ustawy z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (Dz. U. z 2021 r. poz. 1995);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przez nadanie w polskiej placówce pocztowej operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2022 r. poz. 896, 1933 i 2042) lub w placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej."
+            }
+          ],
+          "text": "Przekazanie informacji na informatycznym nośniku danych następuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadkach, o których mowa w ust. 3 pkt 1 i 2, przekazanie następuje za potwierdzeniem odbioru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Informacje przekazywane za pośrednictwem podmiotów, o których mowa w ust. 3 pkt 3, są nadawane wyłącznie przesyłką rejestrowaną w rozumieniu przepisów ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe. Przesyłka powinna być opatrzona klauzulą „Informacje poufne”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku gdy informacje przekazane na informatycznym nośniku danych zawierają błędy, przekazanie informacji poprawionych następuje niezwłocznie po ujawnieniu błędów, przy wykorzystaniu takiego samego informatycznego nośnika danych, jak nośnik, na którym przekazano informacje zawierające błędy, niezależnie od tego, czy awaria ESPI została usunięta, czy nie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Niezwłocznie po usunięciu awarii ESPI lub ustaniu zdarzeń, o których mowa w ust. 1, informacje przekazane na informatycznym nośniku danych przekazuje się za pośrednictwem ESPI.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e61e1c228f664ca44fef722b9ab7f61ac2f4ad844d39558cf1dba955546c1ae9",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku stwierdzenia przez Komisję, że przesyłka zawierająca informatyczny nośnik danych jest uszkodzona lub informacji zamieszczonej na tym nośniku nie można odczytać, lub że informacja została przekazana z naruszeniem § 5, podmiot nadzorowany, na żądanie Komisji, przekazuje te informacje ponownie. Ponowne przekazanie informacji następuje niezwłocznie po otrzymaniu żądania Komisji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 1, podmiot nadzorowany przekazuje informacje w oddzielnej przesyłce opatrzonej klauzulą „Przesyłka powtórna”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "376f6728df29eba5e991ea96d082f251f7f8e993cdf83e36a07869b08c976995",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przekazanie informacji o transakcjach, o których mowa w art. 19 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylającego dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE (Dz. Urz. UE L 173 z 12.06.2014, str. 1, z późn. zm. ), przez osoby pełniące obowiązki zarządcze oraz osoby blisko z nimi związane, w rozumieniu art. 3 ust. 1 pkt 25 i 26 tego rozporządzenia, następuje za pomocą systemu teleinformatycznego umożliwiającego składanie powiadomień, do którego dostęp zapewnia Komisja na swojej stronie internetowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku awarii systemu teleinformatycznego, o którym mowa w ust. 1, lub zaistnienia zdarzeń uniemożliwiających przekazanie informacji za pośrednictwem tego systemu przekazanie informacji, o których mowa w ust. 1, następuje na adres poczty elektronicznej wskazany przez Komisję na jej stronie internetowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Niezwłocznie po usunięciu awarii systemu teleinformatycznego, o którym mowa w ust. 1, lub ustaniu zdarzeń, o których mowa w ust. 2, przekazanie informacji, o których mowa w ust. 1, następuje również za pomocą systemu teleinformatycznego, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8590e0e350e160841398a60fd2305db0cf360209799fe199a23db8168f80ec28",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 30 stycznia 2023 r. Minister Finansów: M. Rzeczkowska"
+    }
+  ],
+  "content_hash": "8a8f6573584d6780913865ef0168bb0858af0f667edd6fcd299da45781c6f45c",
   "eli": "DU/2023/184",
   "metadata": {
     "act_type": "Rozporządzenie",

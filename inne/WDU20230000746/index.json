@@ -1,7 +1,397 @@
 {
   "address": "WDU20230000746",
-  "articles": [],
-  "content_hash": "c4c2f8c074782124290b8c972c0b650922ae1d2ea83bc8224a1b1525411a5e81",
+  "articles": [
+    {
+      "content_hash": "db9fb52993ffc40a065264dfceeadfa31e51312faf5a31f0fa740cc8df927a99",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szczegółowy sposób prowadzenia systemu teleinformatycznego, o którym mowa w art. 88a ust. 1 pkt 3 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, zwanego dalej „systemem e-CRUB”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wzór formularza danych dotyczących osoby, która nabyła uprawnienia budowlane lub kwalifikacje zawodowe, lub osoby ukaranej, zwanego dalej „formularzem osobowym”;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wzór formularza do przekazywania danych identyfikujących uprawnienia budowlane lub uznane kwalifikacje zawodowe, zwanego dalej „formularzem zawodowym”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wzór formularza do przekazywania danych identyfikujących decyzję o ukaraniu z tytułu odpowiedzialności zawodowej w budownictwie, zwanego dalej „formularzem kary”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "661a16b31036cb339e9c4116161123a35bf2155f11911c3b6f714bad4acf8f99",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "centralny rejestr osób posiadających uprawnienia budowlane, zwany dalej „rejestrem uprawnionych”, oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "centralny rejestr ukaranych z tytułu odpowiedzialności zawodowej w budownictwie, zwany dalej „rejestrem ukaranych” – w postaci zbiorów danych zapisywanych w postaci elektronicznej i gromadzonych w sposób usystematyzowany."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "W systemie e-CRUB prowadzi się:"
+    },
+    {
+      "content_hash": "d7038000b31eaae81dc48ea8199af4f6bc15f7e28fc6493e9de3ddd21f4b0700",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "osobowych oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawodowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Karty"
+      ],
+      "text": "Rejestr uprawnionych składa się z kart:"
+    },
+    {
+      "content_hash": "6a0633d3ebe3f13080d065fc04b76c0f3bedab60ddaa5930427fbbaeae048d05",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "osobowych oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kar."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Karty"
+      ],
+      "text": "Rejestr ukaranych składa się z kart:"
+    },
+    {
+      "content_hash": "b397a5c10df45e738ff918feca169b7573d00ebc87d99217a6a0827a991d23d3",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "osobowa zawiera dane przekazywane za pośrednictwem formularza osobowego, którego wzór określa załącznik nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawodowa zawiera dane przekazywane za pośrednictwem formularza zawodowego, którego wzór określa załącznik nr 2 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kary zawiera dane przekazywane za pośrednictwem formularza kary, którego wzór określa załącznik nr 3 do rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Karty"
+      ],
+      "text": "Karta:"
+    },
+    {
+      "content_hash": "de40858458bb98d86b9f425c416e53d2ce780407fe70f11a7baa6f5daa35f679",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Aktualne dane w formularzach, o których mowa w § 5, organy samorządu zawodowego przekazują Głównemu Inspektorowi Nadzoru Budowlanego, wprowadzając je do systemu e-CRUB.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wprowadzanie danych do systemu e-CRUB, przekazywanych w tym systemie za pomocą formularzy, o których mowa w § 5, może się odbywać poprzez system teleinformatyczny obsługiwany przez organ samorządu zawodowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wprowadzanie danych i dokonywanie wpisów w rejestrze uprawnionych i w rejestrze ukaranych w systemie e-CRUB"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2863957c21a9c4232b2bf59b6fc8bba81a1835d311ffccb006a9bcc950a4a966",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Wprowadzanie danych i dokonywanie wpisów w rejestrze uprawnionych i w rejestrze ukaranych w systemie e-CRUB"
+      ],
+      "text": "Wpisów w rejestrze uprawnionych i w rejestrze ukaranych dokonuje się poprzez systemowe zatwierdzenie danych przekazanych w systemie e-CRUB za pomocą formularzy, o których mowa w § 5."
+    },
+    {
+      "content_hash": "55fcc58feca20a5c6ac5000b89c6bcbfc014948fdd756347ae9864eb521d6dcd",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Wprowadzanie danych i dokonywanie wpisów w rejestrze uprawnionych i w rejestrze ukaranych w systemie e-CRUB"
+      ],
+      "text": "Wpisów w rejestrze uprawnionych i w rejestrze ukaranych w systemie e-CRUB dokonuje się pod oddzielną pozycją oznaczoną numerem wynikającym z kolejności dokonania wpisu w danym roku i datą dokonania wpisu."
+    },
+    {
+      "content_hash": "6c8a41047c6a96f39136284c434ad2e5c7e65a07f95136877280f1e48f0fa2a1",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Wprowadzanie danych i dokonywanie wpisów w rejestrze uprawnionych i w rejestrze ukaranych w systemie e-CRUB"
+      ],
+      "text": "Zmiana danych w rejestrze uprawnionych lub w rejestrze ukaranych, w tym wykreślenie danych z rejestru, podlega odnotowaniu odpowiednio w rejestrze uprawnionych lub w rejestrze ukaranych."
+    },
+    {
+      "content_hash": "8e7f9afca530b592576930f271cbae714db1e79fcb401185a3d6115f840f1763",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 System e-CRUB"
+      ],
+      "text": "System e-CRUB zapewnia publikację danych wpisanych w rejestrze uprawnionych na stronie podmiotowej Biuletynu Informacji Publicznej Głównego Urzędu Nadzoru Budowlanego zgodnie z art. 88a ust. 5a i 5b ustawy z dnia 7 lipca 1994 r. – Prawo budowlane."
+    },
+    {
+      "content_hash": "41656378e3e3f803df97c14b1061e73aa5410d8df55bb97c429387c8ba249180",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "System e-CRUB posiada zabezpieczenia przed dokonywaniem wpisów, dokonywaniem zmian danych objętych wpisami oraz przekazywaniem danych przez osoby nieuprawnione.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "System e-CRUB zapewnia rozliczalność wprowadzonych danych, a w szczególności odróżnienie zmienionych danych od danych przed dokonaniem zmiany wraz z oznaczeniem czasu dokonanej zmiany.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 System e-CRUB"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8d6e874dffa65b576ed86c784f57959a8aa60ea78cd156871a2221dcc837479a",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dostęp do systemu e-CRUB, wprowadzanie danych oraz ich zatwierdzenie w tym systemie wymaga prawidłowego przeprowadzenia procesu identyfikacji, uwierzytelnienia oraz autoryzacji użytkownika wykonującego te czynności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Główny Inspektor Nadzoru Budowlanego lub osoba przez niego upoważniona przydziela użytkownikowi unikalny identyfikator, hasło oraz uprawnienia do dostępu do systemu e-CRUB, wprowadzania danych i zatwierdzania danych w tym systemie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Identyfikacja, o której mowa w ust. 1, wymaga wprowadzenia unikalnego identyfikatora użytkownika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Uwierzytelnienie, o którym mowa w ust. 1, wymaga wprowadzenia unikalnego identyfikatora użytkownika oraz hasła użytkownika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Autoryzacja, o której mowa w ust. 1, następuje po poprawnym uwierzytelnieniu użytkownika.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 System e-CRUB"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bdd8b7f04b47e4e23bcb738d2fcb8bb7247c65d73d0deab306f8761e0ba1f4fe",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sporządzanie wydruku danych objętych wpisem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "integrację z systemem teleinformatycznym, o którym mowa w § 6 ust. 2, w celu wprowadzania do systemu e-CRUB danych w formularzach, o których mowa w § 5;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przekazywanie przez organy samorządu zawodowego Głównemu Inspektorowi Nadzoru Budowlanego plików zawierających kopie uprawnień budowlanych i decyzji o ukaraniu w trybie odpowiedzialności zawodowej w budownictwie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przechowywanie plików zawierających kopie uprawnień budowlanych i decyzji o ukaraniu w trybie odpowiedzialności zawodowej w budownictwie stanowiących podstawę wpisów odpowiednio w rejestrze uprawnionych i w rejestrze ukaranych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 System e-CRUB"
+      ],
+      "text": "System e-CRUB umożliwia:"
+    },
+    {
+      "content_hash": "74d9ba6b4be3ed675ba867fe40d01797e73fbd5852265d1eeaa8c9163a46ee57",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepis przejściowy i przepis końcowy"
+      ],
+      "text": "Dane zgromadzone w systemie teleinformatycznym prowadzonym na podstawie rozporządzenia Ministra Infrastruktury i Rozwoju z dnia 23 października 2014 r. w sprawie wzorów i sposobu prowadzenia w formie elektronicznej centralnych rejestrów osób posiadających uprawnienia budowlane oraz ukaranych z tytułu odpowiedzialności zawodowej w budownictwie (Dz. U. poz. 1513) oraz pliki zawierające kopie uprawnień budowlanych, które to uprawnienia były podstawą wpisów w centralnym rejestrze osób posiadających uprawnienia budowlane dokonanych na podstawie przepisów dotychczasowych i stanowiły część akt rejestrowych, stanowią integralną część systemu e-CRUB."
+    },
+    {
+      "content_hash": "24adb31e0af19f3661e00d2505d3c94a99e26b37e044a2c8c025980f377d4ca6",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepis przejściowy i przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie po upływie 45 dni od dnia ogłoszenia. Minister Rozwoju i Technologii: W. Buda Załączniki do rozporządzenia Ministra Rozwoju i Technologii z dnia 28 marca 2023 r. (Dz. U. poz. …….) Załącznik nr 1 WZÓR WZÓR Formularz osobowy 1 Imiona 2 Nazwisko 3 Status (data śmierci) 4 Numer PESEL – w stosunku do osób posiadających obywatelstwo polskie 5 Rodzaj dokumentu potwierdzającego tożsamość – w stosunku do osób nieposiadających obywatelstwa polskiego 6 Numer paszportu lub innego dokumentu potwierdzającego tożsamość – w stosunku do osób nieposiadających obywatelstwa polskiego 7 Wykształcenie 8 Kierunek wykształcenia 9 Tytuł zawodowy 10 Stopień lub tytuł naukowy 11 Kraj 12 Kod pocztowy 13 Województwo 14 Poczta 15 Miejscowość 16 Ulica 17 Nr domu 18 Nr mieszkania 19 Adres do korespondencji, numer telefonu, e-mail – w centralnym rejestrze osób posiadających uprawnienia budowlane 20 Informacja o przynależności do właściwej okręgowej izby samorządu zawodowego, w tym informacja o zawieszeniu w prawach członka Załącznik nr 2 WZÓR WZÓR Formularz zawodowy 1 Imiona i nazwisko umieszczone w decyzji o nadaniu uprawnień budowlanych lub decyzji o uznaniu kwalifikacji zawodowych 2 Data wydania decyzji, o której mowa w poz. 1 3 Miejsce wydania decyzji, o której mowa w poz. 1 4 Podstawa prawna wydania decyzji, o której mowa w poz. 1 5 Organ wydający decyzję, o której mowa w poz. 1 6 Numer decyzji, o której mowa w poz. 1 7 Numer uprawnień budowlanych 8 Specjalność 9 Projektowanie lub kierowanie robotami budowlanymi (dziedzina) 10 Zakres 11 Szczegółowy opis uprawnień 12 Specjalizacja 13 Data nadania specjalizacji 14 Status uprawnień 15 Zmiany dotyczące wpisu 16 Podpięte załączniki Załącznik nr 3 WZÓR WZÓR Formularz kary 1 Imiona i nazwisko umieszczone w decyzji o ukaraniu z tytułu odpowiedzialności zawodowej w budownictwie 2 Data wydania decyzji, o której mowa w poz. 1 3 Miejsce wydania decyzji, o której mowa w poz. 1 4 Podstawa prawna wydania decyzji, o której mowa w poz. 1 5 Organ wydający decyzję, o której mowa w poz. 1 6 Numer decyzji o nadaniu uprawnień budowlanych lub decyzji o uznaniu kwalifikacji zawodowych 7 Numer uprawnień budowlanych 8 Kwalifikacja prawna popełnionego czynu 9 Funkcja uczestnika 10 Data popełnienia czynu 11 Miejsce popełnienia czynu 12 Rodzaj kary 13 Pierwszy termin egzaminu 14 Drugi termin egzaminu 15 Data upływu kary 16 Status kary 17 Data zatarcia 18 Data wydania decyzji o zatarciu* 19 Data wpisu zatarcia* 20 Uwagi dotyczące kary 21 Podpięte załączniki * Dotyczy kar wpisanych do rejestru przed dniem 1 sierpnia 2022 r."
+    }
+  ],
+  "content_hash": "cf9424a3dfda5dcdfb093bbd2e1c0e0d0be325ec9705bfd6bc40e0d93458470f",
   "eli": "DU/2023/746",
   "metadata": {
     "act_type": "Rozporządzenie",

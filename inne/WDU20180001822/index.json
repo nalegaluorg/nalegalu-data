@@ -1,7 +1,197 @@
 {
   "address": "WDU20180001822",
-  "articles": [],
-  "content_hash": "a0174b2eee45e429578da63011525bc5fec3d8eb252a117855efe2ee85b27c03",
+  "articles": [
+    {
+      "content_hash": "818819fe1e995d967ca1f7ed94b1284cde283f7bc5549b93a086a7f643d09f26",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "System Monitorowania Dostępności do Świadczeń Opieki Zdrowotnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "System Monitorowania Kształcenia Pracowników Medycznych – zwane dalej „systemami monitorowania”;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymagania, jakie powinien spełniać:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "minimalną funkcjonalność systemów monitorowania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "539c1b4d562a88e7871c14b395e957ab11c8a8190be46a9a4de06411f0fca912",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "miejsca udzielania świadczeń opieki zdrowotnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "rodzaju udzielanych świadczeń opieki zdrowotnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nazwy świadczenia opieki zdrowotnej lub kodu i nazwy charakteryzujących specjalność komórki organizacyjnej zakładu leczniczego podmiotu leczniczego, o których mowa w przepisach wydanych na podstawie art. 105 ust. 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2018 r. poz. 160, z późn. zm. ),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "średniego czasu oczekiwania na udzielenie określonego świadczenia opieki zdrowotnej, o którym mowa w przepisach wydanych na podstawie art. 190 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2018 r. poz. 1510, 1515, 1532, 1544, 1552 i 1669);"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyszukiwania usługodawcy udzielającego określonych świadczeń opieki zdrowotnej według co najmniej jednego z kryteriów:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "porównywania średniego czasu oczekiwania na udzielenie określonego świadczenia opieki zdrowotnej między usługodawcami;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "automatycznego przenoszenia użytkownika do systemu teleinformatycznego wybranego usługodawcy prowadzącego listę oczekujących na udzielenie określonego świadczenia opieki zdrowotnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "generowania i udostępniania usługobiorcom analiz i raportów dotyczących danych w nim zawartych, w tym co najmniej raportów i danych dotyczących wyników wyszukiwania, o których mowa w pkt 1."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "System Monitorowania Dostępności do Świadczeń Opieki Zdrowotnej w zakresie minimalnej funkcjonalności zapewnia następujące usługi:"
+    },
+    {
+      "content_hash": "cd2629744d9808f016032157d10127d2775e2fd8840a91dcc3082e44fac47c79",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "gromadzenia informacji dotyczących kształcenia pracowników medycznych,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przetwarzania informacji dotyczących kształcenia pracowników medycznych w zakresie wspomagania procesu systemu kształcenia,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przetwarzania zbiorczych informacji dotyczących kształcenia pracowników medycznych w celu określenia potrzeb szkoleniowych,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "gromadzenia i przetwarzania zbiorczych informacji dotyczących kształcenia specjalizacyjnego pracowników medycznych – w zakresie, o którym mowa w art. 30 ust. 2 i 2a ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "System Monitorowania Kształcenia Pracowników Medycznych w zakresie minimalnej funkcjonalności zapewnia następujące usługi:"
+    },
+    {
+      "content_hash": "35fb34cf399d4ad612ea4629b442d64b73210cf2c589e7b96e1df11bfac1ce71",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dokumenty elektroniczne umieszczane w systemach monitorowania opatruje się kwalifikowanym podpisem elektronicznym albo podpisem zaufanym."
+    },
+    {
+      "content_hash": "f4e67487b4bbdf374b11c250d9dd9b2fd675ce364ccf79a140c3265d5fa43b0d",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Systemy monitorowania są zgodne z wymaganiami określonymi w przepisach wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2017 r. poz. 570 oraz z 2018 r. poz. 1000, 1544 i 1669)."
+    },
+    {
+      "content_hash": "608f4e5195d2eab06523491eae2d98a43890f804cfd1e6e8c71ab33520ca6f88",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "5a16f8c0cd0312d61deadb5f96e3b61cc56d7b43354f4259d222019d55cf8e48",
   "eli": "DU/2018/1822",
   "metadata": {
     "act_type": "Rozporządzenie",

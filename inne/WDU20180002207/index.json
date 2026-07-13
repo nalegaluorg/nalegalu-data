@@ -1,7 +1,699 @@
 {
   "address": "WDU20180002207",
-  "articles": [],
-  "content_hash": "cba126fc1b5851d438db2bec0a1316812bfdb9de4a02ed64e3c4e83623d7ffe6",
+  "articles": [
+    {
+      "content_hash": "c6dfb3c59a072a2d385cf5f0a75722fa9d0e94f3968f306236239be3e3aeef0a",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Określa się zakres danych i dokumentów niezbędnych do przeprowadzenia postępowania w celu dokonania oceny, o której mowa w art. 21g ust. 5 ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej, stanowiący załącznik do rozporządzenia."
+    },
+    {
+      "content_hash": "e0aa0ea8318266f5411d1f6de6a7a9d148bf0a6a87330f57e7e5872bcba3f28f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko lub firma (pełna i skrócona nazwa);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres siedziby i miejsca wykonywania działalności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer identyfikacji podatkowej (NIP) lub jego odpowiednik;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "forma prawna;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer w Krajowym Rejestrze Sądowym, a w przypadku, gdy podmiot nie posiada numeru w Krajowym Rejestrze Sądowym, wskazanie organu, któremu działalność podmiotu została zgłoszona, lub właściwego rejestru oraz numer i data wpisu do rejestru ;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "przyczyna, dla której podmiot nie podlega wpisowi do rejestru ;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "data rozpoczęcia działalności gospodarczej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wysokość kapitału podstawowego (ze wskazaniem wysokości kapitału ogólnego, kapitału wniesionego i kapitału nieopłaconego), funduszu udziałowego lub innego kapitału założycielskiego podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczba oraz rodzaje akcji/udziałów i innych form współwłasności w kapitale podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wartość nominalna akcji/udziałów i innych form współwłasności;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "firma (pełna i skrócona nazwa) oraz imię i nazwisko właściciela,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "adres siedziby i miejsca wykonywania działalności,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data rozpoczęcia działalności gospodarczej (w tym data wpisu do rejestru, data rozpoczęcia prowadzenia działalności),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "organ rejestrowy/obywatelstwo ,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "forma prawna,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "właściciele lub, w przypadku liczby właścicieli przekraczającej pięć, pięciu największych wspólników, właścicieli, udziałowców, spółdzielców lub innych osób (podmiotów) uczestniczących w strukturze właścicielskiej podmiotu,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "podmiot zarządzający;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dane właściwe ze względu na formę prawną podmiotu dotyczące wspólników, właścicieli, udziałowców, spółdzielców lub innych osób (podmiotów) uczestniczących w strukturze właścicielskiej podmiotu :"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "firma (pełna i skrócona nazwa) oraz imię i nazwisko właściciela,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "adres siedziby i miejsca wykonywania działalności,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data rozpoczęcia działalności gospodarczej (w tym data wpisu do rejestru, data rozpoczęcia prowadzenia działalności),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "organ rejestrowy/obywatelstwo ,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "forma prawna,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "właściciele lub, w przypadku liczby właścicieli przekraczającej pięć, pięciu największych wspólników, właścicieli, udziałowców, spółdzielców lub innych osób (podmiotów) uczestniczących w strukturze właścicielskiej podmiotu,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "podmiot zarządzający."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dane dotyczące podmiotu dominującego w grupie kapitałowej, w której skład wchodzi podmiot:"
+            }
+          ],
+          "text": "Dane o strukturze kapitału i powiązaniach kapitałowych podmiotu odpowiedzialnego za system identyfikacji elektronicznej oraz podmiotu wydającego środki identyfikacji elektronicznej w tym systemie, w przypadku gdy czynność ta nie jest wykonywana przez podmiot odpowiedzialny za system identyfikacji elektronicznej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przedmiot umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwa kontrahenta i adres jego siedziby,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wartość umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "data zawarcia umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "okres obowiązywania umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "formy zabezpieczenia umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "wpływ na sytuację finansową lub strukturę właścicielską podmiotu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wykaz pięciu umów lub innych czynności prawnych, uporządkowanych pod względem wartości przedmiotu umowy, zawartych przez podmiot w ciągu ostatnich trzech lat z kontrahentami z państw członkowskich Unii Europejskiej, z państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) lub państw członkowskich Organizacji Traktatu Północnoatlantyckiego, mających największy wpływ na sytuację finansową lub strukturę właścicielską podmiotu, zawierający następujące informacje:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przedmiot umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwa kontrahenta i adres jego siedziby,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wartość umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "data zawarcia umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "okres obowiązywania umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "formy zabezpieczenia umowy lub innej czynności prawnej,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "wpływ na sytuację finansową lub strukturę właścicielską podmiotu;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykaz pięciu umów lub innych czynności prawnych, uporządkowanych pod względem wartości przedmiotu umowy, zawartych przez podmiot w ciągu ostatnich trzech lat z kontrahentami z państw trzecich, mających największy wpływ na sytuację finansową lub strukturę właścicielską podmiotu, zawierający następujące informacje:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zysk/strata netto za każdy rok z ostatnich trzech lat obrotowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwa i adres właściwego urzędu skarbowego (właściwych urzędów skarbowych);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer rachunku bankowego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data otwarcia rachunku,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nazwa i adres banku."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykaz numerów rachunków bankowych podmiotu (z podaniem na pierwszym miejscu numeru rachunku podstawowego):"
+            }
+          ],
+          "text": "Dane o źródłach pochodzenia środków finansowych i sytuacji finansowej podmiotu odpowiedzialnego za system identyfikacji elektronicznej oraz podmiotu wydającego środki identyfikacji elektronicznej w tym systemie, w przypadku gdy czynność ta nie jest wykonywana przez podmiot odpowiedzialny za system identyfikacji elektronicznej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "liczba oddziałów;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwa i adres oddziału,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "NIP oddziału (lub jego odpowiednik),"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "REGON oddziału (lub jego odpowiednik)."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podstawowe informacje o oddziałach:"
+            }
+          ],
+          "text": "Dane o strukturze organizacyjnej podmiotu odpowiedzialnego za system identyfikacji elektronicznej oraz podmiotu wydającego środki identyfikacji elektronicznej w tym systemie, w przypadku gdy czynność ta nie jest wykonywana przez podmiot odpowiedzialny za system identyfikacji elektronicznej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer PESEL,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "stanowisko/forma wykonywania funkcji zarządzającej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "obywatelstwo;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane dotyczące obywateli polskich oraz cudzoziemców posiadających numer PESEL:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data i miejsce urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "imiona rodziców,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "obywatelstwo,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "aktualny adres zamieszkania,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "rodzaj i numer dokumentu tożsamości,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "stanowisko/forma wykonywania funkcji zarządzającej;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane dotyczące cudzoziemców nieposiadających numeru PESEL:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwa podmiotu mającego siedzibę w innym państwie,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "stanowisko/forma wykonywania funkcji zarządzającej;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "osoby jednocześnie zarządzające działalnością podmiotu oraz podmiotu mającego siedzibę w innym państwie, o którym mowa w art. 21g ust. 5 ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "stanowisko/forma wykonywania funkcji zarządzającej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "podstawa prawna skazania,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "data skazania."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "osoby zarządzające działalnością podmiotu skazane za przestępstwo umyślne ścigane z oskarżenia publicznego lub umyślne przestępstwo skarbowe:"
+            }
+          ],
+          "text": "Dane osób zarządzających działalnością podmiotu odpowiedzialnego za system identyfikacji elektronicznej oraz podmiotu wydającego środki identyfikacji elektronicznej w tym systemie, w przypadku gdy czynność ta nie jest wykonywana przez podmiot odpowiedzialny za system identyfikacji elektronicznej :",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "aktualny, zgodnie z przepisami kraju pochodzenia, wypis z rejestru właściwego ze względu na formę prawną podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kopia, potwierdzona za zgodność z oryginałem, aktualnego statutu, umowy lub innego dokumentu stanowiącego podstawę funkcjonowania podmiotu – w przypadku osób prawnych i innych jednostek organizacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kopia, potwierdzona za zgodność z oryginałem, aktualnego dokumentu potwierdzającego tożsamość ze zdjęciem – w przypadku osób fizycznych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dokumenty, o których mowa w pkt 2 i 3, dotyczące wspólników tych spółek – w przypadku spółek cywilnych i osobowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "aktualna lista odpowiednio wspólników, właścicieli, udziałowców, spółdzielców lub innych osób (podmiotów) uczestniczących w strukturze właścicielskiej podmiotu wraz z oznaczeniem wartości ich udziałów, akcji, udziału w prawie głosu lub innego rodzaju tytułu własności (uczestnictwa) oraz oznaczenie ich uprzywilejowania, o ile takie występuje – w przypadku jednostek organizacyjnych, w tym spółek innych niż spółki akcyjne; a także aktualna lista podmiotów nieuczestniczących w strukturze właścicielskiej podmiotu z zaznaczeniem ich tytułu do wykonywania praw – w przypadku wykonywania praw właścicielskich pod jakimkolwiek tytułem przez podmioty nieuczestniczące w strukturze właścicielskiej podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "ostatnia posiadana lista podmiotów dysponujących akcjami uprawniającymi do co najmniej 5% głosów, licząc razem z innymi podmiotami w tej samej grupie kapitałowej w rozumieniu przepisów o ochronie konkurencji i konsumentów – w przypadku spółek akcyjnych i komandytowo-akcyjnych; a także aktualna lista podmiotów niebędących akcjonariuszami z zaznaczeniem ich tytułu do wykonywania praw – w przypadku wykonywania praw z akcji pod jakimkolwiek tytułem przez podmioty niebędące akcjonariuszami;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "lista podmiotów, w których podmiot posiada akcje lub udziały uprawniające do co najmniej 5% głosów na walnym zgromadzeniu lub zgromadzeniu wspólników lub w inny sposób, licząc razem z innymi podmiotami w tej samej grupie kapitałowej w rozumieniu przepisów o ochronie konkurencji i konsumentów;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "inne aktualne dokumenty lub ich kopie, potwierdzone za zgodność z oryginałem, przedstawiające strukturę kapitałową oraz organizacyjną podmiotu oraz jego grupy kapitałowej w rozumieniu przepisów o ochronie konkurencji i konsumentów;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "graficzny schemat organizacyjny grupy kapitałowej w rozumieniu przepisów o ochronie konkurencji i konsumentów, do której należy podmiot wraz z zaznaczeniem organów sprawujących nadzór finansowy nad podmiotami wchodzącymi w skład grupy;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "aktualne zaświadczenie, że podmiot nie jest wpisany do rejestru dłużników niewypłacalnych lub rejestru o podobnym charakterze w kraju pochodzenia podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "kopia, potwierdzona za zgodność z oryginałem, ostatnich trzech jednostkowych lub, o ile dotyczy, jednostkowych i skonsolidowanych rocznych sprawozdań finansowych podmiotu wraz z opinią wydaną przez biegłego rewidenta i raportem z badania; w przypadku podmiotów prowadzących działalność krócej niż trzy lata – sprawozdania za cały okres działalności; w przypadku złożenia wniosku po zakończeniu roku obrotowego, lecz przed zaopiniowaniem przez biegłego rewidenta sprawozdania za dany rok, podmiot powinien złożyć także niezaopiniowane sprawozdanie sporządzone za ostatni rok obrotowy lub inne aktualne dokumenty wykazujące jego sytuację finansową na dzień zakończenia ostatniego roku obrotowego;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "informacja podmiotu o zgłoszonych w ciągu ostatnich trzech lat wnioskach o ogłoszenie jego upadłości, toczących się względem niego na dzień złożenia wniosku postępowań upadłościowych lub naprawczych oraz oświadczenie podmiotu o nieznajdowaniu się w stanie likwidacji;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "aktualna informacja z Krajowego Rejestru Karnego lub rejestru o podobnym charakterze w kraju pochodzenia podmiotu o podmiocie będącym osobą fizyczną, kierującym lub współkierującym przedsiębiorstwem podmiotu, jego zastępcy, pełnomocniku ogólnym, prokurencie, głównym księgowym, osobie wchodzącej w skład organów zarządzających i nadzorczych podmiotu, osobie prowadzącej jego sprawy pod innym tytułem, a także pełnomocniku reprezentującym podmiot w procedurze kwalifikacyjnej oraz pełnomocniku substytucyjnym względem pełnomocnika ogólnego i reprezentującego podmiot w procedurze kwalifikacyjnej, oraz o podmiocie zbiorowym, o ile podmiot składający wniosek jest takim podmiotem."
+            }
+          ],
+          "text": "Dokumenty składane przez podmiot odpowiedzialny za system identyfikacji elektronicznej oraz podmiot wydający środki identyfikacji elektronicznej w tym systemie, w przypadku gdy czynność ta nie jest wykonywana przez podmiot odpowiedzialny za system identyfikacji elektronicznej :",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Prezes Rady Ministrów: M. Morawiecki ZAKRES DANYCH I DOKUMENTÓW NIEZBĘDNYCH DO PRZEPROWADZENIA POSTĘPOWANIA W CELU DOKONANIA OCENY KORPORACYJNEJ 1. Dane identyfikujące podmiot odpowiedzialny za system identyfikacji elektronicznej oraz podmiot wydający środki identyfikacji elektronicznej w tym systemie, w przypadku gdy czynność ta nie jest wykonywana przez podmiot odpowiedzialny za system identyfikacji elektronicznej:"
+    }
+  ],
+  "content_hash": "2430bc6b993124ebf1bb503a5dc89cdea1aa79c950d50efb90c58d86d211d8a9",
   "eli": "DU/2018/2207",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,739 @@
 {
   "address": "WDU20210001193",
-  "articles": [],
-  "content_hash": "867f2df9ea9f1fae5f81ed284c8742aa677b2985bb98e4c018db36db72b6d136",
+  "articles": [
+    {
+      "content_hash": "2b8322e6ca39c3abfde649f5a373cbb8ce6e000cb7ef55909e7295d0afe13326",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób tworzenia i przetwarzania akt spraw sądowych Sądu Najwyższego, zwanych dalej „aktami spraw”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "warunki i tryb przechowywania oraz przekazywania akt spraw;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "warunki i tryb niszczenia akt spraw po upływie okresu ich przechowywania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "86c252d97578441aafda2cb0ac8c6d0a8abb730bd6682ee56db484b3e4b6cd1c",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Sposób tworzenia i przetwarzania akt spraw"
+      ],
+      "text": "Akta sprawy tworzy się na podstawie zarządzenia przewodniczącego wydziału właściwej izby Sądu Najwyższego."
+    },
+    {
+      "content_hash": "5dc26b8ac5deee6928a702dc883df0a8f8e323acf31bb1719263ac3fb59ac016",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Akta sprawy umieszcza się w oddzielnych okładkach. Pierwszą stronę okładki akt sprawy oznacza się co najmniej sygnaturą sprawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po zaliczeniu akt sprawy do kategorii archiwalnych, o którym mowa w § 6 ust. 2 i 4, pierwszą stronę okładki akt sprawy oznacza się symbolem kategorii archiwalnej akt sprawy. Symbol kategorii archiwalnej B albo BE oznacza się z dodaniem liczb arabskich odpowiadających okresowi przechowywania akt sprawy w archiwum zakładowym. Obok symbolu kategorii archiwalnej A nie umieszcza się żadnych oznaczeń liczbowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Karty akt sprawy numeruje się i łączy za pomocą środków, które nie degradują struktury fizycznej dokumentu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Sposób tworzenia i przetwarzania akt spraw"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a2bf3403c44a93350da57c54581d9fc417c0a6e3386ec2366b9238d26b578bc9",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jednoznaczny identyfikator tego dokumentu umożliwiający odnalezienie pierwowzoru w systemie teleinformatycznym Sądu Najwyższego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę pliku dokumentu elektronicznego, z którego dokonano wydruku;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "datę wykonania wydruku;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "podpis upoważnionego pracownika Sądu Najwyższego dokonującego wydruku."
+            }
+          ],
+          "text": "Dokument elektroniczny, w celu dołączenia do akt sprawy, przekształca się do postaci papierowej przez sporządzenie uwierzytelnionego wydruku zwizualizowanego dokumentu, zawierającego w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli dokument elektroniczny dołączany do akt sprawy został podpisany, a wydruk nie zawiera weryfikacji podpisu elektronicznego, dołącza się do niego dodatkowy wydruk zawierający informację z przeprowadzonej weryfikacji podpisu elektronicznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Sposób tworzenia i przetwarzania akt spraw"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "71e00955ad350b509a44a9834002b2c2ed2b6387035c8640a492268829aa4559",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": "Akta spraw dzieli się na akta stanowiące materiały archiwalne oznaczane symbolem kategorii archiwalnej A, zwane dalej „aktami spraw kategorii A”, i akta niestanowiące takich materiałów, oznaczane symbolem kategorii archiwalnej B, zwane dalej „aktami spraw kategorii B”."
+    },
+    {
+      "content_hash": "5d819fb1736f70c1f637f3252f52b356629de8247073c5acaf1b010393cb7b11",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "mających znaczenie wyjątkowe ze względu na materiał zebrany w sprawie lub ze względu na występujące w sprawie osoby;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mających znaczenie precedensowe;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w których przedstawiono pytanie prawne do Trybunału Konstytucyjnego albo do Trybunału Sprawiedliwości Unii Europejskiej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w których przekazano zagadnienie prawne do rozstrzygnięcia w trybie art. 441 § 1 i 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2021 r. poz. 534 i 1023), przedstawiono zagadnienie prawne do rozstrzygnięcia w trybie art. 390 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2020 r. poz. 1575, 1578 i 2320 oraz z 2021 r. poz. 11 i 1090) albo art. 82 § 1–3 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym albo przedstawiono wniosek o rozstrzygnięcie zagadnienia prawnego, o którym mowa w art. 83 tej ustawy, w tym również w przypadku, gdy Sąd Najwyższy odmówił podjęcia uchwały lub umorzył postępowanie;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "o unieważnienie prawomocnego orzeczenia wydanego w sprawie, która w chwili orzekania ze względu na osobę nie podlegała orzecznictwu sądów polskich lub w której w chwili orzekania droga sądowa była niedopuszczalna, a orzeczenie to nie mogło być wzruszone w trybie przewidzianym w ustawach o postępowaniach sądowych, o której mowa w art. 96 § 1 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wymienione w rozdziale XVI ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2020 r. poz. 1444 i 1517 oraz z 2021 r. poz. 1023), a także o inne przestępstwa przeciwko pokojowi, ludzkości oraz przestępstwa wojenne ścigane na podstawie przepisów prawa krajowego oraz prawa międzynarodowego obowiązujących w Rzeczypospolitej Polskiej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wymienione w rozdziałach: XVII, XXIV, XXXI oraz w art. 140, art. 226 § 3, art. 256–258, art. 269 i art. 310 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wymienione w art. 46 ust. 1–6, art. 47 ust. 1 i art. 48 ust. 1–4 dekretu z dnia 12 grudnia 1981 r. o stanie wojennym (Dz. U. poz. 154, z 1982 r. poz. 18, z 1989 r. poz. 178 oraz z 2011 r. poz. 342);"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zapoczątkowanych wniesieniem kasacji albo apelacji w sprawach o przestępstwa:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zapoczątkowanych wniesieniem skargi nadzwyczajnej, z wyjątkiem spraw, w których skarga nadzwyczajna została odrzucona, postępowanie umorzono albo z przyczyn formalnych nastąpił zwrot akt sądowi powszechnemu lub wojskowemu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "dotyczących rozpoznawania protestów wyborczych oraz stwierdzania ważności wyborów do Sejmu i Senatu, wyboru Prezydenta Rzeczypospolitej Polskiej, wyborów do Parlamentu Europejskiego oraz rozpoznawania protestów przeciwko ważności referendum ogólnokrajowego i referendum konstytucyjnego oraz stwierdzania ważności referendum;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "w których złożono odwołanie od decyzji Przewodniczącego Krajowej Rady Radiofonii i Telewizji;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "rozpoznawanych w postępowaniu lustracyjnym na podstawie przepisów ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2020 r. poz. 2141 oraz z 2021 r. poz. 255 i 464);"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "dotyczących rozpatrywania skarg na postanowienia Marszałka Sejmu o odmowie przyjęcia zawiadomienia o utworzeniu komitetu inicjatywy ustawodawczej, o których mowa w art. 6 ust. 5 ustawy z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy ustawodawczej przez obywateli (Dz. U. z 2018 r. poz. 2120);"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "dotyczących rozpatrywania odwołań od uchwał Krajowej Rady Sądownictwa;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "dotyczących rozpatrywania skarg na postanowienia i uchwały Państwowej Komisji Wyborczej;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "dotyczących rozpatrywania odwołań od decyzji w sprawie dalszego zajmowania stanowiska przez prokuratora, o których mowa w art. 127 § 4 ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2021 r. poz. 66), oraz skarg na odmowę powołania prokuratora na poprzednio zajmowane stanowisko prokuratora, o których mowa w art. 132 § 6 tej ustawy;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "o zezwolenie na pociągnięcie do odpowiedzialności karnej lub tymczasowe aresztowanie sędziów, asesorów sądowych, prokuratorów i asesorów prokuratury;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "dotyczących rozpoznawania skarg o stwierdzenie, że w postępowaniu, którego skarga dotyczy, nastąpiła przewlekłość postępowania, o których mowa w ustawie z dnia 17 czerwca 2004 r. o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki (Dz. U. z 2018 r. poz. 75 oraz z 2019 r. poz. 1349), jeżeli do rozpoznania skargi jest właściwy Sąd Najwyższy oraz skargę uwzględniono;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "dotyczących rozpatrywania skarg na uchwały organów samorządów zawodowych, jeżeli przepisy szczególne wskazują, że do rozpatrzenia skargi jest właściwy Sąd Najwyższy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "sędziów, w których wymierzono karę dyscyplinarną usunięcia z zajmowanej funkcji albo złożenia sędziego z urzędu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "prokuratorów, w których wymierzono karę dyscyplinarną usunięcia z zajmowanej funkcji albo wydalenia ze służby prokuratorskiej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "innych niż określone w lit. a i b, w których z możliwych do wymierzenia kar dyscyplinarnych wymierzono karę najsurowszą;"
+                }
+              ],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "dyscyplinarnych:"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "dotyczących sądowej kontroli wykonywania czynności operacyjno-rozpoznawczych podejmowanych na podstawie ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2019 r. poz. 687 oraz z 2020 r. poz. 2320) oraz ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych (Dz. U. z 2020 r. poz. 431, 956 i 2320 oraz z 2021 r. poz. 469);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "art. 39 ust. 6 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2020 r. poz. 27 i 2320),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "art. 43 ust. 6 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "art. 36 ust. 3 i 4 oraz art. 39 ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "art. 9 ust. 3 ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych (Dz. U. z 2020 r. poz. 13 i 2320);"
+                }
+              ],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "dotyczących rozstrzygnięć Pierwszego Prezesa Sądu Najwyższego podejmowanych na podstawie:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pięciu – z każdego rozdziału części szczególnej i wojskowej ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oraz z każdego rozdziału części szczególnej ustawy z dnia 10 września 1999 r. – Kodeks karny skarbowy (Dz. U."
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "jednej – z zakresu przepisów karnych zawartych w każdej z ustaw innych niż określone w lit. a, przewidujących odpowiedzialność karną,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "pięciu – z każdego rodzaju spraw, do których stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, rozpoznawanych przez właściwe izby Sądu Najwyższego."
+                }
+              ],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "innych niż określone w pkt 1–20, typowych spraw z każdego roku w liczbie co najmniej: z 2021 r. poz. 408 i 694),"
+            }
+          ],
+          "text": "Do akt spraw kategorii A zalicza się akta spraw:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 1–20 – dokonuje, po zakończeniu postępowania sądowego, przewodniczący składu orzekającego lub sędzia sprawozdawca;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 21 – dokonuje co roku komisja, o której mowa w § 16 ust. 1."
+            }
+          ],
+          "text": "Zaliczenia do kategorii A akt spraw wymienionych w ust. 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Do kategorii archiwalnej A zalicza się również księgi i urządzenia ewidencyjne spraw sądowych Sądu Najwyższego stanowiące repertoria i skorowidze.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Akta spraw oraz księgi i urządzenia ewidencyjne spraw sądowych Sądu Najwyższego, niewymienione w ust. 1 i 3, zalicza się do kategorii archiwalnej B. Do zaliczenia akt spraw do kategorii archiwalnej B przepis ust. 2 pkt 1 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przewodniczący wydziału w izbie Sądu Najwyższego może oznaczyć akta sprawy kategorii B symbolem BE, jeżeli jest to uzasadnione charakterem, treścią i znaczeniem akt sprawy. Akta sprawy oznaczone symbolem BE podlegają, po upływie ustalonego pierwotnie czasu przechowywania, ekspertyzie przeprowadzanej przez właściwe archiwum państwowe, które może dokonać zmiany kategorii archiwalnej akt sprawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "1edb40a7c9779dbe0eaf5b9cd6aa6acaf6d2ec4b251a43deba2c204d7c9bf9b3",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Księgi i urządzenia ewidencyjne spraw sądowych Sądu Najwyższego stanowiące repertoria i skorowidze prowadzi się w postaci elektronicznej, w systemie teleinformatycznym Sądu Najwyższego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Repertoria i skorowidze łącznie z opisującymi je metadanymi przechowuje się w sposób zapewniający bezpieczeństwo i integralność ich treści oraz możliwość wyodrębnienia metadanych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przez metadane rozumie się zestaw logicznie powiązanych z elektronicznym repertorium lub skorowidzem i usystematyzowanych informacji opisujących to repertorium lub skorowidz, ułatwiających jego wyszukiwanie, kontrolę, zrozumienie i długotrwałe przechowywanie oraz zarządzanie nim, spełniających wymagania określone w przepisach wydanych na podstawie art. 5 ust. 2a ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "861e3605f6f27ef524a6caa3b11193dbdee862b11ea3f0e23d5ce4560f089cc8",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Akta spraw kategorii A oraz księgi i urządzenia ewidencyjne spraw sądowych Sądu Najwyższego stanowiące repertoria i skorowidze przechowuje się w Sądzie Najwyższym przez okres 30 lat.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przez 10 lat – gdy postępowanie zakończyło się wydaniem wyroku albo postanowienia orzekającego co do istoty sprawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przez 5 lat – gdy postępowanie zakończyło się w inny sposób."
+            }
+          ],
+          "text": "Akta spraw kategorii B przechowuje się w Sądzie Najwyższym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Księgi i urządzenia ewidencyjne spraw sądowych Sądu Najwyższego zaliczone do kategorii B przechowuje się w Sądzie Najwyższym przez okres 10 lat.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f32f7b4dace5e6e25a48d6edbe76303ad79c0a6a5aa1253b99c5335807a59aec",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Okres przechowywania akt spraw w Sądzie Najwyższym jest liczony od dnia 1 stycznia roku kalendarzowego następującego po roku, w którym ukończono czynności sądowe związane z wykonaniem orzeczenia lub zarządzenia kończącego postępowanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli nie zachodzi potrzeba wykonywania czynności sądowych wymienionych w ust. 1, okres przechowywania akt spraw jest liczony od uprawomocnienia się orzeczenia lub zarządzenia kończącego postępowanie w sprawie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Okres przechowywania ksiąg i urządzeń ewidencyjnych spraw sądowych Sądu Najwyższego jest liczony od dnia 1 stycznia roku następującego po ich zamknięciu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a6a5c46f8f07fc09a49b2bb24d735d6484af0a239479b1a6be66ab8368a11c92",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Akta spraw, dla których rozpoczęto liczenie okresu przechowywania, przechowuje się w sekretariatach sądowych do końca roku kalendarzowego, w którym akta sprawy przed sądami powszechnymi albo wojskowymi lub inne akta, nadesłane do Sądu Najwyższego wraz ze środkiem odwoławczym, innym środkiem zaskarżenia lub przedstawionym zagadnieniem prawnym do rozstrzygnięcia, zostały zwrócone sądowi bądź innemu właściwemu organowi wraz z odpisem orzeczenia kończącego postępowanie przed Sądem Najwyższym. Po upływie tego okresu akta spraw przechowuje się w archiwum zakładowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Akta spraw przechowuje się stosując właściwe zabezpieczenia przed dostępem osób postronnych, a także środki ochrony przed utratą i zniszczeniem tych akt.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zarządzenie o przekazaniu akt spraw do archiwum zakładowego wydaje Prezes Sądu Najwyższego kierujący pracą izby Sądu Najwyższego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Funkcję archiwum zakładowego w odniesieniu do ksiąg i urządzeń ewidencyjnych spraw sądowych Sądu Najwyższego stanowiących repertoria i skorowidze spełnia system teleinformatyczny Sądu Najwyższego, o którym mowa w § 7 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "563d62c24ece6ca3c009b763980331a9da70cba0a6ced663cc61103fd3b1645c",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": "Akta spraw kategorii A po upływie okresu przechowywania w Sądzie Najwyższym przekazuje się do właściwego archiwum państwowego."
+    },
+    {
+      "content_hash": "b4e5d836d9b1b09338873fba93d24b9af79cfcdc4dd4c35f0b74be46d79d514b",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": "Akta spraw kategorii B po upływie okresu przechowywania w Sądzie Najwyższym podlegają zniszczeniu."
+    },
+    {
+      "content_hash": "f96841871587300ac41e6fab5e1fc6b3501b5dbe46f26006eefd2bba3ab8ac47",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zarządzenie o przekazaniu akt spraw do właściwego archiwum państwowego albo do zniszczenia wydaje Pierwszy Prezes Sądu Najwyższego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Akta spraw, w których nie ukończono wszystkich czynności związanych z wykonaniem orzeczenia lub zarządzenia kończącego postępowanie w sprawie, nie mogą być przekazane archiwom państwowym albo do zniszczenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3381bbf00fe3cd7d30cc7310c346f21eab10aec90b858816bf587904b3671901",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": "Przekazanie akt spraw do właściwego archiwum państwowego następuje w trybie i na warunkach określonych w przepisach o narodowym zasobie archiwalnym i archiwach."
+    },
+    {
+      "content_hash": "7eade70179ac463f12a9a3b77778696e3e4224b70dcdaf6fdf34027b0b33b2e8",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Warunki i tryb przechowywania oraz przekazywania akt spraw"
+      ],
+      "text": "W zakresie nieuregulowanym w rozporządzeniu do ksiąg i urządzeń ewidencyjnych spraw sądowych Sądu Najwyższego stosuje się odpowiednio przepisy dotyczące przechowywania, przekazywania do archiwów państwowych oraz niszczenia akt spraw."
+    },
+    {
+      "content_hash": "c7154e81265a5892df8f5c6e95eac7e9ce196a94eb2da641ea7219784b8fdc22",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przed przekazaniem akt spraw do zniszczenia Pierwszy Prezes Sądu Najwyższego powołuje komisję w celu przeprowadzenia czynności związanych z brakowaniem akt spraw. Komisji przewodniczy sędzia Sądu Najwyższego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Komisja może w uzasadnionych wypadkach zaproponować zmianę kwalifikacji akt spraw z kategorii archiwalnej B na kategorię archiwalną A lub przedłużyć ustalony pierwotnie czas przechowywania akt spraw kategorii B. Komisja nie może dokonać zmiany kwalifikacji akt spraw zaliczonych do kategorii archiwalnej A.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Propozycja komisji podlega zatwierdzeniu przez dyrektora właściwego archiwum państwowego. Z wnioskiem o zatwierdzenie propozycji komisji występuje Pierwszy Prezes Sądu Najwyższego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Z przeprowadzonych prac komisja sporządza protokół, który przedstawia Pierwszemu Prezesowi Sądu Najwyższego do zatwierdzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Protokół zalicza się do kategorii A.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Warunki i tryb niszczenia akt spraw po upływie okresu ich przechowywania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "044536482bdc32e5371a8294806b6d10950d8639c2156fd709f48ad7e7c73755",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki i tryb niszczenia akt spraw po upływie okresu ich przechowywania"
+      ],
+      "text": "Przekazanie akt spraw do zniszczenia następuje po uzyskaniu zgody dyrektora właściwego archiwum państwowego, w trybie i na warunkach określonych w przepisach o narodowym zasobie archiwalnym i archiwach."
+    },
+    {
+      "content_hash": "0a3db06a457283d9d5aecdac638691c536743dd39b6ad61d035270f35147848f",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 2 lipca 2021 r."
+    }
+  ],
+  "content_hash": "9641c72c751bb0ff4fb5aa6bcea93cb3b4dbefb0a8d94d4bfef838e7e387a2dc",
   "eli": "DU/2021/1193",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,376 @@
 {
   "address": "WDU20200002149",
-  "articles": [],
-  "content_hash": "7357308f8ff88546b8008d059f2b0ef45103234d6b8fd09cbff22204dfb76b4d",
+  "articles": [
+    {
+      "content_hash": "66eb4d19a95277f10b7b4a081c74594ee88835cca5c32bebe0dfa535e98ce499",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa rodzaje dokumentacji dyspozytorni medycznej prowadzonej w Systemie Wspomagania Dowodzenia Państwowego Ratownictwa Medycznego, zwanym dalej „SWD PRM”."
+    },
+    {
+      "content_hash": "317bf6f255611e75f1c651db2d350f39e4553f55a680bbde28bfb598c7d67974",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "karty obsługi zgłoszenia – wypełnianej przez dyspozytora medycznego przyjmującego zgłoszenia alarmowe i powiadomienia o zdarzeniach, zwanego dalej „dyspozytorem przyjmującym”, na podstawie danych pozyskanych w ramach obsługi zgłoszenia alarmowego lub powiadomienia o zdarzeniu zgodnie z przepisami wydanymi na podstawie art. 27 ust. 5 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "karty zlecenia wyjazdu zespołu ratownictwa medycznego – zawierającej dane z karty obsługi zgłoszenia, które decyzją dyspozytora przyjmującego, na podstawie zebranego wywiadu medycznego, zostało przyjęte i zakwalifikowane jako podejrzenie stanu nagłego zagrożenia zdrowotnego, oraz dane dotyczące obsługi zdarzenia, o którym mowa w przepisach wydanych na podstawie art. 27 ust. 5 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym, przez dyspozytora medycznego dysponującego zespołami ratownictwa medycznego na miejsce zdarzenia, zwanego dalej „dyspozytorem wysyłającym”, przekazywanej do zespołu ratownictwa medycznego, z wyłączeniem lotniczego zespołu ratownictwa medycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "karty zlecenia wylotu lotniczego zespołu ratownictwa medycznego – zawierającej dane z karty obsługi zgłoszenia, które decyzją dyspozytora przyjmującego, na podstawie zebranego wywiadu medycznego, zostało przyjęte i zakwalifikowane jako podejrzenie stanu nagłego zagrożenia zdrowotnego, oraz dane dotyczące obsługi zdarzenia, o którym mowa w przepisach wydanych na podstawie art. 27 ust. 5 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym, przez dyspozytora wysyłającego, przekazywanej do lotniczego zespołu ratownictwa medycznego;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokumentacja indywidualna w formie:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokumentacja zbiorcza w formie księgi dyspozytorni medycznej."
+            }
+          ],
+          "text": "Dokumentację dyspozytorni medycznej stanowią:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oznaczenie dyspozytorni medycznej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer zgłoszenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer karty zlecenia wyjazdu, jeżeli dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób wezwania określony na podstawie formy wpływu zgłoszenia do dyspozytorni medycznej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "adres lub informacje o lokalizacji miejsca zdarzenia, w tym współrzędne geograficzne, jeżeli są możliwe do pozyskania;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "powód wezwania zespołu ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "istotne informacje z wywiadu medycznego przeprowadzonego przez dyspozytora medycznego;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona) i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wiek,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "płeć;"
+                }
+              ],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "dane osoby, której zgłoszenie dotyczy, jeżeli jest możliwe ich ustalenie, obejmujące:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona) i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer telefonu do kontaktu z wzywającym,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "stopień pokrewieństwa z osobą, której dotyczy wezwanie – jeżeli są możliwe do ustalenia;"
+                }
+              ],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "dane osoby wzywającej obejmujące:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "odmowę przyjęcia zgłoszenia wraz ze wskazaniem powodu podjęcia takiej decyzji oraz informacjami o zaleceniach co do dalszego postępowania zgodnie z przepisami wydanymi na podstawie art. 27 ust. 5 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "obsługę zgłoszenia jakie wpłynęło do dyspozytorni medycznej jako informacyjne,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "połączenie fałszywe,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "brak możliwości uzyskania niezbędnych informacji do podjęcia decyzji o przyjęciu lub odmowie przyjęcia zgłoszenia;"
+                }
+              ],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "powód zamknięcia zgłoszenia uwzględniający:"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "informację o powiadomieniu innych służb, jeżeli dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "oznaczenie daty oraz godziny, minuty i sekundy w systemie 24-godzinnym poszczególnych etapów realizacji zgłoszenia i zdarzenia, o których mowa w przepisach wydanych na podstawie art. 27 ust. 5 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "rozpoznanie ustalone według Międzynarodowej Statystycznej Klasyfikacji Chorób i Problemów Zdrowotnych Rewizja Dziesiąta;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "kod dyspozytora przyjmującego obsługującego zgłoszenie;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "oznaczenie dyspozytorni medycznej, do której zdarzenie zostało przekazane do realizacji, jeżeli dotyczy."
+            }
+          ],
+          "text": "Karta obsługi zgłoszenia, o której mowa w ust. 1 pkt 1 lit. a, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacje, o których mowa w ust. 2 pkt 1, 4‒9, 11 i 12;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer karty zlecenia wyjazdu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "oznaczenie zespołu ratownictwa medycznego zadysponowanego do zdarzenia oraz miejsca jego stacjonowania;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "oznaczenie kodu pilności wyjazdu zespołu ratownictwa medycznego, o którym mowa w przepisach wydanych na podstawie art. 27 ust. 5 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym, z wyłączeniem lotniczego zespołu ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "adnotację o decyzji podjętej przez dyspozytora wysyłającego o użyciu przez zespół ratownictwa medycznego sygnalizacji świetlnej i dźwiękowej w trakcie dojazdu na miejsce zdarzenia, z wyłączeniem lotniczego zespołu ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "informację o składzie osobowym zespołu ratownictwa medycznego oraz funkcji poszczególnych członków tego zespołu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "adnotację o wyznaczeniu lub zmianie kierującego akcją medyczną, jeżeli dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "oznaczenia daty oraz godziny, minuty i sekundy w systemie 24˗godzinnym poszczególnych etapów realizacji zgłoszenia i zdarzenia, o których mowa w przepisach wydanych na podstawie art. 27 ust. 5 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "identyfikator pojazdu będący numerem rejestracyjnym pojazdu, o którym mowa w przepisach wydanych na podstawie art. 76 ust. 1 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2020 r. poz. 110, 284, 568, 695, 1087 i 1517);"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "informację o sposobie zakończenia realizacji zlecenia wyjazdu lub wylotu przez zespół ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "adnotację o odmowie realizacji karty zlecenia wylotu wraz z określeniem powodu podjęcia takiej decyzji, jeżeli dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "powód odwołania zespołu ratownictwa medycznego, jeżeli dotyczy;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "kod dyspozytora medycznego obsługującego zdarzenie, w tym dyspozytora przyjmującego, dyspozytora wysyłającego oraz dyspozytora medycznego dokonującego odwołania zespołu ratownictwa medycznego."
+            }
+          ],
+          "text": "Karta zlecenia wyjazdu zespołu ratownictwa medycznego i karta zlecenia wylotu lotniczego zespołu ratownictwa medycznego, o których mowa w ust. 1 pkt 1 lit. b i c, zawierają:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Księga dyspozytorni medycznej, o której mowa w ust. 1 pkt 2, zawiera zbiorcze informacje, o których mowa w ust. 2 pkt 1‒6, 8 i 10‒15 oraz ust. 3 pkt 2‒6, 8, 10‒13.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Jeżeli nie jest możliwe ustalenie danych pacjenta, w dokumentacji dokonuje się oznaczenia „NN”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f8b3e5a4819dcc90593a42454f7824d5c55417879fd6133c9e3cf7704f861f57",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2021 r. Minister Zdrowia: A. Niedzielski"
+    }
+  ],
+  "content_hash": "4396753bf66eb1f5cbe12d742ff32c880f7e55aa1e9e01ae2e085bbf222a954f",
   "eli": "DU/2020/2149",
   "metadata": {
     "act_type": "Rozporządzenie",

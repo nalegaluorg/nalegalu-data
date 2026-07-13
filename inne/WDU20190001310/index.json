@@ -1,7 +1,1257 @@
 {
   "address": "WDU20190001310",
-  "articles": [],
-  "content_hash": "792e85e074b15a140aabc8a03deab931b7955faa4978bafe21109d1717316fc9",
+  "articles": [
+    {
+      "content_hash": "34ddf4751ccd23e2dc324619645104470de774455a50e5b560e5965cfeed5d46",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "minimalne funkcjonalności Systemu Wspomagania Dowodzenia Państwowego Ratownictwa Medycznego, zwanego dalej „SWD PRM”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób utrzymania SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób działania SWD PRM w sytuacji awarii SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób zarządzania SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "minimalne wyposażenie stanowisk pracy SWD PRM w dyspozytorni medycznej, w miejscu stacjonowania zespołu ratownictwa medycznego, w specjalistycznym środku transportu sanitarnego wykorzystywanym przez zespół ratownictwa medycznego i na stanowisku pracy wojewódzkiego koordynatora ratownictwa medycznego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "6458a2e88997ab95def60d45a31a0f594f2ec210966631b7be14f755d4329498",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "certyfikacie – rozumie się przez to elektroniczny dokument realizujący funkcję autentyczności w stosunku do klucza publicznego podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "infrastrukturze klucza publicznego – rozumie się przez to zbiór osób, polityk, procedur i systemów komputerowych niezbędnych do świadczenia usług uwierzytelniania, szyfrowania, integralności i niezaprzeczalności za pośrednictwem kryptografii klucza publicznego i prywatnego oraz certyfikatów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "incydencie – rozumie się przez to wystąpienie każdej nieprawidłowości w działaniu SWD PRM lub systemów współpracujących z SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "podsystemie zintegrowanej łączności – rozumie się przez to system umożliwiający w warstwie telekomunikacyjnej łączności głosowej i bezgłosowej obsługę zgłoszeń telefonicznych, w tym zgłoszeń bezgłosowych przekazywanych z urządzeń eCall oraz przesyłanych w formacie SMS, jak i rejestrację i archiwizację zapisów rozmów głosowych i połączeń bezgłosowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "raportach predefiniowanych – rozumie się przez to przygotowane i zaimplementowane raporty w module raportowym SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "raportach swobodnych – rozumie się przez to możliwe do wygenerowania raporty, zgodnie z wprowadzonymi parametrami, w module raportowym SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rolach systemowych – rozumie się przez to nazwany zbiór uprawnień systemowych przypisanych do kategorii użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "systemie operacyjnym – rozumie się przez to oprogramowanie zarządzające systemem komputerowym, tworzące środowisko do uruchamiania i kontroli zadań użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "uprawnieniach systemowych – rozumie się przez to zbiór czynności zezwalających użytkownikowi na wykonywanie w SWD PRM operacji określonego typu, które mogą być kontrolowane przy pomocy ról systemowych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "użytkowniku końcowym – rozumie się przez to osobę, grupę osób lub instytucję, która ma prawo do użytkowania systemu teleinformatycznego;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "zakończeniu sieci – rozumie się przez to fizyczny punkt, w którym abonent otrzymuje dostęp do publicznej sieci telekomunikacyjnej, identyfikujący się za pomocą konkretnego adresu lub geograficznym położeniem urządzenia końcowego użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "zdarzeniu – rozumie się przez to zgłoszenie, które wpłynęło do dyspozytorni medycznej i decyzją dyspozytora medycznego, na podstawie zebranego wywiadu medycznego, zostało przyjęte i zakwalifikowane jako podejrzenie stanu nagłego zagrożenia zdrowotnego, w celu przekazania do realizacji przez zespół ratownictwa medycznego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "aee27333a1d58731154647b7cabd67d4f737290a6ad89e145875645f2c807f04",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przyjmowanie zgłoszeń alarmowych przekazywanych z centrów powiadamiania ratunkowego, o których mowa w art. 3 ust. 2 ustawy z dnia 22 listopada 2013 r. o systemie powiadamiania ratunkowego (Dz. U. z 2019 r. poz. 1077), zwanej dalej „ustawą o systemie powiadamiania ratunkowego”, oraz powiadomień o zdarzeniach kierowanych do dyspozytorni medycznej, o której mowa w art. 3 pkt 14a ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rejestrowanie zdarzeń medycznych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dysponowanie zespołami ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wymianę informacji i danych z systemami teleinformatycznymi centrów powiadamiania ratunkowego, Policji oraz Państwowej Straży Pożarnej za pośrednictwem interfejsu komunikacyjnego, o którym mowa w art. 13 ust. 2 ustawy o systemie powiadamiania ratunkowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykorzystywanie danych przestrzennych i związanych z nimi usług, udostępnianych w ramach stałego dostępu z wykorzystaniem środków komunikacji elektronicznej na potrzeby wizualizacji graficznej miejsca zgłoszenia alarmowego lub powiadomienia o zdarzeniu oraz miejsca zdarzenia za pośrednictwem systemu, o którym mowa w art. 40 ust. 3e ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2019 r. poz. 725, 730 i 1309);"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wykorzystywanie informacji dotyczących lokalizacji zakończenia sieci, z którego zostało wykonane połączenie do numeru alarmowego, oraz danych dotyczących abonenta, o których mowa w art. 78 ust. 2 ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne (Dz. U. z 2018 r. poz. 1954, 2245 i 2354 oraz z 2019 r. poz. 643, 730 i 1030), udostępnionych za pośrednictwem centralnego punktu systemu powiadamiania ratunkowego, o którym mowa w art. 78 ust. 4 pkt 1 tej ustawy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "pozycjonowanie zespołów ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "wspomaganie obsługi zdarzeń medycznych;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wspomaganie realizacji zadań przez zespoły ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "wspomaganie realizacji zadań przez wojewódzkiego koordynatora ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "generowanie raportów predefiniowanych i swobodnych oraz statystyk dotyczących funkcjonowania przedszpitalnego systemu Państwowe Ratownictwo Medyczne, o którym mowa w art. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wykonywanie kopii bezpieczeństwa przetwarzanych danych, w tym dokumentacji medycznej;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "prowadzenie ewidencji zasobów ratowniczych, rozumianych jako siły i środki znajdujące się w posiadaniu dysponentów zespołów ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "pracę w architekturze centralnej w Podstawowym Ośrodku Krajowym, zwanym dalej „POK”, i Zapasowym Ośrodku Krajowym, zwanym dalej „ZOK”, przetwarzania danych;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "całodobową dostępność przez 7 dni w tygodniu;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "zachowanie ciągłości działania w sytuacji awaryjnej;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "środowisko szkoleniowe, posiadające funkcjonalności środowiska produkcyjnego SWD PRM, umożliwiające prowadzenie szkoleń użytkowników SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "kontrolę dostępu użytkowników do danych;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "rejestrowanie dokonywanych przez użytkowników zmian i odtworzenie historii każdego zdarzenia, zgłoszenia alarmowego i powiadomienia o zdarzeniu;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "moduł administratora umożliwiający realizację zadań w modelu kaskadowym, z podziałem na administratora centralnego, wojewódzkiego i dysponenta, o których mowa w § 9 ust. 4–6;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "prowadzenie dokumentacji medycznej w postaci elektronicznej, z możliwością wydruku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "SWD PRM w ramach minimalnych funkcjonalności zapewnia:"
+    },
+    {
+      "content_hash": "f0e4e1e67a270aeaf21b91c3b8ded0e02251bada6eef07c5ea19f1b65939e4fa",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "POK,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ZOK – w których są gromadzone dane oraz ich kopie bezpieczeństwa."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "SWD PRM działa w oparciu o:"
+    },
+    {
+      "content_hash": "27b9fc04ce98c92495947ccac917a99d390043545d2da0cef7318e4fd52352a2",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Utrzymanie SWD PRM jest realizowane na poziomie centralnym i wojewódzkim.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obsłudze technicznej i serwisowaniu infrastruktury sprzętowej SWD PRM w ośrodkach przetwarzania danych, o których mowa w § 4, przez stały monitoring infrastruktury oraz dokonywanie przeglądów i konserwacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewnieniu sprzętu o odpowiedniej mocy obliczeniowej oraz pojemności pamięci masowych w celu zagwarantowania właściwej wydajności przetwarzania danych oraz ich gromadzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "organizacji całodobowego wsparcia technicznego przez 7 dni w tygodniu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykonywaniu kopii bezpieczeństwa przetwarzanych danych, o której mowa w § 3 pkt 12;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "monitorowaniu funkcjonowania sieci transmisji danych, pracy aplikacji, baz danych oraz systemu operacyjnego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "monitorowaniu dostępności sieci teleinformatycznej na potrzeby obsługi numerów alarmowych, o której mowa w art. 2 pkt 5 ustawy o systemie powiadamiania ratunkowego, na stanowiskach dyspozytorów medycznych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rozwoju minimalnych funkcjonalności, o których mowa w § 3, oraz modernizacji infrastruktury sprzętowej i oprogramowania na potrzeby SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "wdrażaniu rozwiązań poprawiających parametry funkcjonalne SWD PRM i bezpieczeństwo przetwarzanych danych."
+            }
+          ],
+          "text": "Utrzymanie SWD PRM na poziomie centralnym ma na celu zachowanie ciągłości działania SWD PRM i polega w szczególności na:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obsłudze technicznej, serwisowaniu i konfiguracji infrastruktury sprzętowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "organizacji wsparcia technicznego dla użytkowników SWD PRM z terenu województwa."
+            }
+          ],
+          "text": "Utrzymanie SWD PRM na poziomie wojewódzkim ma na celu zachowanie ciągłości działania SWD PRM i polega w szczególności na:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cad1bf52c0c43cc7f20ccc3375f22648cf660c6a7972ac5deaf7de08918fda4b",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "realizację zadań na jednym stanowisku pracy dyspozytora medycznego – SWD PRM umożliwia przejęcie ich przez inne stanowisko pracy dyspozytora medycznego w tej samej dyspozytorni medycznej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przesyłanie danych – SWD PRM zapewnia rejestrację czynności podejmowanych na stanowisku pracy dyspozytora medycznego w trybie off-line do czasu przywrócenia łączności z ośrodkiem krajowym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "funkcjonowanie POK – SWD PRM umożliwia automatyczne przełączenie do ZOK."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku wystąpienia sytuacji awaryjnej uniemożliwiającej:"
+    },
+    {
+      "content_hash": "51347730f19410031a8ea11235cb860ae33cfaf5ab6c817b9766f5d3844de5e8",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w danej dyspozytorni medycznej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "poza daną dyspozytornią medyczną;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "do dyspozytorni, w której w danej chwili jest najlepszy stosunek liczby połączeń oczekujących w kolejce do liczby zalogowanych dyspozytorów medycznych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "SWD PRM, współpracując z podsystemem zintegrowanej łączności, posiada parametry funkcjonalne umożliwiające realizację zadań dyspozytora medycznego w przypadku wystąpienia sytuacji awaryjnej przez przekierowanie połączenia na inne stanowisko pracy dyspozytora medycznego:"
+    },
+    {
+      "content_hash": "f030bb4babf73b9728c2979cfe6e068a1ab8db4373593e5c7f2ff6ea34093989",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pojedynczego stanowiska pracy dyspozytora medycznego, w danej dyspozytorni medycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "całej dyspozytorni medycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "kilku dyspozytorni medycznych;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "awarii:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pracy SWD PRM w trybie off-line."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "SWD PRM zapewnia zachowanie ciągłości działania w sytuacjach:"
+    },
+    {
+      "content_hash": "e1612b8b517f9208439843976a166502483300cd9b9b0624300de4f785d1afb6",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Sposób zarządzania SWD PRM polega na prowadzeniu przedsięwzięć, realizowanych przez ministra właściwego do spraw zdrowia, dysponenta lotniczych zespołów ratownictwa medycznego, wojewodów i dysponentów zespołów ratownictwa medycznego, niezbędnych do zapewnienia funkcjonowania SWD PRM.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zakresu rozbudowy SWD PRM,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wymagań funkcjonalnych SWD PRM,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "modyfikacji SWD PRM,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "uprawnień i ról systemowych w SWD PRM,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "kategorii zdarzeń w SWD PRM,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "sposobu i trybu zastępowalności dyspozytorni medycznych w SWD PRM;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określanie:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "identyfikacyjnych oznaczeń w systemie Państwowe Ratownictwo Medyczne na potrzeby SWD PRM i nazw technicznych w SWD PRM,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dotyczących zastępowalności dyspozytorni medycznych w SWD PRM,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "sposobu zgłaszania nowych funkcjonalności SWD PRM i modyfikacji funkcjonalności już zaimplementowanych w SWD PRM;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opracowywanie i przekazywanie w postaci wytycznych i procedur:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wymagań niefunkcjonalnych SWD PRM w zakresie sposobu realizacji kluczowych rozwiązań architektonicznych, w szczególności dostępności rozwiązania i sposobu wykonania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dokumentacji wytworzonej w ramach rozbudowy i modyfikacji SWD PRM;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opiniowanie i zatwierdzanie:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "realizację zadań związanych z współadministrowaniem danymi przetwarzanymi w SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zapewnienie dostępu do aplikacji Analityka Uniwersalnego Modułu Mapowego, zwanego dalej „AUMM”, na potrzeby SWD PRM."
+            }
+          ],
+          "text": "Przedsięwzięcia podejmowane przez ministra właściwego do spraw zdrowia obejmują w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przedsięwzięcia podejmowane przez dysponenta lotniczych zespołów ratownictwa medycznego, wojewodów i dysponentów zespołów ratownictwa medycznego są realizowane w szczególności w oparciu o moduł administratora, o którym mowa w § 3 pkt 20.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zadania, o których mowa w § 5 ust. 2;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zarządzanie infrastrukturą klucza publicznego na potrzeby centrum certyfikatów dedykowanego SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zarządzanie certyfikatami zewnętrznymi i wewnętrznymi;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zarządzanie wirtualną siecią prywatną, utworzoną na potrzeby SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zarządzanie aplikacją i połączeniami stacji roboczych i terminali mobilnych ze środowiskiem SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zabezpieczanie połączenia między stacjami roboczymi i terminalami mobilnymi, a SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zarządzanie aplikacją oprogramowania standardowego i aplikacyjnego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zarządzanie kontami użytkowników oraz ich uprawnieniami systemowymi w SWD PRM na poziomie wszystkich dysponentów zespołów ratownictwa medycznego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zarządzanie elementami konfiguracji i nadawanie ról systemowych użytkownikom SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "zarządzanie słownikami i kategoriami SWD PRM, w tym ich aktualizacją;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "nadawanie uprawnień systemowych w SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wprowadzenie domyślnego mapowania między kategoriami SWD PRM a systemem teleinformatycznym, o którym mowa w art. 2 pkt 4 ustawy o systemie powiadamiania ratunkowego;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "przyjmowanie i monitorowanie zgłoszeń incydentów w ramach zapewnienia całodobowej obsługi technicznej na rzecz użytkowników SWD PRM, zgodnie z procedurami, o których mowa w pkt 17 lit. a;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "bieżąca obsługa zgłaszanych incydentów;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "przekazywanie błędów do wykonawców systemu;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "tworzenie kont użytkowników i nadanie uprawnień do aplikacji AUMM na potrzeby SWD PRM;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "obsługi zgłoszeń użytkowników SWD PRM,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "specyfikacji technicznych i minimalnych wymagań technicznych na potrzeby wyposażenia stanowisk pracy, o których mowa w § 10 ust. 1–3, w sprzęt do obsługi SWD PRM,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "innych zadań realizowanych na potrzeby SWD PRM;"
+                }
+              ],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "opracowywanie niezbędnych dokumentów i procedur dotyczących:"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "sporządzanie miesięcznych raportów z prowadzonych działań i przekazywanie ich ministrowi właściwemu do spraw zdrowia;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "informowanie ministra właściwego do spraw zdrowia o awariach systemu SWD PRM, wpływających na realizowanie zadań przez jego użytkowników;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "współpraca z współadministratorami danych przetwarzanych w SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "współpraca z administratorem systemu teleinformatycznego, o którym mowa w art. 2 pkt 4 ustawy o systemie powiadamiania ratunkowego;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "zapewnienie prawidłowego funkcjonowania SWD PRM."
+            }
+          ],
+          "text": "Przedsięwzięcia podejmowane przez dysponenta lotniczych zespołów ratownictwa medycznego jako administratora centralnego SWD PRM obejmują w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "administratorem centralnym SWD PRM, o którym mowa w ust. 4,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "administratorem dysponenta SWD PRM, o którym mowa w ust. 6,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "współadministratorami danych przetwarzanych w SWD PRM;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "współpracę z:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tworzenie kont użytkowników;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nadawanie uprawnień i ról systemowych w SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zarządzanie kontami użytkowników oraz ich uprawnieniami systemowymi w SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zarządzanie elementami konfiguracji SWD PRM określonymi w dokumentacji technicznej SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "generowanie raportów predefiniowanych i swobodnych w module raportowym, w zakresie działalności dysponentów z terenu danego województwa;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "weryfikacja incydentów zgłaszanych przez administratorów dysponenta SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zgłaszanie do administratora centralnego, o którym mowa w ust. 4, incydentów zgodnie z procedurami, o których mowa w ust. 4 pkt 17 lit. a;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "występowanie do ministra właściwego do spraw zdrowia o utworzenie kont użytkowników i nadanie uprawnień do aplikacji AUMM;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "realizacja zadań wynikających z wprowadzania i aktualizacji danych w SWD PRM z wykorzystaniem aplikacji AUMM;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "weryfikację błędów ewidencji miejscowości, ulic i adresów, o której mowa w art. 47a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, zgłoszonych przez administratorów dysponenta SWD PRM, o których mowa w ust. 6, oraz zgłaszanie ich zgodnie z procedurą określającą postępowanie z błędami w systemie, o którym mowa w art. 40 ust. 3e ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "nadzór i weryfikację poprawności danych wprowadzanych do SWD PRM przez administratora dysponenta;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "realizację zadań, o których mowa w § 5 ust. 3."
+            }
+          ],
+          "text": "Przedsięwzięcia podejmowane przez wojewodów jako administratorów wojewódzkich obejmują w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "współpracę z administratorem centralnym i wojewódzkim SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "instalację sprzętu i oprogramowania, w tym jego aktualizację i bieżącą obsługę techniczną w dyspozytorniach medycznych, miejscach stacjonowania i w specjalistycznych środkach transportu sanitarnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "konfigurowanie systemu nawigacji satelitarnej w specjalistycznych środkach transportu sanitarnego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "instalację i aktualizację certyfikatów wewnętrznych na stacjach roboczych i terminalach mobilnych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "tworzenie i aktualizację kont użytkowników;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zarządzanie kontami użytkowników oraz ich uprawnieniami i rolami systemowymi w SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "administrowanie siłami i środkami dysponenta przez zarządzanie elementami konfiguracji SWD PRM, określonymi w dokumentacji technicznej SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "generowanie raportów predefiniowanych i swobodnych w module raportowym;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "przyjmowanie zgłoszeń o incydentach od użytkowników końcowych SWD PRM i ich weryfikacja;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "zgłaszanie incydentów do administratora wojewódzkiego i centralnego SWD PRM, zgodnie z procedurami, o których mowa w ust. 4 pkt 17 lit. a;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "współpracę z współadministratorami danych przetwarzanych w SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "weryfikację błędów ewidencji miejscowości, ulic i adresów, o której mowa w art. 47a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, zgłaszanych przez użytkowników SWD PRM oraz zgłaszanie ich zgodnie z procedurą określającą postępowanie z błędami w systemie, o którym mowa w art. 40 ust. 3e ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "utrzymanie poprawności danych wprowadzanych do SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "realizacja zadania, o którym mowa w § 5 ust. 3 pkt 1."
+            }
+          ],
+          "text": "Przedsięwzięcia podejmowane przez dysponenta zespołów ratownictwa medycznego jako administratora dysponenta SWD PRM obejmują w szczególności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "555e32f937677b2e7abdcefaea0844bfcb9621d80ac531e13d6fe8dd86c2f477",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dotykowa konsola dyspozytorska z systemem zintegrowanej łączności;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stacja robocza z co najmniej dwoma monitorami umożliwiającymi korzystanie z SWD PRM i systemu, o którym mowa w art. 40 ust. 3e ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne."
+            }
+          ],
+          "text": "W skład minimalnego wyposażenia stanowiska pracy dyspozytora medycznego i stanowiska pracy wojewódzkiego koordynatora ratownictwa medycznego wchodzą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stacja robocza z monitorem umożliwiającym korzystanie z SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "drukarka współpracująca ze stacją roboczą, drukująca na formacie A4;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "połączenie z Internetem."
+            }
+          ],
+          "text": "W skład minimalnego wyposażenia stanowiska pracy członków zespołów ratownictwa medycznego w miejscu stacjonowania zespołu ratownictwa medycznego wchodzi:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "terminal mobilny wraz ze stacją dokującą, umożliwiający korzystanie z SWD PRM;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "drukarka współpracująca z terminalem mobilnym i SWD PRM drukująca na formacie A4;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "urządzenie systemu nawigacji satelitarnej przekazujące dane do SWD PRM."
+            }
+          ],
+          "text": "Na wyposażeniu specjalistycznego środka transportu sanitarnego wykorzystywanego przez zespół ratownictwa medycznego pozostają:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c8c04d43849607764e8ed09b0a192783018b409a0c0ea3b4fbde84d6a60f2291",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przepisu § 10 ust. 3 nie stosuje się w odniesieniu do lotniczych zespołów ratownictwa medycznego."
+    },
+    {
+      "content_hash": "018bf8fab458062426e479881772ae842f173673460aae284d89a81fd7d18ed3",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przepis § 10 ust. 1 pkt 1 w zakresie wyposażenia stanowiska pracy wojewódzkiego koordynatora ratownictwa medycznego stosuje się od dnia 1 stycznia 2021 r."
+    },
+    {
+      "content_hash": "25b7af8d9fec1dc5b2a5e5a1c26cf65295f2c7d970084880e5c86beb276abcec",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "8f6120f1fbb04b1edf6d5cf69cc845fca5cdcfc63bcb739c7d968e4416e5064b",
   "eli": "DU/2019/1310",
   "metadata": {
     "act_type": "Rozporządzenie",

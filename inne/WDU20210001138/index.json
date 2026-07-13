@@ -1,7 +1,418 @@
 {
   "address": "WDU20210001138",
-  "articles": [],
-  "content_hash": "ccac36c396804581167f34bc2b78cbdfb651c82391a16560e2caf962f9fdbe9c",
+  "articles": [
+    {
+      "content_hash": "092c739baaa4e141215866cdc1982026f4006e70ffc9fa28b72fa1fa1dc58d33",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "terminy wnoszenia, wysokość i sposób obliczania wpłat na pokrycie kosztów nadzoru nad pośrednikami kredytu hipotecznego, o których mowa w art. 75 ust. 1 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami, zwanych dalej „kosztami nadzoru”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób i terminy rozliczenia należności z tytułu wpłat na pokrycie kosztów nadzoru."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "3e5c1299870c80723ec01d456dc2769cd7b6cddde6c907505539a98cb2d9fd55",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pośrednik kredytu hipotecznego ustala zaliczkę na poczet pokrycia kosztów nadzoru za dany rok kalendarzowy w wysokości stanowiącej iloczyn sumy przychodów z działalności pośrednictwa kredytu hipotecznego uzyskanych przez pośrednika kredytu hipotecznego, w tym przez jego agentów, w roku kalendarzowym poprzedzającym rok, za który jest wpłacana zaliczka, i stawki 0,2%.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pośrednik kredytu hipotecznego wpłaca zaliczkę do dnia 30 czerwca danego roku kalendarzowego przelewem na rachunek bankowy Urzędu Komisji Nadzoru Finansowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7679461c1c65b986a8132d8baa69c8a338a63e366f3ba9cb2e20095a10316bcc",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę i numer identyfikacji podatkowej (NIP) podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer wpisu do rejestru pośredników kredytowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wskazanie sumy przychodów z działalności pośrednictwa kredytu hipotecznego uzyskanych przez pośrednika kredytu hipotecznego, w tym przez jego agentów, w poprzednim roku kalendarzowym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wysokość zaliczki na poczet pokrycia kosztów nadzoru za dany rok kalendarzowy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kwotę zaliczki wpłaconej na rachunek bankowy Urzędu Komisji Nadzoru Finansowego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "datę wpłaty, o której mowa w pkt 5."
+            }
+          ],
+          "text": "Pośrednik kredytu hipotecznego, wpłacając zaliczkę, przekazuje Urzędowi Komisji Nadzoru Finansowego deklarację zawierającą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Deklaracja, o której mowa w ust. 1, jest składana w postaci dokumentu elektronicznego przez system teleinformatyczny udostępniony nieodpłatnie za pośrednictwem strony internetowej Urzędu Komisji Nadzoru Finansowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Deklarację, o której mowa w ust. 1, sporządza się na formularzu, którego wzór określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e32dfc030579fccc0792a26a9520310f2a00d351d9b3481957147e2be411340d",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wysokość wpłaty na pokrycie kosztów nadzoru należnej od pośrednika kredytu hipotecznego za dany rok kalendarzowy, zwanej dalej „należną wpłatą”, oblicza się według wzoru: 𝐾𝑃𝐾𝐻 = 𝑃𝑃 × 𝑆 gdzie: 𝐾𝑃𝐾𝐻 – oznacza należną wpłatę, 𝑃𝑃 – oznacza sumę przychodów z działalności pośrednictwa kredytu hipotecznego uzyskanych przez pośrednika kredytu hipotecznego, w tym przez jego agentów, w poprzednim roku kalendarzowym, S – oznacza stawkę obowiązującą w danym roku kalendarzowym, obliczaną zgodnie z ust. 2 i 4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Stawkę (S) oblicza się według wzoru: 𝐾 𝑆 = × 100% 𝑆𝑃𝑃 gdzie: K – oznacza koszty nadzoru do pokrycia w danym roku kalendarzowym, obliczane zgodnie z ust. 3, 𝑆𝑃𝑃 – oznacza sumę przychodów z działalności pośrednictwa kredytu hipotecznego uzyskanych przez wszystkich pośredników kredytu hipotecznego, w tym przez ich agentów, w poprzednim roku kalendarzowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Koszty nadzoru do pokrycia w danym roku kalendarzowym (K) oblicza się według wzoru: 𝐾 = 𝑃𝐾 −(𝑃𝐾 −𝑊𝐾 ) gdzie: 𝑃𝐾 – oznacza planowane koszty nadzoru, o których mowa w art. 19a ust. 2 pkt 1 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2020 r. poz. 2059 oraz z 2021 r. poz. 680 i 815), zwanej dalej „ustawą o nadzorze”, ujęte w planie finansowym Urzędu Komisji Nadzoru Finansowego na dany rok kalendarzowy, w części przypadającej na koszty nadzoru, 𝑃𝐾 – oznacza planowane koszty nadzoru, o których mowa w art. 19a ust. 2 pkt 1 ustawy o nadzorze, ujęte w planie finansowym Urzędu Komisji Nadzoru Finansowego na poprzedni rok kalendarzowy, w części przypadającej na koszty nadzoru, 𝑊𝐾 – oznacza wykonane koszty nadzoru, o których mowa w art. 19a ust. 2 pkt 1 ustawy o nadzorze, ujęte w planie finansowym Urzędu Komisji Nadzoru Finansowego na poprzedni rok kalendarzowy, w części przypadającej na koszty nadzoru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy wysokość stawki obliczona zgodnie z ust. 2 przekracza 0,3%, do obliczenia należnej wpłaty przyjmuje się stawkę w wysokości 0,3%.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5aa9fb159f4df6f4052ce599610440e8bd34d32955e49c38298e923464889f3b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wysokość stawki obowiązującej w danym roku kalendarzowym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sumę przychodów z działalności pośrednictwa kredytu hipotecznego uzyskanych przez wszystkich pośredników kredytu hipotecznego, w tym przez ich agentów, w poprzednim roku kalendarzowym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wysokość kosztów nadzoru do pokrycia w danym roku kalendarzowym, ze wskazaniem wartości poszczególnych zmiennych, o których mowa w § 4 ust. 3."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do dnia 30 września każdego roku kalendarzowego Przewodniczący Komisji Nadzoru Finansowego podaje do publicznej wiadomości, w drodze komunikatu ogłaszanego w Dzienniku Urzędowym Komisji Nadzoru Finansowego:"
+    },
+    {
+      "content_hash": "4a24a83c7425ac93a6e9270326edbcbf2277e171ea1626eb792a63dc7f59309d",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę i numer identyfikacji podatkowej (NIP) podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer wpisu do rejestru pośredników kredytowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wysokość należnej wpłaty, ze wskazaniem kwoty stanowiącej podstawę jej obliczenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "kwotę zaliczki wpłaconej na rachunek bankowy Urzędu Komisji Nadzoru Finansowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kwotę niedopłaty albo kwotę nadpłaty wraz z numerem rachunku bankowego, na który powinna zostać zwrócona nadpłata;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "kwotę wpłaty dokonanej na rachunek bankowy Urzędu Komisji Nadzoru Finansowego, w przypadku wystąpienia niedopłaty, o której mowa w § 8 ust. 1;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "datę wpłaty, o której mowa w pkt 6."
+            }
+          ],
+          "text": "Do dnia 31 października danego roku kalendarzowego pośrednik kredytu hipotecznego przekazuje Urzędowi Komisji Nadzoru Finansowego deklarację o wysokości należnej wpłaty zawierającą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Deklaracja, o której mowa w ust. 1, jest składana w postaci dokumentu elektronicznego przez system teleinformatyczny udostępniony nieodpłatnie za pośrednictwem strony internetowej Urzędu Komisji Nadzoru Finansowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Deklarację, o której mowa w ust. 1, sporządza się na formularzu, którego wzór określa załącznik nr 2 do rozporzą dzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b3c049d5c37f0ce4a381f88d56cd7dce50ed8cd5fdfba252c617b5692a47e934",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Nadpłata powstaje, w przypadku gdy wysokość należnej wpłaty jest niższa niż kwota zaliczki wpłaconej przez danego pośrednika kredytu hipotecznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kwota nadpłaty jest zwracana na wskazany przez pośrednika kredytu hipotecznego rachunek bankowy, w terminie 30 dni od dnia złożenia deklaracji, o której mowa w § 6 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "43a3d5cb24667770d41afbe5544e0d5b77f5f545f05144923cc591f503b5b0b6",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Niedopłata powstaje, w przypadku gdy wysokość należnej wpłaty jest wyższa niż kwota zaliczki wpłaconej przez danego pośrednika kredytu hipotecznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku powstania niedopłaty pośrednik kredytu hipotecznego dokonuje wpłaty należności przelewem na rachunek bankowy Urzędu Komisji Nadzoru Finansowego, w terminie do dnia 31 października danego roku kalendarzowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "64b142601eacb8b695c222db52a3c1c7228c88e9e79bb1793961a68912b0c468",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Pośrednik kredytu hipotecznego podejmujący działalność pierwszą zaliczkę wpłaca za rok kalendarzowy nastę pujący po roku, w którym rozpoczął działalność."
+    },
+    {
+      "content_hash": "7213efe39d79961296acb8f62ade10af3aeb091cb9a7da9b6496ee21a063ccc6",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do rozliczenia kosztów nadzoru za 2019 r. stosuje się przepisy dotychczasowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1a",
+          "label": "1a.",
+          "points": [],
+          "text": "W 2020 r. pośrednik kredytu hipotecznego ustala zaliczkę na poczet pokrycia kosztów nadzoru za rok 2020 w wysokości stanowiącej iloczyn sumy przychodów z działalności pośrednictwa kredytu hipotecznego uzyskanych przez pośrednika kredytu hipotecznego, w tym przez jego agentów, w roku 2019 i stawki 0,1%.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1b",
+          "label": "1b.",
+          "points": [],
+          "text": "W 2020 r. w pozycji 2 deklaracji, której wzór określony jest w załączniku nr 1 do rozporządzenia, pośrednik kredytu hipotecznego wpisuje kwotę stanowiącą 0,1% kwoty z pozycji 1, zaokrągloną do pełnych złotych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1c",
+          "label": "1c.",
+          "points": [],
+          "text": "W 2020 r. Przewodniczący Komisji Nadzoru Finansowego podaje do publicznej wiadomości, w drodze komunikatu ogłaszanego w Dzienniku Urzędowym Komisji Nadzoru Finansowego, informacje, o których mowa w § 5, w terminie do dnia 31 października 2020 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1d",
+          "label": "1d.",
+          "points": [],
+          "text": "W 2020 r. pośrednik kredytu hipotecznego przekazuje Urzędowi Komisji Nadzoru Finansowego deklarację o wysokości należnej wpłaty, o której mowa w § 6, w terminie do dnia 30 listopada 2020 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1e",
+          "label": "1e.",
+          "points": [],
+          "text": "W 2020 r. w przypadku powstania niedopłaty pośrednik kredytu hipotecznego dokonuje wpłaty należności przelewem na rachunek bankowy Urzędu Komisji Nadzoru Finansowego, w terminie do dnia 30 listopada 2020 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wysokość należnej wpłaty za 2020 r. pomniejsza się o kwotę należności wpłaconej w 2020 r. zgodnie z § 9 ust. 2 rozporządzenia uchylanego w § 11 z tytułu niedopłaty, o której mowa w § 9 ust. 1 tego rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3b8ac6309ce7a79e60b0866b30709af1ba0ec325a2ebbe8c36db6105cf1cd49d",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Prezesa Rady Ministrów z dnia 3 października 2017 r. w sprawie wpłat na pokrycie kosztów nadzoru nad pośrednikami kredytu hipotecznego (Dz. U. poz. 1914)."
+    },
+    {
+      "content_hash": "2aa59554e58215864e520114c1c3e590b2bdf777c21dfbea73daea639e7cdb50",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2020 r. WZÓR DEKLARACJA POŚREDNIKA KREDYTU HIPOTECZNEGO O ZALICZCE WPŁACONEJ NA POCZET POKRYCIA KOSZTÓW NADZORU ZA ROK … Nazwa pośrednika kredytu hipotecznego: ................................................................................................................................................................................................... ................................................................................................................................................................................................... Numer identyfikacji podatkowej: .......................................................................................................................................... Numer wpisu do rejestru pośredników kredytowych: ......................................................................................................... Dane, w tym kwoty Poz. Wyszczególnienie zaokrąglone do pełnych złotych 1 Suma przychodów z działalności pośrednictwa kredytu hipotecznego uzyskanych przez pośrednika kredytu hipotecznego, w tym przez jego agentów, w poprzednim roku kalendarzowym 2 Wysokość zaliczki na poczet pokrycia kosztów nadzoru za dany rok kalendarzowy (0,2% kwoty z poz. 1) 3 Kwota zaliczki wpłaconej na rachunek bankowy Urzędu Komisji Nadzoru Finansowego 4 Data wpłaty, o której mowa w poz. 3 Osoba upoważniona do złożenia deklaracji: ................................................................................................ ................................................................................................ (imię i nazwisko osoby upoważnionej do złożenia deklaracji) WZÓR DEKLARACJA WPŁATY NA POKRYCIE KOSZTÓW NADZORU NALEŻNEJ OD POŚREDNIKA KREDYTU HIPOTECZNEGO ZA ROK … Nazwa pośrednika kredytu hipotecznego: ................................................................................................................................................................................................... ................................................................................................................................................................................................... Numer identyfikacji podatkowej: .......................................................................................................................................... Numer wpisu do rejestru pośredników kredytowych: ......................................................................................................... Dane, w tym kwoty Poz. Wyszczególnienie zaokrąglone do pełnych złotych 1 Suma przychodów z działalności pośrednictwa kredytu hipotecznego uzyskanych przez pośrednika kredytu hipotecznego, w tym przez jego agentów, w poprzednim roku kalendarzowym 2 Wysokość należnej wpłaty 3 Kwota zaliczki wpłaconej na rachunek bankowy Urzędu Komisji Nadzoru Finansowego 4 Kwota nadpłaty (kwota z poz. 3 pomniejszona o kwotę z poz. 2; jeżeli różnica jest liczbą ujemną, należy wpisać „0”) Zwrot na podany poniżej rachunek bankowy: ........................................................................................................................................... 5 Kwota niedopłaty (kwota z poz. 2 pomniejszona o kwotę z poz. 3; jeżeli różnica jest liczbą ujemną, należy wpisać „0”) 6 Kwota wpłaty dokonanej na rachunek bankowy Urzędu Komisji Nadzoru Finansowego w przypadku wystąpienia niedopłaty 7 Data wpłaty, o której mowa w poz. 6 Osoba upoważniona do złożenia deklaracji: ................................................................................................ ................................................................................................ (imię i nazwisko osoby upoważnionej do złożenia deklaracji)"
+    }
+  ],
+  "content_hash": "0e6fa1c190c58c2a2cd4e24865e44066ecef369260b258287204dd761df70101",
   "eli": "DU/2021/1138",
   "metadata": {
     "act_type": "Obwieszczenie",

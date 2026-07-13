@@ -1,7 +1,85 @@
 {
   "address": "WDU20230001339",
-  "articles": [],
-  "content_hash": "e7899a3875d2fc061cc03c513a1ed03eedfc17e696188ff7eff95e75ac4cee77",
+  "articles": [
+    {
+      "content_hash": "b0d58b69db4474a694083c1b3cf4e0be1499bdd676eef484a6da67fe8af55ccd",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Uwierzytelnienie z wykorzystaniem profilu mObywatel jest dokonywane przy użyciu co najmniej dwóch czynników uwierzytelniania należących do co najmniej dwóch różnych kategorii, o których mowa w pkt 1 ppkt 2 załącznika do rozporządzenia wykonawczego Komisji (UE) 2015/1502 z dnia 8 września 2015 r. w sprawie ustanowienia minimalnych specyfikacji technicznych i procedur dotyczących poziomów bezpieczeństwa w zakresie środków identyfikacji elektronicznej na podstawie art. 8 ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 09.09.2015, str. 7, z późn. zm. ), zwanego dalej „rozporządzeniem 2015/1502”."
+    },
+    {
+      "content_hash": "2fb3d7480932c4ec8c78a2410b180c0d7d5b4c3ce14a23385f83fde388f91e2d",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "hasło do aplikacji mObywatel albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "potwierdzenie układu linii papilarnych albo kształtu twarzy użytkownika aplikacji mObywatel oraz kod PIN, który został samodzielnie ustalony przez użytkownika tej aplikacji."
+            }
+          ],
+          "text": "Jeden czynnik uwierzytelniania, o którym mowa w pkt 1 ppkt 2 załącznika do rozporządzenia 2015/1502, stanowi:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "będącego elementem wyposażenia urządzenia mobilnego, na którym zainstalowano aplikację mObywatel;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w którym użytkownik aplikacji mObywatel samodzielnie zarejestrował swój układ linii papilarnych albo kształt twarzy w celu późniejszych potwierdzeń tych cech biometrycznych."
+            }
+          ],
+          "text": "Potwierdzenie, o którym mowa w ust. 1 pkt 2, jest dokonywane przy użyciu skanera biometrycznego:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3831e8e507a4f1848b88dae32bd723ae302b1326b1cd5bd4fbdc03ff3f5a7c89",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Drugi czynnik uwierzytelniania, o którym mowa w pkt 1 ppkt 2 załącznika do rozporządzenia 2015/1502, stanowi wydany użytkownikowi aplikacji mObywatel klucz prywatny pozostający w wyłącznej dyspozycji tego użytkownika, umożliwiający wygenerowanie potwierdzenia weryfikowanego przy użyciu certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel."
+    },
+    {
+      "content_hash": "cbabe16bb0fbf6d61d9e78677117ce4c6f4d2fe07bef1cdff890ba395a72c40f",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 14 lipca 2023 r. Minister Cyfryzacji: J. Cieszyński"
+    }
+  ],
+  "content_hash": "d946e312dac291f8d79558629094979b73409a2cca22d75108d6d2a497532cf8",
   "eli": "DU/2023/1339",
   "metadata": {
     "act_type": "Rozporządzenie",

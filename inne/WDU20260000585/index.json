@@ -1,7 +1,24 @@
 {
   "address": "WDU20260000585",
-  "articles": [],
-  "content_hash": "021fb0dadc343ff83589213669da2c3f280e742c229c8a6128c39ed5ff6970b7",
+  "articles": [
+    {
+      "content_hash": "1c140b41b883826de1d113c04fd6a149b4b23b53cf1a3d1d1d1037384c4f3cd0",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Prognozowany czas oczekiwania na udzielenie świadczenia opieki zdrowotnej jest obliczany według wzoru określonego w załączniku do rozporządzenia."
+    },
+    {
+      "content_hash": "3c0fddd24544e905d141229c1fea1835c498a62d83de283cd4587881dcdc650f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 lipca 2026 r. Minister Zdrowia: wz. T. Maciejewski WZÓR SPOSOBU OBLICZANIA PROGNOZOWANEGO CZASU OCZEKIWANIA NA UDZIELENIE ŚWIADCZENIA OPIEKI ZDROWOTNEJ Prognozowany czas oczekiwania na udzielenie świadczenia opieki zdrowotnej, zwany dalej „prognozowanym czasem oczekiwania”, jest obliczany według wzoru: P = α × ś + (1 - α) × P gdzie : P – prognozowany czas oczekiwania za dany miesiąc, wyrażony w dniach, a jeżeli przekroczy 30 dni – w miesiącach, ś – średni czas oczekiwania na udzielenie świadczenia opieki zdrowotnej za dany miesiąc, wyrażony w dniach, α – średnia ruchoma wykładnicza obliczana według wzoru: α = gdzie: n – liczba miesięcy, w których była prowadzona lista oczekujących na udzielenie świadczenia opieki zdrowotnej, dla której jest obliczany prognozowany czas oczekiwania w okresie ostatnich 12 miesięcy; jeżeli n < 7, prognozowanym czasem oczekiwania za dany miesiąc jest średni czas oczekiwania, obliczony przez Narodowy Fundusz Zdrowia na podstawie dokumentów rozliczeniowych świadczeniodawcy za dany miesiąc; P – prognozowany czas oczekiwania w miesiącu poprzedzającym miesiąc, dla którego jest obliczany prognozowany czas oczekiwania, wyrażony w dniach; w przypadku obliczania P po raz pierwszy, gdy n = 6, parametr ten jest liczony według wzoru: P = gdzie: d – suma średnich czasów oczekiwania na udzielenie świadczenia opieki zdrowotnej w okresie 6 miesięcy, w których była prowadzona lista oczekujących, wyrażona w dniach, obliczana według wzoru: d = ś + ś +... + ś gdzie: ś – średni czas oczekiwania na udzielenie świadczenia opieki zdrowotnej, wyrażony w dniach, w kolejnych miesiącach w okresie 6 miesięcy, licząc od średniego czasu oczekiwania na udzielenie świadczenia opieki zdrowotnej za miesiąc, dla którego jest obliczany prognozowany czas oczekiwania."
+    }
+  ],
+  "content_hash": "aa12f2d219844249fdc669ef750af25e86f0dbd9b936b1901931bec9e77580c1",
   "eli": "DU/2026/585",
   "metadata": {
     "act_type": "Rozporządzenie",

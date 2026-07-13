@@ -1,7 +1,634 @@
 {
   "address": "WDU20220000257",
-  "articles": [],
-  "content_hash": "14eb107ca0aaeb88ca4ed5c85d98caa521793cf09059ef2d0146d68acc96b0f4",
+  "articles": [
+    {
+      "content_hash": "d2299fda48a516e3572a18facae84d4aeeaccc10ff20470c6f83d87b4edeb3de",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa program pilotażowy w zakresie wykorzystania elektronicznych stetoskopów w podstawowej opiece zdrowotnej, zwany dalej „programem pilotażowym”."
+    },
+    {
+      "content_hash": "5f17928e4088cafea5753a4c9002c83cae8c83b45164722ff4c0c5f427cda5b4",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "elektroniczny stetoskop – urządzenie umożliwiające ocenę dźwięków serca i płuc przez przekształcenie odbieranego dźwięku akustycznego na sygnały elektroniczne, wzmacniane, przetwarzane, digitalizowane i następnie zapisywane na nośniku cyfrowym umożliwiającym wizualizację, analizę i transmisję sygnału;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "platforma DOM – platformę cyfrową administrowaną przez ministra właściwego do spraw zdrowia umożliwiającą przekazywanie przez realizatora programu pilotażowego, zwanego dalej „realizatorem”, danych niezbędnych do ewaluacji programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "teleporada – świadczenie podstawowej opieki zdrowotnej udzielane na odległość przy użyciu systemów teleinformatycznych lub systemów łączności;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "program Pulsocare – program w ramach Domowej Opieki Medycznej mający na celu zdalne monitorowanie stanu zdrowia pacjentów z wykorzystaniem pulsoksymetru jako narzędzia diagnostycznego oraz aplikacji DOM służącej do przekazywania i monitoringu danych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "c29c282492aba4a708f20c38cfff2873a74ad150fb8166e5d673bac1d145cf13",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Celem programu pilotażowego jest ocena efektywności realizacji świadczeń opieki zdrowotnej z wykorzystaniem elektronicznego stetoskopu jako narzędzia umożliwiającego ocenę zmian osłuchowych w układzie oddechowym pacjentów zakażonych wirusem SARS-CoV-2, z ryzykiem ciężkiego przebiegu choroby COVID-19."
+    },
+    {
+      "content_hash": "dfbf341dba2b9adb0e5d46ab3c7dba23c5adeb0ff68b256541b8586fd381eee4",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Świadczenia opieki zdrowotnej w ramach programu pilotażowego są udzielane świadczeniobiorcy w rozumieniu art. 2 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, który ukończył 18. rok życia, zakażonemu wirusem SARS-CoV-2, z ryzykiem ciężkiego przebiegu choroby COVID-19, który został włączony do programu Pulsocare oraz poinformowany przez realizatora o zakresie i zasadach realizacji świadczeń opieki zdrowotnej przewidzianych w programie pilotażowym i wyraził zgodę na udział w programie pilotażowym, zwanemu dalej „świadczeniobiorcą”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "choroby nowotworowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wrodzonego lub nabytego zaburzenia odporności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przewlekłej choroby układu oddechowego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wielochorobowości, rozumianej jako stan współistnienia co najmniej dwóch chorób przewlekłych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "otyłości."
+            }
+          ],
+          "text": "Ryzyko ciężkiego przebiegu choroby COVID-19, o którym mowa w ust. 1, wynika ze zdiagnozowania u świadczeniobiorcy jednej z poniższych chorób:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kwalifikacji świadczeniobiorcy do programu pilotażowego dokonuje lekarz podstawowej opieki zdrowotnej na podstawie kryteriów określonych w ust. 1 i 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy świadczeniobiorca nie jest objęty programem Pulsocare, zostaje do niego zakwalifikowany przez lekarza, o którym mowa w ust. 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "141b166279ea55694fe0036df94800192111c96bea2d3b45d88b045495206413",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "realizuje umowę o udzielanie świadczeń opieki zdrowotnej w rodzaju podstawowa opieka zdrowotna;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewnia możliwość wykorzystania w ramach realizacji programu pilotażowego stetoskopu elektronicznego w liczbie od 10 do 50 sztuk;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewnia zainstalowanie i poprawne wykorzystanie przeglądarki internetowej Chrome od wersji 80.x, Edge od wersji"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "80",
+          "label": "80.",
+          "points": [],
+          "text": "x lub Firefox od wersji 72.x oraz minimalną szybkość transmisji danych na poziomie 2 Mb/s.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Realizatorem może być świadczeniodawca, który:"
+    },
+    {
+      "content_hash": "53e6f5f6b378578c64d467ad54c6042fbc510469ad443915458afcdc1e4e4343",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "niezwłoczne zapoznanie się z wynikiem odsłuchu przeprowadzonego z użyciem elektronicznego stetoskopu, zamieszczonego na platformie DOM;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sporządzenie opisu odsłuchu przeprowadzonego z użyciem elektronicznego stetoskopu oraz jego zamieszczenie na platformie DOM;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wypełnienie za pośrednictwem platformy DOM ankiet dotyczących udzielonego świadczenia."
+            }
+          ],
+          "text": "Realizacja świadczenia opieki zdrowotnej w ramach programu pilotażowego przez lekarza, o którym mowa w § 4 ust. 3, obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Czas udziału świadczeniobiorcy w programie oraz częstotliwość przeprowadzania badań, nie mniejszą niż minimum dwa badania w tygodniu, określa lekarz podstawowej opieki zdrowotnej sprawujący opiekę nad świadczeniobiorcą.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ab9ba9b636482b93dea8a9170328a2ae4ea7d58622c0cc222ef0be3c1a4de6d4",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "etap organizacji programu pilotażowego, który trwa do 2 miesięcy od dnia wejścia w życie rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "etap realizacji programu pilotażowego, który trwa 6 miesięcy od dnia zakończenia etapu organizacji programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "etap ewaluacji programu pilotażowego, który trwa 2 miesiące od dnia zakończenia etapu realizacji programu pilotażowego."
+            }
+          ],
+          "text": "Okres realizacji programu pilotażowego obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokonanie przez ministra właściwego do spraw zdrowia, zwanego dalej „ministrem”, zakupu elektronicznych stetoskopów na potrzeby realizacji programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wdrożenie przez ministra funkcjonalności platformy DOM umożliwiającej realizację programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przeprowadzenie przez ministra akcji promocyjnej dotyczącej wykorzystania elektronicznych stetoskopów w ramach udzielanych świadczeń opieki zdrowotnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ogłoszenie przez ministra naboru i wybór realizatorów."
+            }
+          ],
+          "text": "Etap organizacji programu pilotażowego obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "realizację przez wybranych realizatorów świadczeń opieki zdrowotnej z zakresu podstawowej opieki zdrowotnej przy wykorzystaniu elektronicznych stetoskopów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "monitorowanie przez ministra realizacji programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "gromadzenie danych służących do wyliczenia wskaźników, o których mowa w § 12."
+            }
+          ],
+          "text": "Etap realizacji programu pilotażowego obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "analizę wskaźników, o których mowa w § 12;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sporządzenie przez ministra sprawozdania z realizacji programu pilotażowego na podstawie wskaźników, o których mowa w § 12, umożliwiającego dokonanie oceny programu."
+            }
+          ],
+          "text": "Etap ewaluacji programu pilotażowego obejmuje:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c7ba00f2faa08c4f63be0d7935991e83af08755d30b0a561f0add3231d0051f1",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Program pilotażowy jest realizowany zgodnie z warunkami organizacji i realizacji świadczeń opieki zdrowotnej określonymi w rozporządzeniu Ministra Zdrowia z dnia 24 września 2013 r. w sprawie świadczeń gwarantowanych z zakresu podstawowej opieki zdrowotnej (Dz. U. z 2021 r. poz. 540) i rozporządzeniu Ministra Zdrowia z dnia 12 sierpnia 2020 r. w sprawie standardu organizacyjnego teleporady w ramach podstawowej opieki zdrowotnej (Dz. U. poz. 1395 oraz z 2021 r. poz. 95, 231 i 427).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przekazanie przez ministra realizatorom elektronicznych stetoskopów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "udostępnienie świadczeniobiorcom przez realizatorów elektronicznych stetoskopów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "realizację świadczeń opieki zdrowotnej z zakresu podstawowej opieki zdrowotnej w zakresie oceny zmian osłuchowych w układzie oddechowym przy użyciu elektronicznego stetoskopu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wypełnianie zamieszczonych na platformie DOM ankiet, przez świadczeniobiorców i lekarzy sprawujących opiekę nad świadczeniobiorcą, niezwłocznie po zakończeniu każdego zrealizowanego świadczenia opieki zdrowotnej z wykorzystaniem elektronicznego stetoskopu."
+            }
+          ],
+          "text": "Sposób realizacji programu pilotażowego obejmuje wykonanie następujących czynności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "66272bded991197946a8cce06e312e4dcdfb9bf61a73d16c3d0bc1ca5ea263c6",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Programem pilotażowym jest objętych nie mniej niż 3000 świadczeniobiorców, o których mowa w § 4 ust. 1 i 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Świadczenia opieki zdrowotnej w ramach programu pilotażowego są udzielane przez realizatora wybranego przez świadczeniobiorcę w sposób określony w art. 9 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2021 r. poz. 1050).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4ccf8c504e8fd4317e63113551ee1ea88bac9d30147f2dc187197c000b468ae5",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rozliczanie świadczeń opieki zdrowotnej realizowanych w ramach programu pilotażowego jest dokonywane na podstawie umów o udzielanie świadczeń opieki zdrowotnej z zakresu podstawowej opieki zdrowotnej zawartych przez realizatorów z Narodowym Funduszem Zdrowia na warunkach określonych w tych umowach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rozliczanie świadczeń, o których mowa w ust. 1, polegających na przeprowadzeniu jednego badania z wykorzystaniem elektronicznego stetoskopu odbywa się z wykorzystaniem dodatkowej jednostki rozliczeniowej, której cena jednostkowa wynosi 100 zł brutto.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Należność z wykorzystaniem dodatkowej jednostki rozliczeniowej, o której mowa w ust. 2, jest ustalana i rozliczana na podstawie umów, o których mowa w § 11 ust. 4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "097b21e3c699a6677cd6eb75f6caedb45d80b4c51edfeb5728d18de15814f624",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Realizatorzy zostają wyłonieni w drodze otwartego naboru przeprowadzanego przez ministra.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informacja o rozpoczęciu naboru zostanie umieszczona na stronie internetowej urzędu obsługującego ministra.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Nabór jest prowadzony z uwzględnieniem kolejności zgłoszeń, do wyczerpania liczby elektronicznych stetoskopów przeznaczonych do wykorzystania w ramach realizacji programu pilotażowego, dla wszystkich podmiotów, które spełniają warunki, o których mowa w § 5.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Minister, na podstawie wyników naboru, zawiera z wybranymi realizatorami umowy określające przedmiot umowy, zadania realizatora i termin realizacji przedmiotu umowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e347ba35ff18c709cec02b7b3a65d171ad2e3d33c23692abe9b7eb874412bc67",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "liczba świadczeniobiorców objętych programem pilotażowym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczba realizatorów, którzy zrealizowali świadczenia opieki zdrowotnej w ramach programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczba porad lub teleporad w zakresie podstawowej opieki zdrowotnej udzielonych w następstwie wykorzystania elektronicznych stetoskopów przez realizatorów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "poziom satysfakcji świadczeniobiorców z udzielonych świadczeń opieki zdrowotnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ocena wpływu realizacji świadczeń opieki zdrowotnej przy wykorzystaniu elektronicznego stetoskopu na poprawę opieki przedszpitalnej nad świadczeniobiorcami zakażonymi wirusem SARS-CoV-2."
+            }
+          ],
+          "text": "Wskaźnikami realizacji programu pilotażowego są:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomiar wskaźników realizacji programu pilotażowego, o których mowa w ust. 1, jest dokonywany przez ministra na podstawie danych zamieszczonych na platformie DOM oraz ankiet wypełnianych przez świadczeniobiorców oraz lekarzy podstawowej opieki zdrowotnej sprawujących opiekę nad świadczeniobiorcą.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "799235ff213b9e80613b850bb4f7c01581049b4596d843b46587b27c44ee0af4",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ocena wyników programu pilotażowego jest dokonywana przez ministra na podstawie sprawozdania, o którym mowa w § 7 ust. 4 pkt 2."
+    },
+    {
+      "content_hash": "1b56af6a8adc28233e1b8ae4c70e338cbdaa0c86b8e6953564562dacb33ef601",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotem obowiązanym do finansowania w zakresie dodatkowych jednostek rozliczeniowych, o których mowa w § 10 ust. 2, jest minister.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podstawę przekazania środków wskazanych w § 10 ust. 2 stanowi rozliczenie, o którym mowa w ust. 3, określające liczbę opisanych badań, złożone przez realizatora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "po upływie trzech miesięcy od rozpoczęcia realizacji projektu w ramach programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po zakończeniu realizacji projektu w ramach programu pilotażowego."
+            }
+          ],
+          "text": "Rozliczenie realizator składa:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Minister przekazuje środki realizatorowi w terminie 30 dni od dnia otrzymania prawidłowo sporządzonego oraz zweryfikowanego i zaakceptowanego przez ministra rozliczenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b7711b4b1df6be277e090e01fccd450135ed7df76db5f540f29878b093a11fae",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmiotem obowiązanym do wdrożenia, monitorowania i ewaluacji programu pilotażowego jest minister."
+    },
+    {
+      "content_hash": "d683f5655497685bc593b25fc679a466a8f91bb8ead54bb2867f59456548aac1",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: A. Niedzielski"
+    }
+  ],
+  "content_hash": "fbd32fdc63f6ec6d258c8098de8ebd290ad46cacd563c6b33db33150c6c97e54",
   "eli": "DU/2022/257",
   "metadata": {
     "act_type": "Rozporządzenie",

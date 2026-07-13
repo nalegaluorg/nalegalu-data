@@ -1,7 +1,884 @@
 {
   "address": "WDU20150002067",
-  "articles": [],
-  "content_hash": "7a031a481a4031fc8abe0e90fb2b6d4a864d20ea705321c5fa08a7df5456e6fd",
+  "articles": [
+    {
+      "content_hash": "5ebbb0f2064fd67a5a59fee0111835f1c7c13eae218d23df1d41c1a76cc44565",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rozporządzenie określa szczegółowe przeznaczenie, warunki, tryb, a także podmioty udzielające pomocy w ramach działania 2.2 Otwarte innowacje – wspieranie transferu technologii Programu Operacyjnego Inteligentny Rozwój 2014–2020, zwanej dalej „pomocą”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do udzielania pomocy mają zastosowanie przepisy rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1), zwanego dalej „rozporządzeniem nr 651/2014”, lub przepisy rozporządzenia Komisji (UE) nr 1407/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis (Dz. Urz. UE L 352 z 24.12.2013, str. 1), zwanego dalej „rozporządzeniem nr 1407/2013”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d9eb022064af41e7dce589b48731c877b1b8d1a651d42c38005bab43276d4753",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "intensywności pomocy – należy przez to rozumieć intensywność pomocy w rozumieniu art. 2 pkt 26 rozporządzenia nr 651/2014;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kosztach kwalifikowalnych – należy przez to rozumieć koszty poniesione po dniu złożenia wniosku o udzielenie pomocy, w sposób przejrzysty, racjonalny, efektywny, adekwatny do zaplanowanych przez wnioskodawcę działań i celów projektu oraz celów określonych dla działania 2.2 Otwarte innowacje;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "MŚP – należy przez to rozumieć mikro-, małe lub średnie przedsiębiorstwo spełniające warunki określone w art. 2 załącznika I do rozporządzenia nr 651/2014;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Platformie Transferu Technologii – należy przez to rozumieć działania wdrażane przez Agencję Rozwoju Przemysłu S.A., w ramach projektu współfinansowanego ze środków Programu Operacyjnego Inteligentny Rozwój 2014–2020, w tym działania informatyczne, finansowe, aktywizujące oraz wspierające proces nabycia przez przedsiębiorców wartości niematerialnych i prawnych, będące aktywami nieposiadającymi postaci fizycznej ani finansowej, takie jak patenty, licencje, know-how lub inne prawa własności intelektualnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przedsiębiorcy – należy przez to rozumieć przedsiębiorstwo w rozumieniu art. 1 załącznika I do rozporządzenia nr 651/2014."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "7d8a3d1352749c4e41722f2a78d246c4e13aeab2a7c529253f04c56f4739cc76",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "regionalną pomoc inwestycyjną, o której mowa w rozdziale 2;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pomoc na wspieranie innowacyjności, o której mowa w rozdziale 3;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pomoc na finansowanie ryzyka, o której mowa w rozdziale 4;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pomoc na pokrycie kosztów rozpoznania, o której mowa w rozdziale 5;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pomoc de minimis, o której mowa w rozdziale 6."
+            }
+          ],
+          "text": "Pomoc przeznaczona jest na pokrycie kosztów kwalifikowalnych lub środków na finansowanie ryzyka, o których mowa w rozdziale 4, i stanowi:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomoc może być udzielana w ramach jednego lub kilku przeznaczeń pomocy, o których mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Pomoc, o której mowa w ust. 1 pkt 1–3 i 5, może być udzielana wyłącznie MŚP.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7d2b734c4fe3ee644dc12ecac5802da4d72bb01db2373394d7a0a5b7da3d3bd2",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pomoc jest udzielana przez ministra właściwego do spraw gospodarki, Agencję Rozwoju Przemysłu S.A. oraz przez podmiot wdrażający instrument finansowy, o którym mowa w art. 28 ust. 2 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomoc jest udzielana na podstawie umowy o dofinansowanie projektu lub innego dokumentu będącego podstawą jej udzielenia, który określa szczegółowe przeznaczenie, warunki i tryb udzielania pomocy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a96b592ed7dc8cc2a26465a55dc91a1f1d466efc5e84c3efddeca3018207656a",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pomoc publiczna nie może być udzielona w przypadkach wskazanych w art. 1 ust. 2–5 rozporządzenia nr 651/2014.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomoc de minimis nie może być udzielona w przypadkach wskazanych w art. 1 ust. 1 rozporządzenia nr 1407/2013.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "dba81e03e3af56e9e2117c72b8172e5ea62c730f4bc608bc6fc5b9e2f018a286",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pomoc jest udzielana przedsiębiorcy pod warunkiem, że prowadzi on działalność gospodarczą na terytorium Rzeczypospolitej Polskiej potwierdzoną wpisem do odpowiedniego rejestru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na którym ciąży obowiązek zwrotu pomocy, wynikający z decyzji Komisji Europejskiej uznającej taką pomoc za niezgodną z prawem oraz z rynkiem wewnętrznym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "znajdującemu się w trudnej sytuacji, o którym mowa w art. 2 pkt 18 rozporządzenia nr 651/2014."
+            }
+          ],
+          "text": "Pomoc nie może zostać udzielona ani wypłacona przedsiębiorcy:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5f01f31f4fd00328dfce7e12e05c5917911e2d6d8dda7941885f5fdd1ce33f18",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Agencji Rozwoju Przemysłu S.A., w przypadku pomocy, o której mowa w rozdziałach 2, 3 i 6;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podmiotu wdrażającego instrument finansowy, w przypadku pomocy, o której mowa w rozdziale 4."
+            }
+          ],
+          "text": "Przedsiębiorca ubiegający się o udzielenie pomocy składa wniosek o udzielenie pomocy do:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podmiot wdrażający instrument finansowy, w zakresie pomocy, o której mowa w rozdziale 5, składa wniosek o udzielenie pomocy do ministra właściwego do spraw gospodarki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacje wskazane w art. 6 ust. 2 zdanie drugie rozporządzenia nr 651/2014;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "inne informacje niezbędne do dokonania oceny wniosku."
+            }
+          ],
+          "text": "Wniosek, o którym mowa w ust. 1 pkt 1 oraz w ust. 2, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wniosek, o którym mowa w ust. 1 pkt 1 oraz w ust. 2, składany jest przed rozpoczęciem prac nad projektem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2edd47fc6da0f0b18e571a2c3073290d5659166d1e20bcefae83b09b321e8423",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do obliczania wielkości pomocy oraz progów maksymalnej intensywności pomocy uwzględnia się całkowitą kwotę pomocy dla przedsiębiorcy, projektu lub działań objętych pomocą, z uwzględnieniem art. 8 rozporządzenia nr 651/2014.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomoc publiczna podlega indywidualnej notyfikacji Komisji Europejskiej, jeżeli jej wartość przekroczy progi określone w art. 4 rozporządzenia nr 651/2014.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2fb4b72f951594a3f8db39ff21aaa9b4c14d9f5bde68cf30d1b8d2fb8ba89593",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Regionalna pomoc inwestycyjna"
+      ],
+      "text": "Regionalna pomoc inwestycyjna, w rozumieniu art. 14 rozporządzenia nr 651/2014, jest udzielana na inwestycję początkową, w rozumieniu art. 2 pkt 49 rozporządzenia nr 651/2014."
+    },
+    {
+      "content_hash": "73226799dd20610b89e6b410b15cf34e733c077ea74781b576393ef0a28a1a7f",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zostaną nabyte w ramach Platformy Transferu Technologii;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "będą wykorzystywane wyłącznie w przedsiębiorstwie przedsiębiorcy otrzymującego pomoc;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "będą podlegać amortyzacji zgodnie z przepisami o rachunkowości;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "będą nabyte na warunkach rynkowych od osób trzecich niepowiązanych z przedsiębiorcą;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "będą stanowić aktywa przedsiębiorcy otrzymującego pomoc i pozostaną związane z projektem, na który przyznano pomoc, przez co najmniej 3 lata od dnia zakończenia realizacji projektu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Regionalna pomoc inwestycyjna"
+      ],
+      "text": "Do kosztów kwalifikowalnych na realizację inwestycji początkowej zalicza się koszty nabycia wartości niematerialnych i prawnych, będących aktywami nieposiadającymi postaci fizycznej ani finansowej, takich jak patenty, licencje, know-how lub inne prawa własności intelektualnej, jeżeli spełnią łącznie następujące warunki:"
+    },
+    {
+      "content_hash": "dd04a7201f8c7cfc923544cbcf171e9536dd10017f4c7f85c01dcfb980e856df",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Maksymalną intensywność regionalnej pomocy inwestycyjnej na pokrycie kosztów kwalifikowalnych, o których mowa w § 10, określa się zgodnie z rozporządzeniem Rady Ministrów z dnia 30 czerwca 2014 r. w sprawie ustalenia mapy pomocy regionalnej na lata 2014–2020 (Dz. U. poz. 878).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Maksymalną wielkość regionalnej pomocy inwestycyjnej oblicza się, uwzględniając warunki określone w art. 14 ust. 12–14 rozporządzenia nr 651/2014.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Regionalna pomoc inwestycyjna"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "33c80b1138e0a847d6a9aa2ca031b9cf48227ad88b1ab58369e7605324d8e84e",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Regionalna pomoc inwestycyjna"
+      ],
+      "text": "Przedsiębiorca, zawierając umowę o dofinansowanie, zobowiązuje się do utrzymania inwestycji na zasadach określonych w art. 14 ust. 5 rozporządzenia nr 651/2014."
+    },
+    {
+      "content_hash": "96e6043133b349270f50e3636080f395d9bc6b9943b9acdf41515e02afe2ba51",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "będą świadczone przez podmiot działający w ramach Platformy Transferu Technologii;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "będą nabyte na warunkach rynkowych od osób trzecich niepowiązanych z przedsiębiorcą."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Pomoc dla MŚP na wspieranie innowacyjności"
+      ],
+      "text": "Do kosztów kwalifikowalnych w ramach pomocy na wspieranie innowacyjności, w rozumieniu art. 28 rozporządzenia nr 651/2014, zalicza się koszty usług doradczych w zakresie innowacji, w rozumieniu art. 2 pkt 94 rozporządzenia nr 651/2014, jeżeli spełnią łącznie następujące warunki:"
+    },
+    {
+      "content_hash": "69d8dd97722e84c34aa3b406647808eeed1ed942e7d2587a59e44ffd64261a39",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Pomoc dla MŚP na wspieranie innowacyjności"
+      ],
+      "text": "Intensywność pomocy nie przekracza 50% kosztów kwalifikowalnych."
+    },
+    {
+      "content_hash": "78e59fe0e40e2e6ad8de31148260cf50d3fea1ad0b4d295e6f02352754781970",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Pomoc dla MŚP na wspieranie innowacyjności"
+      ],
+      "text": "Intensywność pomocy na wspieranie innowacyjności może zostać zwiększona do 85% kosztów kwalifikowalnych pod warunkiem, że całkowita wartość tej pomocy nie przekroczy 200 000 euro dla przedsiębiorcy w okresie trzech lat poprzedzających złożenie wniosku o udzielenie pomocy."
+    },
+    {
+      "content_hash": "bc6dbc93b1f39f4415595db5110c9d346d1e4556cdd2deaf261c93c5325b57bc",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nie prowadzi działalności na żadnym rynku,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "prowadzi działalność na dowolnym rynku od mniej niż 7 lat od pierwszej komercyjnej sprzedaży,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "potrzebuje początkowej inwestycji w zakresie finansowania ryzyka, która – w oparciu o biznesplan przygotowany w celu wejścia na nowy rynek produktowy lub geograficzny – przekracza 50% ich średnich rocznych obrotów w poprzednich 5 latach – zwanemu dalej „przedsiębiorcą kwalifikowalnym”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Pomoc na finansowanie ryzyka na rzecz MŚP"
+      ],
+      "text": "Pomoc na finansowanie ryzyka, w rozumieniu art. 21 rozporządzenia nr 651/2014, jest udzielana MŚP, które w momencie dokonania początkowej inwestycji w zakresie finansowania ryzyka spełnia kryteria nienotowanego MŚP, w rozumieniu art. 2 pkt 76 rozporządzenia nr 651/2014, oraz co najmniej jedno z następujących kryteriów:"
+    },
+    {
+      "content_hash": "192be4c6100785980c297722b652e8322fd950cf9eb870b5214dea4cf534f283",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Środki na finansowanie ryzyka przekazywane są pośrednikom finansowym lub inwestorom prywatnym w formie kapitału własnego lub quasi-kapitału własnego lub środków finansowych, przeznaczonych na zapewnienie inwestycji w zakresie finansowania ryzyka bezpośrednio lub pośrednio przedsiębiorcom kwalifikowalnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Na poziomie przedsiębiorcy kwalifikowalnego pomoc na finansowanie ryzyka może przybrać formę inwestycji kapitałowych, w rozumieniu art. 2 pkt 74 rozporządzenia nr 651/2014, oraz inwestycji quasi-kapitałowych, w rozumieniu art. 2 pkt 66 rozporządzenia nr 651/2014, w szczególności przez obejmowanie nowych akcji lub udziałów, uczestnictwo w spółkach osobowych lub innych jednostkach organizacyjnych, w tym nieposiadających osobowości prawnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Nabywane lub obejmowane akcje lub udziały przedsiębiorcy kwalifikowalnego, w ramach pomocy na finansowanie ryzyka, o której mowa w ust. 2, w dniu nabycia lub objęcia akcji lub udziałów nie mogą być przedmiotem oferty publicznej ani akcjami spółki publicznej w rozumieniu przepisów ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2013 r. poz. 1382, z późn. zm. ).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Na cele zarządzania płynnością pośrednik finansowy może wykorzystać nie więcej niż 30% łącznej wartości wpłat na poczet kapitału i niewniesionego zadeklarowanego kapitału.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Pomoc na finansowanie ryzyka na rzecz MŚP"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bba2a0153bd92dafc7fe9e94dd5c9fc0f596549e76ec23f69c5295a08c798833",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pomoc na finansowanie ryzyka jest udzielana przez co najmniej jednego pośrednika finansowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pośredników finansowych oraz inwestorów lub zarządców funduszy wybiera się w drodze otwartego, przejrzystego i niedyskryminującego zaproszenia do składania ofert.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nie wprowadza się rozróżnienia ze względu na miejsce prowadzenia przez niego działalności gospodarczej lub rejestracji tej działalności w odpowiednim rejestrze działalności gospodarczej w którymkolwiek państwie członkowskim Unii Europejskiej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "można wymagać spełnienia przez niego z góry określonych kryteriów obiektywnie uzasadnionych charakterem inwestycji."
+            }
+          ],
+          "text": "Dokonując wyboru pośrednika finansowego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przewiduje procedurę należytej staranności w celu zapewnienia racjonalnej ekonomicznie strategii inwestycyjnej w celu wdrożenia pomocy finansowania ryzyka, w tym polityki dywersyfikacji ryzyka mającej na celu osiągnięcie rentowności i efektywnej skali pod względem wielkości i zasięgu terytorialnego danego portfela inwestycji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pomoc na finansowanie ryzyka udzielana przedsiębiorcy kwalifikowalnemu opiera się na racjonalnym biznesplanie zawierającym szczegółowe informacje na temat produktu, sprzedaży, kształtowania się rentowności oraz zachowania trwałości finansowej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dla każdej inwestycji kapitałowej istnieje jasna i realistyczna strategia wyjścia, o którym mowa w art. 2 pkt 69 rozporządzenia nr 651/2014;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podejmuje decyzje finansowe motywowane zyskiem; warunek ten uznaje się za spełniony w przypadku, gdy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "są obowiązani z mocy prawa lub umowy do działania z należytą starannością charakteryzującą profesjonalnego zarządcę, w dobrej wierze oraz do zapewnienia braku konfliktu interesów; zastosowanie mają najlepsze praktyki i nadzór regulacyjny,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ich wynagrodzenie jest zgodne z praktykami rynkowymi; wymóg ten uznaje się za spełniony, jeśli podmiot zarządzający lub pośrednik finansowy jest wybierany w drodze otwartego, przejrzystego i niedyskryminującego zaproszenia do składania ofert, opartego na obiektywnych kryteriach związanych z doświadczeniem, wiedzą fachową oraz potencjałem operacyjnym i finansowym,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "otrzymują wynagrodzenie powiązane z uzyskanymi wynikami lub przejmują część ryzyka związanego z inwestycją podwyższonego ryzyka przez współinwestowanie środków własnych, tak aby zapewnić, że interesy podmiotu zarządzającego są trwale powiązane z interesami inwestora publicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "określą strategię inwestycyjną, kryteria i proponowane ramy czasowe inwestycji,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "inwestorzy mają prawo do bycia reprezentowanymi w organach zarządzających pośrednikiem finansowym, takich jak rada nadzorcza lub komitet doradczy."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jest zarządzany na zasadach komercyjnych, co oznacza, że pośrednik finansowy oraz – w zależności od rodzaju pomocy na finansowanie ryzyka – podmiot zarządzający spełniają łącznie następujące warunki:"
+            }
+          ],
+          "text": "Pośrednik finansowy spełnia łącznie następujące warunki:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Pomoc na finansowanie ryzyka na rzecz MŚP"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0565614bce5736f6cc2c45837f39ac8cc479585aa35db94fa7bbb48c0a97ca46",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku ustanawiania mechanizmów podziału zysków i strat między inwestorem publicznym a inwestorem prywatnym preferuje się asymetryczny podział zysku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku asymetrycznego podziału strat między inwestorem publicznym a inwestorem prywatnym pierwsza strata, która pokrywana jest przez inwestora publicznego, ograniczona jest do 25% łącznej wartości inwestycji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zastosowanie asymetrycznego podziału zysków i strat, który umożliwia inwestorowi prywatnemu prowadzącemu działalność gospodarczą inwestycję na warunkach korzystniejszych niż rynkowe, stanowi dla niego pomoc.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Pomoc na finansowanie ryzyka na rzecz MŚP"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a682bc971e04a5d6a9f102d9167387cd55084b74a7171e036ffebacb3672b9af",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "10% pomocy na finansowanie ryzyka przyznanej przedsiębiorcy kwalifikowalnemu przed dokonaniem przez nich pierwszej komercyjnej sprzedaży na dowolnym rynku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "40% pomocy na finansowanie ryzyka przyznanej przedsiębiorcy kwalifikowalnemu, o którym mowa w § 16 pkt 2;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "60% pomocy na finansowanie ryzyka przyznanej przedsiębiorcy kwalifikowalnemu, o którym mowa w § 16 pkt 3."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Pomoc na finansowanie ryzyka na rzecz MŚP"
+      ],
+      "text": "W przypadku pomocy na finansowanie ryzyka polegającej na zapewnieniu inwestycji kapitałowych lub quasi-kapitałowych przedsiębiorcy kwalifikowalnemu pomoc taka musi służyć pozyskaniu dodatkowego finansowania od inwestorów prywatnych na poziomie pośredników finansowych lub kwalifikowalnych przedsiębiorców, tak aby osiągnąć łączną stopę udziału prywatnego na następujących minimalnych poziomach:"
+    },
+    {
+      "content_hash": "48ed1aa3833766c111546389fa444cf60f1560707241913293587e6914312f45",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Pomoc na finansowanie ryzyka na rzecz MŚP"
+      ],
+      "text": "Łączna kwota finansowania ryzyka nie przekracza 15 000 000 euro na przedsiębiorcę kwalifikowalnego."
+    },
+    {
+      "content_hash": "f5b78e45b88939e2d65121c17a8dcf5e7d30113b9e5568585f5c4f430faa489e",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do kosztów kwalifikowalnych w ramach pomocy na pokrycie kosztów rozpoznania, w rozumieniu art. 24 rozporządzenia nr 651/2014, zalicza się koszty wstępnego rozpoznania oraz formalnej analizy due diligence, poniesione przez podmiot, o którym mowa w § 7 ust. 2, w celu identyfikacji przedsiębiorców kwalifikowalnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przez analizę due diligence należy rozumieć badanie przedinwestycyjne polegające na obiektywnej analizie stanu przedsiębiorstwa pod względem jego kondycji handlowej, finansowej, prawnej, podatkowej, technicznej i technologicznej, zawierające ocenę ryzyka związanego z inwestycją, wraz ze szczegółowym harmonogramem procesu inwestycyjnego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Pomoc na pokrycie kosztów rozpoznania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a463e80a9f97e3b38e0b68db719f63af11283b4a386094270d6de13112ad4072",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Pomoc na pokrycie kosztów rozpoznania"
+      ],
+      "text": "Intensywność pomocy nie przekracza 50% kosztów kwalifikowalnych."
+    },
+    {
+      "content_hash": "667ef7440322be02a14a5f83e40d7f24ed03101052d5b8bf96aaae56d2b327da",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Pomoc de minimis"
+      ],
+      "text": "Do kosztów kwalifikowalnych w ramach pomocy de minimis, w rozumieniu rozporządzenia nr 1407/2013, zalicza się koszt nabycia wartości niematerialnych i prawnych, będących aktywami nieposiadającymi postaci fizycznej ani finansowej, takich jak patenty, licencje, know-how lub inne prawa własności intelektualnej."
+    },
+    {
+      "content_hash": "36bd2c636a1c819e4a2959b7b315f645f9b210ffd25aae70cb8803d019d6b098",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Maksymalną intensywność pomocy de minimis na pokrycie kosztów kwalifikowalnych, o których mowa w § 24, określa się zgodnie z rozporządzeniem Rady Ministrów z dnia 30 czerwca 2014 r. w sprawie ustalenia mapy pomocy regionalnej na lata 2014–2020.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do celów ustalenia dopuszczalnego pułapu pomocy de minimis przez jednego przedsiębiorcę rozumie się jedno przedsiębiorstwo, o którym mowa w art. 2 ust. 2 rozporządzenia Komisji nr 1407/2013.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Pomoc de minimis"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3660916c4a0016f3a4b5cf44be602b070ea12eeb1ba4c95acef36470b62d5fea",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pomoc publiczna jest udzielana do końca okresu dostosowawczego, o którym mowa w art. 58 ust. 4 rozporządzenia nr 651/2014.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomoc de minimis jest udzielana do końca sześciomiesięcznego okresu następującego po upływie okresu, o którym mowa w art. 7 ust. 4 rozporządzenia nr 1407/2013.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przepisy końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4527568f9fdb6d38f2f4d579cd68af78f799a662271e0e307fa1f14e57c7593e",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Przepisy końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Gospodarki: wz. J. Pietrewicz"
+    }
+  ],
+  "content_hash": "63b81e11655864a13b52bb92065c1d7a5273f7010b63e06761e45d63229c4d49",
   "eli": "DU/2015/2067",
   "metadata": {
     "act_type": "Rozporządzenie",

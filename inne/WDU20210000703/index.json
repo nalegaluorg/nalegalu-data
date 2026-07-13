@@ -1,7 +1,500 @@
 {
   "address": "WDU20210000703",
-  "articles": [],
-  "content_hash": "1f4717d777b7528b75bde9f3547423727b89d4d67e7dddbfcecafa1501784555",
+  "articles": [
+    {
+      "content_hash": "cf849ba23189ddb14acddf84a755be32c84c58a39c38ea292d45ddbb6cb40cd3",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szczegółowe zasady naliczania odsetek za zwłokę oraz opłaty prolongacyjnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zakres informacji, które muszą być zawarte w rachunkach."
+            }
+          ],
+          "text": "Rozporządzenie określa:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Ilekroć w rozporządzeniu jest mowa o ustawie, rozumie się przez to ustawę z dnia 29 sierpnia 1997 r. ‒Ordynacja podatkowa.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "52d213f93f60d42f0b4edd12746b1658de946b4e78c61d710ee481637d934bf1",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Odsetki za zwłokę są naliczane według wzoru: Kz × L × O = On = Opz 365 gdzie poszczególne symbole i liczby oznaczają: Kz – kwotę zaległości, L – liczbę dni zwłoki, O – stawkę odsetek za zwłokę w stosunku rocznym, 365 – liczbę dni w roku, On – kwotę odsetek, Opz – kwotę odsetek po zaokrągleniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zaległości podatkowej istniejącej w okresach, w których obowiązywały różne stawki odsetek za zwłokę od zaległości podatkowych, odsetki są naliczane, według wzoru określonego w ust. 1, odrębnie za każdy z tych okresów. Zaokrągleniu podlega suma odsetek za poszczególne okresy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f64485a9d0faa4cace09814ee23ec451c1b5fadce381baca6749b6d42e0062fe",
+      "key": "2a",
+      "label": "§ 2a.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Odsetki za zwłokę z zastosowaniem obniżonej stawki odsetek za zwłokę są naliczane według wzoru: Kz × L × O = On = Opz 365 gdzie poszczególne symbole i liczby oznaczają: Kz – kwotę zaległości, L – liczbę dni zwłoki, O – obniżoną stawkę odsetek za zwłokę w stosunku rocznym, 365 – liczbę dni w roku, On – kwotę odsetek, Opz – kwotę odsetek po zaokrągleniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zaległości podatkowej istniejącej w okresach, w których obowiązywały różne obniżone stawki odsetek za zwłokę od zaległości podatkowych, odsetki są naliczane, według wzoru określonego w ust. 1, odrębnie za każdy z tych okresów. Zaokrągleniu podlega suma odsetek za poszczególne okresy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5734b34f11aef0b59936e7fed88cdec2ab03eaa3c4f68f3faac599fd899d55ac",
+      "key": "2b",
+      "label": "§ 2b.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Odsetki za zwłokę z zastosowaniem podwyższonej stawki odsetek za zwłokę są naliczane według wzoru: Kz × L × O = On = Opz 365 gdzie poszczególne symbole i liczby oznaczają: Kz – kwotę zaległości, L – liczbę dni zwłoki, O – podwyższoną stawkę odsetek za zwłokę w stosunku rocznym, 365 – liczbę dni w roku, On – kwotę odsetek, Opz – kwotę odsetek po zaokrągleniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zaległości podatkowej istniejącej w okresach, w których obowiązywały różne podwyższone stawki odsetek za zwłokę od zaległości podatkowych, odsetki są naliczane, według wzoru określonego w ust. 1, odrębnie za każdy z tych okresów. Zaokrągleniu podlega suma odsetek za poszczególne okresy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9586e9c20f808a65682eaa93f9ed2ca8589e13a3181b339a0bd20dc2d91f0387",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Opłata prolongacyjna jest naliczana według wzoru: K × L × S = OP = OPpz 365 gdzie poszczególne symbole i liczby oznaczają: K – kwotę odroczonego lub rozłożonego na raty podatku, odroczonej lub rozłożonej na raty zaległości podatkowej, L – liczbę dni, na które odroczono termin płatności podatku lub zapłatę zaległości podatkowej bądź rozłożono na raty zapłatę podatku lub zaległości podatkowej, S – stawkę opłaty prolongacyjnej, 365 – liczbę dni w roku, OP – kwotę opłaty prolongacyjnej, OPpz – kwotę opłaty prolongacyjnej po zaokrągleniu."
+    },
+    {
+      "content_hash": "71b0f03a11cdcc3b94ea1cbd7222086c144154fffac0e1da294b6fa7b453fbe9",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapłaty podatku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wpłacenia podatku osobie uprawnionej do pobierania podatków;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "potrącenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przeniesienia własności rzeczy lub praw majątkowych w związku z wykonaniem umowy, o której mowa w art. 66 § 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wpłacenia przez podatnika równowartości nienależnie otrzymanej kwoty nadpłaty lub kwoty zwrotu podatku oraz otrzymanego oprocentowania;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zaliczenia nadpłaty wraz z jej oprocentowaniem lub zwrotu podatku na poczet zaległości podatkowej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "złożenia zeznania podatkowego za rok podatkowy lub inny okres rozliczeniowy, a w przypadku niezłożenia zeznania w terminie, na ostatni dzień terminu złożenia zeznania – od nieuregulowanych w terminie płatności w całości lub w części zaliczek na podatek dochodowy."
+            }
+          ],
+          "text": "Odsetki za zwłokę są naliczane do dnia, włącznie z tym dniem:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisy ust. 1 pkt 1, 5 i 6 stosuje się również do należności płatników lub inkasentów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przepis ust. 1 odnosi się do tej części zobowiązania podatnika, płatnika lub inkasenta, która, wraz z przypadającymi od niej odsetkami za zwłokę, została pokryta w wyniku dokonania czynności wymienionych w tym przepisie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "00a4e8b90faecf3fd4639fef2524891bf6f4eb6734b07d2f28b86956fa92b264",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Odsetki za zwłokę od zobowiązań podatkowych zabezpieczonych hipoteką lub zastawem skarbowym są naliczane do dnia upływu terminu przedawnienia zobowiązania podatkowego, włącznie z tym dniem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepis ust. 1 stosuje się również do zabezpieczonych hipoteką lub zastawem skarbowym należności płatników lub inkasentów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c4a33369f339f363c4320231ab54b634b02ca99e144bbfec7da22c5760186734",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Jeżeli obowiązek zapłaty podatku jest związany z obowiązkiem złożenia deklaracji w rozumieniu art. 3 pkt 5 ustawy, a termin do złożenia deklaracji został odroczony przez organ podatkowy lub przedłużony przez ministra właściwego do spraw finansów publicznych, odsetki za zwłokę są naliczane, począwszy od dnia następnego po upływie terminu, do którego odroczono lub przedłużono termin do złożenia deklaracji."
+    },
+    {
+      "content_hash": "44dc1d6f437b914ac236f3327c07b299a9e0f178f351c7944c3ebe379eff27f6",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W razie złożenia podania o umorzenie odsetek za zwłokę od zaległości podatkowych, odsetki za zwłokę są nali czane do dnia wniesienia podania, włącznie z tym dniem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku wydania decyzji umarzającej odsetki za zwłokę dalsze odsetki za zwłokę od nieuregulowanej zaległości podatkowej są naliczane, począwszy od dnia następującego po dniu wniesienia podania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bdc3d6286c289f496ed5d5c6a37287b368f716d962c7763ea0221ec19d07c050",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przed upływem dwóch miesięcy od dnia wniesienia podania, odsetki za zwłokę są naliczane, począwszy od dnia nastę pującego po upływie terminu płatności podatku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po upływie dwóch miesięcy od dnia wniesienia podania, dalsze odsetki za zwłokę są naliczane z wyłączeniem okresu od dnia następującego po dniu wniesienia podania do dnia doręczenia tej decyzji, włącznie z tym dniem."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Jeżeli decyzja odmawiająca umorzenia zaległości podatkowej została doręczona podatnikowi:"
+    },
+    {
+      "content_hash": "9e08743ccd86362072cf6908f6ce56d66e9c8075ff8ff84e98eef4cfd458a266",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Od zaległości podatkowych, których zapłata została odroczona lub rozłożona na raty, odsetki za zwłokę są nalicza ne do dnia wniesienia podania o odroczenie lub rozłożenie na raty zapłaty zaległości podatkowej, włącznie z tym dniem, z zastrzeżeniem § 10."
+    },
+    {
+      "content_hash": "59386bbdb0d81bd212f54ea6aba17265c74f6b9b54b7673ec2f04459cb86d8a9",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przed upływem dwóch miesięcy od dnia wniesienia podania, odsetki za zwłokę są naliczane, począwszy od dnia nastę pującego po upływie terminu płatności podatku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po upływie dwóch miesięcy od dnia wniesienia podania, dalsze odsetki za zwłokę są naliczane z wyłączeniem okresu od dnia następującego po dniu wniesienia podania do dnia doręczenia tej decyzji, włącznie z tym dniem."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Jeżeli decyzja odmawiająca odroczenia terminu płatności lub rozłożenia na raty zapłaty podatku albo odmawiająca odroczenia lub rozłożenia na raty zapłaty zaległości podatkowej została doręczona podatnikowi:"
+    },
+    {
+      "content_hash": "34aa7c92b9be0cdefcf556273c60a7a463127339eacb99be04708ba736ee71b8",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wydania decyzji o odroczeniu terminu płatności lub o rozłożeniu na raty zapłaty podatku – od dnia następującego po upływie terminu płatności podatku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wydania decyzji o odroczeniu lub rozłożeniu na raty zapłaty zaległości podatkowej – od dnia następującego po dniu, w którym złożono podanie w tej sprawie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Opłata prolongacyjna jest naliczana w przypadku:"
+    },
+    {
+      "content_hash": "84d16ece91c9617c5d34b0a0d3a6a9ac720256fc82eaa56792fc3b813d33d820",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku wydania decyzji o rozłożeniu na raty zapłaty podatku lub zaległości podatkowej opłata prolonga cyjna jest naliczana odrębnie od każdej raty przypadającej do zapłaty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Opłata prolongacyjna jest naliczana za okres do dnia upływu odroczonego terminu płatności podatku lub zaległości podatkowej albo terminu zapłaty poszczególnych rat podatku lub zaległości podatkowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zapłata odroczonego podatku lub zaległości podatkowej albo rozłożonego na raty podatku lub zaległości podatkowej, przed upływem terminu płatności, nie stanowi podstawy do obniżenia wysokości opłaty prolongacyjnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zapłata opłaty prolongacyjnej przed upływem terminu płatności nie stanowi podstawy do obniżenia jej wysokości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4a7734718c414922fad0fe1ebd69a797aa533b80e5e71247d816c08231a8e292",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przepisy § 9–12 stosuje się odpowiednio do odroczenia lub rozłożenia na raty zapłaty należności płatników lub inkasentów."
+    },
+    {
+      "content_hash": "ff0a8fbef7fe4c3afa0dede4c783fd69e2ba9f0c941e3b46aa34afdfce14256d",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imiona i nazwiska (nazwę albo firmę) oraz adresy sprzedawcy i kupującego bądź wykonawcy i odbiorcy usługi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę wystawienia i numer kolejny rachunku;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "określenie rodzaju i ilości towarów lub wykonanych usług oraz ich ceny jednostkowe;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ogólną sumę należności wyrażoną liczbowo i słownie;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "(uchylony)."
+            }
+          ],
+          "text": "Rachunek potwierdzający dokonanie sprzedaży lub wykonanie usługi zawiera co najmniej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy oryginał rachunku uległ zniszczeniu albo zaginął, ponownie wystawiony rachunek zawiera rów nież wyraz „DUPLIKAT” oraz datę jego ponownego wystawienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przepisów ust. 1 i 2 nie stosuje się do faktur wystawianych przez podatników podatku od towarów i usług.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bf5699849b6ba86e5146eb524ba46b6bce82d9fe0fcb6c855e9941307d36f902",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "(pominięty)."
+    },
+    {
+      "content_hash": "fa173828c6c177715cb8df9f807d96394b60a910980a6a06f3d3e6b862463264",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Finansów z dnia 24 grudnia 2002 r. w sprawie naliczania odsetek za zwłokę oraz opłaty prolongacyjnej, dokonywania zaokrągleń oraz zakresu informacji, które muszą być zawarte w rachunkach (Dz. U. poz. 2063)."
+    },
+    {
+      "content_hash": "8adf880b87bb3106659d2d5d98bd552b8cbd2efc7d7d71cb04e5cfc79b8d4691",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 września 2005 r."
+    }
+  ],
+  "content_hash": "d4ce6822ef41ca7e753b2fdf3db13b3b896e118bb158148bdfa46853b53e795c",
   "eli": "DU/2021/703",
   "metadata": {
     "act_type": "Obwieszczenie",

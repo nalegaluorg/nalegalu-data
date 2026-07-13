@@ -1,7 +1,284 @@
 {
   "address": "WDU20130001132",
-  "articles": [],
-  "content_hash": "ea7ae1578c58bb2035cc5132f11cbe7df9b86192bb9a03c059eca24adb63e0b3",
+  "articles": [
+    {
+      "content_hash": "b224a8a5b2196be9742a99fd6b3e13dc5049218578afed27f1bac4ba03e56068",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa warunki i sposób zgłaszania do ewidencji i wykreślania z niej pokładowych i osobistych nadajników sygnału niebezpieczeństwa oraz warunki i sposób prowadzenia tej ewidencji."
+    },
+    {
+      "content_hash": "be569600245dff9550fd63cfb6c701541f26dc91152690f2bdbf735b2210ad01",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawa – ustawę z dnia 3 lipca 2002 r. – Prawo lotnicze;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ewidencja – ewidencję pokładowych i osobistych nadajników sygnału niebezpieczeństwa, o której mowa w art. 140e ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ELT – nadajnik sygnału niebezpieczeństwa statku powietrznego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "PLB – osobisty nadajnik sygnału niebezpieczeństwa;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kod identyfikacyjny kraju – kod identyfikacyjny przyznany Rzeczypospolitej Polskiej przez Międzynarodowy Związek Telekomunikacyjny (ITU);"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer pozwolenia radiowego – numer pozwolenia radiowego, o którym mowa w art. 143 ust. 1 ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne (Dz. U. Nr 171, poz. 1800, z późn. zm. );"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "0aa66698f699dd24dff0851ee0bb0c87eed30878b94c564dd0b7e2a72dafe2ef",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do ewidencji zgłasza się ELT i PLB, jeżeli posiadają kod identyfikacyjny kraju.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "kod identyfikacyjny wyrażony w postaci 15 znaków alfanumerycznego kodu szesnastkowego (heksadecymalnego),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwę producenta, model i numer seryjny,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "imię i nazwisko lub nazwę, adres pocztowy i elektroniczny, numery telefonów właściciela lub użytkownika ELT oraz imię i nazwisko, adres pocztowy i numery telefonów co najmniej jednej osoby wskazanej do kontaktu na wypadek niebezpieczeństwa,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "model i kolor statku powietrznego wyposażonego w ELT, jego przeznaczenie i znak rozpoznawczy oraz liczbę miejsc na pokładzie,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "określenie typu systemu łączności i radionawigacji statku powietrznego wyposażonego w ELT,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "numer pozwolenia radiowego na używanie ELT;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ELT:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "kod identyfikacyjny wyrażony w postaci 15 znaków alfanumerycznego kodu szesnastkowego (heksadecymalnego),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwę producenta, model i numer seryjny,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "imię i nazwisko lub nazwę, adres pocztowy i elektroniczny, numery telefonów właściciela lub użytkownika PLB oraz imię i nazwisko, adres pocztowy i numery telefonów co najmniej jednej osoby wskazanej do kontaktu na wypadek niebezpieczeństwa,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer pozwolenia radiowego na używanie PLB."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "PLB:"
+            }
+          ],
+          "text": "Zgłoszenia, o którym mowa w ust. 1, dokonuje się w formie pisemnej, w postaci papierowej lub elektronicznej, podając w odniesieniu do:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1481c7061707eede6a3a1129f9864e86efd227c826db5265b5accd32a7cadb2b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na wniosek właściciela lub użytkownika ELT lub PLB albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z urzędu, po uzyskaniu informacji o wykreśleniu statku powietrznego z rejestru."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wykreślenie ELT i PLB z ewidencji następuje:"
+    },
+    {
+      "content_hash": "0f8b96887ca01caa274f430c602b0bae1e0f780c646b06a6d91aca0160ae1d22",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ewidencję prowadzi się, zamieszczając w niej informacje, o których mowa w § 3 ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wpis do ewidencji, zmianę wpisu w ewidencji albo wykreślenie z ewidencji oznacza się datą i opatruje indywidualnym numerem ELT albo PLB.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3e576b11ee730fa040fca283ddf8247242999673029c6150098e7b4174026154",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ewidencja jest prowadzona w systemie teleinformatycznym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dodatkowo, w formie teczek, prowadzi się dokumentację uzupełniającą zawierającą przekazane w postaci papierowej zgłoszenia oraz dokumenty do nich dołączone.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Prezes Urzędu Lotnictwa Cywilnego niezwłocznie informuje właściciela lub użytkownika ELT albo PLB o wpisaniu, zmianie wpisu albo odmowie wpisania ELT albo PLB do ewidencji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Prezes Urzędu Lotnictwa Cywilnego, zgodnie z planem operacyjnym poszukiwania i ratownictwa lotniczego, zapewnia dostęp do danych zawartych w ewidencji Morskiemu Ratowniczemu Centrum Koordynacyjnemu, o którym mowa w art. 116 ust. 3 pkt 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. Nr 228, poz. 1368, z 2012 r. poz. 1068 oraz z 2013 r. poz. 852), i cywilno-wojskowemu ośrodkowi koordynacji poszukiwania i ratownictwa lotniczego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "837a5d98a2014b717860ef2eb2854def073dc3295787616336e2718408c1bd2e",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Transportu, Budownictwa i Gospodarki Morskiej: S. Nowak"
+    }
+  ],
+  "content_hash": "ba6c8b7364f51e5afc2eb258101582c9299064898b06d3928cf261ed01fcd51f",
   "eli": "DU/2013/1132",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,3563 @@
 {
   "address": "WDU20240001467",
-  "articles": [],
-  "content_hash": "bfe985be5c2e4330944c99d2194f29675413455d62d963f50fdae409e7b3ed75",
+  "articles": [
+    {
+      "content_hash": "27ae7f838c810ea62abb8837bea20f94274072d2e80e8d8a1891d851e8d3a0c3",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymagania w zakresie konstrukcji, wykonania, materiałów, charakterystyk metrologicznych oraz warunków właściwego stosowania zbiorników pomiarowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej zbiorników pomiarowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposoby i metody przeprowadzania badań i sprawdzeń, o których mowa w pkt 2;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres informacji, jakie powinna zawierać instrukcja obsługi zbiorników pomiarowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "da80e0f1943232297138d7e13ccb7566e1bdbdc2c84e1f7d43defcb845913580",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyprodukowanych lub wprowadzonych do obrotu w innym państwie członkowskim Unii Europejskiej albo Republice Turcji,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyprodukowanych w państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – będącym stroną umowy o Europejskim Obszarze Gospodarczym – zgodnie z przepisami obowiązującymi w tych państwach, pod warunkiem że przyrządy te spełniają wymagania w stopniu odpowiadającym przepisom rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Wymagań określonych w rozporządzeniu nie stosuje się do zbiorników pomiarowych:"
+    },
+    {
+      "content_hash": "808b313983fc619e1b62a5c5571c66841da49dbd05232b6fb2801ca8eb0ffee6",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zbiorniku – należy przez to rozumieć zbiornik pomiarowy służący do pomiaru objętości cieczy, posadowiony na stałe albo zainstalowany na stałe na pojeździe drogowym, wyposażony w urządzenie do pomiaru wysokości napełnienia oraz opcjonalnie w przelicznik lub urządzenie do pomiaru temperatury cieczy i urządzenie do pomiaru gęstości cieczy, stanowiący wraz z zainstalowanymi w nim urządzeniami jednolity układ pomiarowy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przeliczniku – należy przez to rozumieć urządzenie przeznaczone do automatycznego przeliczania objętości cieczy znajdującej się w zbiorniku w warunkach pomiaru na objętość cieczy w warunkach bazowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pojemności nominalnej zbiornika – należy przez to rozumieć zaprojektowaną maksymalną objętość cieczy, jaka może być zawarta w zbiorniku podczas jego użytkowania;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dopuszczalnym poziomie cieczy w zbiorniku – należy przez to rozumieć najniższy albo najwyższy poziom cieczy, którego przekroczenie stanowi zagrożenie dla stanu technicznego zbiornika lub wykonania prawidłowego pomiaru za pomocą zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "błędach granicznych dopuszczalnych – należy przez to rozumieć wartości skrajne błędów zbiornika oraz przyrządów pomiarowych wchodzących w skład jego wyposażenia;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dawce minimalnej – należy przez to rozumieć najmniejszą objętość cieczy, której pomiar jest metrologicznie akceptowany dla zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zalewie częściowym zbiornika – należy przez to rozumieć objętość wody całkowicie pokrywającej dno zbiornika, odmierzoną podczas wzorcowania zbiornika, od której rozpoczyna się pomiar wysokości napełnienia komory zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "osi pomiarowej – należy przez to rozumieć pionową linię prostą przechodzącą przez środek króćca pomiarowego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "płytce odniesienia – należy przez to rozumieć płytkę przymocowaną do zbiornika, której górna płaszczyzna jest prostopadła do osi pomiarowej ją przecinającej;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "płaszczyźnie odniesienia – należy przez to rozumieć płaszczyznę wyznaczoną przez górną krawędź króćca pomiarowego;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "wysokości odniesienia – należy przez to rozumieć odległość od punktu wyznaczonego przez przecięcie osi pomiarowej z powierzchnią dna zbiornika, a w przypadku wyposażenia zbiornika w płytkę odniesienia – z górną powierzchnią tej płytki (dolny punkt odniesienia), do punktu wyznaczonego przez przecięcie osi pomiarowej z płaszczyzną odniesienia (górny punkt odniesienia), mierzoną wzdłuż osi pomiarowej;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "mierniku – należy przez to rozumieć urządzenie do automatycznego pomiaru wysokości napełnienia komory zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "zbiorniku bezciśnieniowym – należy przez to rozumieć zbiornik, w którym podczas pomiaru wysokości napełnienia komory zbiornika ciśnienie nad powierzchnią swobodną cieczy równe jest ciśnieniu atmosferycznemu lub jest różne od ciśnienia atmosferycznego w granicach od 0,0025 bara (0,25 kPa) podciśnienia do 0,035 bara (3,5 kPa) nadciśnienia;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "zbiorniku niskociśnieniowym – należy przez to rozumieć zbiornik, w którym podczas pomiaru wysokości napełnienia komory zbiornika nadciśnienie nad powierzchnią swobodną cieczy utrzymuje się powyżej ciśnienia atmosferycznego i nie przekracza 0,5 bara (50 kPa);"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "zbiorniku ciśnieniowym – należy przez to rozumieć zbiornik, w którym podczas pomiaru wysokości napełnienia komory zbiornika nadciśnienie nad powierzchnią swobodną cieczy przekracza 0,5 bara (50 kPa);"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "ciśnieniu dopuszczalnym – należy przez to rozumieć graniczną wartość nadciśnienia nad powierzchnią swobodną cieczy, mierzoną w najwyższym punkcie przestrzeni ciśnieniowej zbiornika niskociśnieniowego lub ciśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "schładzalniku do mleka – należy przez to rozumieć zbiornik bezciśnieniowy, naziemny, służący do pomiaru objętości mleka;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "warunkach bazowych – należy przez to rozumieć warunki, do których jest przeliczana objętość cieczy wyznaczona w warunkach pomiaru;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "króćcu pomiarowym pierwotnym – należy przez to rozumieć króciec komory zbiornika przeznaczony do wykonywania pomiaru wysokości napełnienia komory zbiornika za pomocą przymiaru lub miernika;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "króćcu dodatkowym – należy przez to rozumieć króciec komory zbiornika przeznaczony do sprawdzania za pomocą przymiaru wskazań miernika;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "tablicy objętości – należy przez to rozumieć tablicę, w której podane są wartości objętości cieczy zawartej w zbiorniku, w zależności od wysokości napełnienia zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "minimalnej wysokości napełnienia – należy przez to rozumieć wysokość, dla której błąd wzorcowania zbiornika nie przekracza błędu granicznego dopuszczalnego przy zatwierdzeniu typu i legalizacji;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "minimalnym odchyleniu objętości – należy przez to rozumieć dwukrotność bezwzględnej wartości błędu granicznego dopuszczalnego przy zatwierdzeniu typu i legalizacji zbiornika zainstalowanego na pojeździe drogowym, określonego dla dawki minimalnej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "f7bc6a9f908f33c3fcc888a8891939e06773b7827a8c652ccfe54e53842c7fb0",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zatrzymywanie pęcherzy powietrza lub par cieczy podczas napełniania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pozostawanie cieczy w zbiornikach podczas opróżniania;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uniemożliwiać:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "szczelność,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "brak wklęśnięć jego płaszczy;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "gwarantować:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewniać regularność kształtów."
+            }
+          ],
+          "text": "Konstrukcja zbiornika powinna:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wewnątrz zbiornika mogą być umieszczone dodatkowe urządzenia mieszalnikowe, grzejne lub związane z technologią przechowywania cieczy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "16799801317b2a00c1d9773d482402639038eb3efd6a402c1461edb813f6a5ae",
+      "key": "4a",
+      "label": "§ 4a.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiornik posadowiony na stałe powinien mieć kształt cylindra o osi głównej poziomej, cylindra o osi głównej pionowej, prostopadłościanu, graniastosłupa stojącego, ostrosłupa ściętego, stożka ściętego lub kuli.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zbiornik posadowiony na stałe może mieć inny kształt niż określony w ust. 1, pod warunkiem że zbiornik w takim kształcie może być wzorcowany metodą objętościową.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Do zbiorników, o których mowa w ust. 2, stosuje się przepisy rozporządzenia o zbiornikach w kształcie kuli.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e16e9ed29a2c5af05eafc5547495f867ab3000bb063e1592a0c5612fa5367c45",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiornik posadowiony na stałe w kształcie cylindra o osi głównej pionowej może być wyposażony w dach stały albo dach stały i wewnętrzny dach pływający albo dach pływający.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dach pływający albo wewnętrzny dach pływający mogą być stosowane wyłącznie w zbiornikach bezciśnieniowych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "17b0c4df5d06ff2d676abe824a188dfb20c2467280e66c77618a33475905a5b8",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiorniki posadowione na stałe w kształcie cylindra o osi głównej pionowej, prostopadłościanu stojącego, graniastosłupa, stożka, ostrosłupa ściętego i kuli powinny być jednokomorowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zbiorniki posadowione na stałe w kształcie cylindra o osi głównej poziomej lub prostopadłościanu leżącego mogą być jedno- lub wielokomorowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Pojemność każdej z komór zbiornika wielokomorowego po całkowitym napełnieniu lub opróżnieniu komór sąsiednich może się zmieniać nie więcej niż o ±0,1 % wartości objętości mierzonej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "63b65b5348d1e8e8bb9e87b759016c12c5d4f3fd6d43f9a9137936be377c9cc3",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przymiar wstęgowy mieszany z obciążnikiem, zwany dalej „przymiarem wstęgowym”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przymiar sztywny;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przymiar półsztywny;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "cieczowskaz wziernikowy z jedną kresą naniesioną na szklanej płytce cieczowskazu lub metalowej podzielni wraz z wartością liczbową pojemności nominalnej komory zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "cieczowskaz wziernikowy wyposażony w przymiar;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "cieczowskaz rurkowy wyposażony w przymiar;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "miernik."
+            }
+          ],
+          "text": "Komora zbiornika posadowionego na stałe powinna być wyposażona w jedno z następujących urządzeń do pomiaru wysokości napełnienia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Komora zbiornika posadowionego na stałe może być wyposażona w więcej niż jeden cieczowskaz.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "częściowego zalewu zbiornika, dokonanego jak najmniejszą objętością wody,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "napełnienia w całym zakresie pomiarowym zbiornika;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pionowo, a zakres jego wskazań powinien umożliwiać odczytanie wskazania wysokości:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tak, aby górna granica wskazań cieczowskazu znajdującego się niżej była widoczna na poziomie dolnej granicy zakresu wskazań cieczowskazu znajdującego się bezpośrednio nad nim."
+            }
+          ],
+          "text": "Cieczowskaz powinien być umieszczony:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Komora zbiornika zainstalowanego na pojeździe drogowym powinna być wyposażona w miernik.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "232278cb6dd4a9bfd561274bd37285783569a8c18d53b97b02350e2107da9644",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Komory zbiorników mogą być wyposażone w cieczowskazy lub króćce pomiarowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Konstrukcja komory zbiornika posadowionego na stałe, wyposażonego w miernik powinna umożliwiać wykonywanie sprawdzania wskazań miernika. Do sprawdzania wskazań mierników mogą służyć króćce dodatkowe albo cieczowskazy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Oś pomiarowa króćca pomiarowego i króćca dodatkowego w zbiorniku posadowionym na stałe powinna być pionowa i przecinać najwyższą tworzącą zbiornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "połączone trwale ze zbiornikiem;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wprowadzenie przymiarów i oparcie o jej krawędzie zderzaków, w przypadku ręcznego pomiaru wysokości napełnienia komory zbiornika,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zamontowanie miernika i zapewniającej jego poprawne działanie;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykonane z rury o średnicy wewnętrznej umożliwiającej:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "umieszczone w pionowej osi symetrii zbiorników o kształcie stożka ściętego, ostrosłupa ściętego lub kuli."
+            }
+          ],
+          "text": "Króćce pomiarowe powinny być:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "być prostopadłe do jego osi pomiarowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mieć chropowatość R nie większą niż 0,63 µm."
+            }
+          ],
+          "text": "Górne krawędzie króćców pomiarowych będące płaszczyznami odniesienia powinny:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Jeżeli króćce pomiarowe wykonane są z kilku połączonych ze sobą elementów, ich położenie nie powinno się zmieniać bez możliwości uszkodzenia cech zabezpieczających.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "28e54293ba2d7a7cb2c9d706f315a74996e9b5e152cdfa3673fb08d7d172835f",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W zbiorniku posadowionym na stałe w kształcie cylindra o osi głównej poziomej króćce pomiarowe powinny być umieszczone w połowie długości każdej z komór zbiornika z tolerancją ±20 mm, przy czym przez długość komory należy rozumieć odległość pomiędzy punktami przecięcia poziomej osi symetrii komory zbiornika z wewnętrznymi powierzchniami jej dennic, albo wyposażone w urządzenie do kontroli poziomu ustawienia zbiornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W zbiorniku zainstalowanym na pojeździe drogowym króćce pomiarowe powinny być umieszczone w połowie długości każdej z komór zbiornika z tolerancją ±20 mm.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7cd100d42badb1f3e241d751b5dab00017094c8971f02d9a216cffb81d177127",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W zbiorniku wyposażonym w króciec pomiarowy powinna być zamontowana płytka odniesienia, z zastrzeżeniem ust. 4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli zbiornik jest wyposażony w króćce pomiarowe pierwotny i dodatkowy, płytki odniesienia powinny być zamontowane tak, aby ich płaszczyzny odniesienia leżały na wspólnej poziomej płaszczyźnie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Płytka odniesienia powinna być połączona z konstrukcją zbiornika w sposób nierozłączny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Płytka odniesienia nie jest wymagana, jeżeli dno zbiornika jest stabilne i nie występuje ryzyko powstawania osadów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "79d765620780f0ee8e86e37e6287ce71ec225444ef92532be9f51a794aeebd7d",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Króćce pomiarowe mogą być przedłużone do wnętrza komory zbiornika rurami pomiarowymi o średnicach wewnętrznych nie mniejszych niż średnice wewnętrzne tych króćców.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W ściance rury pomiarowej powinny być wykonane na całej długości przynajmniej dwa rzędy otworów o średnicach d nie mniejszych niż 0,1 średnicy wewnętrznej rury d i podziałce nie większej niż średnica wewnętrzna rury d .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Otwory, o których mowa w ust. 2, mogą być wykonane w inny sposób pod warunkiem, że powierzchnia całkowita otworów nie będzie mniejsza niż otworów wykonanych w sposób, o którym mowa w ust. 2, a podziałka otworów nie będzie większa niż średnica wewnętrzna rury d .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Końce rur pomiarowych powinny być umieszczone wewnątrz zbiorników w odległościach nie mniejszych niż 50 mm od dna zbiornika, płytek odniesienia lub najniższej tworzącej w przypadku zbiornika w kształcie cylindra o osi głównej poziomej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ce1fc7bfb8818ed539afcd2b1451a6d44b736b9fdf17099e95f161700f45244c",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "4 mm;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "0,02 % wartości wysokości odniesienia."
+            }
+          ],
+          "text": "W zbiorniku posadowionym na stałe króćce pomiarowe powinny być umieszczone w taki sposób, aby w warunkach odniesienia zmiana wartości wysokości odniesienia, spowodowana zmianami wysokości napełnienia komory zbiornika, zmianą ciśnienia w zbiorniku lub zmianą obciążenia dachu, nie przekraczała mniejszej z następujących wartości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "2 mm;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "0,1 % wartości wysokości odniesienia."
+            }
+          ],
+          "text": "W zbiorniku zainstalowanym na pojeździe drogowym zmiana wysokości odniesienia komory, spowodowana jej napełnieniem, nie może przekraczać większej z następujących wartości:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9f5ab1aaff26b6b3218064d0fe4aab817c99ec1dc61f1751ef30a6e3ca46299d",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na koronie zbiornika w odległości nie większej niż 1 m od prowadnicy albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w prowadnicy, która stanowi rurę pomiarową."
+            }
+          ],
+          "text": "W zbiorniku posadowionym na stałe w kształcie cylindra o osi głównej pionowej z dachem pływającym z prowadnicą króciec pomiarowy pierwotny może być umieszczony:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dach pływający powinien umożliwiać dokonywanie pomiarów wysokości napełnienia komory zbiornika za pomocą przymiaru lub miernika i być wyposażony w trzy, równo rozmieszczone na obwodzie i względem siebie, króćce pomiarowe służące do pomiaru głębokości zanurzenia dachu pływającego zbiornika przy pomocy przymiaru albo czujników zmian głębokości zanurzenia dachu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli w króćcach, o których mowa w ust. 2, zostały zainstalowane czujniki zmian głębokości zanurzenia dachu pływającego, w odległości nie większej niż 1 m od każdego z tych króćców powinny być umieszczone króćce do ich sprawdzania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Czujniki zmian głębokości zanurzenia dachu pływającego mogą być wywzorcowane po ich zainstalowaniu w zbiorniku.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ef7a73085eacfa853faf0aa98f235d60ba0726ef903c5ab764fb5f65a55a5b18",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przymiar sztywny lub przymiar półsztywny – schładzalnik do mleka powinien być wyposażony w króćce pomiarowe;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "o średnicy pomiarowej d nie mniejszej niż 6 mm,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "o długości pomiarowej l nie większej niż pięć grubości przymiaru g,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "umieszczone w płaszczyznach przechodzących przez osie symetrii trzpieni i równoległych do powierzchni swobodnej mleka zawartego w schładzalniku,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "trwale z nim połączone, bez możliwości zmiany ich położenia,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wykonane z metalu,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "z częściami pomiarowymi, których powierzchnie powinny mieć: – twardość nie mniejszą niż 45 HRC, – chropowatość R nie większą niż 0,63 µm."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przymiar półsztywny, o którym mowa w § 22 ust. 6 – schładzalnik do mleka powinien być wyposażony w trzpienie pomiarowe:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": "Jeżeli w schładzalniku do mleka do pomiaru wysokości napełnienia stosuje się:"
+    },
+    {
+      "content_hash": "291b99cbd83be952d890315deeef439725415f03db91fd86bfb9c0d286807d4b",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiornik posadowiony na stałe powinien być ustawiony w sposób zapewniający niezmienność jego położenia albo wyposażony w poziomnicę lub pion.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "połączone ze zbiornikiem w sposób trwały;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "umieszczone w pobliżu urządzeń do pomiaru wysokości napełnienia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zamocowane w sposób uniemożliwiający zmianę ich położenia bez uszkodzenia cech zabezpieczających."
+            }
+          ],
+          "text": "Poziomnica lub pion powinny być:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Schładzalnik do mleka może być dodatkowo wyposażony w urządzenie do regulacji ustawienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zbiornik zainstalowany na pojeździe drogowym powinien być wyposażony w urządzenie do kontroli i regulacji ustawienia umożliwiające jego wypoziomowanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Poziomnica albo pion w czasie pomiaru wysokości napełnienia zbiornika powinny wskazywać ustawienie zbiornika takie samo jak przy wzorcowaniu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c76f2dfce7a53e968cebbaaf1c34b4480bf997d0ef3a70332f20233660249b94",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zawory odcinające dopływ cieczy do zbiornika powinny być zamontowane bezpośrednio przy zbiorniku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Konstrukcja przewodów dopływowych umieszczonych we wnętrzu zbiornika napełnianego od góry powinna gwarantować utrzymywanie się w nich poziomu cieczy na poziomie wysokości napełnienia komory zbiornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od dołu – przez przewody odpływowe umieszczone w pobliżu podstawy zbiornika, przy czym zawory odcinające wypływ cieczy powinny być zamontowane bezpośrednio przy zbiorniku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od góry – przez przewody odpływowe umieszczone wewnątrz zbiornika, w sposób zapewniający ich całkowite wypełnienie."
+            }
+          ],
+          "text": "Opróżnianie zbiornika powinno odbywać się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zbiornik zainstalowany na pojeździe drogowym może być wyposażony w instalację spustową.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Rura wypływowa w zbiorniku zainstalowanym na pojeździe drogowym powinna być pochylona o co najmniej 2 ° w kierunku zaworu wypływowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Komora zbiornika zainstalowanego na pojeździe drogowym powinna być wyposażona w zawór wypływowy stanowiący główne dolne ograniczenie pojemności komory.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Rura wypływowa w zbiorniku zainstalowanym na pojeździe drogowym powinna być wyposażona w przeziernik umieszczony przed zaworem wypływowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Wymaganie, o którym mowa w ust. 7, nie dotyczy zbiorników zainstalowanych na pojazdach drogowych, przeznaczonych do transportu towarów niebezpiecznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2ee0fb27e6e90e17b4d3ecedf3d5986b6c255c51d8b107a814fbd2afdb943327",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pojemności zbiorników niskociśnieniowego i ciśnieniowego odpowiadające najwyższemu dopuszczalnemu poziomowi napełnienia zbiornika, w którego wnętrzu panuje ciśnienie atmosferyczne, po przeprowadzeniu prób ciśnieniowych lub prób szczelności, nie mogą zmieniać się po obciążeniu zbiornika przez 24 godziny ciśnieniem dopuszczalnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zbiorniki niskociśnieniowe i ciśnieniowe powinny być wyposażone w wywzorcowane manometry o klasie dokładności co najmniej 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "736debab6fd34244a426bf6478c1213b138d0207b09ef7cd2f1fc4792d0d30fb",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiornik bezciśnieniowy powinien być połączony z atmosferą lub z systemem odsysania par albo wyposażony w urządzenia zabezpieczające przed nadmiernym wzrostem ciśnienia lub podciśnienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zbiornik bezciśnieniowy wyposażony w urządzenie zabezpieczające przed nadmiernym wzrostem ciśnienia lub podciśnienia albo połączony z systemem odsysania par może być wyposażony w manowakuometry o klasie dokładności co najmniej 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "25a363f3905535041cdcb0507c5db9e84d8403c54cdec5f6a6574375e0a55eb3",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "cylindra mogą być montowane w pozycji leżącej, przy której główna oś symetrii zbiornika jest równoległa do powierzchni swobodnej cieczy zawartej w zbiorniku z odchyleniem od poziomu nie większym niż 1 %;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "cylindra, stożka, ostrosłupa lub graniastosłupa mogą być zamontowane w pozycji stojącej, przy której główna oś symetrii zbiornika jest prostopadła do powierzchni swobodnej cieczy zawartej w zbiorniku z odchyleniem od pionu nie większym niż 3 %;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "prostopadłościanu lub kuli mogą być montowane w pozycji, przy której główna oś symetrii zbiornika równoległa do osi pomiarowej jest prostopadła do powierzchni swobodnej cieczy zawartej w zbiorniku z odchyleniem od pionu nie większym niż 1 %."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": "Zbiorniki posadowione na stałe w kształcie:"
+    },
+    {
+      "content_hash": "71f23338c9eaf49c31346176c95b0b693b28be3bb390a7844e5e4be5d1833fd0",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa lub znak producenta;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer fabryczny;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pojemność nominalna zbiornika, wyrażona w 1, dm lub w m ;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rok produkcji zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "nadany znak zatwierdzenia typu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "(uchylony)."
+            }
+          ],
+          "text": "Na zbiorniku jednokomorowym oraz na każdej z komór zbiornika wielokomorowego powinny być umieszczone w sposób trwały i czytelny następujące oznaczenia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "komory zbiornika w postaci dużej litery alfabetu polskiego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pojemności nominalnej komory, wyrażonej w 1, dm lub w m ."
+            }
+          ],
+          "text": "Dodatkowo na każdej z komór zbiornika wielokomorowego powinny być umieszczone oznaczenia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Na zbiorniku bezciśnieniowym przeznaczonym do pomiaru materiałów ciekłych zapalnych, będących substancjami, które w temperaturze 20 °C i pod ciśnieniem normalnym 1,013 bara (101,3 kPa) nie znajdują się całkowicie w stanie gazowym, powinno być dodatkowo umieszczone oznaczenie najwyższego dopuszczalnego poziomu cieczy w zbiorniku, w mm.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "napis „bezciśnieniowy” – w przypadku zbiorników bezciśnieniowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oznaczenie najwyższego ciśnienia roboczego – w przypadku zbiornika niskociśnieniowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "oznaczenie ciśnienia dopuszczalnego – w przypadku zbiorników ciśnieniowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "oznaczenie najwyższego dopuszczalnego poziomu cieczy w zbiorniku, w mm – w przypadku zbiorników niskociśnieniowych i ciśnieniowych."
+            }
+          ],
+          "text": "Na zbiornikach powinny być dodatkowo umieszczone:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Na zbiorniku wyposażonym w króćce pomiarowe oznaczenia, o których mowa w ust. 1–4, powinny być umieszczone również na króćcach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Na zbiorniku wyposażonym w cieczowskazy oznaczenia, o których mowa w ust. 1–4, powinny być umieszczone w miejscach widocznych na płaszczu zbiornika i obok cieczowskazów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Na komorze zbiornika może być umieszczona dodatkowo informacja, kiedy w zbiorniku można dokonywać pomiaru objętości cieczy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Na zbiorniku mogą być umieszczane inne oznaczenia i informacje.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "01b96929425cc40aef7f36c28c67499be5174ef7eeb7094af9ec08582348c563",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "innego niż drewno, w szczególności ze stali, stopów miedzi, stopów aluminium, betonu lub tworzyw sztucznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odpornego na warunki otoczenia oraz na działanie cieczy, do pomiaru których został przeznaczony."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": "Zbiornik powinien być wykonany z materiału:"
+    },
+    {
+      "content_hash": "39776430b14b44e754435ea0f463b0ffcce38d0d81107982cb46031f69bb846c",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Długość działki elementarnej przymiarów wstęgowych, sztywnych i półsztywnych stosowanych do pomiaru wysokości napełnienia komory zbiornika powinna być równa 1 mm.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przymiary sztywne powinny być wyposażone w zderzaki zaciskowe lub w zderzaki stałe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przymiary wstęgowe powinny być wyposażone w zderzaki zaciskowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przymiary półsztywne stosowane do pomiaru wysokości napełnienia schładzalników do mleka powinny być wyposażone w zderzaki zaciskowe lub w zderzaki stałe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przymiary wyposażone w zderzaki stałe powinny być w sposób trwały oznaczone numerami fabrycznymi zbiorników.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Przymiary półsztywne stosowane w schładzalnikach do mleka mogą w górnej części, poza zakresem pomiarowym, posiadać podłużny otwór umieszczony w osi symetrii przymiaru i przeznaczony do ich wieszania na trzpieniu pomiarowym, przy czym stycznie do najwyższego punktu krawędzi tego otworu powinna być wykonana kresa o grubości nie większej niż grubość kres działki elementarnej przymiaru i długości równej szerokości przymiaru, prostopadła do osi symetrii tego przymiaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W zakresie nieuregulowanym w ust. 1–6 przymiary wstęgowe, sztywne i półsztywne stosowane do pomiaru wysokości napełnienia komory zbiornika powinny spełniać wymagania określone w części I Wymagania dla materialnych miar długości załącznika nr 8 do rozporządzenia Ministra Rozwoju z dnia 2 czerwca 2016 r. w sprawie wymagań dla przyrządów pomiarowych (Dz. U. poz. 815).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4911abf2eb933ba108d4991a9b355175e5c0fedf4d48d3128b09aa6ab3bc70bc",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "być prostoliniowe i prostopadłe do przymiaru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mieć chropowatość R nie większą niż 0,63 µm."
+            }
+          ],
+          "text": "Powierzchnia zderzaków zamocowanych na przymiarze i tworzące ją płaszczyzny odniesienia powinny:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zderzaki stałe powinny być zamocowane na przymiarach tak, aby przymiar po oparciu się zderzakiem o krawędź króćca pomiarowego był oddalony nie więcej niż o 20 mm od dna zbiornika, płytki odniesienia lub najniższej tworzącej zbiornika w kształcie cylindra o osi głównej poziomej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b39728073e8e398b7dfe48a0757da58d8362b3b795fc98442cc98f1c09a2e6a5",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "umieszczone w otworach ścian zbiorników albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "połączone ze zbiornikiem za pomocą przewodów."
+            }
+          ],
+          "text": "Cieczowskazy wziernikowe powinny być wyposażone w elementy przezroczyste osadzone w ich oprawach, które są:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Szerokość wziernika cieczowskazów wziernikowych powinna wynosić co najmniej 40 mm.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Oprawy cieczowskazów wziernikowych, które połączone są ze zbiornikiem przewodami, powinny być wyposażone w zawory odcinające dopływ i odpływ cieczy ze zbiornika. W dolnej części cieczowskazu powinien być umieszczony zawór trójdrożny albo dodatkowy zawór umożliwiający opróżnienie cieczowskazu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Pole przekroju poziomego cieczowskazu wziernikowego wyposażonego w przewody, w części oprawy i szyby, nie powinno być mniejsze niż pole, które odpowiada średnicy wewnętrznej rurki cieczowskazu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Pole przekroju wewnętrznego przewodów łączących oprawy cieczowskazów wziernikowych ze zbiornikiem oraz zamontowanych w tych przewodach elementów nie powinno być mniejsze niż pole przekroju poziomego cieczowskazu wziernikowego. Przewody powinny być tak ukształtowane, aby nie zatrzymywały pęcherzy powietrza i było możliwe ich oczyszczenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W zbiornikach niskociśnieniowych i ciśnieniowych górne oprawy cieczowskazów wziernikowych wyposażonych w przewody powinny być dodatkowo wyposażone w zawory odpowietrzające służące do opróżniania tych cieczowskazów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Konstrukcja cieczowskazów wziernikowych powinna umożliwić wymianę elementów przezroczystych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "spełniać wymagania określone w odrębnych przepisach dla przymiarów półsztywnych klasy dokładności I;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "być trwale przytwierdzone do opraw cieczowskazów wziernikowych ściętych w kierunku szyb, uniemożliwiając zmianę położenia podzielni względem zbiornika bez uszkodzenia lub zniszczenia cech zabezpieczających."
+            }
+          ],
+          "text": "Podzielnie cieczowskazów wziernikowych powinny:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Podzielnie cieczowskazów wziernikowych z jedną kresą określającą pojemność nominalną zbiornika powinny posiadać możliwość pionowego przesunięcia w celu adiustacji pojemności zbiornika do pojemności nominalnej, przy czym sposób mocowania tych podzielni do opraw cieczowskazów powinien uniemożliwiać zmianę ich położenia względem zbiornika bez uszkodzenia lub zniszczenia cech zabezpieczających.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f35312ac838bc45d7a08aa6a2e20efe9c99116def08e194519c86f624f30adb7",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przezroczyste i cylindryczne;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dolnych oprawach połączonych na stałe ze zbiornikami oraz"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "górnych oprawach połączonych na stałe ze zbiornikami;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "osadzone w:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stykające się z uszczelkami osadzonymi w tulejach."
+            }
+          ],
+          "text": "Cieczowskazy rurkowe powinny być wyposażone w rurki cieczowskazowe:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zbiorników bezciśnieniowych połączonych bezpośrednio z atmosferą, wyposażonych w jedną rurkę cieczowskazową, które są stosowane przy produkcji i magazynowaniu wyrobów winiarskich w rozumieniu ustawy z dnia 12 maja 2011 r. o oznaczeniach geograficznych win oraz aromatyzowanych produktów sektora wina (Dz. U. z 2023 r. poz. 346) , z wyłączeniem zbiorników służących do magazynowania alkoholu etylowego stosowanego do produkcji wyrobów winiarskich, rurka cieczowskazowa może być osadzona tylko w oprawie, o której mowa w ust. 1 pkt 2 lit. a.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku rurki cieczowskazowej w zbiornikach, o których mowa w ust. 2, osadzonej jedynie w oprawie, o której mowa w ust. 1 pkt 2 lit. a, górna część rurki poza zakresem pomiarowym zbiornika powinna być zamocowana do zbiornika za pomocą uchwytu zapewniającego niezmienność jej położenia oraz powinna znajdować się powyżej najwyższego poziomu cieczy w zbiorniku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dolne oprawy cieczowskazów rurkowych, o których mowa w ust. 1 pkt 2 lit. a, powinny być wyposażone w zawory odcinające dopływ cieczy ze zbiorników do rurek cieczowskazowych oraz w dodatkowe zawory umożliwiające opróżnienie rurek cieczowskazowych albo w zawory trójdrożne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Górne oprawy cieczowskazów rurkowych, o których mowa w ust. 1 pkt 2 lit. b, powinny być wyposażone w zawory odcinające dopływ cieczy ze zbiorników do rurek cieczowskazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Przewody łączące oprawy rurek cieczowskazowych ze zbiornikiem oraz zamontowane w tych przewodach elementy powinny mieć średnice wewnętrzne równe co najmniej średnicom wewnętrznym rurek cieczowskazowych. Przewody powinny być tak ukształtowane, aby nie zatrzymywały pęcherzy powietrza i było możliwe ich oczyszczenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W zbiornikach niskociśnieniowych i ciśnieniowych górne oprawy cieczowskazów rurkowych, o których mowa w ust. 1 pkt 2 lit. b, powinny być dodatkowo wyposażone w zawory odpowietrzające do opróżniania rurek cieczowskazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Konstrukcja cieczowskazów powinna umożliwiać wymianę elementów przezroczystych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "spełniać wymagania określone w odrębnych przepisach dla przymiarów sztywnych klasy dokładności I;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "być przytwierdzone do zbiorników w sposób uniemożliwiający zmianę ich położenia względem zbiorników bez uszkodzenia cech zabezpieczających;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "być usytuowane względem rurek cieczowskazowych w sposób określony w załączniku nr 1 do rozporządzenia."
+            }
+          ],
+          "text": "Podzielnie cieczowskazów wyposażonych w rurki cieczowskazowe powinny:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "W zbiorniku wyposażonym w cieczowskaz, w którym na skutek różnicy temperatury cieczy i otoczenia mogą powstać różnice między poziomem cieczy w zbiorniku a poziomem cieczy w cieczowskazie, należy bezpośrednio przed dokonaniem pomiaru wysokości napełnienia komory zbiornika opróżnić cieczowskazy i napełnić je, za pomocą zaworów odcinających, cieczą przechowywaną w zbiorniku w celu wyrównania temperatury.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d5a70910be25f7b6931eb4eb1e739945ae796f276767d99408971011116ff1c4",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Mierniki powinny być zamontowane w króćcach pomiarowych zbiorników w sposób zapewniający niezmienność ich położenia względem tych króćców.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Mierniki powinny być dobrane do zbiorników tak, aby maksymalna zmiana wartości wysokości odniesienia powstała na skutek rozszerzalności cieplnej materiału zbiorników i króćców pomiarowych w wyniku zmiany temperatury o 10 °C, nie była większa niż 0,02 % jej wartości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2a",
+          "label": "2a.",
+          "points": [],
+          "text": "Miernik powinien być zainstalowany w zbiorniku w taki sposób, aby zmiana wartości wysokości odniesienia, spowodowana w szczególności zmianami wysokości napełnienia komory zbiornika, zmianą ciśnienia w zbiorniku lub zmianą obciążenia dachu, pozostawała w granicach wartości bezwzględnej błędu granicznego dopuszczalnego wskazań miernika po zainstalowaniu w zbiorniku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Mierniki powinny być wywzorcowane przed ich zainstalowaniem w zbiornikach.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "547bb503da284ea7d07c5b2190e7f88afce43613c0383dda850a9a42b838338b",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nie występowały wzajemne zakłócenia podczas ręcznego pomiaru wysokości napełnienia, poboru próbek cieczy lub innych operacji wykonywanych w czasie pomiaru wysokości napełnienia przez miernik;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wpływ zawirowań, prądów, turbulencji, piany, asymetrycznego podgrzewania i wiatru na detekcję poziomu cieczy był możliwy do pominięcia, przy czym, jeżeli jest to konieczne, element detekcji poziomu cieczy powinien być wyposażony w odpowiednią osłonę."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": "Element detekcji poziomu cieczy, będący elementem miernika przekazującym informację o wysokości napełnienia komory zbiornika, bezpośrednio albo przez nadajnik, do urządzenia wskazującego miernika, powinien być zamontowany tak, aby:"
+    },
+    {
+      "content_hash": "1848e0072f3cf10b4c5c850cc05c8ccfba1d61e22630c63eb90864feef61dfab",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Miernik powinien być wyposażony w co najmniej jedno urządzenie wskazujące, które może być wspólne dla kilku elementów detekcji poziomu cieczy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli miernik jest wyposażony w więcej niż jedno urządzenie wskazujące, wartość bezwzględna różnicy wskazań tych urządzeń nie powinna przekraczać 1 mm.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Na urządzeniu wskazującym miernika powinno być umieszczone oznaczenie legalnej jednostki miary długości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wartość działki elementarnej urządzenia wskazującego nie powinna być większa niż 1 mm.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "umożliwiać identyfikację każdego z elementów detekcji poziomu cieczy oraz identyfikację zbiornika lub komór zbiornika, w których elementy detekcji poziomu cieczy są zainstalowane;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyraźnie identyfikować i oznaczać wskazania miernika w całym obszarze wysokości napełnienia komory zbiornika, który nie został objęty kalibracją;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "jednoznacznie informować, że wskazania mierników nie przedstawiają rzeczywistego pomiaru, jeżeli ruchome elementy detekcji poziomu cieczy mogą być statycznie ustawiane poniżej lub powyżej rzeczywistego poziomu cieczy w zbiorniku."
+            }
+          ],
+          "text": "Urządzenie wskazujące powinno:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Wartość działki elementarnej miernika zamontowanego w zbiorniku zainstalowanym na pojeździe drogowym nie powinna być większa niż 0,1 mm.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2dc08f6d9dcc3028c5dfa0c071c2f4313b2dd0844b1d32698776d65b206aef7a",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "temperatury cieczy zawartej w zbiorniku może być stosowany termometr z jednym czujnikiem temperatury;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "średniej temperatury cieczy w zbiorniku powinien być stosowany termometr z wieloma czujnikami temperatury, rozmieszczonymi równomiernie w zakresie dopuszczalnego poziomu cieczy w zbiorniku."
+            }
+          ],
+          "text": "Do pomiaru:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przecinały najwyższą tworzącą zbiornika, przy czym odległości osi od najbliższej dennicy zbiornika nie powinny być mniejsze od połowy jego średnicy – w przypadku zbiorników w kształcie cylindra o osi głównej poziomej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "były odległe od ścianek zbiornika o odległość nie mniejszą niż 900 mm – w przypadku zbiorników w kształcie cylindra o osi głównej pionowej, prostopadłościanu i graniastosłupa stojącego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "znajdowały się w pobliżu pionowych osi symetrii zbiornika – w przypadku zbiorników w kształcie ostrosłupa ściętego, stożka ściętego lub kuli."
+            }
+          ],
+          "text": "W zbiorniku posadowionym na stałe termometry powinny być usytuowane tak, aby osie ich zawieszenia były pionowe i:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2a",
+          "label": "2a.",
+          "points": [],
+          "text": "W zbiorniku zainstalowanym na pojeździe drogowym czujnik temperatury powinien być zainstalowany w instalacji spustowej komory zbiornika albo w najniższej części komory zbiornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wartość działki elementarnej termometru nie powinna być większa niż 0,1 °C.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b6a47631c8cb0c03e3aa58c6b9444d7a493a5b6b0e443c5b396cc72500ccab19",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nie występowały zakłócenia podczas czynności wykonywanych w czasie pomiaru gęstości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wpływ turbulencji cieczy, piany, asymetrycznego podgrzewania cieczy i wiatru na pomiar gęstości cieczy były możliwe do pominięcia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": "Przyrządy do pomiaru gęstości cieczy powinny być instalowane w zbiorniku tak, aby:"
+    },
+    {
+      "content_hash": "065803bb283d5bb479d85efcafe7dc795617e6b08572bdbb480833766c777a70",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "objętości cieczy zawartej w zbiorniku w warunkach bazowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "objętości cieczy (V ) zawartej w zbiorniku w warunkach pomiaru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wartości wielkości mierzonych przez współpracujące przyrządy pomiarowe;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wszystkich wartości wielkości, które nie są mierzone, a są niezbędne do dokonania przeliczeń."
+            }
+          ],
+          "text": "Przelicznik powinien być wyposażony w urządzenia wskazujące umożliwiające w szczególności odczyt:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli wpływ zmiany wielkości fizycznych na wynik pomiaru objętości cieczy w zbiorniku jest mniejszy niż 0,1 wartości błędu granicznego dopuszczalnego przy zatwierdzeniu typu i legalizacji, to wielkości te nie muszą być mierzone.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W celu uniemożliwienia niekontrolowanego dokonywania zmian wartości parametrów, które mogą wpływać na wynik przeliczania objętości cieczy w zbiorniku w warunkach pomiaru i w warunkach bazowych, dostęp do oprogramowania przelicznika powinien być zabezpieczony przed osobami nieuprawnionymi, w szczególności za pomocą cech zabezpieczających i haseł.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "602a892dbc74fc9c1643f9436d4298ddb38ea57408f3592b837150f1a0d7860e",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": "Oprogramowanie przeliczników powinno uwzględniać algorytmy pozwalające na dokonanie przeliczeń objętości cieczy, zgodnie ze wzorami określonymi w załączniku nr 2 do rozporządzenia."
+    },
+    {
+      "content_hash": "7d3b5ce4eb79173f850f7d3ccc7c46c31416695eb3592bbb28d6bfdbbc1c5374",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie konstrukcji, materiałów i wykonania zbiorników"
+      ],
+      "text": "Przyrządy dodatkowe stanowiące wyposażenie opcjonalne zbiornika powinny spełniać wymagania im stawiane i posiadać dokumenty potwierdzające spełnianie tych wymagań."
+    },
+    {
+      "content_hash": "5707280dcdc28618903ba7726209c669899beec209b479caaeb89304bde5e1d7",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "±0,2 % objętości mierzonej – dla zbiorników w kształcie cylindra o osi głównej pionowej,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "±0,3 % objętości mierzonej – dla zbiorników w kształcie cylindra o osi głównej poziomej, prostopadłościanu, graniastosłupa stojącego, ostrosłupa ściętego oraz stożka ściętego,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "±0,5 % objętości mierzonej – dla zbiorników w kształcie kuli i stanowi niepewność rozszerzoną przy poziomie ufności około 95 % i współczynniku rozszerzenia k = 2."
+            }
+          ],
+          "text": "Maksymalna dopuszczalna niepewność wzorcowania zbiorników posadowionych na stałe do zatwierdzenia typu i legalizacji wynosi:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "±0,5 % objętości mierzonej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "1/10 wartości bezwzględnej błędu granicznego dopuszczalnego dla pojemności nominalnej komory – przy sprawdzaniu całkowitego opróżnienia komory."
+            }
+          ],
+          "text": "Błędy graniczne dopuszczalne przy zatwierdzeniu typu i legalizacji zbiorników zainstalowanych na pojazdach drogowych wynoszą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku zbiorników zainstalowanych na pojazdach drogowych bezwzględna wartość błędu granicznego dopuszczalnego przy zatwierdzeniu typu i legalizacji dla objętości mierzonej zawartej w zakresie od objętości równej dawce minimalnej do objętości równej dwukrotności dawki minimalnej nie powinna być mniejsza niż minimalne odchylenie objętości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "objętości równej minimalnemu odchyleniu objętości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "±0,3 % pojemności nominalnej komory."
+            }
+          ],
+          "text": "Dla zbiorników zainstalowanych na pojazdach drogowych wpływ nachylenia na pomiar objętości nie może przekroczyć większej z następujących wartości:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wymagania w zakresie charakterystyk metrologicznych zbiorników pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2ea58bb924f60e04fac943f0a8c8ab716ed27264f6e474c2b6cef36b6671f95e",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "±1 mm – przed zainstalowaniem miernika w zbiorniku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "±4 mm – po zainstalowaniu miernika w zbiorniku."
+            }
+          ],
+          "text": "Błędy graniczne dopuszczalne wskazań mierników stosowanych w zbiorniku posadowionym na stałe w całym zakresie pomiarowym tego zbiornika wynoszą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "histereza pomiarowa miernika nie powinna przekraczać 1 mm;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "próg pobudliwości miernika w całym jego zakresie pomiarowym nie powinien być wyższy niż 1 mm."
+            }
+          ],
+          "text": "Przed zainstalowaniem miernika w zbiorniku posadowionym na stałe:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Błędy graniczne dopuszczalne wskazań miernika stosowanego w zbiorniku zainstalowanym na pojeździe drogowym przed zainstalowaniem w zbiorniku wynoszą ±0,7 mm.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wymagania w zakresie charakterystyk metrologicznych zbiorników pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "96b0694bed701f41905cbbcf2775c60d38d5e45bdb72fe6d7579fe28d1e51342",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "±2 mm – dla czujników zmian głębokości zanurzenia dachu pływającego, zainstalowanych w zbiorniku posadowionym na stałe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "±0,3 °C – dla termometrów w zbiornikach posadowionych na stałe;"
+            },
+            {
+              "children": [],
+              "key": "2a",
+              "kind": "punkt",
+              "label": "2a)",
+              "text": "±0,5 °C – dla termometrów w zbiornikach zainstalowanych na pojazdach drogowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "±0,2 % gęstości pobranej próbki cieczy – dla przyrządów do pomiaru gęstości cieczy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "±0,05 % – dla przeliczników;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "±0,1 ° – dla urządzeń do kontroli ustawienia zbiornika zainstalowanego na pojeździe drogowym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wymagania w zakresie charakterystyk metrologicznych zbiorników pomiarowych"
+      ],
+      "text": "Błędy graniczne dopuszczalne przyrządów pomiarowych i urządzeń wchodzących w skład wyposażenia zbiornika wynoszą:"
+    },
+    {
+      "content_hash": "0b4a2db2c38bfe78669b82729d6b6611b4446d6b7c31683a643769a776b84e22",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki właściwego stosowania zbiorników"
+      ],
+      "text": "W zbiornikach posadowionych na stałe mierniki, termometry do automatycznego pomiaru temperatury cieczy i średniej temperatury cieczy oraz przyrządy do automatycznego pomiaru gęstości cieczy powinny być sprawdzane pod względem zgodności z wymaganiami określonymi w § 35 ust. 1 pkt 2 i § 36 pkt 1–4, po zainstalowaniu w zbiorniku, nie rzadziej niż co 37 miesięcy."
+    },
+    {
+      "content_hash": "9ec5869dfb54690e112986486c06aab93142a97282dcbaa6efaba0a8b8a1a829",
+      "key": "37a",
+      "label": "§ 37a.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiorniki powinny być stosowane do pomiaru objętości cieczy z wyłączeniem gazów skroplonych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zbiornik zainstalowany na pojeździe drogowym powinien być stosowany do pomiaru objętości cieczy, których lepkość w temperaturze pomiaru nie przekracza 20 mPa · s.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Warunki właściwego stosowania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "341b6c379169bb4064c2021e35ab24722a6af7a30851e28c89453da7090188c3",
+      "key": "38",
+      "label": "§ 38.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pomiar zostanie przerwany przed jego zakończeniem na skutek awarii zasilania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zbiornik zmieni pozycję względem poziomu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "urządzenie do automatycznego pomiaru objętości ulegnie awarii."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Warunki właściwego stosowania zbiorników"
+      ],
+      "text": "Pomiar objętości nie może być uznany za ważny w przypadku, gdy podczas pomiaru objętości cieczy za pomocą zbiornika zainstalowanego na pojeździe drogowym:"
+    },
+    {
+      "content_hash": "963473afa4ba5027ebc82c5bf3a1515e4ff3a36231753790a011e190c946dbdc",
+      "key": "39",
+      "label": "§ 39.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki właściwego stosowania zbiorników"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "7d20e66743e8eafb6853f4affcb404c98519b6130f6de7b3cd741c1b110522b4",
+      "key": "40",
+      "label": "§ 40.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiorniki powinny być stosowane do pomiaru objętości cieczy w zakresie od minimalnej do maksymalnej wysokości napełnienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "200 mm – dla zbiorników o kształcie cylindra o osi głównej poziomej, stożka ściętego, ostrosłupa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "200 mm – dla zbiorników o kształcie cylindra o osi głównej pionowej lub prostopadłościanu, których maksymalna wysokość napełnienia komory zbiornika nie przekracza 3 m;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "500 mm – dla zbiorników o kształcie cylindra o osi głównej pionowej lub prostopadłościanu, których maksymalna wysokość napełnienia komory zbiornika przekracza 3 m;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "500 mm – dla zbiorników o kształcie kuli."
+            }
+          ],
+          "text": "Minimalna wysokość napełnienia dla zbiorników posadowionych na stałe powinna wynosić co najmniej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "±0,2 % objętości mierzonej – dla zbiorników w kształcie cylindra o osi głównej pionowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "±0,3 % objętości mierzonej – dla zbiorników w kształcie cylindra o osi głównej poziomej, prostopadłościanu, graniastosłupa stojącego, ostrosłupa ściętego oraz stożka ściętego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "±0,5 % objętości mierzonej – dla zbiorników w kształcie kuli."
+            }
+          ],
+          "text": "Pomiar objętości cieczy przyjmowanej do zbiornika posadowionego na stałe lub z niego wydawanej powinien być dokonywany w dawkach nie mniejszych niż objętość cieczy, jaka może być zmierzona z błędem względnym nie większym niż:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "objętość, która w największym przekroju poziomym danej komory zbiornika zajmuje wysokość 200 mm, i"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "objętość, która nie przekracza 3/5 błędu granicznego dopuszczalnego określonego w § 34 ust. 2 pkt 1 dla każdego dopuszczalnego pochylenia."
+            }
+          ],
+          "text": "Zbiornik zainstalowany na pojeździe drogowym powinien być stosowany do pomiaru objętości w dawkach nie mniejszych niż:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5a",
+          "label": "5a.",
+          "points": [],
+          "text": "Jeżeli objętość dawki określona zgodnie z ust. 5 jest mniejsza niż 1/4 pojemności nominalnej danej komory zbiornika, o którym mowa w ust. 5, to dawka minimalna dla tej komory wynosi 1/4 pojemności nominalnej tej komory zbiornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5b",
+          "label": "5b.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "1 x 10 , 2 x 10 albo 5 x 10 litrów (dm ), gdzie n jest liczbą całkowitą, i"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "wielokrotność 100 litrów (dm )."
+            }
+          ],
+          "text": "Dawki, o których mowa w ust. 5, wyraża się w postaci:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Wzory do obliczania objętości cieczy odpowiadających wysokościom napełnienia zbiorników określa załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Warunki właściwego stosowania zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0a8199b2dc2322df994af8ee8ab0c39b6766cd77ebba51234bd779d9d1f96c4c",
+      "key": "41",
+      "label": "§ 41.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej zbiorników"
+      ],
+      "text": "Prawna kontrola metrologiczna zbiorników posadowionych na stałe jest wykonywana w miejscu ich zainstalowania."
+    },
+    {
+      "content_hash": "e05dd48ab2edf7437a399849efd91a12b0c103991a0b20200ad570b2d7d06c89",
+      "key": "42",
+      "label": "§ 42.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "temperatura 15 °C albo 20 °C;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ciśnienie równe ciśnieniu atmosferycznemu."
+            }
+          ],
+          "text": "Dla zbiorników warunki bazowe wynoszą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Temperatura znamionowa użytkowania zbiorników wynosi od −25 °C do 55 °C.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e7fa3c454357a8fce1346dd8e76ed4acc8528ecad434270cdd0e91afb674baa5",
+      "key": "43",
+      "label": "§ 43.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "temperatura otoczenia od 10 °C do 30 °C;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "brak opadów i silnego wiatru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zbiorniki powinny być czyste;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "powietrze znajdujące się w zbiornikach wzorcowanych metodą geometryczną powinno umożliwiać przebywanie w ich wnętrzu bez środków ochrony dróg oddechowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przed rozpoczęciem wzorcowania nowe, nieużytkowane zbiorniki powinny być całkowicie napełnione wodą, a następnie całkowicie opróżnione;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "podczas wykonywania czynności, o których mowa w pkt 5, można dokonać sprawdzenia zmiany wysokości odniesienia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej zbiorników"
+      ],
+      "text": "Prawna kontrola metrologiczna zbiorników powinna być wykonywana w następujących warunkach:"
+    },
+    {
+      "content_hash": "228f678e5dbd22879a4ef69d79234901da18b02e51673241f2b9db1f7b8f4455",
+      "key": "44",
+      "label": "§ 44.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sprawdzić zgodność dokumentacji zbiornika z wymaganiami, o których mowa w § 4 i 5, § 6 ust. 1 i 2, § 7 ust. 1–3, § 8, § 9 ust. 1, § 10 i 11, § 13 i 14, § 15 ust. 1–3 i 5, § 16 ust. 1–3, § 17 ust. 2, § 18–33 oraz § 35 ust. 1 pkt 1 i ust. 2;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawdzić spełnienie wymagań, o których mowa w § 4–6, § 7 ust. 1–3, § 8, § 9 ust. 1, § 10 i 11, § 12 ust. 1, § 13 i 14, § 15 ust. 1–3 i 5, § 16 ust. 1–3, § 17–33, § 35 ust. 1 i 2, § 36 pkt 1–4;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dokonać wzorcowania zbiornika z zachowaniem warunków określonych w § 35 ust. 1."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej zbiorników"
+      ],
+      "text": "Podczas badań typu oraz podczas legalizacji jednostkowej zbiornika posadowionego na stałe należy:"
+    },
+    {
+      "content_hash": "e77a00bb8d0784383a39bb90635596c0d149395e9c08ba7085c06cf07d0fe560",
+      "key": "45",
+      "label": "§ 45.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sprawdzić zgodność wykonania zbiornika z zatwierdzonym typem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawdzić spełnienie wymagań w zakresie określonym w rozdziale 2 dla zbiorników posadowionych na stałe;"
+            },
+            {
+              "children": [],
+              "key": "2a",
+              "kind": "punkt",
+              "label": "2a)",
+              "text": "sprawdzić spełnienie wymagań określonych dla miernika przed jego zainstalowaniem w zbiorniku w zakresie błędów wskazań, histerezy pomiarowej i progu pobudliwości oraz sprawdzić błędy wskazań miernika po jego zainstalowaniu w zbiorniku;"
+            },
+            {
+              "children": [],
+              "key": "2b",
+              "kind": "punkt",
+              "label": "2b)",
+              "text": "sprawdzić błędy wskazań przyrządów pomiarowych i urządzeń wchodzących w skład wyposażenia zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dokonać wzorcowania zbiornika z zachowaniem warunków określonych w § 35 ust. 1."
+            }
+          ],
+          "text": "Podczas legalizacji pierwotnej zbiornika posadowionego na stałe należy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokonać wzorcowania zbiornika, o którym mowa w ust. 1 pkt 3;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskazań miernika po jego zainstalowaniu w zbiorniku,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przyrządów pomiarowych i urządzeń wchodzących w skład wyposażenia zbiornika."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawdzić błędy:"
+            }
+          ],
+          "text": "Podczas legalizacji ponownej zbiornika posadowionego na stałe należy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podczas legalizacji ponownej zbiornika posadowionego na stałe, w którym zainstalowano nowy miernik, poza czynnościami określonymi w ust. 2, należy sprawdzić spełnienie wymagań określonych dla miernika przed jego zainstalowaniem w zbiorniku w zakresie błędów wskazań, histerezy pomiarowej i progu pobudliwości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "966f9a9ede417c4a859dc165f386843a3649ba5feb39888c57fd8639a35aa5fd",
+      "key": "46",
+      "label": "§ 46.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sprawdzić zgodność dokumentacji zbiornika z wymaganiami, o których mowa w § 4, § 7 ust. 4, § 8 ust. 1 i 4–6, § 9 ust. 2, § 10 ust. 1 i 3, § 11, § 15 ust. 4 i 5, § 16, § 17 ust. 2, § 18, § 20 i 21, § 26–28, § 29 ust. 1, 2a i 3, § 30–33 oraz § 35 ust. 3;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokonać oględzin zewnętrznych zbiornika w celu sprawdzenia spełnienia wymagań, o których mowa w § 4, § 7 ust. 4, § 8 ust. 1 i 4–6, § 9 ust. 2, § 10 ust. 1 i 3, § 11, § 15 ust. 4 i 5, § 16, § 17 ust. 2, § 18, § 20 i 21, § 26–28, § 29 ust. 1, 2a i 3 oraz § 30–33;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sprawdzić spełnienie wymagań, o których mowa w § 6 ust. 3, § 12 ust. 2, § 17 ust. 1, § 26 ust. 3, § 35 ust. 3, § 36 pkt 2–5, § 38 oraz § 40 ust. 5;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "napełnić każdą z komór zbiornika cieczą do maksymalnej wysokości napełnienia i wydać z każdej z komór zbiornika ciecz dawkami o objętości zawartej w zakresie od dwukrotności dawki minimalnej do trzykrotności dawki minimalnej w celu sprawdzenia wymagania określonego w § 34 ust. 2 pkt 1 oraz wydać ciecz dawkami minimalnymi w celu sprawdzenia wymagania określonego w § 34 ust. 3;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sprawdzić spełnienie wymagania, o którym mowa w § 34 ust. 2 pkt 2;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sprawdzić spełnienie wymagania, o którym mowa w § 34 ust. 4, dla komory zbiornika w czterech pozycjach ukośnych o stanie napełnienia pomiędzy 15 % a 30 % i 70 % a 90 % pojemności nominalnej zbiornika."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej zbiorników"
+      ],
+      "text": "Podczas badania typu oraz podczas legalizacji jednostkowej zbiornika zainstalowanego na pojeździe drogowym należy:"
+    },
+    {
+      "content_hash": "f91475d7344713bd363b4115e6b01dfed1deb653c6d90556df6535c21b8f94ba",
+      "key": "47",
+      "label": "§ 47.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgodność wykonania zbiornika z zatwierdzonym typem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "spełnienie wymagań w zakresie określonym w rozdziale 2 dla zbiorników zainstalowanych na pojeździe drogowym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wartość dawki minimalnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "błędy wskazań objętości mierzonej poprzez napełnienie każdej komory zbiornika cieczą do maksymalnej wysokości napełnienia i wydanie z każdej komory zbiornika cieczy dawkami o objętości zawartej w zakresie od dwukrotności dawki minimalnej do trzykrotności dawki minimalnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "minimalne odchylenie objętości poprzez napełnienie każdej komory zbiornika cieczą do maksymalnej wysokości napełnienia i wydanie z każdej komory zbiornika cieczy dawkami o objętości dawki minimalnej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "błędy wskazań przy sprawdzaniu całkowitego opróżnienia komory;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "spełnienie wymagania, o którym mowa w § 34 ust. 4, dla komory zbiornika w czterech pozycjach ukośnych o stanie napełnienia pomiędzy 15 % a 30 % i 70 % a 90 % pojemności nominalnej zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "błędy wskazań dla przyrządów pomiarowych i urządzeń wchodzących w skład wyposażenia zbiornika."
+            }
+          ],
+          "text": "Podczas legalizacji pierwotnej zbiornika zainstalowanego na pojeździe drogowym należy sprawdzić:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podczas legalizacji ponownej zbiornika zainstalowanego na pojeździe drogowym należy wykonać czynności, o których mowa w ust. 1 pkt 3–7.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej zbiorników"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b9c0bfcaa31586db5c364b8ced8b885352e8b23e723a7e8216cf9500fe4d95ae",
+      "key": "48",
+      "label": "§ 48.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas prawnej kontroli metrologicznej zbiorników"
+      ],
+      "text": "Wyniki wzorcowania zbiornika posadowionego na stałe, wykonane do zatwierdzenia jego typu, mogą służyć do wykonania tablicy objętości badanego egzemplarza zbiornika przy jego legalizacji pierwotnej."
+    },
+    {
+      "content_hash": "313ffa9f50841e09ad13b1ef47dd99b12841db969b1b649d3c5196711a2b4c86",
+      "key": "49",
+      "label": "§ 49.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiorniki posadowione na stałe wzorcuje się metodą objętościową albo metodą geometryczną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Metoda objętościowa polega na napełnianiu zbiornika wodą; w przypadku zbiornika wyposażonego w miernik zbiornik można napełniać cieczą, do której jest przeznaczony.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pomiarach określonych wymiarów zbiornika i jego wewnętrznego wyposażenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokonaniu częściowego zalewu i odczytaniu wskazania wysokości napełnienia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wyznaczeniu wyporności dachu pływającego – w przypadku zbiorników z dachem pływającym."
+            }
+          ],
+          "text": "Metoda geometryczna polega na:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "cylindra o osi głównej poziomej, prostopadłościanu, graniastosłupa stojącego, stożka ściętego, ostrosłupa i kuli – należy wzorcować metodą objętościową;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "mniejszej niż 50 m – należy wzorcować metodą objętościową, przy czym jeżeli kształty zbiornika są regularne, może być zastosowana metoda geometryczna,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "równej lub większej niż 50 m – należy wzorcować metodą geometryczną, przy czym jeżeli kształty zbiornika są nieregularne lub jeżeli wewnątrz zbiornika występują szkodliwe opary lub urządzenia o nieregularnych kształtach, może być stosowana metoda objętościowa."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "cylindra o osi głównej pionowej o pojemności:"
+            }
+          ],
+          "text": "Zbiorniki posadowione na stałe w kształcie:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Sposoby i metody przeprowadzania badań i sprawdzeń zbiorników oraz zakres informacji zawartych w ich instrukcji obsługi"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d0cb9671490d23a23c2829b1034d022043d4cd6a8101a02914d78e5d44fb6bc6",
+      "key": "50",
+      "label": "§ 50.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zapewnione niezbędne do wzorcowania ilości wody oraz instalacje doprowadzające wodę do przyrządów kontrolnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykonane rusztowania, na których będą ustawiane kolby metalowe lub licznik kontrolny, o ile ma to zastosowanie,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dostępne zderzaki zaciskowe, wykonane ze stopu miedzi lub ze stopu aluminium, w przypadku stosowania przymiaru wstęgowego;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "powinny być:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zbiornika o stałym przekroju poziomym na całej wysokości dawki cieczy powinny mieć taką objętość, która spowoduje zmianę wysokości napełnienia co najmniej 200 mm, lecz nie większą niż wysokość jednej cargi zbiornika, przy czym objętość ta nie może przekraczać 25 % pojemności zbiornika,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zbiornika o kształcie cylindra o osi głównej poziomej wzorcowania dokonuje się dawkami programowymi,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zbiornika w kształcie stożka ściętego albo ostrosłupa ściętego wzorcowania dokonuje się dawkami wody, które we wzorcowanym zbiorniku odpowiadają wysokości napełnienia obliczonej według wzoru: h ∙ S h = , (S − S ) ∙ 200 gdzie: h – wysokość dawki wody, w mm, h – wysokość użytkowa zbiornika, w mm, S – powierzchnia największego wewnętrznego poziomego przekroju zbiornika, w m lub w dm , S – powierzchnia najmniejszego wewnętrznego poziomego przekroju zbiornika, w m lub w dm ; obliczone objętości dawek można zaokrąglać w granicach ±10 %;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "należy określić objętość dawek cieczy, którymi zbiornik pomiarowy będzie wzorcowany, przy czym w przypadku:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "należy dokonać częściowego zalewu zbiornika kolejnymi dawkami (stosując kolby metalowe II rzędu lub kontrolny licznik objętości) i pomiaru wysokości napełnienia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "błąd kontrolnego licznika objętości należy wyznaczyć za pomocą kolby metalowej II rzędu o pojemności nie mniejszej niż 500 litrów."
+            }
+          ],
+          "text": "Podczas wzorcowania zbiornika metodą objętościową:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dawki, o których mowa w ust. 1 pkt 2 lit. b, programuje się poprzez pomnożenie pojemności nominalnej zbiornika przez współczynniki dawek, przy czym powinny być stosowane w szczególności następujące współczynniki: 0,00169; 0,00308; 0,00397; 0,00468; 0,00527; 0,00581; 0,00627; 0,01381; 0,01527; 0,01654; 0,01767; 0,01867; 0,01956; 0,03083; 0,03238; 0,03371; 0,03483; 0,04788; 0,06161; 0,06291; 0,06356; 0,06356; 0,06291; 0,06161; 0,04788; 0,03483; 0,03371; 0,03238; 0,03083; 0,01956; 0,01867; 0,01767; 0,01654; 0,01527; 0,01381; 0,00627; 0,00581; 0,00527; 0,00468; 0,00397; 0,00308; 0,00169.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wzorcowania zbiorników w kształcie kuli dokonuje się dawkami wody ustalanymi indywidualnie w zależności od kształtu wzorcowanego zbiornika.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Sposoby i metody przeprowadzania badań i sprawdzeń zbiorników oraz zakres informacji zawartych w ich instrukcji obsługi"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "49813df8c304c86b54b981cc58edbfc64e4e2e62f5c20476ff7f8de22c82f4f6",
+      "key": "51",
+      "label": "§ 51.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wymiarów geometrycznych niezbędnych do obliczenia powierzchni przekroju carg,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wysokości carg,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "szerokości zakładek poziomych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "grubości blachy użytej do wykonania carg,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wewnętrznych urządzeń zbiornika,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "pochylenia zbiornika;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokonaniu pomiaru:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokonaniu częściowego zalewu zbiornika i pomiaru wysokości napełnienia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wyznaczeniu wyporności dachu pływającego, jeżeli stanowi on górne zamknięcie zbiornika."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Sposoby i metody przeprowadzania badań i sprawdzeń zbiorników oraz zakres informacji zawartych w ich instrukcji obsługi"
+      ],
+      "text": "Wzorcowanie zbiornika metodą geometryczną polega na:"
+    },
+    {
+      "content_hash": "90eb64b81b1161d8620c5076484dcde11c37b3adecdba196e8a770ae3657096d",
+      "key": "52",
+      "label": "§ 52.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymiarów geometrycznych niezbędnych do obliczenia powierzchni przekroju carg wykonuje się metodą opasania z użyciem przymiaru wstęgowego albo metodą optycznej linii odniesienia, albo metodą optyczno- triangulacyjną, albo metodą wewnętrznego elektrooptycznego pomiaru odległości, albo metodą zewnętrznego elektrooptycznego pomiaru odległości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wysokości carg wykonuje się za pomocą przymiaru wstęgowego z obciążnikiem;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "szerokości zakładek poziomych i grubości blachy wykonuje się przyrządami o odpowiedniej dokładności posiadającymi świadectwo wzorcowania lub określa się je z dokumentacji technicznej zbiornika."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Sposoby i metody przeprowadzania badań i sprawdzeń zbiorników oraz zakres informacji zawartych w ich instrukcji obsługi"
+      ],
+      "text": "Pomiary:"
+    },
+    {
+      "content_hash": "e7c985758026edd3cbcef51b6ccd073026a8382bda79e0cc8c4a8b227e222aa9",
+      "key": "53",
+      "label": "§ 53.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "powierzchnię poziomego przekroju wewnętrznych urządzeń zbiornika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "objętość wewnętrznych urządzeń zbiornika."
+            }
+          ],
+          "text": "W zależności od rodzaju i konstrukcji wewnętrznych urządzeń zbiornika dokonuje się pomiarów, na podstawie których określa się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomiarów, o których mowa w ust. 1 pkt 1, dokonuje się, gdy przekrój poziomy wewnętrznych urządzeń zbiornika jest stały na całej jego wysokości, natomiast pomiarów, o których mowa w ust. 1 pkt 2, gdy przekrój ten nie jest stały.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Sposoby i metody przeprowadzania badań i sprawdzeń zbiorników oraz zakres informacji zawartych w ich instrukcji obsługi"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "574d1c8996f495fa580fdc20a70d34beb68c0493c3f33751c78f803cda3ff447",
+      "key": "54",
+      "label": "§ 54.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Sposoby i metody przeprowadzania badań i sprawdzeń zbiorników oraz zakres informacji zawartych w ich instrukcji obsługi"
+      ],
+      "text": "Objętość zalewu częściowego zbiornika jest mierzona metodą objętościową."
+    },
+    {
+      "content_hash": "ac065ebe530d1dda17b34c735f493550d0d7a96fc773f39c426622d687abad02",
+      "key": "55",
+      "label": "§ 55.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Sposoby i metody przeprowadzania badań i sprawdzeń zbiorników oraz zakres informacji zawartych w ich instrukcji obsługi"
+      ],
+      "text": "Wyporność dachu pływającego wyznacza się metodą objętościową lub na podstawie danych zawartych w dokumentacji technicznej zbiornika."
+    },
+    {
+      "content_hash": "709a0fb8817800ad5875b189693d50c5244b49f533d98fe55e9612d2978d8978",
+      "key": "56",
+      "label": "§ 56.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "urządzenia do pomiaru wysokości napełnienia, w tym określenie sposobu wykonywania pomiaru wysokości napełnienia komory zbiornika,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przelicznika,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "urządzenia do pomiaru temperatury, w tym określenie sposobu wykonywania pomiaru temperatury,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "urządzenia do pomiaru gęstości, w tym określenie sposobu wykonywania pomiaru gęstości,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wyposażenia dodatkowego zbiornika,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "urządzenia do pomiaru głębokości zanurzenia dachu pływającego;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zasady obsługi:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informację o sposobie obliczania objętości cieczy w zbiorniku wraz z określeniem odpowiednich wzorów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Sposoby i metody przeprowadzania badań i sprawdzeń zbiorników oraz zakres informacji zawartych w ich instrukcji obsługi"
+      ],
+      "text": "Instrukcja obsługi zbiornika pomiarowego powinna zawierać:"
+    },
+    {
+      "content_hash": "b66ac5f666dacddae3a5b020cd4a32e0e0fdfe8d38ef2a1844f0b3f6c00dee4e",
+      "key": "57",
+      "label": "§ 57.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla zbiorników bezciśnieniowych w kształcie cylindra o osi głównej pionowej z dachem stałym, których wysokość nie przekracza 3 m, prostopadłościanu, graniastosłupa stojącego, cylindra o osi głównej poziomej, kuli, ostrosłupa lub stożka stojącego: V − V V = V + ∙ (h − h ), h − h gdzie: V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , h – wartość liczbowa wysokości napełnienia (najbliższej większej od h ), zawarta w tablicy objętości zbiornika, w mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), zawarta w tablicy objętości zbiornika, wyrażona w mm, h – wartość liczbowa wysokości napełnienia komory zbiornika zmierzonej przy pomocy urządzenia do pomiaru wysokości napełnienia, w mm;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla zbiorników w kształcie cylindra o osi głównej pionowej z dachem stałym, których wysokość przekracza 3 m, prostopadłościanu, graniastosłupa stojącego, cylindra o osi głównej poziomej, kuli, ostrosłupa lub stożka stojącego: V = V + K ∙ (h − h ), gdzie: V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadająca wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a h , zawarta w tablicy objętości zbiornika, w dm /mm, h – wartość liczbowa wysokości napełnienia komory zbiornika zmierzonej przy pomocy urządzenia do pomiaru wysokości napełnienia, w mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), zawarta w tablicy objętości zbiornika, w mm."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla h < h (bez względu na metodę kalibracji zbiorników): V = V + K ∙ (h − h ), gdzie: V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadająca wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a h , zawarta w tablicy objętości zbiornika, w dm /mm, h – wartość liczbowa wysokości napełnienia komory zbiornika zmierzonej przy pomocy urządzenia do pomiaru wysokości napełnienia, w mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), zawarta w tablicy objętości zbiornika, w mm;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w przypadku stałej masy dachu pływającego zbiorników w kształcie cylindra o osi głównej pionowej z dachem stałym i wewnętrznym dachem pływającym lub zbiorników w kształcie cylindra o osi głównej pionowej z dachem pływającym kalibrowanych metodą kombinacji metod geometrycznych między sobą lub dowolnej metody geometrycznej z metodą objętościową z uwzględnieniem ważenia dachu: m V = V + K ∙ (h − h ) − ρ , gdzie: V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadająca wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a h , zawarta w tablicy objętości zbiornika, w dm /mm, h – wartość liczbowa wysokości napełnienia komory zbiornika zmierzonej przy pomocy urządzenia do pomiaru wysokości napełnienia, w mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), zawarta w tablicy objętości zbiornika, w mm, m – masa dachu pływającego, w kg, ρ – wartość liczbowa gęstości cieczy zawartej w zbiorniku zmierzonej podczas użytkowania zbiornika, w kg/dm ,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w przypadku zmieniającej się masy dachu pływającego zbiorników w kształcie cylindra o osi głównej pionowej z dachem pływającym kalibrowanych metodą kombinacji metod geometrycznych między sobą lub dowolnej metody geometrycznej z metodą objętościową – z uwzględnieniem ważenia dachu za pomocą wody:  m  V = [V + K ∙ (h − h )] − (bw − b ') ∙ S + ρ ,   gdzie: V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadająca wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a h , zawarta w tablicy objętości zbiornika, w dm /mm, h – wartość liczbowa wysokości napełnienia komory zbiornika zmierzonej przy pomocy urządzenia do pomiaru wysokości napełnienia, w mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), zawarta w tablicy objętości zbiornika, w mm, bw – wartość liczbowa średniej z odległości b , b , b , mierzonych od poziomu wody do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona przy kalibracji zbiornika, w dm, b ’ – wartość liczbowa średniej z odległości mierzonych od poziomu cieczy do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona podczas użytkowania zbiorników, w dm, S – wartość liczbowa pola przekroju poziomego dachu pływającego, w dm , m – masa dachu pływającego, w kg, ρ – wartość liczbowa gęstości wody zmierzonej podczas kalibracji zbiornika, w kg/dm , – z uwzględnieniem ważenia dachu za pomocą innej cieczy niż woda:  m  V = [V + K ∙ (h − h )] − (b − b ') ∙ S + ρ ,   gdzie: V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadająca wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a h , zawarta w tablicy objętości zbiornika, w dm /mm, h – wartość liczbowa wysokości napełnienia komory zbiornika zmierzonej przy pomocy urządzenia do pomiaru wysokości napełnienia, w mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), zawarta w tablicy objętości zbiornika, w mm, b – wartość liczbowa średniej z odległości b , b , b , mierzonych od poziomu cieczy używanej do ważenia dachu do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona przy kalibracji zbiornika, w dm, b ’ – wartość liczbowa średniej z odległości mierzonych od poziomu cieczy do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona podczas użytkowania zbiorników, w dm, S – wartość liczbowa pola przekroju poziomego dachu pływającego, w dm , m – masa dachu pływającego, w kg, ρ – wartość liczbowa gęstości cieczy użytej do ważenia dachu podczas kalibracji zbiornika, w kg/dm ,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w przypadku zbiorników w kształcie cylindra o osi głównej pionowej z dachem pływającym kalibrowanych metodami, o których mowa w lit. d, bez uwzględniania ważenia dachu pływającego i bez uwzględnienia kompensacji jego zanurzenia: V = V + K ∙ [(h − h ) − h ] + K ∙ [h − (h − h )] + V , gdzie: V – wartość liczbowa stałej objętości cieczy pod dnem pontonu i membraną dachu pływającego zawarta w świadectwie legalizacji zbiornika, w dm , V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadająca wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a h , zawarta w tablicy objętości zbiornika, w dm /mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), zawarta w tablicy objętości zbiornika, w mm, h – wartość liczbowa wysokości napełnienia komory zbiornika zmierzonej przy pomocy urządzenia do pomiaru wysokości napełnienia, w mm, h – wartość liczbowa wysokości króćca pomiarowego znajdującego się na pontonie dachu pływającego, mierzona od płaszczyzny wyznaczonej przez jego górną krawędź do płaszczyzny wyznaczonej przez najniższą krawędź dla dna dachu pływającego, w mm, h – wartość liczbowa wskazania przymiaru do górnej krawędzi króćca pomiarowego pontonu dachu pływającego, odczytana podczas pomiaru wysokości napełnienia wykonywanego z pozycji króćca pomiarowego umieszczonego na koronie zbiornika, w mm, K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a (h – h ) dla szczeliny zawartej pomiędzy dachem pływającym i ścianą zbiornika, w dm /mm,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "w przypadku zbiorników w kształcie cylindra o osi głównej pionowej z dachem pływającym kalibrowanych metodą kombinacji metod geometrycznych między sobą lub dowolnej metody geometrycznej z metodą objętościową bez uwzględniania ważenia dachu pływającego i z uwzględnieniem kompensacji jego zanurzenia: V = V + K · (h + x + Δx – h – h ) + K · (h – x – Δx ) + V , gdzie: V – wartość liczbowa stałej objętości cieczy pod dnem pontonu i membraną dachu pływającego zawarta w świadectwie legalizacji zbiornika, w dm , V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadająca wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a (h + x + Δx – h ), w dm /mm, K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a (h – x + Δx – h ) dla szczeliny zawartej pomiędzy dachem pływającym i ścianą zbiornika, w dm /mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), w mm, h – wartość liczbowa wysokości napełnienia komory zbiornika zmierzonej przy pomocy urządzenia do pomiaru wysokości napełnienia, w mm, h – wartość liczbowa średniej z określonych w świadectwie legalizacji zbiornika wysokości h , h , h trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona przy kalibracji zbiornika, w mm, x – wartość liczbowa średniej odległości x , x , x , mierzonych od poziomu cieczy zawartej w zbiorniku do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona przy kalibracji zbiornika przy pierwszym napełnieniu cieczą w momencie osiągnięcia pływalności dachu pływającego, w mm, Δx – obliczona podczas użytkowania zbiornika wartość liczbowa różnicy pomiędzy średnią z odległości mierzonych od poziomu cieczy zawartej w zbiorniku do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego wyznaczoną podczas użytkowania zbiornika a wartością x , w mm,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "w przypadku zbiorników w kształcie cylindra o osi głównej pionowej z dachem pływającym kalibrowanych metodą kombinacji metod geometrycznych między sobą lub dowolnej metody geometrycznej z metodą objętościową z uwzględnieniem ważenia dachu pływającego i z uwzględnieniem kompensacji jego zanurzenia – przy użyciu wody do ważenia tego dachu:  m  V = [V + K ∙ (h − h )] − [b − (x + Δx )] ∙ S + ρ ,   gdzie: V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadająca wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , K – dla przypadków opisanych w pkt 1 oraz pkt 2 lit. a–e – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a h , zawarta w tablicy objętościowej zbiornika, w dm /mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), w mm, bw – wartość liczbowa średniej z odległości b , b , b , mierzonych od poziomu wody do górnej krawędzi króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona przy kalibracji zbiornika, w dm, x – wartość liczbowa średniej odległości x , x , x , mierzonych od poziomu cieczy zawartej w zbiorniku do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona przy kalibracji zbiornika przy pierwszym napełnieniu cieczą w momencie osiągnięcia pływalności dachu pływającego, w dm, Δx – obliczona podczas użytkowania zbiornika wartość liczbowa różnicy pomiędzy średnią z odległości mierzonych od poziomu cieczy zawartej w zbiorniku do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego wyznaczoną podczas użytkowania zbiornika a wartością x , w dm, S – wartość liczbowa pola przekroju poziomego dachu pływającego, w dm , m – masa dachu pływającego, w kg, ρ – wartość liczbowa gęstości wody zmierzonej podczas kalibracji zbiornika, w kg/dm , – przy użyciu cieczy innej niż woda do ważenia dachu:  m  V = [V + K ∙ (h − h )] − [b − (x + Δx )] ∙ S + ρ ,   gdzie: V – wartość liczbowa objętości cieczy odpowiadającej wysokości napełnienia h , zawartej w zbiorniku w temperaturze 20 °C, w dm , V – wartość liczbowa objętości cieczy odpowiadająca wysokości napełnienia h , zawarta w tablicy objętości zbiornika, w dm , K – wartość liczbowa współczynnika przyrostu objętości cieczy w przedziale interpolacyjnym między h a h , zawarta w tablicy objętości zbiornika, w dm /mm, h – wartość liczbowa wysokości napełnienia (najbliższej mniejszej od h ), w mm, h – wartość liczbowa wysokości napełnienia komory zbiornika zmierzonej przy pomocy urządzenia do pomiaru wysokości napełnienia, w mm, b – wartość liczbowa średniej z odległości b , b , b , mierzonych od poziomu cieczy używanej do ważenia dachu do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona przy kalibracji zbiornika, w dm, x – wartość liczbowa średniej odległości x , x , x , mierzonych od poziomu cieczy zawartej w zbiorniku do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego, obliczona przy kalibracji zbiornika przy pierwszym napełnieniu cieczą w momencie osiągnięcia pływalności dachu pływającego, w dm, Δx – obliczona podczas użytkowania zbiornika wartość liczbowa różnicy pomiędzy średnią z odległości mierzonych od poziomu cieczy zawartej w zbiorniku do górnych krawędzi trzech króćców przeznaczonych do pomiaru głębokości zanurzenia dachu pływającego wyznaczoną podczas użytkowania zbiornika a wartością x , w dm, S – wartość liczbowa pola przekroju poziomego dachu pływającego, w dm , m – wartość liczbowa masy dachu pływającego, w kg, ρ – wartość liczbowa gęstości cieczy użytej do ważenia dachu podczas kalibracji zbiornika, w kg/dm ."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla h ≥ h :"
+            }
+          ],
+          "text": "Objętości cieczy (V ) odpowiadające wysokościom napełnienia (h ), zawarte w zbiornikach bezciśnieniowych w kształcie cylindra o osi głównej pionowej z dachem stałym i wewnętrznym dachem pływającym lub w zbiornikach w kształcie cylindra o osi głównej pionowej z dachem pływającym, o temperaturze płaszcza 20 °C, w zależności od metody kalibracji zbiorników oblicza się według wzorów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Objętości cieczy (V ) odpowiadające wysokościom napełnienia (h ), zawarte w zbiornikach niskociśnieniowych i ciśnieniowych o temperaturze płaszcza 20 °C, oblicza się według wzoru:  p   1  V = V ∙  1 + k ∙  ∙   ,  p   1 + (ξ ∙ p)  gdzie: V – w artość liczbowa objętości cieczy zawartej w zbiorniku niskociśnieniowym lub ciśnieniowym w temperaturze 20 °C, w dm , V – w artość liczbowa objętości cieczy zawartej w zbiorniku niskociśnieniowym lub ciśnieniowym w temperaturze 20 °C, obliczona według wzorów, o których mowa w ust. 1 lub 2, w dm , k – w artość liczbowa względnej zmiany pojemności zbiornika pod ciśnieniem dopuszczalnym, obliczona przy kalibracji zbiornika, według wzoru: V − V k = , V gdzie: V – wartość liczbowa objętości wody zawartej w kalibrowanym zbiorniku pod ciśnieniem atmosferycznym, odpowiadająca wysokości napełnienia komory zbiornika h równej najwyższemu dopuszczalnemu poziomowi cieczy w zbiorniku, obliczona według wzorów, o których mowa w ust. 1 lub 2, w dm , V – wartość liczbowa objętości, jaką zajęła objętość wody V w kalibrowanym zbiorniku pod ciśnieniem dopuszczalnym, obliczona według wzorów, o których mowa w ust. 1 lub 2, w dm , p – w artość liczbowa ciśnienia roboczego w zbiorniku podczas jego użytkowania, w barach, p – w artość liczbowa ciśnienia dopuszczalnego, w barach, ξ – w artość liczbowa współczynnika ściśliwości wody w czasie kalibracji zbiornika, w 1/bar.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla zbiorników bezciśnieniowych: V = V ∙ [1 + β ∙ (t − 20 °C)],"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "stali węglowej, β = 33 x 10 ,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "stali kwasoodpornej lub nierdzewnej, β = 51 x 10 ,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "betonu, β = 35 x 10 ,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "tworzyw sztucznych, β = 25 x 10 ,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "stopów aluminium, β = 66 x 10 ,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "stopów miedzi, β = 57 x 10 , t – wartość liczbowa temperatury płaszcza zbiornika w warunkach pomiaru, wyrażona w °C, przy czym dla zbiorników podziemnych, zbiorników naziemnych izolowanych cieplnie oraz zbiorników naziemnych posadowionych w pomieszczeniach o stałej temperaturze przyjmuje się, że temperatura płaszczy zbiorników jest równa temperaturze cieczy t zawartej w tych zbiornikach, a dla zbiorników naziemnych nieizolowanych cieplnie, posadowionych na otwartej przestrzeni, lub zbiorników naziemnych nieizolowanych cieplnie, posadowionych w pomieszczeniach o zmiennej temperaturze, temperaturę t płaszczy zbiorników oblicza się według wzoru: t (7 ∙ t ) + t = 8 , gdzie: t – wartość liczbowa temperatury płaszcza zbiornika w warunkach pomiaru, w °C, t – wartość liczbowa temperatury cieczy zawartej w zbiorniku w warunkach pomiaru, w °C, przy czym:"
+                },
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "p rzyjmuje się średnią temperaturę cieczy, z zastrzeżeniem pkt 2, określoną jako średnią z minimum trzech pomiarów dokonanych w punktach: – odległym od den zbiorników lub ich najniższych tworzących nie mniej niż 1 m, – odległym od powierzchni swobodnej cieczy nie mniej niż 1 m, – leżącym w połowie wysokości między punktami, o których mowa w tiret pierwsze i drugie,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "j ako średnią temperaturę cieczy w zbiornikach można przyjmować wartość temperatury cieczy mierzonej w jednym punkcie leżącym w połowie wysokości napełnienia zbiorników, w następujących przypadkach: – w zbiornikach o pojemnościach nominalnych mniejszych niż 1000 m lub w których najwyższy dopuszczalny poziom napełnienia nie przekracza 3 m, – w zbiornikach, w których najwyższy dopuszczalny poziom napełnienia przekracza 3 m, a poziom cieczy w tych zbiornikach jest mniejszy niż 3 m, – w zbiornikach wyposażonych w mieszadła lub inny system recyrkulacji cieczy lub w których różnice temperatur cieczy w nich zawartej pomiędzy punktami bliskimi dna i punktami bliskimi powierzchni swobodnych cieczy nie są większe niż 1 °C,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "p omiar temperatury cieczy powinien być dokonywany wewnątrz zbiorników w miejscach najdalej, jak tylko to możliwe, odległych od urządzeń zamontowanych wewnątrz zbiorników, które mogłyby mieć wpływ na wskazania pomiaru temperatury w wyniku bezpośredniego nagrzewania czy turbulencji cieczy w miejscu tego pomiaru, a w przypadku zbiorników naziemnych posadowionych na otwartej przestrzeni w miejscach najmniej narażonych na działanie promieni słonecznych, t – wartość liczbowa temperatury otoczenia, w °C."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla zbiorników niskociśnieniowych i ciśnieniowych: V = V ∙ [1 + β ∙ (t − 20 °C)], gdzie: V – wartość liczbowa objętości cieczy zawartej w zbiorniku o temperaturze płaszcza t , odpowiadającej temperaturze w warunkach pomiaru, w dm , V – wartość liczbowa objętości cieczy zawartej w zbiorniku o temperaturze płaszcza równej 20 °C, obliczona według wzorów, o których mowa w ust. 1 lub 2, lub 3, w dm , V – wartość liczbowa objętości cieczy zawartej w zbiorniku niskociśnieniowym lub ciśnieniowym o temperaturze płaszcza równej 20 °C, obliczona według wzoru, o którym mowa w ust. 3, w dm , β – wartość liczbowa współczynnika termicznej rozszerzalności objętościowej materiału płaszcza zbiornika, który wynosi dla:"
+            }
+          ],
+          "text": "Objętości cieczy (V ) zawarte w zbiornikach o temperaturze płaszcza (t ) odpowiadającej temperaturze w warunkach pomiaru oblicza się według wzorów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Objętość (V ) ropy naftowej oraz produktów naftowych, dla których wartość gęstości w temperaturze 15 °C zawiera się w zakresie od 650 kg/m do 1074 kg/m , zwanych dalej „produktami”, w zbiorniku w temperaturze bazowej równej 15 °C, określa się według wzoru: V = VCF ∙ V , gdzie: VCF – w spółczynnik korekcji objętości określany na podstawie średniej temperatury i gęstości produktu, w oparciu o tablice przeliczeniowe dla przetworów naftowych określone w normach PN-ISO 91-1:1999 i PN-ISO 91-1:1999/Ap 1:1999, V – o bjętość produktu zawartego w zbiorniku obliczona w sposób, o którym mowa w ust. 4 pkt 1 lub 2, w dm .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Objętość (V ) estrów metylowych wyższych kwasów tłuszczowych, dla których wartość gęstości w temperaturze 15°C zawiera się w zakresie od 860 kg/m do 900 kg/m , zwanych dalej „estrami”, w zbiorniku w temperaturze bazowej równej 15°C, określa się według wzoru: V = (ρ /(ρ + 0,723 · (t – 15 °C))) ·V , gdzie: ρ – wartość liczbowa gęstości estru w temperaturze t w warunkach pomiaru, w kg/m , t – wartość liczbowa temperatury estru zawartego w zbiorniku w warunkach pomiaru, w °C, V – objętość estru zawartego w zbiorniku obliczona w sposób, o którym mowa w ust. 4 pkt 1 lub 2, w dm .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Objętość (V ) uwodornionych olejów roślinnych (HVO), dla których wartość gęstości w temperaturze 15 °C zawiera się w zakresie od 700 kg/m do 830 kg/m , w zakresie temperatury od −20 °C do 50 °C, w zbiorniku w temperaturze bazowej równej 15 °C, określa się według wzoru: V = VCF · V gdzie: VCF – w spółczynnik korekcji objętości wyznaczany z wykorzystaniem wzorów i stałych określonych w Załączniku C.4 normy PN - EN 15940+A1+AC:2019-04, V – o bjętość uwodornionego oleju roślinnego (HVO) zawartego w zbiorniku obliczona w sposób, o którym mowa w ust. 4 pkt 1 lub 2, w dm .",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . SPOSÓB USYTUOWANIA PODZIELNI CIECZOWSKAZÓW RURKOWYCH WZGLĘDEM RUREK CIECZOWSKAZOWYCH 1 – rurka cieczowskazowa, 2 – podzielnia cieczowskazu rurkowego. WZORY DO OBLICZANIA OBJĘTOŚCI CIECZY ODPOWIADAJĄCYCH WYSOKOŚCIOM NAPEŁNIENIA ZBIORNIKÓW 1. Objętości cieczy (V ) odpowiadające wysokościom napełnienia (h ), zawarte w zbiornikach o temperaturze płaszcza 20 °C, oblicza się według wzorów:"
+    }
+  ],
+  "content_hash": "8de593e19623d99f9cafe8d0c9e6b8f5f528019c388c0eb5d660356fe0ccc6f2",
   "eli": "DU/2024/1467",
   "metadata": {
     "act_type": "Obwieszczenie",

@@ -1,7 +1,347 @@
 {
   "address": "WDU20180001093",
-  "articles": [],
-  "content_hash": "b24227fad11bbcb612785e97129e753f3299d0c780d5b7b69c148911b98df1ba",
+  "articles": [
+    {
+      "content_hash": "e4c6db8cf41dda067a90fc047330b0ccb3615bc83edc9085dfbe173aa7f8e8a0",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot prowadzący Krajowy Rejestr Operacji Kardiochirurgicznych, zwany dalej „rejestrem”, oraz sposób jego prowadzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "usługodawców obowiązanych do przekazywania danych do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób i termin przekazywania danych przez usługodawców, o których mowa w pkt 2, do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres i rodzaj danych przetwarzanych w rejestrze spośród danych określonych w art. 4 ust. 3 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzaje identyfikatorów przetwarzanych w rejestrze spośród identyfikatorów określonych w art. 17c ust. 2–5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "24eb371048882a124851b78cfac6c49befd0765bd04c87ee10493615b95de956",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "EACTS – European Association for Cardio-Thoracic Surgery, Europejskie Towarzystwo Kardio i Torakochirurgii;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "NCA – Non Cardiac Abnormalities, Anomalie niezwiązane z sercem;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "STS – Society of Thoracic Surgeons, Towarzystwo Torako Chirurgów (USA)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu skróty oznaczają:"
+    },
+    {
+      "content_hash": "4bf6e75a72589abda90d8e866a966468614a691ac55bbd8cf88dc2fe2369c32e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotem prowadzącym rejestr utworzony rozporządzeniem Ministra Zdrowia z dnia 17 października 2013 r. w sprawie Krajowego Rejestru Operacji Kardiochirurgicznych (Dz. U. poz. 1233) jest Instytut „Pomnik – Centrum Zdrowia Dziecka” w Warszawie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rejestr jest prowadzony z wykorzystaniem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d72b8c544407209d26137be18815d59bcf7f8da609ab55484907495404dc20da",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do przekazywania danych do rejestru są obowiązani usługodawcy udzielający świadczeń zdrowotnych w zakresie kardiochirurgii."
+    },
+    {
+      "content_hash": "7e74be675174d4b5e004ec7fe4970612cc9eef174bd35d6fefad4d00096a8d7f",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane do rejestru są przekazywane na bieżąco przy użyciu systemu teleinformatycznego, o którym mowa w § 3 ust. 2."
+    },
+    {
+      "content_hash": "17850a7849b8285cf2af9679ec7417d2c4cc462ebaef857225671761eb3346ca",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer PESEL, a w przypadku osób, które nie mają nadanego numeru PESEL – numer paszportu albo innego dokumentu stwierdzającego tożsamość,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer PESEL matki w przypadku noworodków, a jeżeli matka nie ma nadanego numeru PESEL, numer paszportu albo innego dokumentu stwierdzającego tożsamość,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "płeć,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "obywatelstwo,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "datę urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "adres miejsca zamieszkania,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "datę zgonu,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "przyczynę zgonu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane osobowe dotyczące usługobiorcy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rozpoznanie wad wrodzonych serca EACTS/STS,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "rozpoznanie wad wrodzonych niezwiązanych z sercem (NCA) EACTS/STS,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "liczbę dni hospitalizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "informacje o udzielonych świadczeniach zdrowotnych z zakresu kardiochirurgii,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "informacje o innych operacjach niedotyczących serca,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "informacje o powikłaniach pooperacyjnych – wadach nabytych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "informacje o przedoperacyjnych czynnikach ryzyka,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "informacje o procedurach dotyczących wad wrodzonych serca – lista EACTS/STS,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "informacje o powikłaniach wad wrodzonych serca – lista EACTS/STS,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "informacje o przeszczepach;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jednostkowe dane medyczne dotyczące usługobiorcy:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "identyfikator usługodawcy, o którym mowa w art. 17c ust. 3 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator miejsca udzielania świadczenia opieki zdrowotnej, o którym mowa w art. 17c ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator pracownika medycznego wprowadzającego dane do rejestru, o którym mowa w art. 17c ust. 5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rejestrze przetwarza się dane i identyfikatory obejmujące:"
+    },
+    {
+      "content_hash": "edba74a7d43eb075999d02ced676a62a0ba9708648f7a8091b1c1a19d3fada05",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane przekazane do Instytutu „Pomnik – Centrum Zdrowia Dziecka” w Warszawie w okresie od dnia 1 stycznia 2018 r. do dnia wejścia w życie niniejszego rozporządzenia zgodnie z wymaganiami określonymi w rozporządzeniu Ministra Zdrowia z dnia 4 marca 2016 r. w sprawie Krajowego Rejestru Operacji Kardiochirurgicznych (Dz. U. poz. 317) uważa się za przekazane w sposób zgodny z wymaganiami niniejszego rozporządzenia."
+    },
+    {
+      "content_hash": "717a16d75d611ef4191cda521a10e71207091dfe294daa8bd2362dadeb422103",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: Ł. Szumowski"
+    }
+  ],
+  "content_hash": "402a4b1e037fb774f9be861ad8a2d252a5b6b10b99c2ec81a598bea12e3c77bb",
   "eli": "DU/2018/1093",
   "metadata": {
     "act_type": "Rozporządzenie",

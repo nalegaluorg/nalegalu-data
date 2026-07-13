@@ -1,7 +1,744 @@
 {
   "address": "WDU20250000315",
-  "articles": [],
-  "content_hash": "f9e82c8b787ef208696eff2f88f2ceb745eb0afc6a249949beed392f626011c1",
+  "articles": [
+    {
+      "content_hash": "675e5ba9239a4c3ddb07d340f73652a46ce990f72138469de7bef401ef9dd249",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa procedury oceny zgodności wyrobów wykorzystujących energię z wymaganiami, o których mowa w rozporządzeniach Komisji Europejskiej odnoszących się do wymagań dotyczących ekoprojektu , oraz sposób oznakowania tych wyrobów."
+    },
+    {
+      "content_hash": "9e1b64a59117ba1ef40deae6f9a15d532a05d50c15bec835d12f6ae458bbc927",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przepisy rozporządzenia stosuje się do wyrobów wykorzystujących energię, w szczególności do sprzętu elektrycznego i elektronicznego, o którym mowa w § 1 ust. 1 pkt 1 rozporządzenia Ministra Rozwoju i Finansów z dnia 21 grudnia 2016 r. w sprawie zasadniczych wymagań dotyczących ograniczenia stosowania niektórych niebezpiecznych substancji w sprzęcie elektrycznym i elektronicznym (Dz. U. z 2021 r. poz. 1513, z późn. zm. ).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisów rozporządzenia nie stosuje się do środków przewozu osób lub rzeczy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a8487e293f1fd80583a12c5d675959b37624e87c452211199a17db3974dc4906",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyrób wykorzystujący energię – rzecz mającą wpływ na zużycie energii podczas jej użytkowania, która jest wprowadzana do obrotu lub oddawana do użytku użytkownikowi końcowemu, w tym część wymienną montowaną do tej rzeczy, która jest wprowadzana do obrotu lub oddawana do użytku użytkownikowi końcowemu jako oddzielna część i której ekologiczność może być oceniana oddzielnie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "energia – energię przetworzoną w dowolnej postaci i paliwa stałe, ciekłe, gazowe będące nośnikami energii chemicznej oraz energię: wody, wiatru, słoneczną, geotermalną, wykorzystywaną do produkcji energii elektrycznej, ciepła lub chłodu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "aspekt środowiskowy – element lub funkcję wyrobu wykorzystującego energię, które mogą wchodzić we wzajemną reakcję ze środowiskiem podczas cyklu życia tego wyrobu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "cykl życia wyrobu – kolejne i połączone ze sobą etapy istnienia wyrobu wykorzystującego energię, od wykorzystania surowca użytego do jego wytwarzania do ostatecznego unieszkodliwienia tego wyrobu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ekologiczność – wyniki zarządzania przez producenta aspektami środowiskowymi zamieszczone w dokumentacji technicznej wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "poprawa ekologiczności – działania zmierzające do udoskonalania ekologiczności kolejnych generacji wyrobu wykorzystującego energię, dotyczące wszystkich lub części aspektów środowiskowych tego wyrobu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "ekoprojekt – aspekty środowiskowe uwzględniane podczas projektowania wyrobu wykorzystującego energię w celu poprawy jego ekologiczności w trakcie cyklu życia wyrobu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "profil ekologiczny – opis mierzalnych parametrów wyrobu wykorzystującego energię, istotnych ze względu na oddziaływanie tego wyrobu na środowisko w trakcie cyklu życia wyrobu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "c779b3389657b62fd84619d982d0518c8eaf9b4a268a93c51b9e6c7264f62ac0",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "że wyrób wykorzystujący energię spełnia wymagania dotyczące ekoprojektu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "że dostępna jest odpowiednia dokumentacja techniczna, o której mowa w § 8 ust. 3,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "informacje, o których mowa w § 8 ust. 4;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapewnia:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przeprowadza właściwe procedury oceny zgodności, o których mowa w § 7;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sporządza deklarację zgodności, o której mowa w § 10;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "umieszcza na wyrobie wykorzystującym energię oznakowanie CE, o którym mowa w § 11."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Producent lub jego upoważniony przedstawiciel, przed wprowadzeniem wyrobu wykorzystującego energię do obrotu lub oddaniem go do użytku:"
+    },
+    {
+      "content_hash": "e212d470bcc1193fc4fe6ecd986d35e6fe8a9a2a8f2f314a3c0457b9d72a66bb",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dopuszcza się możliwość prezentacji na targach, wystawach i innych pokazach wyrobów wykorzystujących energię, które nie spełniają wymagań dotyczących ekoprojektu, jeżeli na widocznym miejscu będzie podana informacja, że wyroby te nie są zgodne z wymaganiami dotyczącymi ekoprojektu i nie mogą być wprowadzone do obrotu lub oddane do użytku, dopóki producent lub jego upoważniony przedstawiciel nie doprowadzi do ich zgodności z wymaganiami dotyczącymi ekoprojektu."
+    },
+    {
+      "content_hash": "e3d927bb0de240357c8ca8b56cf4a38ce4c1d59b7b2f7397475ca026896c52f9",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Producent lub jego upoważniony przedstawiciel podejmuje działania w celu zapewnienia, że wyrób wykorzystujący energię zostanie wyprodukowany zgodnie z projektem oraz mającymi do niego zastosowanie wymaganiami dotyczącymi ekoprojektu."
+    },
+    {
+      "content_hash": "7ec7d77e986edc7464211668b8e24c551c07487903862c5de5c5cea8f57d14d4",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wewnętrzną kontrolę projektu wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "system zarządzania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W celu poświadczenia zgodności wyrobu wykorzystującego energię z wymaganiami dotyczącymi ekoprojektu, producent lub jego upoważniony przedstawiciel stosuje jedną z procedur oceny zgodności:"
+    },
+    {
+      "content_hash": "e165896da50941289aafe7b9c8bdda5cb81fa210988146f81611a2090249b243",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wewnętrzna kontrola projektu wyrobu wykorzystującego energię jest procedurą, poprzez którą producent lub jego upoważniony przedstawiciel zapewnia i deklaruje, że wyrób wykorzystujący energię spełnia wymagania dotyczące ekoprojektu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Producent sporządza dokumentację techniczną zawierającą informacje potwierdzające zgodność wyrobu z odpowiednimi wymaganiami dotyczącymi ekoprojektu, zwaną dalej „dokumentacją techniczną”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ogólny opis wyrobu wykorzystującego energię oraz jego przeznaczenie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyniki odpowiednich analiz wykonanych przez producenta z zakresu oceny środowiskowej lub odniesienia do innych analiz lub literatury źródłowej dotyczącej oceny środowiskowej, wykorzystywane przez producenta podczas dokonywania oceny, dokumentowania i określania rozwiązań dotyczących projektu wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "profil ekologiczny, jeżeli obowiązek jego sporządzenia wynika z wymagań dotyczących ekoprojektu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "opis elementów wyrobu wykorzystującego energię związanych z aspektami środowiskowymi tego wyrobu na etapie projektu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykaz odpowiednich norm zharmonizowanych zastosowanych w całości lub częściowo;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "opis rozwiązań przyjętych w celu spełnienia wymagań dotyczących ekoprojektu, jeżeli normy zharmonizowane nie zostały zastosowane lub jeżeli normy te nie zawierają w całości tych wymagań;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kopię informacji dotyczących aspektów środowiskowych projektu wyrobu wykorzystującego energię, o których mowa w ust. 4;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "wyniki pomiarów wykonanych zgodnie z metodami badań określonymi w wymaganiach dotyczących ekoprojektu."
+            }
+          ],
+          "text": "Dokumentacja techniczna zawiera w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dotyczących procesu produkcji wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "charakterystyki środowiskowej i działania wyrobu wykorzystującego energię; informacje te producent dołącza do wyrobu wykorzystującego energię podczas wprowadzania go do obrotu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "sposobu instalacji, używania i konserwowania wyrobu wykorzystującego energię, w celu zminimalizowania negatywnego oddziaływania tego wyrobu na środowisko i zapewnienia długiego okresu cyklu życia wyrobu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "możliwości zastosowania części zamiennych do wyrobu wykorzystującego energię oraz modernizacji wyrobu;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przeznaczonych dla użytkownika końcowego dotyczących:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dotyczących demontażu, recyklingu lub unieszkodliwiania wyrobu wykorzystującego energię z powodu upływu terminu jego używania."
+            }
+          ],
+          "text": "Producent zamieszcza w dokumentacji technicznej kopię informacji dotyczących aspektów środowiskowych wyrobu wykorzystującego energię mających wpływ na używanie wyrobu, w szczególności informacji:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c9385f773ad9789471c65fe1dcef8a44a5cf98d08207dd6e80e6f22b5e9a8523",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "System zarządzania jest procedurą, poprzez którą producent dokonuje oceny zgodności danego wyrobu wykorzystującego energię z wymaganiami dotyczącymi ekoprojektu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Producent wykazuje zgodność wyrobu wykorzystującego energię z wymaganiami dotyczącymi ekoprojektu, dokonując oceny celów i wskaźników ekologiczności tego wyrobu, mając na celu poprawę jego ekologiczności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zastosowane przez producenta środki mające na celu poprawę ekologiczności wyrobu wykorzystującego energię oraz ustalenie jego profilu ekologicznego, jeżeli jest on wymagany, muszą być udokumentowane w systematyczny i uporządkowany sposób w formie pisemnych procedur i instrukcji na etapie projektowania tego wyrobu oraz jego produkcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokumentów, które należy sporządzić, aby wykazać zgodność wyrobu wykorzystującego energię z wymaganiami dotyczącymi ekoprojektu oraz udostępnić;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "celów i wskaźników ekologiczności wyrobu wykorzystującego energię oraz struktury organizacyjnej, odpowiedzialności i uprawnień do zarządzania zasobami;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "testów i kontroli wykonywanych po zakończeniu procesu produkcji wyrobu wykorzystującego energię w celu weryfikacji jego ekologiczności w stosunku do wskaźników ekologiczności;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "procedur kontroli i aktualizacji wymaganej dokumentacji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "metod weryfikacji wdrażania i skuteczności systemu zarządzania."
+            }
+          ],
+          "text": "Procedury i instrukcje, o których mowa w ust. 3, zawierają w szczególności opis:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "procedury dotyczące ustalenia profilu ekologicznego wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wskaźniki ekologiczności wyrobu wykorzystującego energię uwzględniające wymagania technologiczne oraz techniczne i ekonomiczne;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "program dotyczący osiągnięcia wskaźników, o których mowa w pkt 2."
+            }
+          ],
+          "text": "Producent powinien ustanowić i utrzymywać:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "udokumentowane i zdefiniowane zadania mające na celu zapewnienie ekologiczności wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawozdawczość związaną z przeglądem i udoskonalaniem funkcjonalności wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dokumenty wykazujące przeprowadzenie kontroli projektu i zastosowane techniki weryfikacji oraz procesy i środki stosowane podczas projektowania wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacje opisujące główne elementy systemu zarządzania i procedury kontroli dokumentów, określone przez producenta wyrobu wykorzystującego energię."
+            }
+          ],
+          "text": "Dokumentacja dotycząca systemu zarządzania zawiera w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ogólny opis wyrobu wykorzystującego energię oraz jego przeznaczenie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyniki odpowiednich studiów wykonanych przez producenta z zakresu oceny środowiskowej lub odniesienia do innych studiów lub literatury źródłowej dotyczącej oceny środowiskowej, wykorzystywane przez producenta podczas dokonywania oceny, dokumentowania i określania rozwiązań dotyczących projektu wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "profil ekologiczny, jeżeli obowiązek jego sporządzenia wynika z wymagań dotyczących ekoprojektu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dokumenty opisujące wyniki wykonywanych pomiarów w zakresie wymagań dotyczących ekoprojektu, w tym dane o zgodności tych wyników z wymaganiami dotyczącymi ekoprojektu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykaz odpowiednich norm zharmonizowanych zastosowanych w całości lub częściowo;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "opis rozwiązań przyjętych w celu spełnienia wymagań dotyczących ekoprojektu, jeżeli normy zharmonizowane nie zostały zastosowane lub jeżeli normy te nie zawierają w całości tych wymagań;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kopię informacji dotyczących aspektów środowiskowych projektu wyrobu, o których mowa w § 8 ust. 4."
+            }
+          ],
+          "text": "Dokumentacja dotycząca wyrobu wykorzystującego energię zawiera w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podejmuje działania, aby wyrób wykorzystujący energię został wyprodukowany zgodnie z projektem oraz wymaganiami dotyczącymi ekoprojektu, które mają do niego zastosowanie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sporządza i stosuje procedury związane z badaniem i postępowaniem w przypadku niezgodności wyrobu wykorzystującego energię z wymaganiami dotyczącymi ekoprojektu, a także wdraża zmiany w udokumentowanych procedurach wynikających z działań korygujących;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykonuje, co najmniej raz na trzy lata, wewnętrzny audyt systemu zarządzania."
+            }
+          ],
+          "text": "Producent stosujący do oceny zgodności wyrobu wykorzystującego energię system zarządzania:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2d3541409a80abc40326926426a77e42acab7c30ec12099674076787c4be7641",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po pozytywnym wyniku oceny zgodności wyrobu wykorzystującego energię z wymaganiami dotyczącymi ekoprojektu producent lub jego upoważniony przedstawiciel sporządza deklarację zgodności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię, nazwisko (nazwę) i adres producenta lub jego upoważnionego przedstawiciela;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opis i dane identyfikacyjne wyrobu wykorzystującego energię;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "odniesienie do zastosowanych norm zharmonizowanych, jeżeli ma to zastosowanie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "odniesienie do innych zastosowanych norm i specyfikacji technicznych, jeżeli ma to zastosowanie;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "odniesienie do innych przepisów Unii Europejskiej, dotyczących umieszczania oznakowania CE, jeżeli ma to zastosowanie;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "imię i nazwisko oraz podpis osoby upoważnionej do sporządzenia deklaracji w imieniu producenta lub jego upoważnionego przedstawiciela."
+            }
+          ],
+          "text": "Deklaracja zgodności powinna zawierać:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Deklaracja zgodności może obejmować jeden lub więcej wyrobów wykorzystujących energię.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Producent lub jego upoważniony przedstawiciel udostępnia dokumentację dotyczącą wyrobów wykorzystujących energię oraz wyników dokonanej oceny zgodności tych wyrobów z wymaganiami dotyczącymi ekoprojektu w ciągu 10 dni od dnia otrzymania wniosku organu dokonującego kontroli wyrobów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c0aeedc98351c2d8a24f4526b12242b6edae4f1a030f4b9b796f341b22781dae",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Producent lub jego upoważniony przedstawiciel umieszcza na wyrobie wykorzystującym energię oznakowanie CE, potwierdzające zgodność tego wyrobu z wymaganiami dotyczącymi ekoprojektu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oznakowanie CE umieszcza się bezpośrednio na wyrobie wykorzystującym energię, a w przypadku braku takiej możliwości – na jego opakowaniu oraz na towarzyszących dokumentach: instrukcji obsługi lub świadectwie gwarancyjnym. Oznakowanie to powinno być widoczne, czytelne i nieusuwalne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Inne znaki mogą być umieszczane na wyrobie wykorzystującym energię, jego opakowaniu, w instrukcji obsługi lub świadectwie gwarancyjnym pod warunkiem, że nie zmniejszają widoczności i czytelności znaku CE oraz nie sugerują tego znaku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wzór oznakowania CE określa załącznik do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a628522d44e3174468efa8f4658a88599068221f3d4a8f39b7dddf1644884631",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku gdy wyrób wykorzystujący energię podlega także przepisom innych rozporządzeń wydawanych na podstawie art. 9 ustawy z dnia 30 sierpnia 2002 r. o systemie oceny zgodności, które przewidują oznakowanie CE, oznakowanie to wskazuje, że wyrób ten spełnia wymagania określone w tych przepisach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy przepisy co najmniej jednego z rozporządzeń, o których mowa w ust. 1, zezwalają producentowi na wybór przepisów, które zastosuje, oznakowanie CE wskazuje zgodność wyrobu wykorzystującego energię jedynie z przepisami zastosowanymi przez producenta. W takim przypadku producent podaje w dokumentach, informacjach lub instrukcjach, dołączonych do tego wyrobu, które przepisy zostały zastosowane.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6c355703a48d95d5308d421b1dbd831e2e9a65c4fa0a7b5cbe9369536630e10d",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Gospodarki i Pracy z dnia 14 czerwca 2005 r. w sprawie zasadniczych wymagań w zakresie efektywności energetycznej dla stateczników do lamp fluorescencyjnych (Dz. U. poz. 929)."
+    },
+    {
+      "content_hash": "a9881e809ccd50ce084951a2da8b30a2a0633ba815bcb0e1a51d1a408148ef6b",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . Załącznik do rozporządzenia Ministra Gospodarki z dnia 17 grudnia 2010 r. WZÓR ZNAKU CE WZÓR ZNAKU CE Znak CE składa się z liter „CE” o poniższych kształtach: Znak CE składa się z liter „CE” o poniższych kształtach: W przypadku pomniejszania lub powiększania oznakowania CE należy zachować proporcje podane na powyższym rysunku. Elementy W przypadku oznakowania CE pomniejszania powinny mieć tę lub samą powiększania wysokość, która oznakowania nie może być mniejsza CE należy niż 5 mm. zachować proporcje podane na powyższym rysunku. Elementy oznakowania CE powinny mieć tę samą wysokość, która nie może być mniejsza niż 5 mm."
+    }
+  ],
+  "content_hash": "5d101f72ad2af3b95ce17c3627632dbcdd34bf5b6404309750fad301b4266346",
   "eli": "DU/2025/315",
   "metadata": {
     "act_type": "Obwieszczenie",

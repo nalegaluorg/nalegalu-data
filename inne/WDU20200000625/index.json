@@ -1,7 +1,555 @@
 {
   "address": "WDU20200000625",
-  "articles": [],
-  "content_hash": "745b16d0b5a52d48789ddd930e8fdf3eeb9ac6e4fe1a3cee2dc65bf7b5c740d0",
+  "articles": [
+    {
+      "content_hash": "df6215dd344d810f41208e822375ea87198ce261b312a1593e801a3676f3dba6",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot prowadzący Krajowy Rejestr Pacjentów z COVID-19, zwany dalej „rejestrem”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "okres, na jaki utworzono rejestr;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "usługodawców obowiązanych do przekazywania danych do rejestru oraz sposób i termin przekazywania przez nich danych do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób prowadzenia rejestru;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zakres i rodzaj danych przetwarzanych w rejestrze spośród danych określonych w art. 4 ust. 3 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "rodzaje identyfikatorów przetwarzanych w rejestrze spośród identyfikatorów określonych w art. 17c ust. 2–5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "da4eb750dd5e0c6f9a8dc5ead656453caaebf7a0a4d2140371ae1c32edc4f12c",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotem prowadzącym rejestr jest Narodowy Instytut Kardiologii Stefana Kardynała Wyszyńskiego – Państwowy Instytut Badawczy w Warszawie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rejestr tworzy się na okres 12 miesięcy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2787fbf897d3eaa96d225fc699888efde3923e0ca09b1cbbb13288c92d2d2b4d",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmioty lecznicze wykonujące działalność leczniczą w rodzaju świadczenia szpitalne, w tym opiekę zdrowotną w izolatorium;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "medyczne laboratoria diagnostyczne wykonujące diagnostykę zakażenia wirusem SARS-CoV-2."
+            }
+          ],
+          "text": "Dane i identyfikatory, o których mowa w § 5, są przekazywane do rejestru za pomocą systemu teleinformatycznego, o którym mowa w § 4, przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w § 5 ust. 1 pkt 1–4, ust. 2 pkt 1 lit. a–c, pkt 2 lit. d, pkt 4 lit. a–c, pkt 6 i 8–15 oraz ust. 3, co najmniej raz na dobę;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w § 5 ust. 1 pkt 5–7, ust. 2 pkt 1 lit. d–i, pkt 2 lit. a–c, pkt 3, pkt 4 lit. d i e, pkt 5 i 7, fakultatywnie."
+            }
+          ],
+          "text": "Podmioty lecznicze, o których mowa w ust. 1 pkt 1, przekazują dane i identyfikatory, o których mowa:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Laboratoria, o których mowa w ust. 1 pkt 2, przekazują dane i identyfikatory, o których mowa w § 5 ust. 1 pkt 1–4, ust. 2 pkt 1 lit. a–c oraz ust. 3 pkt 1 i 3, co najmniej raz na dobę.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4ee138e8912352d3ab24f0e7f6f17af1d9e2594cb205d573e28f9920fbd4a609",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rejestr jest prowadzony z wykorzystaniem systemu teleinformatycznego prowadzonego przez Narodowy Instytut Kardiologii Stefana Kardynała Wyszyńskiego – Państwowy Instytut Badawczy w Warszawie."
+    },
+    {
+      "content_hash": "1c65fe4cd146c248eaa0dd8e497166476a294dfe51928baf4057af4b46e86292",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię (imiona) i nazwisko;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "płeć;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer PESEL, a w przypadku osób, które nie mają nadanego numeru PESEL – serię i numer paszportu albo innego dokumentu stwierdzającego tożsamość, albo niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej dla celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 09.09.2015, str. 1, z późn. zm. );"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę urodzenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "obywatelstwo;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "adres miejsca zamieszkania lub adres do korespondencji, w tym adres poczty elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "numer telefonu kontaktowego."
+            }
+          ],
+          "text": "W rejestrze przetwarza się dane osobowe dotyczące usługobiorcy obejmujące:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę i godzinę pobrania próbki dotyczącej diagnostyki zakażenia wirusem SARS-CoV-2,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę zlecenia lub datę skierowania na diagnostykę zakażenia wirusem SARS-CoV-2,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę i wynik diagnostyki zakażenia wirusem SARS-CoV-2,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "stan kliniczny w momencie przyjęcia do szpitala lub izolatorium: temperatura ciała, ciśnienie tętnicze krwi, częstotliwość rytmu serca, częstotliwość oddechów, saturacja przy oddychaniu powietrzem atmosferycznym, objawy nasilonej duszności, zapalenie płuc, zespół ostrej niewydolności oddechowej (ARDS), sepsa, wstrząs septyczny, skala AVPU, Modified Early Warning Score,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "choroby współistniejące: przewlekłe schorzenie w zakresie układu sercowo-naczyniowego (inne niż nadciśnienie tętnicze), przewlekłe schorzenie w zakresie układu oddechowego, przewlekła choroba nerek, choroba wątroby, zapalenie płuc, ARDS, nadciśnienie tętnicze, choroba wieńcowa, choroba wymagająca przewlekłej sterydoterapii lub leczenia immunosupresyjnego, przebyty udar mózgu lub TIA, choroba nowotworowa, astma, POCHP, cukrzyca, migotanie przedsionków (napadowe lub utrwalone), niewydolność serca, inne choroby przewlekłe,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "leki przyjmowane przed przyjęciem do szpitala lub izolatorium (sartany (antagoniści receptora angiotensyny II), inhibitory konwertazy angiotensyny, aspiryna, niesterydowe leki przeciwzapalne (NLPZ), glikokortykosteroidy, statyny, beta-adrenolityki, leki przeciwzakrzepowe, antagoniści wapnia (blokery kanałów wapniowych), diuretyki, spironolakton lub eplerenon, inne),"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "informacje o stosowanych używkach przez usługobiorcę w okresie ostatnich 30 dni przed przyjęciem do szpitala lub izolatorium (alkohol, palenie tytoniu, e-papierosy, narkotyki, inne),"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "objawy podczas przyjęcia pacjenta do szpitala lub izolatorium: gorączka, kaszel, duszności, dreszcze, drgawki, ból gardła, katar, biegunka, nudności, ogólne osłabienie, ból głowy, ból mięśni, ból klatki piersiowej, ból brzucha, ból stawów, zapalenie spojówek, wydzielina w gardle, zmiany osłuchowe, demencja, śpiączka, zaburzenia smaku, zaburzenia węchu, zaburzenia snu,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "stan kliniczny usługobiorcy w momencie przyjęcia na oddział intensywnej terapii lub inny oddział wyznaczony do opieki nad ciężko chorymi pacjentami z COVID-19 (pierwszy dostępny pomiar): wynik w skali Sequential Organ Failure Assessment, saturacja, wskaźnik oksygenacji (PaO2/FiO2), ciśnienie parcjalne dwutlenku węgla w krwi tętniczej, temperatura ciała, ciśnienie tętnicze krwi, częstotliwość rytmu serca, częstotliwość oddechów, saturacja, objawy nasilonej duszności, zapalenie płuc, zespół ostrej niewydolności oddechowej, sepsa, wstrząs septyczny;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stan zdrowia usługobiorcy w chwili postawienia diagnozy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "styczność z osobą zakażoną lub podejrzaną o zakażenie wirusem SARS-CoV-2,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "informację, czy styczność, o której mowa w lit. a, dotyczyła osoby wykonującej zawód medyczny,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę wystąpienia pierwszych objawów COVID-19,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "pracę przy udzielaniu świadczeń opieki zdrowotnej, a w przypadku odpowiedzi pozytywnej – wykonywany zawód;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wywiad epidemiologiczny:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zdjęcie rentgenowskie klatki piersiowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "tomografia komputerowa klatki piersiowej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "badanie ultrasonograficzne płuc;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informację na temat wykonanych w ramach diagnostyki COVID-19 badań obrazowych:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "miejsce pobytu usługobiorcy: izolatorium, oddział intensywnej terapii, oddział niebędący oddziałem intensywnej terapii,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę i godzinę uruchomienia oraz zakończenia inwazyjnej wentylacji mechanicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę i godzinę uruchomienia oraz zakończenia pozaustrojowej oksygenacji krwi (ECMO),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "informację o powikłaniach mających miejsce w trakcie hospitalizacji lub pobytu w izolatorium,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "stan kliniczny: temperatura ciała, ciśnienie tętnicze krwi, częstotliwość rytmu serca, częstotliwość oddechów, saturacja przy oddychaniu powietrzem atmosferycznym, wydalanie moczu, objawy nasilonej duszności, zapalenie płuc, zespół ostrej niewydolności oddechowej (ARDS), sepsa, wstrząs septyczny, skala AVPU, Modified Early Warning Score zgodnie z Zaleceniami postępowania w zakażeniach SARS-CoV-2 Polskiego Towarzystwa Epidemiologów i Lekarzy Chorób Zakaźnych;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "monitorowanie stanu zdrowia usługobiorcy:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zastosowane leczenie: tlenoterapia bierna, wysokoprzepływowa tlenoterapia donosowa, nieinwazyjna wentylacja mechaniczna, inwazyjna wentylacja mechaniczna, stosowanie ciśnienia końcowo-wydechowego ≥15 cm słupa wody, leki zwiotczające mięśnie szkieletowe, wentylacja w pozycji odwróconej na brzuchu, tracheostomia, stosowanie tlenku azotu, manewry rekrutacyjne, pozaustrojowa oksygenacja krwi (ECMO), leki obkurczające naczynia krwionośne, terapia nerkozastępcza, antybiotykoterapia, remdesivir, chlorochina lub hydroksychlorochina, lopinavir-ritonavir, tocilizumab, glikokortykosteroidy, inne leki przeciwwirusowe;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "datę przyjęcia i dokonania wypisu od usługodawcy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "miejsce, z którego usługobiorca został przyjęty;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "datę przyjęcia i datę wypisu z oddziału intensywnej terapii lub innego oddziału wyznaczonego do opieki nad ciężko chorymi pacjentami z COVID-19;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "liczbę dni hospitalizacji lub pobytu w izolatorium;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "liczbę dni pobytu na oddziale intensywnej terapii lub innym oddziale wyznaczonym do opieki nad ciężko chorymi pacjentami z COVID-19, liczbę dni wolnych od wentylacji mechanicznej do 28. dnia od momentu przyjęcia na oddział intensywnej terapii lub inny oddział wyznaczony do opieki nad ciężko chorymi pacjentami z COVID-19;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "miejsce, do którego usługobiorca został przekazany;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wyniki leczenia: stan zdrowia pacjenta przy wypisie z oddziału intensywnej terapii lub innego oddziału wyznaczonego do opieki nad ciężko chorymi pacjentami z COVID-19;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "datę i godzinę oraz bezpośrednią, wtórną i wyjściowe (pierwotne) przyczyny zgonu;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "informację dotyczącą przeprowadzenia sekcji zwłok;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "informację dotyczącą istotnych okoliczności zgonu."
+            }
+          ],
+          "text": "W rejestrze przetwarza się także jednostkowe dane medyczne dotyczące usługobiorcy obejmujące:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "usługodawcy, o którym mowa w art. 17c ust. 3 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "miejsca udzielania świadczeń opieki zdrowotnej, o którym mowa w art. 17c ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zlecił wykonanie diagnostyki zakażenia wirusem SARS-CoV-2,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wprowadził dane do rejestru,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wykonał dane świadczenie opieki zdrowotnej."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pracownika medycznego, o którym mowa w art. 17c ust. 5 ustawy, który:"
+            }
+          ],
+          "text": "W rejestrze przetwarza się identyfikatory:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0f53732cd8b9b157730012ef6cf71c701b1482340b236e362105b30ae4b1c990",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmioty, o których mowa w § 3 ust. 1, przekazują dane i identyfikatory, o których mowa w § 3 ust. 2 i 3, w odniesieniu do usługobiorców zakażonych wirusem SARS-CoV-2, którym udzielano świadczeń opieki zdrowotnej przed dniem wejścia w życie rozporządzenia, w terminie miesiąca od dnia wejścia w życie rozporządzenia."
+    },
+    {
+      "content_hash": "2d1c6b03f4d637f4c3d145ff99677d8c8e93b436760ad53bbf3fb11540a04c49",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "753c436e1c37f477413f92238168a66dd9c79fc34276197b1a4933b6bf565801",
   "eli": "DU/2020/625",
   "metadata": {
     "act_type": "Rozporządzenie",

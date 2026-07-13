@@ -1,7 +1,489 @@
 {
   "address": "WDU20160001398",
-  "articles": [],
-  "content_hash": "908c7994d8708c69ab364de1947f0a5a3c2c77b22e489de82154e797342fe1e9",
+  "articles": [
+    {
+      "content_hash": "3c66b297bfb8265fcc8630baf242c367a8dc1cd81cc07f5cf4f63e77d7dc1470",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowy zakres informacji, które są gromadzone w rejestrze bezpośrednich zagrożeń szkodą w środowisku i szkód w środowisku, zwanym dalej „rejestrem”."
+    },
+    {
+      "content_hash": "7790726badb84999862b97157162384be94748f0ec1381389e844d3d3800149b",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "gatunkach chronionych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "chronionych siedliskach przyrodniczych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wodach,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "powierzchni ziemi;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacje o rodzaju bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku w:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informację o charakterystyce bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku (opis sytuacji);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "adres (województwo, powiat, gmina, miejscowość, a także – o ile występuje – ulica i numer porządkowy),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "identyfikator działek ewidencyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "współrzędne miejsca lub wykaz współrzędnych punktów załamania granicy obszaru wystąpienia bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku, w obowiązującym państwowym układzie odniesień przestrzennych, o ile są dostępne,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "inne niż wskazane w lit. a–c informacje pozwalające na ustalenie miejsca wystąpienia bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacje o miejscu wystąpienia bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "osoba fizyczna,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podmiot korzystający ze środowiska,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "jednostka samorządu terytorialnego, ze wskazaniem organu, który ją reprezentuje w sprawach gospodarowania nieruchomościami,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "Skarb Państwa, ze wskazaniem organu, który go reprezentuje w sprawach gospodarowania nieruchomościami;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacje wskazujące, czy władającym powierzchnią ziemi, na której występuje bezpośrednie zagrożenie szkodą w środowisku lub szkoda w środowisku, jest:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "datę, przedział czasowy lub inne informacje pozwalające na określenie czasu wystąpienia bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "datę wykrycia bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "opis przeprowadzonych działań zapobiegawczych lub naprawczych, a w przypadku bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku w powierzchni ziemi – opis remediacji, z podaniem sposobu jej przeprowadzenia zgodnie z art. 101q ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2016 r. poz. 672, 831, 903 i 1250), oraz osiągniętych w ich wyniku efektów ekologicznych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "w przypadku bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku w gatunkach chronionych – nazwy gatunków chronionych;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "w przypadku bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku w chronionych siedliskach przyrodniczych – nazwy chronionych siedlisk przyrodniczych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "informację, czy bezpośrednie zagrożenie szkodą w środowisku lub szkoda w środowisku dotyczy wód podziemnych czy powierzchniowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "informację, czy znacząca negatywna zmiana lub zmiany w przypadku wystąpienia szkody w środowisku dotyczą: – potencjału ekologicznego wód powierzchniowych, – stanu ekologicznego wód powierzchniowych, – stanu chemicznego wód powierzchniowych lub podziemnych, – stanu ilościowego wód podziemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nazwy substancji stanowiących lub mogących stanowić zanieczyszczenie, o ile znacząca negatywna zmiana lub zmiany dotyczą stanu chemicznego wód powierzchniowych lub podziemnych;"
+                }
+              ],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "w przypadku bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku w wodach:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwy substancji powodujących ryzyko, które zostały zawarte w zgłoszeniu lub dla których potwierdzono przekroczenie dopuszczalnych zawartości w glebie lub w ziemi zgodnie z przepisami wydanymi na podstawie art. 101a ust. 5 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przedział zawartości w glebie lub ziemi substancji powodujących ryzyko, dla których potwierdzono przekroczenie dopuszczalnych zawartości, wynikający z badań zanieczyszczenia nimi gleby i ziemi, wykonanych przez laboratorium, o którym mowa w art. 147a ust. 1 pkt 1 lub ust. 1a ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, z uwzględnieniem przedziału głębokości, w którym dokonano badania zanieczyszczenia gleby lub ziemi, ze wskazaniem odpowiednio grupy i podgrupy gruntów, zgodnie z przepisami wydanymi na podstawie art. 101a ust. 5 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, lub wodoprzepuszczalności gleby i ziemi, określonej wartością współczynnika filtracji w m/s,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "informację o powierzchni zanieczyszczonej substancjami powodującymi ryzyko;"
+                }
+              ],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "w przypadku bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku w powierzchni ziemi:"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "imię i nazwisko albo nazwę oraz adres zamieszkania albo adres siedziby zgłaszającego bezpośrednie zagrożenie szkodą w środowisku lub szkodę w środowisku;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w przypadku podmiotu korzystającego ze środowiska, którego działalność była przyczyną bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku, o ile został on zidentyfikowany: – imię i nazwisko albo nazwę, – adres zamieszkania albo adres siedziby, – określenie przedmiotu wykonywanej działalności gospodarczej, zgodnie z Polską Klasyfikacją Działalności (PKD),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w przypadku władającego powierzchnią ziemi, gdy jest on obowiązany do solidarnego z podmiotem korzystającym ze środowiska podjęcia działań: – imię i nazwisko albo nazwę, – adres zamieszkania albo adres siedziby,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w przypadku organu ochrony środowiska – nazwę tego organu;"
+                }
+              ],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "informacje o obowiązanym do wykonania działań zapobiegawczych lub naprawczych:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "podmiot korzystający ze środowiska,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podmiot korzystający ze środowiska solidarnie z władającym powierzchnią ziemi,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "organ ochrony środowiska;"
+                }
+              ],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "informacje wskazujące, czy podmiotem obowiązanym do prowadzenia działań zapobiegawczych lub naprawczych jest:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskazanie daty wszczęcia postępowania administracyjnego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wskazanie daty wydania decyzji, w tym decyzji wydanej przez organ odwoławczy, jej znaku, podstawy prawnej, nazwy organu wydającego decyzję oraz skan tej decyzji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "informacje o odwołaniach od decyzji wskazujące: – imię i nazwisko lub nazwę adres zamieszkania albo adres siedziby odwołującego się, – nazwę organu, do którego wniesiono odwołanie, – przyczyny odwołania;"
+                }
+              ],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "informacje na temat postępowań administracyjnych:"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "informacje na temat orzeczeń sądowych, w szczególności datę i sygnaturę akt wyroku sądu administracyjnego wraz z przytoczeniem sentencji wyroku;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "postępowanie administracyjne w toku,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zakończone postępowanie administracyjne,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "postępowanie sądowoadministracyjne w toku,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "zakończone postępowanie sądowoadministracyjne,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "postępowanie egzekucyjne w toku,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "prowadzone działania zapobiegawcze lub naprawcze,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "zakończone działania zapobiegawcze lub naprawcze;"
+                }
+              ],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "informacje o statusie postępowania i o statusie działań zapobiegawczych i naprawczych:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskazujące źródła finansowania kosztów działań zapobiegawczych lub naprawczych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "o bezpośrednim pokryciu kosztów przez obowiązanego do ich ponoszenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "o pełnym albo częściowym odzyskaniu kosztów od obowiązanego do ich ponoszenia w wyniku postępowania egzekucyjnego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "o pełnym albo częściowym odzyskaniu kosztów ze środków zabezpieczenia finansowego podmiotu korzystającego ze środowiska,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "o przyczynie nieodzyskania całości albo części kosztów."
+                }
+              ],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "informacje o finansowaniu działań zapobiegawczych lub naprawczych, o ile pozostają w posiadaniu organu ochrony środowiska:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rejestrze gromadzi się:"
+    },
+    {
+      "content_hash": "5fea7091577157ece27b731e762e018af49e60aba508bbf5d500bf9b57c07969",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "orzeczono o umorzeniu tego postępowania albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odmówiono uzgodnienia warunków przeprowadzenia działań naprawczych w trybie art. 13 ustawy z dnia 13 kwietnia 2007 r. o zapobieganiu szkodom w środowisku i ich naprawie z uwagi na brak stwierdzenia bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku – a na decyzję tę nie została wniesiona skarga do sądu administracyjnego albo sąd administracyjny wydał postanowienie o odrzuceniu skargi lub orzekł prawomocnym wyrokiem o jej oddaleniu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rejestrze nie gromadzi się informacji z postępowania administracyjnego dotyczącego bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku, jeżeli decyzją ostateczną:"
+    },
+    {
+      "content_hash": "c31db921e67afdcfd9f03b960a914380555d99e2ed605018273e10a22c283d6b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Informacje, o których mowa w § 2 pkt 11 lit. a i b, wynikające z postępowań administracyjnych zakończonych wydaniem decyzji w okresie obowiązywania rozporządzenia Ministra Środowiska z dnia 9 września 2002 r. w sprawie standardów jakości gleby oraz standardów jakości ziemi (Dz. U. poz. 1359), wskazuje się zgodnie z przepisami tego rozporządzenia."
+    },
+    {
+      "content_hash": "9ba2aa161d81968d49718e36cfebb902725e9f814db771987d56f1247f95eb03",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 5 września 2016 r. Minister Środowiska: J. Szyszko"
+    }
+  ],
+  "content_hash": "9078155b4f89bffd2bda6a94b43f663524c81f02dd9cfe67e850af220ba53ddd",
   "eli": "DU/2016/1398",
   "metadata": {
     "act_type": "Rozporządzenie",

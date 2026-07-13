@@ -1,7 +1,219 @@
 {
   "address": "WDU20230002126",
-  "articles": [],
-  "content_hash": "b5125cd07c7de1ac7165f9b859a962e9d1c50720affaadf619bddaff80a17ca2",
+  "articles": [
+    {
+      "content_hash": "2dfc9a3ce3c560fc3a279eb98289842305782be42a223aefb3cefc893ca97a7f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób tworzenia, utrwalania, przekazywania, przechowywania i zabezpieczania, w tym przy zastosowaniu środków identyfikacji elektronicznej, dokumentów związanych z czynnościami, o których mowa w art. 3 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych, zwanymi dalej „czynnościami kas”, sporządzanych na informatycznych nośnikach danych."
+    },
+    {
+      "content_hash": "06005527b0edf8343e32829608e906e024c5093926145803a5f65cb671bf818f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podpisie elektronicznym – należy przez to rozumieć kwalifikowany podpis elektroniczny albo inny podpis elektroniczny oparty na danych identyfikujących podpisującego, zgodny z umową stron, a w przypadku dokumentów wewnętrznych spółdzielczej kasy oszczędnościowo-kredytowej, zwanej dalej „kasą”, zgodny z jej uregulowaniami wewnętrznymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "integralności – należy przez to rozumieć właściwość polegającą na tym, że zawartość dokumentu nie uległa zmianie od chwili jego utworzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pieczęci elektronicznej – należy przez to rozumieć kwalifikowaną pieczęć elektroniczną albo inną pieczęć elektroniczną w rozumieniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 z dnia 23 lipca 2014 r. w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym oraz uchylającego dyrektywę 1999/93/WE (Dz. Urz. UE L 257 z 28.08.2014, str. 73) zgodną z umową stron, a w przypadku dokumentów wewnętrznych kasy zgodną z jej przepisami wewnętrznymi."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "1eaa6f1cd340a9860c6bbc8993581501d063a13da18a9d7605ee0f857163d4e0",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Utworzenie i utrwalenie następuje przez zapisanie w dokumencie elektronicznym danych związanych z jedną czynnością lub wieloma czynnościami kas oraz jego opatrzenie podpisem elektronicznym albo pieczęcią elektroniczną."
+    },
+    {
+      "content_hash": "484416b3943a88253a04b453c14c981b90eb702dd85aaf084a0a5b9fa2b4d684",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dokument w formie dokumentu elektronicznego może być przekazany na informatycznym nośniku danych albo za pośrednictwem środków komunikacji elektronicznej, w sposób gwarantujący integralność przekazywanych danych."
+    },
+    {
+      "content_hash": "811dea95f6df884568379d50b4bfbe297a045a97b679e2c5c0dcb27f018a9a01",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokument przechowuje się w sposób zapewniający jego integralność przez cały okres przechowywania, gwarantujący przez cały okres jego przechowywania możliwość odczytywania zawartych w nim danych oraz możliwość weryfikacji podpisu elektronicznego lub pieczęci elektronicznej, którymi ten dokument został opatrzony.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1a",
+          "label": "1a.",
+          "points": [],
+          "text": "Dane zapisane w dokumentach mogą być gromadzone w bazie danych prowadzonej w systemie teleinformatycznym, która może mieć formę rozproszoną i zdecentralizowaną. System teleinformatyczny zapewnia bezpieczeństwo i integralność gromadzonych w niej danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli okres trwałości zapisu na informatycznym nośniku danych określony przez producenta tego nośnika jest krótszy od wymaganego okresu przechowywania dokumentu, wówczas utrwalony na nośniku dokument należy przenieść na inny informatyczny nośnik danych przed upływem gwarantowanego przez producenta okresu trwałości zapisu. Informatyczny nośnik, z którego przeniesiono zapis, podlega modyfikacji w celu uniemożliwienia odtworzenia dokumentu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Po upływie wymaganego okresu przechowywania dokument zostaje usunięty z informatycznego nośnika danych w sposób nieodwracalny. W przypadku upływu wymaganego okresu przechowywania wszystkich dokumentów utrwalonych na informatycznym nośniku danych, nośnik ten podlega modyfikacji w celu uniemożliwienia odtworzenia tych dokumentów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bb470fc7904bcd0e1642556c3f33486b482382657406ca6c2fcbad5e98381d9a",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty przechowuje się w co najmniej dwóch kopiach, każda na innym egzemplarzu lub rodzaju informatycznego nośnika danych. Sposób przechowywania nośników obydwu kopii powinien zapewniać bezpieczeństwo zapisanych na nich dokumentów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokumenty mogą być kopiowane na inny informatyczny nośnik danych jedynie pod nadzorem osób, które zostały uprawnione zgodnie z wewnętrznymi procedurami kas, z zachowaniem zasad bezpieczeństwa obrotu oraz ochrony interesów kas i ich klientów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Każdy informatyczny nośnik danych użyty do przechowywania dokumentów powinien zawierać oznaczenie umożliwiające identyfikację tego nośnika (identyfikator).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0c8df26723584b46435d5106c32886047ba1365847bc058414aee94c9d64797c",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jest zapewniona jego dostępność wyłącznie dla osób uprawnionych oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jest chroniony przed przypadkowym lub nieuprawnionym zniszczeniem, oraz"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "są zastosowane metody i środki ochrony dokumentu, których skuteczność w czasie ich zastosowania jest powszechnie uznawana."
+            }
+          ],
+          "text": "Dokument uważa się za zabezpieczony, jeżeli w sposób ciągły:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "systematycznego dokonywania analizy zagrożeń;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opracowania i stosowania procedur zabezpieczania dokumentów i systemów ich przetwarzania, w tym procedur dostępu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stosowania środków bezpieczeństwa adekwatnych do zagrożeń;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "bieżącego kontrolowania funkcjonowania wszystkich organizacyjnych i techniczno-informatycznych sposobów zabezpieczenia, a także okresowego dokonywania oceny skuteczności tych sposobów."
+            }
+          ],
+          "text": "Zabezpieczenie dokumentów wymaga w szczególności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8dfe35ce7d55c01a07db65e460f00f684c1331bf14a3bd7fdf8ffa524b45bc3d",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia ."
+    }
+  ],
+  "content_hash": "6c63f9da9d56244228ca4ab645f2ad5adaf06beb0e663844fb3c607503ab64e3",
   "eli": "DU/2023/2126",
   "metadata": {
     "act_type": "Obwieszczenie",

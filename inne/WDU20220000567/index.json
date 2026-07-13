@@ -1,7 +1,787 @@
 {
   "address": "WDU20220000567",
-  "articles": [],
-  "content_hash": "df5171731ad9b1e1a41d025cd1a5cd6eba2a2565972cb3c8ea4ebf812c498ea7",
+  "articles": [
+    {
+      "content_hash": "17ea96f9d62d59a3c935571ba7de4fd69849c170bc5ee04b64a13aae455682db",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zakresy wykorzystywanych przez nie częstotliwości,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "maksymalną moc promieniowaną lub maksymalne natężenie pola magnetycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "obszar używania tych urządzeń;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "warunki używania tych urządzeń, w tym:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rodzaje służb radiokomunikacyjnych, w których urządzenia te mogą być używane."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie rozszerza zakres urządzeń radiowych nadawczych lub nadawczo-odbiorczych, zwanych dalej „urządzeniami”, które mogą być używane bez pozwolenia radiowego, zwanego dalej „pozwoleniem”, oraz określa:"
+    },
+    {
+      "content_hash": "109eff2845967e91c13e8924e751ac572bbf67630efcd0c4b921905784db051f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "[-] – brak ograniczeń;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "AFA (Adaptive Frequency Agility) – zdolność do adaptacyjnego wyboru kanału nadawania spośród zdefiniowanego dla danego urządzenia zbioru, w celu unikania zakłóceń pracy urządzeń;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "aktywność nadajnika – wyrażony w procentach stosunek czasu nadawania do długości okresu obserwacji, przy czym jako okres obserwacji przyjmuje się dowolny, jednogodzinny, ciągły przedział czasu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "antena dedykowana (dedicated antenna) – antenę przeznaczoną do stosowania z danym urządzeniem z możliwością jej odłączenia, ale zaprojektowaną i dostarczaną jako niezbędna część urządzenia, którego badania oraz ocena zgodności z zasadniczymi wymaganiami, o których mowa w art. 153 ust. 1 ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne, zostały przeprowadzone z tą anteną;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "antena zewnętrzna (external antenna) – antenę dołączaną do urządzenia za pomocą złącza, w które wyposażone jest urządzenie, stosowaną do urządzeń, których badania oraz ocena zgodności z zasadniczymi wymaganiami, o których mowa w art. 153 ust. 1 ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne, zostały przeprowadzone bez anteny;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "antena zintegrowana (integral antenna) – antenę zaprojektowaną jako integralna część urządzenia w sposób uniemożliwiający jej odłączenie;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "AES (Aircraft Earth Stations) – ziemską stację statku powietrznego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "AVI (Automatic Vehicle Identification) – automatyczną identyfikację pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "balisa – urządzenie montowane w pobliżu toru pojazdów szynowych służące do transmisji danych między tym urządzeniem a pojazdem lub między pojazdem a tym urządzeniem;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "BSS (Broadcasting Satellite Service) – służbę radiokomunikacyjną radiodyfuzji satelitarnej;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "CEPT (European Conference of Postal and Telecommunications Administrations) – Europejską Konferencję Administracji Pocztowych i Telekomunikacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "DEC (Decision) – decyzję;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "DSB-AM – emisję dwuwstęgową sygnału zmodulowanego amplitudowo;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "ECC (Electronic Communications Committee) – Komitet Komunikacji Elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "e.i.r.p. (equivalent isotropically radiated power) – zastępczą moc promieniowaną izotropowo;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "e.r.p. (effective radiated power) – skuteczną moc promieniowania;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "ESIM (Earth Stations In-Motion) – ziemskie stacje satelitarne w ruchu;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "ESOMP (Earth Stations on Mobile Platforms) – ziemskie stacje satelitarne na platformach w ruchu;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "ESV (Earth Stations on board Vessels) – ziemskie stacje satelitarne na pokładach statków;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "ETSI (European Telecommunications Standard Institute) – Europejski Instytut Norm Telekomunikacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "Eurobalise – system informacji o ruchu pociągu wchodzący w skład Europejskiego Systemu Zarządzania Ruchem Kolejowym;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "Euroloop – system wchodzący w skład Europejskiego Systemu Zarządzania Ruchem Kolejowym;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "FDD (Frequency Division Duplex) – dupleks z podziałem częstotliwościowym;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "FHSS (Frequency Hopping Spread Spectrum) – rozpraszanie widma ze skokową zmianą częstotliwości;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "FSS (Fixed Satellite Service) – służbę radiokomunikacyjną stałą satelitarną;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "GSO (Geostationary Satellite Orbit) – orbitę geostacjonarną;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "GSM (Global System for Mobile Communications) – globalny system łączności ruchomej;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "HDAFSS (High Density Applications in the Fixed Satellite Service) – urządzenia pracujące w służbie radiokomunikacyjnej stałej satelitarnej gęsto rozmieszczone na danym obszarze;"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "HEST (High e.i.r.p. Satellite Terminal) – terminal satelitarny o dużej zastępczej mocy promieniowanej izotropowo;"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "HIPERLAN (High Performance Radio Local Area Network) – lokalną radiową sieć o dużej efektywności;"
+            },
+            {
+              "children": [],
+              "key": "31",
+              "kind": "punkt",
+              "label": "31)",
+              "text": "HIRF (High-Intensity Radiated Field) – pole elektromagnetyczne o dużym natężeniu;"
+            },
+            {
+              "children": [],
+              "key": "32",
+              "kind": "punkt",
+              "label": "32)",
+              "text": "ISM (Industrial, Scientific, Medical) – urządzenie generujące i wykorzystujące energię fal radiowych, w szczególności do celów przemysłowych, naukowych, medycznych lub domowych, z wyłączeniem zastosowań do celów telekomunikacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "33",
+              "kind": "punkt",
+              "label": "33)",
+              "text": "identyfikator – urządzenie radiowe wykorzystywane do RFID umieszczane na obiektach ożywionych lub nieożywionych;"
+            },
+            {
+              "children": [],
+              "key": "34",
+              "kind": "punkt",
+              "label": "34)",
+              "text": "interrogator – urządzenie radiowe wykorzystywane do RFID, które aktywuje identyfikator i odbiera przesyłane przez niego dane;"
+            },
+            {
+              "children": [],
+              "key": "35",
+              "kind": "punkt",
+              "label": "35)",
+              "text": "LEST (Low e.i.r.p. Satellite Terminal) – terminal satelitarny o małej zastępczej mocy promieniowanej izotropowo;"
+            },
+            {
+              "children": [],
+              "key": "36",
+              "kind": "punkt",
+              "label": "36)",
+              "text": "LTE (Long Term Evolution) – ewolucję długoterminową dotyczącą standardów komunikacji ruchomej;"
+            },
+            {
+              "children": [],
+              "key": "37",
+              "kind": "punkt",
+              "label": "37)",
+              "text": "MCA (Mobile Communication on Aircraft) – usługę telekomunikacyjną świadczoną w celu umożliwienia osobom znajdującym się na pokładzie statku powietrznego korzystania z publicznych sieci telekomunikacyjnych bez nawiązywania bezpośrednich połączeń z ruchomymi publicznymi sieciami telekomunikacyjnymi pracującymi na lądzie;"
+            },
+            {
+              "children": [],
+              "key": "38",
+              "kind": "punkt",
+              "label": "38)",
+              "text": "MCV (Mobile Communication on Vessels) – usługę telekomunikacyjną świadczoną w celu umożliwienia osobom znajdującym się na pokładzie statku korzystania z publicznych sieci telekomunikacyjnych bez nawiązywania bezpośrednich połączeń z ruchomymi publicznymi sieciami telekomunikacyjnymi pracującymi na lądzie;"
+            },
+            {
+              "children": [],
+              "key": "39",
+              "kind": "punkt",
+              "label": "39)",
+              "text": "NGSO (Non-Geostationary-Satellite Orbit) – orbitę niegeostacjonarną;"
+            },
+            {
+              "children": [],
+              "key": "40",
+              "kind": "punkt",
+              "label": "40)",
+              "text": "NCF (Network Control Facility) – system kontroli sieci;"
+            },
+            {
+              "children": [],
+              "key": "41",
+              "kind": "punkt",
+              "label": "41)",
+              "text": "NCU (Network Control Unit) – jednostkę sterowania siecią;"
+            },
+            {
+              "children": [],
+              "key": "42",
+              "kind": "punkt",
+              "label": "42)",
+              "text": "NMR (Nuclear Magnetic Resonance) – magnetyczny rezonans jądrowy;"
+            },
+            {
+              "children": [],
+              "key": "43",
+              "kind": "punkt",
+              "label": "43)",
+              "text": "PFD (Power Flux Density) – gęstość strumienia mocy;"
+            },
+            {
+              "children": [],
+              "key": "44",
+              "kind": "punkt",
+              "label": "44)",
+              "text": "PMP (Point to MultiPoint) – system typu punkt – wiele punktów;"
+            },
+            {
+              "children": [],
+              "key": "45",
+              "kind": "punkt",
+              "label": "45)",
+              "text": "PMR (Professional Mobile Radio / Private Mobile Radio) – radiotelefon sieci dyspozytorskiej;"
+            },
+            {
+              "children": [],
+              "key": "46",
+              "kind": "punkt",
+              "label": "46)",
+              "text": "PMSE (Programme Making and Special Events) – systemy łączności wykorzystywane podczas nadawania lub produkcji programów radiofonicznych lub telewizyjnych lub wykorzystywane do przekazywania w czasie rzeczywistym informacji audiowizualnej, w szczególności podczas imprez masowych, imprez sportowych lub widowisk;"
+            },
+            {
+              "children": [],
+              "key": "47",
+              "kind": "punkt",
+              "label": "47)",
+              "text": "RLAN (Radio Local Area Network) – lokalną sieć radiową;"
+            },
+            {
+              "children": [],
+              "key": "48",
+              "kind": "punkt",
+              "label": "48)",
+              "text": "RFID (Radio Frequency Identification) – identyfikację radiową;"
+            },
+            {
+              "children": [],
+              "key": "49",
+              "kind": "punkt",
+              "label": "49)",
+              "text": "TTT (Transport and Traffic Telematics) – telematykę transportu i ruchu;"
+            },
+            {
+              "children": [],
+              "key": "50",
+              "kind": "punkt",
+              "label": "50)",
+              "text": "SSB-AM – emisję jednowstęgową sygnału zmodulowanego amplitudowo;"
+            },
+            {
+              "children": [],
+              "key": "51",
+              "kind": "punkt",
+              "label": "51)",
+              "text": "TDD (Time Division Duplex) – dupleks z podziałem czasowym;"
+            },
+            {
+              "children": [],
+              "key": "52",
+              "kind": "punkt",
+              "label": "52)",
+              "text": "TDMA (Time Division Multiple Access) – wielodostęp z podziałem czasowym;"
+            },
+            {
+              "children": [],
+              "key": "53",
+              "kind": "punkt",
+              "label": "53)",
+              "text": "UE – Unię Europejską;"
+            },
+            {
+              "children": [],
+              "key": "54",
+              "kind": "punkt",
+              "label": "54)",
+              "text": "UESFSS (Uncoordinated Earth Stations of the Fixed-Satellite Service (Earth-to-space)) – niekoordynowane stacje ziemskie służby radiokomunikacyjnej stałej satelitarnej (Ziemia–kosmos);"
+            },
+            {
+              "children": [],
+              "key": "55",
+              "kind": "punkt",
+              "label": "55)",
+              "text": "UMTS (Universal Mobile Telecommunications System) – uniwersalny system telekomunikacji ruchomej;"
+            },
+            {
+              "children": [],
+              "key": "56",
+              "kind": "punkt",
+              "label": "56)",
+              "text": "UWB (Ultra Wideband) – ultraszerokopasmowy;"
+            },
+            {
+              "children": [],
+              "key": "57",
+              "kind": "punkt",
+              "label": "57)",
+              "text": "VSAT (Very Small Aperture Terminals) – stacje abonenckie w służbie radiokomunikacyjnej stałej satelitarnej wyposażone w anteny o małej aperturze;"
+            },
+            {
+              "children": [],
+              "key": "58",
+              "kind": "punkt",
+              "label": "58)",
+              "text": "WAS (Wireless Access System) – bezprzewodowy system dostępowy;"
+            },
+            {
+              "children": [],
+              "key": "59",
+              "kind": "punkt",
+              "label": "59)",
+              "text": "WE – Wspólnotę Europejską."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Określenia, oznaczenia, skróty i symbole użyte w rozporządzeniu i załącznikach do rozporządzenia oznaczają:"
+    },
+    {
+      "content_hash": "d94d5bc9ade0c6df4c0ae94d3dea46d9d6ce30d204c02161a29f4f9e461571dd",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pełniących funkcję urządzeń końcowych w sieciach radiokomunikacyjnych w służbie ruchomej lądowej, w których nie są świadczone publicznie dostępne usługi telekomunikacyjne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "będących zakończeniami sieci telekomunikacyjnej w systemie typu punkt – wiele punktów (PMP);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przedsiębiorcę telekomunikacyjnego posiadającego ogólnopolską rezerwację częstotliwości wykorzystywanych do świadczenia usług za pośrednictwem stacji bazowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "innego przedsiębiorcę lub podmiot wykorzystujący ten interfejs w interesie społecznym, który zawarł umowę w formie pisemnej, określającą co najmniej identyfikację urządzenia, jego lokalizację, warunki instalacji i wykorzystanie w celu uniknięcia szkodliwych zakłóceń, dotyczącą tego interfejsu, z przedsiębiorcą telekomunikacyjnym posiadającym ogólnopolską rezerwację częstotliwości wykorzystywanych do świadczenia usług za pośrednictwem stacji bazowych;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "z interfejsem umożliwiającym połączenie, współpracę i wymianę informacji drogą radiową między stacją bazową a telekomunikacyjnym urządzeniem końcowym pracujących w ruchomej lub stacjonarnej publicznej sieci telekomunikacyjnej – przez:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "791–821 MHz (nadawanie) i 832–862 MHz (odbiór) z mocą nieprzekraczającą 21 dBm e.r.p.,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "876–915 MHz (odbiór) i 921–960 MHz (nadawanie) z mocą nieprzekraczającą 20 dBm e.r.p.,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "1710–1785 MHz (odbiór) i 1805–1880 MHz (nadawanie) z mocą nieprzekraczającą 20 dBm e.r.p.,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "1920–1980 MHz (odbiór) i 2110–2170 MHz (nadawanie) z mocą nieprzekraczającą 21 dBm e.r.p.,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "2500–2570 MHz (odbiór) i 2620–2690 MHz (nadawanie) z mocą nieprzekraczającą 21 dBm e.r.p.,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "2570–2620 MHz (nadawanie i odbiór) z mocą nieprzekraczającą 21 dBm e.r.p.,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "3400–3800 MHz (nadawanie i odbiór) z mocą nieprzekraczającą 24 dBm e.r.p. dla każdej nośnej o szerokości 20 MHz – wykorzystywanych do świadczenia usług przez przedsiębiorcę telekomunikacyjnego posiadającego rezerwację częstotliwości;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "stacji bazowych małej mocy pracujących w zakresach częstotliwości:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "typu PR27, spełniających wymagania określone w normach wprowadzających normę ETSI EN 300 433,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "z modulacją kątową lub z emisją DSB-AM lub z emisją SSB-AM, spełniających wymagania określone w normach wprowadzających normę ETSI EN 300 433, przy czym dopuszczalna moc wyjściowa nadajnika pracującego z modulacją kątową wynosi do 4 W mocy fali nośnej, z DSB-AM wynosi do 4 W mocy fali nośnej, a z SSB-AM do 12 W szczytowej mocy obwiedni;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przeznaczonych do używania wyłącznie w zakresie częstotliwości 26,96–27,41 MHz:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ogólnego stosowania, niezależnie od zastosowania lub przeznaczenia urządzenia, określonych w załączniku nr 1 do rozporządzenia, wykorzystywanych w szczególności w telemetrii, zdalnym sterowaniu, systemach alarmowych oraz transmisji danych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "szerokopasmowych systemów transmisji danych, obejmujących urządzenia wykorzystujące szerokopasmowe techniki modulacji w celu dostępu do widma, określonych w załączniku nr 2 do rozporządzenia, wykorzystywanych w szczególności w bezprzewodowych systemach dostępu, takich jak lokalne sieci radiowe (WAS/RLAN), lub w urządzeniach do szerokopasmowej transmisji danych w sieciach danych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "stosowanych w transporcie kolejowym, wykorzystywanych w szczególności dla systemów AVI: Eurobalise i Euroloop, określonych w załączniku nr 3 do rozporządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "do radiolokacji, w tym urządzeń wykorzystywanych w szczególności do określania pozycji, prędkości lub innych właściwości obiektu, określonych w załączniku nr 4 do rozporządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "do sterowania modelami, w tym urządzeń wykorzystujących zdalne sterowanie i telemetrię, których używa się do zdalnego sterowania ruchem modeli w powietrzu, na lądzie, na wodzie lub pod wodą, określonych w załączniku nr 5 do rozporządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "na potrzeby mikrofonów bezprzewodowych i urządzeń wspomagających słuch, przypinanych lub noszonych, profesjonalnych lub przeznaczonych do powszechnego użytku, oraz urządzeń bezprzewodowych do transmisji sygnałów akustycznych, w szczególności głośników bezprzewodowych, słuchawek bezprzewodowych, słuchawek bezprzewodowych do urządzeń przenośnych, zestawów głośnomówiących, dousznych monitorów odsłuchowych wykorzystywanych do przekazywania dźwięku na koncertach i widowiskach scenicznych, określonych w załączniku nr 6 do rozporządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "do identyfikacji RFID, wykorzystywanych w systemach łączności radiowej opartych na identyfikatorach i interrogatorach, określonych w załączniku nr 7 do rozporządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "bezprzewodowych do stosowania w ochronie zdrowia, stanowiących element radiowy aktywnych wyrobów medycznych do implantacji w rozumieniu ustawy z dnia 20 maja 2010 r. o wyrobach medycznych (Dz. U. z 2021 r."
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "do zastosowań indukcyjnych, które wykorzystują pole magnetyczne z systemami pętli indukcyjnej do komunikacji zbliżeniowej, określonych w załączniku nr 9 do rozporządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "wykorzystujących technologię UWB, opartych na rozwiązaniach technicznych z zakresu radiokomunikacji bliskiego zasięgu, przeznaczonych do wytwarzania i emitowania energii fal radiowych w zakresie częstotliwości o szerokości przekraczającej 50 MHz, określonych w załączniku nr 10 do rozporządzenia;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "bliskiego zasięgu: poz. 1565), określonych w załączniku nr 8 do rozporządzenia,"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "samochodowych radarów bliskiego zasięgu, których warunki używania określa załącznik nr 11 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "ziemskich stacji satelitarnych, których rodzaje określa załącznik nr 12 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "stacji bazowych wykorzystywanych do świadczenia usług MCV, umiejscowionych na pokładach statków, dla których warunki używania określa załącznik nr 13 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "stacji bazowych wykorzystywanych do świadczenia usług MCA, umiejscowionych na pokładach statków powietrznych, dla których warunki używania określa załącznik nr 14 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "bliskiego zasięgu pracujących w zakresach częstotliwości 874–874,4 MHz i 916,1–919,4 MHz, dla których warunki używania określa załącznik nr 15 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wykorzystywanych w PMSE, dla których warunki używania określa załącznik nr 16 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "pracujących w zakresach częstotliwości 29,7 MHz–3 GHz w podziemnych wyrobiskach górniczych, z mocą nieprzekraczającą 500 mW e.r.p. na głębokości większej niż 100 m poniżej poziomu terenu i w odległości nie mniejszej niż 100 m od pionowego tunelu szybowego."
+            }
+          ],
+          "text": "Nie wymaga pozwolenia używanie urządzeń:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Urządzenia, o których mowa w ust. 1, nie mogą powodować szkodliwych zakłóceń w pracy innych urządzeń. Urządzenia, o których mowa w ust. 1 pkt 5–13, nie podlegają ochronie przed szkodliwymi zakłóceniami powodowanymi przez inne urządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Urządzenia, o których mowa w ust. 1 pkt 1–7, 9–13, są używane w naziemnych służbach radiokomunikacyjnych. Urządzenia, o których mowa w ust. 1 pkt 8, są używane w satelitarnych służbach radiokomunikacyjnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Obszarem używania urządzeń, o których mowa w ust. 1 pkt 1–9, 12 i 13, jest terytorium Rzeczypospolitej Polskiej. Obszarem używania urządzeń, o których mowa w ust. 1 pkt 6 lit. j, pkt 9 i 10, jest pokład – odpowiednio – statku lub statku powietrznego, na którym oferowana jest usługa dostępu do sieci, z którą te urządzenia mogą współpracować.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "288cb4b0e2c9d201b6ae28a0e91b94473a3dcab0df3107a19deb0a985b301b35",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Administracji i Cyfryzacji z dnia 12 grudnia 2014 r. w sprawie urządzeń radiowych nadawczych lub nadawczo-odbiorczych, które mogą być używane bez pozwolenia radiowego (Dz. U. z 2017 r. poz. 96)."
+    },
+    {
+      "content_hash": "b1a6d30921db51f82fcc257505aeee15987caaf8aa10eb63e7c3afd1011d74e4",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 30 dni od dnia ogłoszenia. Minister Cyfryzacji: wz. J. Cieszyński Załączniki do rozporządzenia Ministra Cyfryzacji z dnia 9 lutego 2022 r. (poz. ...... ) Załącznik nr URZĄDZENIA BLISKIEGO ZASIĘGU OGÓLNEGO STOSOWANIA URZĄDZENIA BLISKIEGO ZASIĘGU OGÓLNEGO STOSOWANIA Maksymalna moc promieniowana Odstęp Zakres Aktywność lub maksymalne sąsiednio- Uwagi częstotliwości nadajnika natężenie pola kanałowy magnetycznego 24,00–24,15 GHz 100 mW e.i.r.p. [-] [-] Dotyczy urządzeń spełniających wymagania określone w normie wprowadzającej normę ETSI EN 300 440. Zakres jest przeznaczony również dla urządzeń ISM. Urządzenia pracujące w tym zakresie akceptują szkodliwe zakłócenia, jakich mogą doznać podczas pracy urządzeń ISM. Załącznik nr URZĄDZENIA URZĄDZENIA BLISKIEGO BLISKIEGO ZASIĘGU ZASIĘGU SZEROKOPASMOWYCH SZEROKOPASMOWYCH SYSTEMÓW SYSTEMÓW TRANSMISJI TRANSMISJI DANYCH DANYCH Maksymalna moc promieniowana lub Odstęp Zakres Aktywność maksymalne sąsiednio- Uwagi częstotliwości nadajnika natężenie pola kanałowy magnetycznego 5150–5350 MHz 200 mW e.i.r.p [-] [-] Dopuszcza się używanie urządzeń wyłącznie wewnątrz pomieszczeń. Należy stosować techniki dostępu do widma oraz osłabiania szkodliwych zakłóceń, których skuteczność działania odpowiada co najmniej technikom określonym w normach zharmonizowanych przyjętych na mocy dyrektywy Parlamentu Europejskiego i Rady 2014/53/UE z dnia 16 kwietnia 2014 r. w sprawie harmonizacji ustawodawstw państw członkowskich dotyczących udostępniania na rynku urządzeń radiowych i uchylającej dyrektywę 1999/5/WE (Dz. Urz. UE L 153 z 22.05.2014, str. 62 i Dz. Urz. UE L 212 z 22.08.2018, str. 1). Urządzenia funkcjonujące w zakresie 5250–5350 MHz stosują sterowanie mocą nadajnika, które zapewnia współczynnik osłabiania zakłóceń przynajmniej 3 dB przy maksymalnej dopuszczalnej mocy wyjściowej systemów. Jeżeli sterowanie mocą nadajnika nie jest stosowane, maksymalną dopuszczalną Średnia e.i.r.p. – zastępcza moc promieniowana izotopowo w trakcie transmisji, która odpowiada najwyższej mocy, jeżeli stosuje się sterowanie mocą. średnią e.i.r.p. i odpowiadające limity średniej gęstości e.i.r.p. dla 5250–5350 MHz zmniejsza się o 3 dB. Urządzenia funkcjonujące w zakresie 5250–5350 MHz używają technik osłabiania zakłóceń, które zapewniają przynajmniej ochronę zgodną z wymaganiami dotyczącymi wykrywania, eksploatacji i reagowania, opisanymi w normie ETSI EN 301 893, w celu zapewnienia kompatybilnego funkcjonowania z systemami radiolokacyjnymi. Takie techniki osłabiania zakłóceń wyrównują prawdopodobieństwo wybrania konkretnego kanału z wszystkich dostępnych kanałów, tak aby zapewnić jak najbardziej jednolite rozłożenie obciążenia widma. Maksymalna średnia gęstość mocy e.i.r.p. jest ograniczona do 10 mW/MHz w każdym paśmie o szerokości 1 MHz. Dotyczy to urządzeń spełniających wymagania określone w normie wprowadzającej normę ETSI EN 301 893. Dziennik Ustaw – 9 – Załącznik Poz. 567 nr URZĄDZENIA BLISKIEGO ZASIĘGU STOSOWANE W TRANSPORCIE KOLEJOWYM URZĄDZENIA BLISKIEGO ZASIĘGU STOSOWANE W TRANSPORCIE KOLEJOWYM Maksymalna moc promieniowana lub Odstęp Zakres Aktywność maksymalne sąsiednio- Uwagi częstotliwości nadajnika natężenie pola kanałowy magnetycznego 27,09–27,10 MHz 42 dBA/m [-] [-] Dotyczy natężenia pola magnetycznego mierzonego w odległości 10 m. Dotyczy zdalnego zasilania lub transmisji w łączu „w dół” dla balis torowych, w szczególności w systemie Eurobalise. Zakres ten może być opcjonalnie wykorzystywany przez urządzenia służące do aktywacji pętli indukcyjnych, w szczególności w systemie Euroloop. Częstotliwość środkowa wynosi 27,095 MHz. Dotyczy urządzeń spełniających wymagania określone w normach wprowadzających normy ETSI EN 300 330 i ETSI EN 302 608."
+    }
+  ],
+  "content_hash": "16fd63768aabd1acdf1bb475d04839193cd2c357ffba0c5d419a2b2be9758c5c",
   "eli": "DU/2022/567",
   "metadata": {
     "act_type": "Rozporządzenie",

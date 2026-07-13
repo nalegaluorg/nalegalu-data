@@ -1,7 +1,678 @@
 {
   "address": "WDU20210001245",
-  "articles": [],
-  "content_hash": "b086ceeee6e364e17409f91134df52fd64980b111b2a3972f74f513c851ae402",
+  "articles": [
+    {
+      "content_hash": "4320d869d0e8b05d6a46b56bcc4bd48e9c3fefbf510c36e35b980a57262a3efd",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wspólne wskaźniki bezpieczeństwa (CSI) oraz sposób ich obliczania i zestawiania określa załącznik do rozporządzenia."
+    },
+    {
+      "content_hash": "ce30b68604e1230c60365a800052f5b25c70cde925a164b156d5e3f4955c3ba9",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacje o wykonanych pociągokilometrach podają przewoźnicy kolejowi i zarządcy infrastruktury; przewoźnicy kolejowi podają tę liczbę pociągokilometrów, którą przyjęto jako podstawę obliczenia należności za udostępnianie infrastruktury kolejowej w fakturach wystawionych przez zarządców infrastruktury; zarządcy infrastruktury podają łączną liczbę wykonanych pociągokilometrów, za które zgodnie z wystawionymi fakturami powinny być pobrane opłaty z tytułu udostępnienia infrastruktury kolejowej. Suma pociągokilometrów wykazanych przez poszczególnych przewoźników kolejowych dla tej samej sieci kolejowej powinna być równa pociągokilometrom wykazanym przez zarządcę infrastruktury tej sieci (dotyczy tabel 2 i 3);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "długość eksploatowanych linii kolejowych – długość eksploatowanych linii kolejowych mierzona w kilometrach; w przypadku wielotorowych linii kolejowych uwzględnia się tylko odległość pomiędzy punktem początkowym i punktem końcowym tych linii;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "długość torów linii kolejowych – długość eksploatowanych linii kolejowych mierzona w kilometrach, z uwzględnieniem długości każdego toru wielotorowych linii kolejowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pociągokilometr – jednostka miary pracy eksploatacyjnej, odpowiadająca przejazdowi jednego pociągu na odległość jednego kilometra;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pasażerokilometr – jednostka miary pracy przewozowej, odpowiadająca przewozowi jednego pasażera na odległość jednego kilometra;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "towar niebezpieczny – materiał lub przedmiot, który nie jest dopuszczony do przewozu koleją albo jest dopuszczony do takiego przewozu na warunkach określonych w Regulaminie międzynarodowego przewozu kolejami towarów niebezpiecznych (RID), stanowiącym załącznik C do Konwencji o międzynarodowym przewozie kolejami (COTIF), sporządzonej w Bernie dnia 9 maja 1980 r. (Dz. U. z 2021 r. poz. 992), zwanym dalej „Regulaminem RID”. W Objaśnienia do części II:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "z przynajmniej jedną ofiarą śmiertelną lub jedną ciężko ranną osobą lub"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "powodujący znaczne szkody w taborze, torach kolejowych, instalacjach lub środowisku, tj. szkodę o wartości co najmniej 150 tysięcy euro, lub"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "powodujący znaczne zakłócenie ruchu, tj. wstrzymanie ruchu kolejowego na głównej linii kolejowej przez co najmniej 6 godzin."
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "znaczący wypadek – wypadek z udziałem co najmniej jednego pojazdu kolejowego będącego w ruchu: Nie należy uwzględniać wypadków w warsztatach, w magazynach i miejscach do postoju pojazdów kolejowych. Każdy znaczący wypadek powinien być zgłaszany zgodnie z rodzajem pierwotnego wypadku, nawet jeżeli skutki wtórnego wypadku są poważniejsze (np. pożar po wykolejeni u się pociągu);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kolizja pociągu z pojazdem kolejowym – zderzenie, najechanie lub starcie z innym pociągiem, pojazdem kolejowym lub z manewrującymi pojazdami kolejowymi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kolizja pociągu z obiektami wewnątrz skrajni – kolizja między częścią pociągu a obiektami przymocowanymi lub tymczasowo znajdującymi się na torach kolejowych lub w ich pobliżu (z wyjątkiem obiektów zgubionych na przejazdach kolejowych przez pojazd przekraczający przejazd kolejowy lub użytkownika przejazdu kolejowego), w tym kolizja z siecią trakcyjną;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykolejenie pociągu – wypadek, w którym nastąpił brak kontaktu powierzchni tocznej koła pojazdu kolejowego z powierzchnią toczną główki szyny;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wypadek na przejeździe kolejowym – wypadek na przejeździe kolejowym z udziałem co najmniej jednego pojazdu kolejowego i co najmniej jednego pojazdu drogowego przekraczającego przejazd kolejowy, innych użytkowników przejazdu kolejowego, takich jak piesi lub innych obiektów i elementów znajdujących się tymczasowo na torach kolejowych lub w ich pobliżu, zgubionych na przejeździe kolejowym przez pojazdy lub użytkowników przejazdu kolejowego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wypadek z udziałem osób i poruszających się pojazdów kolejowych – wypadek, w którym w co najmniej jedną osobę uderzył pojazd kolejowy lub element wyposażenia, który oderwał się od pojazdu kolejowego; obejmuje osoby, które wypadły z pojazdu kolejowego, oraz osoby, które upadły lub w które w czasie podróży w pociągu uderzył jakiś przedmiot;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "pożar pojazdu kolejowego – pożar lub wybuch w pojeździe kolejowym (w tym w jego ładunku) podczas przejazdu między stacją początkową a stacją końcową, w tym podczas postojów na stacji początkowej, stacji końcowej lub w czasie przejazdu oraz podczas rozrządzania wagonów;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "inny wypadek – inny wypadek kolejowy niż te, o których mowa w pkt 2–7 objaśnień;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "pasażer – osoba odbywająca podróż koleją, z wyłączeniem obsady pociągu; do celów statystyki wypadków uwzględnia się osoby usiłujące wsiąść do pociągu lub wysiąść z pociągu, będącego w ruchu;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "pracownik lub podwykonawca – osoba, której zatrudnienie ma związek z koleją, i która w czasie wypadku znajduje się w pracy, łącznie z personelem podwykonawców, samozatrudnionymi podwykonawcami, obsadą pociągu oraz osobami odpowiadającymi za obsługę pojazdów kolejowych i instalacji infrastruktury;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "użytkownik przejazdu kolejowego – osoba korzystająca z przejazdu kolejowego za pomocą wszelkich środków transportu lub pieszo;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "osoba nieuprawniona – osoba przebywająca na obszarze kolejowym w miejscu niedozwolonym, z wyjątkiem użytkowników przejazdów kolejowych;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "inna osoba na peronie – osoba przebywająca na peronie kolejowym, która nie jest pasażerem, pracownikiem lub podwykonawcą, użytkownikiem przejazdu kolejowego, osobą nieuprawnioną, albo inną osobą nie na peronie;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "inna osoba nie na peronie – osoba przebywająca poza peronem kolejowym, która nie jest pasażerem, pracownikiem lub podwykonawcą, użytkownikiem przejazdu kolejowego, osobą nieuprawnioną, albo inną osobą na peronie;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "ofiara śmiertelna (zabita osoba) – osoba, która zmarła na skutek wypadku bezpośrednio albo w ciągu 30 dni po wypadku, z wyłączeniem samobójstw;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "ciężko ranna osoba – osoba ranna na skutek wypadku, hospitalizowana przez ponad 24 godziny, z wyłączeniem prób samobójczych. III. Wskaźniki odnoszące się do samobójstw Informacje dotyczące samobójstw i prób samobójczych otrzymywane od zarządców infrastruktury i przewoźników kolejowych Całkowita liczba samobójstw Względna liczba samobójstw (w osobach) (w osobach na mln pociągokilometrów) Całkowita liczba prób samobójczych Względna liczba prób samobójczych (w osobach) (w osobach na mln pociągokilometrów) Objaśnienia do części III:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "samobójstwo – czyn polegający na rozmyślnym uszkodzeniu swojego ciała, którego skutkiem jest śmierć, zarejestrowany i sklasyfikowany przez właściwy organ;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "próba samobójcza – czyn polegający na rozmyślnym uszkodzeniu swojego ciała, którego skutkiem są poważne obrażenia. IV. Wskaźniki odnoszące się do towarów niebezpiecznych Informacje dotyczące wypadków przy przewozie towarów niebezpiecznych otrzymywane od przewoźników kolejowych Wypadki przy przewozie towarów niebezpiecznych 1. Całkowita liczba 2. Względna liczba z podziałem na: wypadków przy wypadków przy przewozie towarów przewozie towarów niebezpiecznych niebezpiecznych (liczba) (liczba na mln pociągokilometrów)"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wypadki z udziałem co najmniej jednego pojazdu kolejowego przewożącego towary niebezpieczne"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wypadki, o których mowa w pkt 1, w których doszło do uwolnienia towarów niebezpiecznych Objaśnienie do części IV: wypadek przy przewozie towarów niebezpiecznych – wypadek lub zdarzenie, które są objęte obowiązkiem zgłaszania zgodnie z rozdziałem 1.8.5 Regulaminu RID. V. Wskaźniki odnoszące się do zdarzeń poprzedzających wypadki Informacje dotyczące zdarzeń poprzedzających wypadki otrzymywane od zarządców infrastruktury i przewoźników kolejowych Zdarzenia poprzedzające wypadki z podziałem 1. Całkowita liczba 2. Względna liczba na: zdarzeń zdarzeń poprzedzających poprzedzających wypadki wypadki (w sztukach) (w sztukach na mln pociągokilometrów)"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pęknięcia szyn"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odkształcenia lub inne przesunięcia torów linii kolejowych, tj. torów szlakowych i torów głównych zasadniczych na stacjach"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "defekty sygnalizacji"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "minięcia sygnału informującego o niebezpieczeństwie z przejechaniem przez punkt niebezpieczny"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "minięcia sygnału informującego o niebezpieczeństwie bez przejeżdżania przez punkt niebezpieczny"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "pęknięcia kół w eksploatowanych pojazdach kolejowych"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "pęknięcia osi w eksploatowanych pojazdach kolejowych Razem Objaśnienia do części V:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pęknięcie szyny – pęknięcie szyny w całym przekroju lub wykruszenie na długości powyżej 50 mm i głębokości powyżej 10 mm;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odkształcenie lub inne przesunięcie toru linii kolejowej – odkształcenie toru w planie lub profilu oraz wyboczenia wymagające wstrzymania ruchu lub ograniczenia prędkości w celu zachowania bezpieczeństwa ruchu kolejowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "defekt sygnalizacji – defekt systemu sygnalizacji (zarówno infrastruktury, jak i pojazdów kolejowych) w wyniku czego nadawana informacja jest mniej rygorystyczna od wymaganej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "minięcie sygnału informującego o niebezpieczeństwie z przejechaniem przez punkt niebezpieczny – pociąg lub część pociągu kontynuuje jazdę bez zezwolenia i przejeżdża poza punkt niebezpieczny;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "minięcie sygnału informującego o niebezpieczeństwie bez przejeżdżania przez punkt niebezpieczny – pociąg lub część pociągu kontynuuje jazdę bez zezwolenia, ale nie przejeżdża poza punkt niebezpieczny;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "sygnału „Stój” na sygnalizatorze, jeżeli nie funkcjonują systemy bezpiecznej kontroli jazdy pociągu (BKJP) klasy ATC lub ATP,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wskazanego kilometrażem w rozkazie pisemnym miejsca na szlaku lub przekazanego ustnie podczas manewrów na stacji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "sygnału „Stój” na wskaźnikach, oprócz kozłów oporowych lub sygnałów przekazywanych manualnie (ręcznie, akustycznie) z wyłączeniem przypadków, gdzie pociąg lub skład pociągu bez nadzoru przejechał sygnał „Stój” oraz przypadków, gdzie z dowolnej przyczyny sygnał „Stój” nie pojawił się na sygnalizatorze wystarczająco wcześnie, aby maszynista mógł zatrzymać pociąg;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "jazda bez zezwolenia, o której mowa w pkt 4 i 5, oznacza minięcie:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "pęknięcie koła w eksploatowanym pojeździe kolejowym – pęknięcie wpływające na koło, które stwarza ryzyko wypadku (wykolejenia lub kolizji);"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "pęknięcie osi w eksploatowanym pojeździe kolejowym – pęknięcie wpływające na oś, które stwarza ryzyko wypadku (wykolejenia lub kolizji). Uwaga: Należy zgłaszać wszystkie zdarzenia poprzedzające wypadki, zarówno skutkujące, jak i nieskutkujące wypadkami. Zdarzenia poprzedzające wypadek skutkujące znaczącym wypadkiem należy również zgłosić w części dotyczącej wskaźników odnoszących się do zdarzeń poprzedzających wypadki. Zdarzenia poprzedzające wypadek nieskutkujące znaczącym wypadkiem należy jedynie zgłosić w części dotyczącej wskaźników odnoszących się do zdarzeń poprzedzających wypadki. VI. Wskaźniki odnoszące się do ekonomicznych skutków wypadków Informacje dotyczące obliczania ekonomicznych skutków wypadków otrzymywane od zarządców infrastruktury i przewoźników kolejowych Ekonomiczne skutki wypadków z podziałem na: 1. Całkowity koszt 2. W zględny koszt wszystkich wypadków wszystkich wypadków (w złotych) (w złotych na mln pociągokilometrów)"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "liczba ofiar śmiertelnych pomnożona przez wartość zapobiegania ofiarom w ludziach (VPC)"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczba ciężko rannych osób pomnożona przez wartość zapobiegania ofiarom w ludziach (VPC)"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "koszty szkód w środowisku"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "koszty szkód materialnych w pojazdach kolejowych lub infrastrukturze kolejowej"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "koszty opóźnień spowodowanych wypadkami Objaśnienia do części VI:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wartość bezpieczeństwa – wartość gotowości do płacenia (WTP) oparta na badaniach preferencji przeprowadzonych w Rzeczypospolitej Polskiej;"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "bezpośrednie i pośrednie ekonomiczne koszty wypadków oszacowane w Rzeczypospolitej Polskiej, na które składają się:  koszty leczenia i rehabilitacji,  koszty sądowe, koszty poniesione przez Policję, koszty prywatnych dochodzeń związanych z wypadkami, koszty akcji ratunkowej i koszty ubezpieczenia,  straty w produkcji – wartość towarów i usług, które mogłyby powstać, gdyby wypadek się nie wydarzył."
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wartość zapobiegania ofiarom w ludziach (VPC) – wartość jaką społeczeństwo ponosi w związku z ofiarami wypadków, która nie stanowi podstawy do rekompensaty dla uczestników wypadków, podawana corocznie w Biuletynie Informacji Publicznej na stronie podmiotowej Prezesa Urzędu Transportu Kolejowego, ustalona w oparciu o badania preferencji w ramach projektu HEATCO – Developing Harmonised European Approaches for Transport Costing and Project Assessmend. Na wartość zapobiegania ofiarom w ludziach (VPC) składa się: w przypadku wartości bezpieczeństwa ocenę, czy dostępne dane szacunkowe są odpowiednie, przeprowadza się według następujących kryteriów:  szacunki odnoszą się do systemu szacowania zmniejszenia ryzyka śmiertelności w sektorze transportu i są zgodne z podejściem opartym na gotowości do płacenia (WTP) według metod preferencji,  grupa respondentów użyta do określenia wartości bezpieczeństwa powinna odzwierciedlać wiek, dochody oraz inne istotne cechy dla danej populacji,  przy badaniu gotowości do płacenia (WTP) pytania do respondentów powinny być sformułowane w sposób jasny i zrozumiały, Bezpośrednie i pośrednie ekonomiczne koszty wypadków szacuje się na podstawie realnych kosztów ponoszonych przez społeczeństwo;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "koszty szkód w środowisku – koszty, które poniesie przewoźnik kolejowy lub zarządca infrastruktury w celu przywrócenia środowiska do stanu sprzed wypadku;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "koszty szkód materialnych w pojazdach kolejowych lub infrastrukturze kolejowej – koszty zapewnienia nowych pojazdów kolejowych lub infrastruktury kolejowej z takimi samymi funkcjami i parametrami technicznymi, jak te uszkodzone nienadające się do naprawy, oraz koszty przywrócenia pojazdów kolejowych lub infrastruktury kolejowej, nadających się do naprawy, do stanu sprzed wypadku, oszacowane przez przewoźników kolejowych i zarządców infrastruktury, w tym koszty wynajmu pojazdów kolejowych z powodu uszkodzenia w wypadku;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wartość czasu w przypadku pasażera (na godzinę), obliczana według wzoru: VT = [VT pasażerów podróżujących w celach zawodowych] x [średni odsetek pasażerów podróżujących w celach zawodowych rocznie] + [VT pasażerów podróżujących w celach innych niż zawodowe] x [średni odsetek pasażerów podróżujących w celach innych niż zawodowe rocznie] gdzie: VT – to wartość pieniężna oszczędności czasu podróży, w przypadku pasażera, VT pasażerów podróżujących w celach zawodowych i VT pasażerów podróżujących w celach innych niż zawodowe, wyrażone w złotych na pasażera (na godzinę), są podawane corocznie w Biuletynie Informacji Publicznej na stronie podmiotowej Prezesa Urzędu Transportu Kolejowego, ustalone w oparciu o badania preferencji w ramach projektu HEATCO – Developing Harmonised European Approaches for Transport Costing and Project Assessmend, pasażer podróżujący w celach zawodowych – to pasażer podróżujący w związku ze swoją działalnością zawodową, z wyłączeniem dojazdów do pracy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wartość czasu w przypadku pociągu towarowego (na godzinę), obliczana według wzoru: VT = [VT pociągów towarowych] x [(tonokilometry)/(pociągokilometry)] gdzie: VT – to wartość pieniężna oszczędności czasu podróży, w przypadku pociągu towarowego, VT pociągów towarowych wyrażona w złotych na tonę towaru (na godzinę), jest podawana corocznie w Biuletynie Informacji Publicznej na stronie podmiotowej Prezesa Urzędu Transportu Kolejowego, ustalona w oparciu o badania preferencji w ramach projektu HEATCO – Developing Harmonised European Approaches for Transport Costing and Project Assessmend,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "średnia liczba ton towarów przewożonych przez pociąg w ciągu roku = (tonokilometry)/(pociągokilometry),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "C – koszt 1 minuty opóźnienia pociągu obliczany według wzoru:  dla pociągów pasażerskich: C = K1 (VT /60) x [(pasażerokilometry)/(pociągokilometry)] gdzie: [(pasażerokilometry)/(pociągokilometry)] = średnia liczba pasażerów na pociąg w ciągu roku,  dla pociągów towarowych: C = K2 x (VT /60) gdzie: współczynniki K1 i K2 mieszczą się między wartością czasu a wartością opóźnienia, jak wynika z szacunków podanych badań preferencji, biorąc pod uwagę, że czas stracony na skutek opóźnień jest postrzegany bardziej negatywnie niż zwykły czas podróży,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "koszty opóźnień spowodowanych wypadkiem = C x (opóźnienie pociągów pasażerskich w minutach) + C (opóźnienie pociągów towarowych w minutach)."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "koszty opóźnień spowodowanych wypadkami – wartość pieniężna opóźnień poniesiona przez użytkowników transportu kolejowego (pasażerów i odbiorców towarów) na skutek wypadków; na koszty opóźnień spowodowanych wypadkami składają się: Koszty opóźnień oblicza się dla znaczących wypadków, gdzie: jako opóźnienia podaje się rzeczywiste opóźnienia na liniach kolejowych, na których miały miejsce wypadki, mierzone na stacji końcowej, a w przypadku braku możliwości określenia ich wielkości – przybliżone na pozostałych liniach kolejowych. VII. Wskaźniki odnoszące się do bezpieczeństwa technicznego infrastruktury kolejowej"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Informacje dotyczące systemów kontroli pociągów (TPS) otrzymywane od zarządców infrastruktury Wyszczególnienie Ogółem Z urządzeniami TPS Udział (w %) (3:2) Lp. 1 2 3 4 1 Długość torów linii kolejowej, tj. torów szlakowych i torów głównych zasadniczych na stacjach (w kilometrach) 2 Wykonane pociągokilometry (w tysiącach) na torach, o których mowa w Lp. 1",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przejazdy kolejowe z biernym systemem zabezpieczeń"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ręczne"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "automatyczne z systemem ostrzegania użytkownika"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "automatyczne z systemem zabezpieczeń użytkownika"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "z systemem zabezpieczeń torów Razem (wszystkie przejazdy kolejowe) Objaśnienia do części VII:"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przejazdy kolejowe z czynnym systemem zabezpieczeń, w tym:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ostrzeganie przez automatyczne ostrzeżenia dla maszynisty,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ostrzeganie i automatyczne zatrzymywanie przez automatyczne ostrzeżenia dla maszynisty oraz automatyczne zatrzymywanie po minięciu sygnału informującego o niebezpieczeństwie,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ostrzeganie i automatyczne zatrzymywanie oraz nadzór prędkości zapewniający bezpieczeństwo w punktach niebezpiecznych i przy zbliżaniu się do sygnału,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "ostrzeganie i automatyczne zatrzymywanie oraz stały nadzór prędkości zapewniający bezpieczeństwo w punktach niebezpiecznych, a także stałe wskazywanie i egzekwowanie przestrzegania prędkości na wszystkich odcinkach linii kolejowej; typ ten jest uważany za system automatycznej kontroli pociągów (ATP);"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "systemy kontroli pociągu (TPS) – systemy przytorowe i systemy pokładowe, które pomagają egzekwować przestrzeganie sygnałów i ograniczeń prędkości oraz zapewniają:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przejazd kolejowy – skrzyżowanie w jednym poziomie linii kolejowej z drogą publiczną lub prywatną lub przejściami przeznaczonymi dla ludzi, zwierząt, pojazdów lub maszyn, z wyłączeniem przejść między peronami w obrębie stacji i przejść po torach przeznaczonych dla pracowników;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "droga – dla celów statystyki wypadków kolejowych oznacza każdą drogę publiczną lub prywatną, ulicę lub autostradę wraz z sąsiadującymi chodnikami i ścieżkami rowerowymi;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przejście – inne niż droga przejście dla ludzi, zwierząt, pojazdów lub maszyn;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przejazd kolejowy z biernym systemem zabezpieczeń – przejazd kolejowy bez żadnego systemu ostrzegania lub zabezpieczeń, które byłyby uruchamiane, gdy przekroczenie przejazdu kolejowego nie jest bezpieczne dla użytkownika;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ręczne – zabezpieczenie lub ostrzeganie użytkownika jest uruchamiane ręcznie przez pracownika kolei,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "automatyczne z systemem ostrzegania użytkownika – ostrzeganie użytkownika jest uruchamiane przez nadjeżdżający pociąg,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "automatyczne z systemem zabezpieczeń użytkownika – zabezpieczenie użytkownika jest uruchamiane przez nadjeżdżający pociąg; system ten obejmuje przejazd kolejowy z jednoczesnym zabezpieczeniem i ostrzeganiem użytkownika,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "przejazdy kolejowe z systemem zabezpieczeń torów – sygnalizacja lub inny system ochrony pociągu pozwala na przejazd pociągu jedynie wówczas, gdy przejazd kolejowy jest wolny od przeszkód i zapewnia pełne zabezpieczenie użytkownika;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "przejazdy kolejowe z czynnym systemem zabezpieczeń – przejazdy kolejowe, na których przez uruchomienie urządzeń fizycznych lub ostrzeżeń przy użyciu stałego sprzętu na przejazd ach kolejowych użytkownicy są zabezpieczeni lub ostrzegani przed nadjeżdżającym pociągiem, gdy przekroczenie przejazdu kolejowego jest niebezpieczne dla użytkownika; przejazdy te dzielą się na:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "urządzenia fizyczne – rogatki, półrogatki lub barierki;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "ostrzeżenia przy użyciu stałego sprzętu na przejazdach kolejowych – widoczne urządzenia (sygnalizatory świetlne), urządzenia dźwiękowe (dzwonki, syreny, klaksony) lub spowalniacze (progi zwalniające) na dojazdach do przejazdów kolejowych. Objaśnienia do części I–VII:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacje podawane w poszczególnych tabelach powinny dotyczyć tego sam ego roku kalendarzowego, z wyjątkiem informacji o kosztach, które niezależnie od czasu, w jakim zostały ujawnione, są kosztami związanymi ze zgłaszanym w informacji zdarzeniem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w informacji określa się liczbę poszczególnych rodzajów zdarzeń, przekazywanych Prezesowi Urzędu Transportu Kolejowego, odpowiednio przez zarządców infrastruktury i przewoźników kolejowych, jeżeli niewłaściwe funkcjonowanie rzeczy lub działanie albo zaniechanie osób pozostających w ich dyspozycji lub w dyspozycji ich podwykonawców zostało wskazane jako bezpośrednia przyczyna zdarzenia w raporcie z postępowania w sprawie wypadku lub incydentu, sporządzonym przez Państwową Komisję Badania Wypadków Kolejowych lub rozstrzygnięte w sposób ostateczny w innym trybie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w przypadku niezaistnienia przyczyn wynikających z niewłaściwego funkcjonowania rzeczy lub działania osób, o których mowa w pkt 2, informację o zdarzeniach, takich jak: wypadki na przejazdach kolejowych, przejechania lub potrącenia osób przez poruszające się pojazdy kolejowe, a także samobójstwa z udziałem poruszających się pojazdów kolejowych, zgłasza właściwy miejscowo zarządca infrastruktury;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "koszty spowodowane przez zdarzenie, podawane przez Prezesa Urzędu Transportu Kolejowego, stanowią sumę kosztów wykazanych w złotych przez zarządców infrastruktury i przewoźników kolejowych po przeliczeniu na euro, przy zastosowaniu średniorocznego kursu ogłaszanego przez Narodowy Bank Polski dla roku, którego dotyczy informacja."
+            }
+          ],
+          "text": "Informacje dotyczące liczby przejazdów kolejowych otrzymywane od zarządców infrastruktury Liczba przejazdów kolejowych Na kilometr linii Na kilometr torów linii na eksploatowanych liniach Ogółem Lp. kolejowych: kolejowych kolejowych 1 2 3 4",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 28 lipca 2021 r. Minister Infrastruktury: wz. A. Bittel Załącznik do rozporządzenia Ministra Infrastruktury z dnia 11 czerwca 2021 r. WSPÓLNEWSKAŹNIKIBEZPIECZEŃSTWA WSPÓLNE WSKAŹNIKI BEZPIECZEŃSTWA (CSI) (CSI)ORAZ ORAZ SPOSÓB SPOSÓB ICH ICH OBLICZANIA OBLICZANIA I ZESTAWIANIA I ZESTAWIANIA I. Wskaźniki odnoszące się do działalności podstawowej transportu kolejowego 1. Informacje dotyczące infrastruktury kolejowej otrzymywane od zarządców infrastruktury Lp. Wyszczególnienie Wielkość 1 2 1 Długość eksploatowanych linii kolejowych (w kilometrach), w tym: – dwutorowych – jednotorowych 2 Długość eksploatowanych torów eksploatowanych linii kolejowych, tj. torów szlakowych i torów głównych zasadniczych na stacjach (w kilometrach) 3 Długość eksploatowanych torów stacyjnych bez torów głównych zasadniczych (w kilometrach) 4 Długość torów eksploatowanych linii kolejowych wyposażonych w trakcję elektryczną, tj. torów szlakowych i torów głównych zasadniczych na stacjach (w kilometrach) 5 Liczba przejazdów kolejowych i przejść dla pieszych na eksploatowanych liniach kolejowych (w sztukach) 2. Informacje dotyczące przewozów osób otrzymywane od przewoźników kolejowych Lp. Wyszczególnienie Wielkość 1 2 1 Przewozy osób (w tysiącach pasażerów) 2 Praca przewozowa (w milionach pasażerokilometrów) 3 Wykonana praca eksploatacyjna przez pociągi pasażerskie (w milionach pociągokilometrów) 3. Informacje dotyczące przewozów towarów, w tym towarów niebezpiecznych, otrzymywane od przewoźników kolejowych Lp. Wyszczególnienie Wielkość 1 2 1 Przewozy towarów (w tysiącach ton) 2 Wykonane tonokilometry (w miliardach) 3 Wykonane pociągokilometry (w milionach) 4. Informacje dotyczące przewozów towarów niebezpiecznych otrzymywane od przewoźników kolejowych Lp. Wyszczególnienie Wielkość 1 2 1 Przewozy towarów (w tysiącach ton) 2 Wykonane tonokilometry (w miliardach) 3 Wykonane pociągokilometry (w milionach) 5. Informacje dotyczące zatrudnienia otrzymywane od przewoźników kolejowych Lp. Wyszczególnienie Wielkość 1 2 1 Liczba zatrudnionych maszynistów (w osobach) 2 Liczba personelu drużyn konduktorskich (w osobach) Objaśnienia do części I:"
+    }
+  ],
+  "content_hash": "25dcdf422a0775c95b637540bc33f8bd95d86488032e5a96c35d72e584e3b0d9",
   "eli": "DU/2021/1245",
   "metadata": {
     "act_type": "Rozporządzenie",

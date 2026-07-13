@@ -1,7 +1,297 @@
 {
   "address": "WDU20180001831",
-  "articles": [],
-  "content_hash": "eb3ea909191580456937f4d5d6643942fa08dc9b42256ba953772e3e33e78830",
+  "articles": [
+    {
+      "content_hash": "52b505c315837dbf22ccfb3e455b341c0c91788ca714f23524020e5a55f4efbb",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Określa się wzór formularza służącego do przekazywania Prezesowi Urzędu Komunikacji Elektronicznej informacji o naruszeniu bezpieczeństwa lub integralności sieci lub usług telekomunikacyjnych, które miało istotny wpływ na funkcjonowanie sieci lub usług, o podjętych działaniach zapobiegawczych i środkach naprawczych oraz podjętych przez przedsiębiorcę działaniach, o których mowa w art. 175 i art. 175c ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzór formularza, o którym mowa w ust. 1, określa załącznik do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4a0772d2dcd4440023a63bb274eb14109f127585ca7cb454400a248bebb5ac7f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Administracji i Cyfryzacji z dnia 19 marca 2013 r. w sprawie wzoru formularza do przekazywania informacji o naruszeniu bezpieczeństwa lub integralności sieci lub usług telekomunikacyjnych, które miało istotny wpływ na funkcjonowanie sieci lub usług (Dz. U. poz. 386)."
+    },
+    {
+      "content_hash": "b1835c0a9cb40d2cf5aa151a5777146b1380c8b25df5c419534e400fccbee3cf",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "publicznie dostępna usługa telefoniczna świadczona w stacjonarnej publicznej sieci telekomunikacyjnej Należy wskazać technologię lub standard (np. PSTN, DSL, VoIP, światłowód) .................................................."
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "publicznie dostępna usługa telefoniczna świadczona w ruchomej publicznej sieci telekomunikacyjnej Należy wskazać technologię lub standard (np. GSM, UMTS, LTE) ....................................................................."
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "usługa dostępu do sieci Internet świadczona w stacjonarnej publicznej sieci telekomunikacyjnej Należy wskazać technologię lub standard (np. DSL, światłowód, HFC) .............................................................."
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "usługa dostępu do sieci Internet świadczona w ruchomej publicznej sieci telekomunikacyjnej Należy wskazać technologię lub standard (np. GPRS/EDGE, UMTS, LTE) ........................................................"
+            },
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "SMS"
+            },
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": "MMS"
+            },
+            {
+              "children": [],
+              "key": "g",
+              "kind": "litera",
+              "label": "g)",
+              "text": "rozpowszechnianie lub rozprowadzanie programów radiowych lub telewizyjnych drogą satelitarną"
+            },
+            {
+              "children": [],
+              "key": "h",
+              "kind": "litera",
+              "label": "h)",
+              "text": "rozpowszechnianie lub rozprowadzanie programów radiowych lub telewizyjnych w sieciach kablowych"
+            },
+            {
+              "children": [],
+              "key": "i",
+              "kind": "litera",
+              "label": "i)",
+              "text": "rozpowszechnianie lub rozprowadzanie programów radiowych lub telewizyjnych naziemnie"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Elementy infrastruktury, na które naruszenie wywarło wpływ (należy zaznaczyć odpowiednio jedną pozycję lub kilka) stacje bazowe i kontrolery (np. BTS, NodeB, RNC) elementy komutujące sieci (np. MSC, VLR, SGSN, GGSN) rejestry użytkowników lub lokalizacji (np. HLR, HSS, AuC) przełączniki sieciowe (np. local Exchanges, routery, DSLAM) węzły transmisyjne (np. SDH, WDM) sieć rdzeniowa (np. światłowodowa, kable miedziane) punkty styku sieci lub wymiany ruchu internetowego (np. IXP, IP transit) rejestry domen najwyższego poziomu (TLD) serwery DNS system zasilania (np. transformatory, wysokie napięcie) systemy podtrzymania (np. generatory, akumulatory) inne (należy wymienić jakie) …………………………………………………",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "liczba użytkowników danego przedsiębiorcy, na których naruszenie miało wpływ, według wyliczeń przedsiębiorcy (należy wskazać liczbę użytkowników, którzy w konsekwencji naruszenia zostali pozbawieni możliwości korzystania z usług, w tym wykonywania połączeń z numerami alarmowymi – odrębnie dla każdej z usług wskazanej przez przedsiębiorcę w części IV pkt 1)"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "wartość procentowa z ogólnej liczby użytkowników danego przedsiębiorcy, jaką stanowią użytkownicy danej usługi, na których naruszenie wywarło wpływ, według wyliczeń przedsiębiorcy – odrębnie dla każdej z usług wskazanej przez przedsiębiorcę w części IV pkt 1"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "czas trwania niedostępności usług lub ograniczenia dostępności usług telekomunikacyjnych (należy wskazać moment rozpoczęcia i zakończenia niedostępności lub ograniczenia dostępności usług telekomunikacyjnych w formacie RRRR-MM-DD, GG:MM)"
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "obszar, na którym wystąpiło naruszenie"
+            },
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "wpływ naruszenia na połączenia z numerami alarmowymi"
+            },
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": "wpływ naruszenia na poziom ochrony tajemnicy telekomunikacyjnej"
+            },
+            {
+              "children": [],
+              "key": "g",
+              "kind": "litera",
+              "label": "g)",
+              "text": "wpływ naruszenia na możliwość realizacji zadań lub obowiązków na rzecz obronności, bezpieczeństwa państwa oraz bezpieczeństwa i porządku publicznego"
+            },
+            {
+              "children": [],
+              "key": "h",
+              "kind": "litera",
+              "label": "h)",
+              "text": "inne informacje o wpływie naruszenia (bez danych osobowych)"
+            }
+          ],
+          "text": "Informacje o wpływie naruszenia",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "klęska żywiołowa/katastrofa ............................................................................................................................"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "błąd ludzki ........................................................................................................................................................"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "atak na infrastrukturę lub usługi ......................................................................................................................."
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "awaria sprzętu lub oprogramowania ................................................................................................................."
+            },
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "awaria po stronie podmiotu trzeciego lub współpracującego ..........................................................................."
+            },
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": "inna (należy wskazać jaka) ..............................................................................................................................."
+            }
+          ],
+          "text": "Informacje o przyczynie naruszenia Kategoria naruszenia (należy zaznaczyć odpowiednio jedną lub kilka) Przyczyny naruszenia (należy zaznaczyć odpowiednio jedną lub kilka) przecięcie kabli kradzież kabli powódź opady śniegu burza przerwa w zasilaniu przepięcie atak fizyczny cyberatak źle wprowadzone modyfikacje złe utrzymanie urządzeń przeciążenie sieci brak paliwa awaria sprzętu błąd oprogramowania wada procedury inna (należy podać jaka) …………………………… V. Szczegółowe informacje o naruszeniu",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "opis naruszenia"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "informacja o urządzeniach, systemach, aplikacjach etc., które spowodowały naruszenie (w szczególności: nazwa, dane modelu, producent, podstawowe dane techniczne, funkcje etc.)"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "informacja o wypełnieniu wymaganych warunków pracy urządzeń, systemów, aplikacji etc., które spowodowały naruszenie (w szczególności dotyczących: warunków atmosferycznych, zasilania, dostępu osób trzecich, spełniania wymagań eksploatacyjnych producenta etc.)"
+            }
+          ],
+          "text": "Opis naruszenia wraz z wyszczególnieniem bezpośrednich przyczyn jego powstania:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informacje o podjętych działaniach zapobiegawczych",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Informacje o podjętych środkach naprawczych",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Informacja o podjętych działaniach, o których mowa w art. 175 i art. 175c ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Informacja o wpływie naruszenia na infrastrukturę lub usługi innych przedsiębiorców telekomunikacyjnych VI. Wnioski i inne dodatkowe informacje",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Cyfryzacji: M. Zagórski Minister Cyfryzacji kieruje działem administracji rządowej – informatyzacja, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów z dnia 20 kwietnia 2018 r. w sprawie szczegółowego zakresu działania Ministra Cyfryzacji (Dz. U. poz. 761). Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 2201 oraz z 2018 r. poz. 106, 138, 650, 1118, 1560 i 1629. Załącznik do rozporządzenia Ministra Cyfryzacji z dnia 20 września 2018 r. (poz. …) – WZÓR – WZÓR FORMULARZ INFORMACJI O NARUSZENIU BEZPIECZEŃSTWA LUB INTEGRALNOŚCI SIECI LUB USŁUG TELEKOMUNIKACYJNYCH, KTÓRE MIAŁO ISTOTNY WPŁYW NA FUNKCJONOWANIE SIECI LUB USŁUG I. Dane przedsiębiorcy telekomunikacyjnego 1. Firma przedsiębiorcy lub nazwa innego podmiotu uprawnionego do wykonywania działalności gospodarczej na podstawie odrębnych przepisów 2. Numer w rejestrze przedsiębiorców telekomunikacyjnych 3. Siedziba i adres przedsiębiorcy II. Dane osoby składającej zgłoszenie 1. Imię i nazwisko 2. Nr telefonu służbowego 3. E-mail służbowy III. Dane kontaktowe osoby uprawnionej do składania Prezesowi Urzędu Komunikacji Elektronicznej wyjaśnień dotyczących zgłaszanych informacji 1. Imię i nazwisko 2. Nr telefonu służbowego 3. E-mail służbowy IV. Opis wpływu naruszenia na usługi i informacje o przyczynie naruszenia 1. Usługi, na które naruszenie wywarło wpływ (należy zaznaczyć odpowiednio jedną lub kilka)"
+    }
+  ],
+  "content_hash": "b0fed2e52082725f3b33a3b0a37d94890d5fbb5acf26882b0b9810ec5db65151",
   "eli": "DU/2018/1831",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,757 @@
 {
   "address": "WDU20210001368",
-  "articles": [],
-  "content_hash": "dc55a455fb07373fcb95a6360d8468664df6f5011b648b7490e430f30a78f2ba",
+  "articles": [
+    {
+      "content_hash": "52b2dcb1a72fae112cd0537fe524bf21f1972b0b0874e8fabbd3d94fa9d1808c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szczegółowy zakres informacji gromadzonych w bazach danych ewidencji miejscowości, ulic i adresów, zwanej dalej „ewidencją”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "organizację i tryb tworzenia, aktualizacji i udostępniania baz danych ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wzór wniosku o ustalenie numeru porządkowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "28ef8729a856f5e0d8dbb0d1aee160f5be6011080ad444ff95bf6860efb2b5f0",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawa – ustawę z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rejestr TERYT – krajowy rejestr urzędowy podziału terytorialnego kraju, o którym mowa w art. 47 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2021 r. poz. 955);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "identyfikator TERC – identyfikator jednostek podziału terytorialnego ustalony na podstawie systemu identyfikatorów i nazw jednostek podziału terytorialnego, o którym mowa w art. 47 ust. 2 pkt 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator SIMC – identyfikator miejscowości ustalony na podstawie systemu identyfikatorów i nazw miejscowości, o którym mowa w art. 47 ust. 2 pkt 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator ULIC – identyfikator nazwy ulicy ustalony na podstawie systemu identyfikacji adresowej ulic, nieruchomości, budynków i mieszkań, o którym mowa w art. 47 ust. 2 pkt 4 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "ulica – ulice i inne ciągi komunikacyjne, w szczególności aleje, bulwary, szosy i drogi, którym nadano nazwę;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "plac – place i inne obszary na terenie miejscowości, w szczególności skwery, ronda, parki, rynki, osiedla, ogrody, wyspy i wybrzeża, którym nadano nazwę;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "obiekt – budynki, o których mowa w art. 47a ust. 4 pkt 5 lit. a ustawy, oraz inne obiekty, o których mowa w art. 47a ust. 4a ustawy, którym nadaje się numery porządkowe;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "numer porządkowy – unikalny numer nadany obiektowi, związany z ulicą lub placem znajdującymi się w danej miejscowości, a jeżeli w miejscowości nie nadaje się nazw ulicom i placom, numer określony unikalnie w obszarze danej miejscowości;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "adres – jednoznaczny opis obiektu, realizowany przez wskazanie miejscowości, kodu pocztowego oraz ulicy lub placu i numeru porządkowego przy tej ulicy lub tym placu, a jeżeli w miejscowości nie nadaje się nazw ulicom lub placom, numeru porządkowego w miejscowości;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "punkt adresowy – adres wraz z jego lokalizacją przestrzenną wyrażoną przez współrzędne płaskie prostokątne x, y;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "PRNG – państwowy rejestr nazw geograficznych, o którym mowa w przepisach wydanych na podstawie art. 19 ust. 1 pkt 8 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "PRG – państwowy rejestr granic i powierzchni jednostek podziałów terytorialnych kraju, o którym mowa w przepisach wydanych na podstawie art. 19 ust. 1a ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "f5f6f2e6ad3ff4d3e226f93fc4d2244c79b0fa07795185a3cc2e97dcc01d15d1",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "miejscowościach;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ulicach i placach;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "punktach adresowych."
+            }
+          ],
+          "text": "Ewidencja zawiera informacje o:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Lokalizację przestrzenną obiektów, o których mowa w ust. 1, wykazuje się w ewidencji w układach współrzędnych płaskich prostokątnych x, y oznaczonych symbolem PL-1992 lub PL-2000, o których mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "30159e7eebe36312652dbf04a61c24db5e6f6030355ec04ed7e84d82f6ffe52b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "urzędowa nazwa miejscowości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikator SIMC;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzaj miejscowości zgodnie z rejestrem TERYT;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwa gminy, w której położona jest miejscowość;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator TERC gminy, w której położona jest miejscowość;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "identyfikator miejscowości zgodnie z PRNG;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "współrzędne lokalizujące miejscowość zgodnie z PRNG;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "nazwa miejscowości w języku mniejszości, jeżeli zachodzą okoliczności, o których mowa w art. 12 ustawy z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym (Dz. U. z 2017 r. poz. 823)."
+            }
+          ],
+          "text": "W ewidencji gromadzi się następujące dane dotyczące miejscowości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę ulicy albo placu zgodnie z uchwałą rady gminy w sprawie nadania nazwy ulicy albo placowi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer oraz datę uchwały rady gminy w sprawie nadania nazwy ulicy albo placowi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "cechę obiektu określonego jako ulica albo plac zgodnie z rejestrem TERYT;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwę ulicy albo placu w podziale na części zgodnie z rejestrem TERYT;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator ULIC;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dane określające lokalizację i przebieg osi ulicy albo obszar placu."
+            }
+          ],
+          "text": "Dla każdej miejscowości, w której ulicom i placom nadaje się nazwy, ewidencja gromadzi dane o tych ulicach i placach, obejmujące:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer porządkowy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę nadania numeru porządkowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kod pocztowy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "współrzędne płaskie prostokątne x, y."
+            }
+          ],
+          "text": "Dla każdej ulicy albo każdego placu w miejscowości, w której ulicom i placom nadaje się nazwy, ewidencja zawiera zbiory punktów adresowych obejmujące:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W miejscowościach o charakterze miasta numery porządkowe są obligatoryjnie przypisane do ulic lub placów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku miejscowości, w której ulicom i placom nie nadaje się nazw, ewidencja zawiera zbiory punktów adresowych, o których mowa w ust. 3, dla całej miejscowości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "adf2345aa0f7dbdb54fedf978856c344910307d045a596fbe52b64b133f59548",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Specyfikację pojęciowego modelu danych ewidencji określa załącznik nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "2b9310699f3dbc6c4bbf5e5ab3bda85ec30ab4329d24d537d5a9649613fb87c5",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Numery porządkowe przyjmują postać liczb całkowitych w przedziale od 1 do n.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku braku możliwości nadania numeru porządkowego w postaci wyłącznie liczby całkowitej stosuje się liczbę całkowitą uzupełnioną wielką literą alfabetu łacińskiego od A do Z, wyłączając litery I, O, Q, a w przypadku wyczerpania liter alfabetu łacińskiego dopuszcza się użycie w numerze drugiej litery alfabetu łacińskiego od A do Z (10AA, 10AB,…), także wyłączając litery I, O, Q.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Nie stosuje się w numerze porządkowym form opisowych innych niż wskazane w ust. 2 i znaków specjalnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Nie prowadzi się numeracji porządkowej dotyczącej części miejscowości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku obiektów położonych w bezpośrednim sąsiedztwie dwóch lub więcej ulic, posiadających odrębne wejścia od strony sąsiadujących z nimi ulic, albo gdy obiekt położony przy jednej ulicy posiada więcej niż jedno wejście główne, obiektom tym może być nadanych wiele numerów porządkowych, związanych ze wszystkimi głównymi wejściami do obiektu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Współrzędne przypisane do punktu adresowego powinny dotyczyć przybliżonego środka ściany obiektu zwróconej w stronę ulicy albo placu, z którą jest związany numer porządkowy, lub w przypadku obiektów, o których mowa w ust. 5, powinny dotyczyć przybliżonej lokalizacji wejścia do obiektu, oznaczonego danym numerem porządkowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Nie stosuje się jednego numeru porządkowego dla wielu budynków położonych na tej samej nieruchomości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Nie nadaje się odrębnych numerów porządkowych dla poszczególnych kondygnacji budynków.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "W przypadku gdy nadawanie kolejnych numerów porządkowych może powodować zaburzenie dotychczasowego ładu i czytelności numeracji porządkowej, organ prowadzący ewidencję podejmuje działania umożliwiające nadawanie numerów porządkowych zgodnie z ładem w zakresie numeracji porządkowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Dane określające lokalizację i przebieg osi ulic oraz obszar placów ustala się na podstawie informacji zawartych w uchwałach rady gminy w sprawie przebiegu oraz nadania nazw ulicom i placom.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numery porządkowe wzdłuż ulic głównych wzrastają w kierunku od centrum miejscowości ku jej granicom albo z południa na północ oraz ze wschodu na zachód;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numery porządkowe wzdłuż ulic bocznych wzrastają, poczynając od głównej ulicy, w kierunku granic miejscowości;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numery porządkowe po lewej stronie ulicy, w kierunku zwiększających się numerów, oznacza się liczbami nieparzystymi, a po prawej stronie liczbami parzystymi;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numery porządkowe obiektów przylegających do placu wzrastają, poczynając od naroża placu przy głównej ulicy, zgodnie z kierunkiem ruchu wskazówek zegara;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "jeżeli plac powstaje z rozszerzenia lub skrzyżowania ulic, dla obiektów przylegających do placu ustala się kolejne numery porządkowe jednej z ulic przechodzących przez plac."
+            }
+          ],
+          "text": "Nadawanie numerów porządkowych związanych z określoną ulicą odbywa się w następujący sposób:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "Przy nadawaniu numerów porządkowych pozostawia się wolne numery pod prognozowaną zabudowę, uwzględniając ład przestrzenny w całej miejscowości lub ład w obrębie danej ulicy lub danego placu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Wzór wniosku o ustalenie numeru porządkowego, o którym mowa w art. 47a ust. 6 ustawy, określa załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [],
+          "text": "Wzór wniosku w postaci elektronicznej umieszcza się, przechowuje oraz udostępnia w centralnym repozytorium wzorów dokumentów elektronicznych, o którym mowa w art. 19b ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2021 r. poz. 670, 952 i 1005).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "08ab07cb890bae8089c69f4cac7065f68b2ce1c13bb3089e3022866536eb2bd3",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przestrzeń nazw, utworzona z identyfikatora zbioru danych przestrzennych, do którego należy dany obiekt przestrzenny, według ewidencji zbiorów oraz usług danych przestrzennych infrastruktury informacji przestrzennej, o której mowa w przepisach wydanych na podstawie art. 13 ust. 5 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej (Dz. U. z 2021 r. poz. 214), uzupełniona po kropce skrótem „EMUiA”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikator lokalny wyróżniający w sposób jednoznaczny dany obiekt bazy danych od innych obiektów zapisanych w tej bazie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "identyfikator wersji obiektu."
+            }
+          ],
+          "text": "Obiektom przestrzennym ewidencji oznaczającym ulice i place oraz punkty adresowe jest nadawany identyfikator infrastruktury informacji przestrzennej, zwany dalej „identyfikatorem IdIIP”, na który składają się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Elementy identyfikatora IdIIP, o których mowa w ust. 1 pkt 1 i 2, nie mogą być zmieniane.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "00e7abe760d538c182fc6a28fc53c3accd5751f73acc2a408bb0fcbb16e24031",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wydawanie zawiadomień o nadanych numerach porządkowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przekazywanie do PRG, z wykorzystaniem usług sieciowych, nowych albo zmienionych danych ewidencji dotyczących ulic, placów i punktów adresowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przekazywanie do Głównego Urzędu Statystycznego, z wykorzystaniem usług sieciowych, nowych albo zmienionych danych ewidencji dotyczących ulic, placów i punktów adresowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "System teleinformatyczny stosowany do prowadzenia ewidencji umożliwia aktualizowanie, utrzymywanie i udostępnianie danych ewidencji, a ponadto zapewnia:"
+    },
+    {
+      "content_hash": "a92bd07426826005c8db103f901650c895fd813b4a923e3ff87a05c76c6958df",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nastąpiła zmiana danych, o których mowa w § 4 ust. 1–3;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "został nadany nowy numer porządkowy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nadano nazwę ulicy albo placowi w drodze uchwały rady gminy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "została ustalona nowa urzędowa nazwa miejscowości w trybie przepisów art. 8 ustawy z dnia 29 sierpnia 2003 r. o urzędowych nazwach miejscowości i obiektów fizjograficznych (Dz. U. z 2019 r. poz. 1443);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "obiekty przestrzenne ujawniane w ewidencji zakończyły swój cykl istnienia;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "istniejąca numeracja porządkowa zawiera wady utrudniające jej wykorzystywanie;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zostały stwierdzone rozbieżności z innymi rejestrami publicznymi, które wskazują na konieczność poprawy ewidencji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Aktualizacji danych ewidencji, ich uzupełnienia lub zmiany dokonuje się z urzędu w trybie czynności materialno-technicznej, w przypadku gdy:"
+    },
+    {
+      "content_hash": "e9a1cc26c97c8682079f8a6e5ec2552ac685bd406857f420c2acd67b812afe37",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W dniu, w którym dokonano aktualizacji ewidencji, organ prowadzący ewidencję przekazuje do PRG nowe albo zmienione dane ewidencji dotyczące ulic, placów i punktów adresowych, z wykorzystaniem systemu teleinformatycznego, o którym mowa w § 8."
+    },
+    {
+      "content_hash": "fcaf75053e0b8dbd73a8407d2a843b6c25744beff60a1f6697492718dec1555e",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Informacje zawarte w ewidencji udostępnia się w postaci elektronicznej za pomocą usług przeglądania i pobierania, o których mowa w art. 9 ust. 1 pkt 2 i 3 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Specyfikację usług, o których mowa w ust. 1, dotyczących udostępniania danych ewidencji, określa załącznik nr 3 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0cdc89cb0449b87098df78b3f0dfa31427f8119e3d6df28861db44c14d323620",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Numery porządkowe o strukturze niespełniającej wymogów określonych w § 6 ust. 1–3, nadane przed wejściem w życie niniejszego rozporządzenia, mogą być stosowane w ewidencji miejscowości, ulic i adresów, jeżeli zapewniają unikalność związanych z nimi adresów i ich czytelną identyfikację w terenie w powiązaniu z adresami sąsiednimi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy w dniu wejścia w życie niniejszego rozporządzenia istnieją numery porządkowe niespełniające wymogów określonych w § 6 ust. 1–3, które nie zapewniają unikalności związanych z nimi adresów i czytelnej identyfikacji w terenie w powiązaniu z adresami sąsiednimi lub numery porządkowe powtórzone, organ prowadzący ewidencję miejscowości, ulic i adresów dokonuje odpowiedniego przenumerowania z urzędu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy w dniu wejścia w życie niniejszego rozporządzenia istnieją numery porządkowe niespełniające wymogów określonych w § 6 ust. 4, organ prowadzący ewidencję miejscowości, ulic i adresów dokonuje przenumerowania z urzędu albo wnosi do rady gminy o wszczęcie procedury zmiany rodzaju miejscowości zgodnie z art. 8 ustawy z dnia 29 sierpnia 2003 r. o urzędowych nazwach miejscowości i obiektów fizjograficznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "39a2ddc637c3dad0deee6523dd67b582053aa60abc561bc133a245bc050ef068",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ewidencja miejscowości, ulic i adresów prowadzona na podstawie dotychczasowych przepisów staje się ewidencją miejscowości, ulic i adresów w rozumieniu niniejszego rozporządzenia."
+    },
+    {
+      "content_hash": "bfcb1213f641eab7053777930da55015ea4a31087bf1f72f513e7294d515ca63",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Organ prowadzący ewidencję miejscowości, ulic i adresów w terminie 6 miesięcy od dnia wejścia w życie niniejszego rozporządzenia dostosuje ewidencję miejscowości, ulic i adresów prowadzoną na podstawie dotychczasowych przepisów do przepisów niniejszego rozporządzenia."
+    },
+    {
+      "content_hash": "918927983da5ed4e1d436e6afbb8bfa16d271a91d67960673426962bae45cbc7",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 31 lipca 2021 r. Minister Rozwoju, Pracy i Technologii: J. Gowin Załączniki do rozporządzenia Ministra Rozwoju, Pracy i Technologii z dnia 21 lipca 2021 r. (Dz. U. poz. …) Załącznik nr 1 SPECYFIKACJA POJĘCIOWEGO MODELU DANYCH EWIDENCJI MIEJSCOWOŚCI, SPECYFIKACJA POJĘCIOWEGO MODELU ULIC DANYCH I ADRESÓW EWIDENCJI MIEJSCOWOŚCI, ULIC I ADRESÓW 1. Model pojęciowy danych ewidencji miejscowości, ulic i adresów przedstawia diagram nr 1. 2. Ograniczenia nałożone na atrybuty. Klasa: AD_UlicaPlac Nazwa: Geometria - multilinia Język naturalny: Geometria obiektu o rodzaju 'ulica', 'aleja', 'bulwar', 'rondo', 'szosa', 'droga', ‘innyLiniowy’ musi być linią lub multilinią. OCL: inv: self.rodzaj = 'ulica' or self.rodzaj = 'aleja' or self.rodzaj = 'bulwar' or self.rodzaj = 'rondo' or self.rodzaj = 'szosa' or self.rodzaj = 'droga' or self.rodzaj = 'innyLiniowy' implies inv: self.geometria.oclIsTypeOf(GM_MultiCurve) Nazwa: Geometria - powierzchnia Język naturalny: Geometria obiektu o rodzaju 'plac', 'skwer', 'park', 'rynek', 'osiedle', 'ogrod', 'wyspa', 'wybrzeze', ‘innyPowierzchniowy’ musi być powierzchnią. OCL: inv: self.rodzaj = 'plac' self.rodzaj = 'skwer' or self.rodzaj = 'park' or self.rodzaj = 'rynek' or self.rodzaj ='osiedle' or self.rodzaj = 'ogrod' or self.rodzaj = 'wyspa' or self.rodzaj = 'wybrzeze' or self.rodzaj = 'innyPowierzchniowy' implies inv: self.geometria.oclIsTypeOf(GM_Surface) Nazwa: liczbaZnakowNumerPorzadkowy Język naturalny: Atrybut „numer porządkowy” nie może zawierać więcej niż 10 znaków. OCL: inv: AD_PunktAdresowy.length(numerPorzadkowy)<=10 Załącznik nr 2 WZÓR WZÓR ……………………………… (data) Wnioskodawca: Adresat: …………………………………. …………………………… (imię i nazwisko/nazwa wnioskodawcy) (nazwa organu) …………………………............. ……………………………. …………………………………. ……………………………. (adres) (adres) …………………………………. (nr telefonu/adres e-mail) WNIOSEK O USTALENIE NUMERU PORZĄDKOWEGO Wnoszę o ustalenie numeru porządkowego budynkowi/budynkom zlokalizowanemu/-nym w miejscowości ……………….……………………………………………………………….. na działce ewidencyjnej …………… w obrębie ………………………….…………………… ………………………… (podpis wnioskodawcy) SPECYFIKACJA SPECYFIKACJA USŁUG PRZEGLĄDANIA USŁUG PRZEGLĄDANIA I POBIERANIA I DOTYCZĄCYCH POBIERANIA DOTYCZĄCYCH UDOSTĘPNIANIA DANYCH UDOSTĘPNIANIA EWIDENCJI DANYCH MIEJSCOWOŚCI, EWIDENCJI MIEJSCOWOŚCI, ULIC I ADRESÓW ULIC I ADRESÓW"
+    }
+  ],
+  "content_hash": "b433f515db071517205436d2f0f5e6eb0d5c41284e213a5baa3371dcd02ffe52",
   "eli": "DU/2021/1368",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,417 @@
 {
   "address": "WDU20220002059",
-  "articles": [],
-  "content_hash": "891a7a0d8ea25743916cd616586dd4d1831aec735f1bd5d8ba083cca0b30598c",
+  "articles": [
+    {
+      "content_hash": "7eb7a1e3bacf49f8fceef45cfdd6e2784503a0388d67bb16303a46bcdd83cdad",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób składania wniosków o wpis do rejestru agentów ubezpieczeniowych i agentów oferujących ubezpieczenia uzupełniające, zwanych dalej „wnioskami o wpis”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób składania wniosków o zmianę wpisu do rejestru agentów ubezpieczeniowych i agentów oferujących ubezpieczenia uzupełniające, zwanych dalej „wnioskami o zmianę wpisu”;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykaz dokumentów dołączanych do wniosków, o których mowa w pkt 1 i 2."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "f6cd12557bbe5fbe4dc7ad9468d3eb368983595e25efbc1ac1ce5d9cffe72ee2",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wnioski o wpis oraz wnioski o zmianę wpisu składa się za pośrednictwem strony internetowej Komisji Nadzoru Finansowego, zwanej dalej „organem nadzoru”, na bezpłatnym formularzu elektronicznym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Adres strony internetowej, pod którym jest udostępniany formularz elektroniczny do składania wniosków o wpis lub wniosków o zmianę wpisu, organ nadzoru publikuje w Biuletynie Informacji Publicznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "03870a6737cb3a2bad29fc5d240f856ea1dba6aab0d3ede1d07e24890f2d8961",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "jej imię i nazwisko oraz numer PESEL – w przypadku gdy osoba uprawniona będzie składać wniosek w sposób, o którym mowa w ust. 2,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "jej imię i nazwisko oraz numer paszportu, numer dowodu osobistego lub innego dokumentu potwierdzającego tożsamość – w przypadku gdy osoba uprawniona będzie składać wniosek w sposób, o którym mowa w ust. 3;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "osoby uprawnionej do składania wniosku o wpis lub wniosku o zmianę wpisu, podając:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "cofnięcia osobie wskazanej zgodnie z pkt 1 uprawnienia do składania wniosku o wpis lub wniosku o zmianę wpisu."
+            }
+          ],
+          "text": "Zakład ubezpieczeń przekazuje w formie pisemnej do organu nadzoru informację dotyczącą:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Złożenie wniosku o wpis lub wniosku o zmianę wpisu następuje po uwierzytelnieniu osoby uprawnionej za pomocą środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w ustawie z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2021 r. poz. 1797).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Osoba uprawniona, która nie posiada danych wymaganych do uzyskania środka identyfikacji elektronicznej, o którym mowa w ust. 2, składa wniosek o wpis lub wniosek o zmianę wpisu w formie pisemnej w postaci wydruku formularza, o którym mowa w § 2 ust. 1, opatrzony własnoręcznym podpisem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a2e20348294b26fc1506aa7c4b844fa43cb19fd92c29bb7d2c73a672836603bb",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "będącego osobą fizyczną – na podstawie aktualnej na dzień składania wniosku informacji o wykonywaniu działalności gospodarczej, uzyskanej z Centralnej Ewidencji i Informacji o Działalności Gospodarczej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "niebędącego osobą fizyczną i podlegającego wpisowi do rejestru przedsiębiorców – na podstawie aktualnej na dzień składania wniosku informacji o wykonywaniu działalności gospodarczej uzyskanej z Centralnej Informacji Krajowego Rejestru Sądowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wniosek o wpis składa się w odniesieniu do agenta ubezpieczeniowego lub agenta oferującego ubezpieczenia uzupełniające:"
+    },
+    {
+      "content_hash": "f8a5ae8889ec9e438aa442a3b503e568bd16c1b64ecb7b4c3d81be471af18d44",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "oryginału albo poświadczonej przez zakład ubezpieczeń kopii zaświadczenia lub informacji o nadaniu numeru identyfikacji podatkowej (NIP), w przypadku agenta ubezpieczeniowego lub agenta oferującego ubezpieczenia uzupełniające niebędącego osobą fizyczną i niepodlegającego wpisowi do rejestru przedsiębiorców,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "oryginału albo poświadczonej przez zakład ubezpieczeń kopii dokumentu potwierdzającego zawarcie umowy obowiązkowego ubezpieczenia odpowiedzialności cywilnej lub umowy gwarancji ubezpieczeniowej w przypadku, o którym mowa w art. 20 ust. 3 i 4 ustawy z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń, zwanej dalej „ustawą”,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "pełnomocnictwa do dokonywania czynności agencyjnych w imieniu zakładu ubezpieczeń;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku agenta ubezpieczeniowego i agenta oferującego ubezpieczenia uzupełniające:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "oświadczenia tych osób w zakresie danych osobowych, o których mowa w art. 55 ust. 1 pkt 2 lit. a–c ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "oryginału albo poświadczonej przez zakład ubezpieczeń kopii informacji o tej osobie wydanej z Krajowego Rejestru Karnego lub przez właściwy organ państwa obcego, nie później niż 3 miesiące przed dniem złożenia wniosku o wpis, świadczącej o niekaralności za przestępstwa określone w art. 19 ust. 1 pkt 2 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oświadczenia tych osób o pełnej zdolności do czynności prawnych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "kopii dokumentu potwierdzającego posiadanie wymaganego wykształcenia,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "oryginału albo poświadczonej przez zakład ubezpieczeń kopii zaświadczenia o zdaniu egzaminu."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku osób fizycznych wykonujących czynności agencyjne oraz osób wymienionych w art. 19 ust. 3 ustawy:"
+            }
+          ],
+          "text": "Wniosek o wpis składa się na podstawie dokumentów będących w posiadaniu zakładu ubezpieczeń:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W okresie obowiązywania stanu zagrożenia epidemicznego, stanu epidemii albo stanu nadzwyczajnego wniosek o wpis może zostać złożony na podstawie kopii dokumentów, o których mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kopie dokumentów, o których mowa w ust. 1, zakład ubezpieczeń zastępuje dokumentami określonymi w ust. 1, nie później niż w terminie 60 dni od dnia odwołania stanów, o których mowa w ust. 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "02f239518bb0d13dac81f168f9c204a87fbcd2dca40ed74af8084a5486251f0e",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wniosek o zmianę wpisu składa się na podstawie informacji i dokumentów wskazanych w § 4 i § 5 ust. 1, dotyczących wnioskowanych zmian. Przepisy § 5 ust. 2 i 3 stosuje się odpowiednio."
+    },
+    {
+      "content_hash": "c251af1f5079ea43edab0a6b006ec8e776359842e794c0e033a05f57d4f72d0a",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oświadczenia agenta ubezpieczeniowego lub agenta oferującego ubezpieczenia uzupełniające w zakresie danych osobowych, o których mowa w art. 55 ust. 1 pkt 2 ustawy, oraz o wysokości posiadanych przez te osoby akcji lub udziałów w kapitale zakładowym agenta – w przypadku osób fizycznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oświadczenia agenta ubezpieczeniowego lub agenta oferującego ubezpieczenia uzupełniające w zakresie danych dotyczących podmiotu, o których mowa w art. 55 ust. 2 pkt 2 lit. a–c ustawy, oraz o wysokości posiadanych przez te podmioty akcji lub udziałów w kapitale zakładowym agenta – w przypadku przedsiębiorców niebędących osobami fizycznymi."
+            }
+          ],
+          "text": "Wniosek o wpis lub wniosek o zmianę wpisu, w zakresie dotyczącym danych osób lub podmiotów, o których mowa w art. 55 ust. 4 ustawy, składa się na podstawie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W okresie obowiązywania stanu zagrożenia epidemicznego, stanu epidemii albo stanu nadzwyczajnego wniosek o wpis lub wniosek o zmianę wpisu w zakresie, o którym mowa w ust. 1, może zostać złożony na podstawie kopii dokumentów, o których mowa w ust. 1. Przepis § 5 ust. 3 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "43103ef75fe699ff6f6f097fee598cb34b55f0ca1ef5b520203707cc3745db0a",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dane zawarte we wniosku są zgodne ze stanem faktycznym oraz że wniosek został sporządzony na podstawie informacji i dokumentów, o których mowa w § 4 i § 5,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "osoby fizyczne mające wykonywać czynności agencyjne oraz osoby wymienione w art. 19 ust. 3 ustawy wskazane we wniosku spełniają warunki określone w art. 19 ust. 1 ustawy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oświadczenie zakładu ubezpieczeń stwierdzające, że:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "potwierdzenie uiszczenia opłaty skarbowej sporządzone w pliku PDF."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do wniosku o wpis dołącza się:"
+    },
+    {
+      "content_hash": "6eb33093a106063f5f805e4bab32d85d002272c7c5fdec3855f1bed2448fc85d",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dane, których zmiany dotyczy wniosek, są zgodne ze stanem faktycznym oraz że wniosek został sporządzony na podstawie informacji i dokumentów, o których mowa w § 4 i § 5, z których wynikają wnioskowane zmiany,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "osoby fizyczne mające wykonywać czynności agencyjne oraz osoby wymienione w art. 19 ust. 3 ustawy, których danych dotyczy wniosek, spełniają warunki określone w art. 19 ust. 1 ustawy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oświadczenie zakładu ubezpieczeń stwierdzające, że:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "potwierdzenie uiszczenia opłaty skarbowej sporządzone w pliku PDF."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do wniosku o zmianę wpisu dołącza się:"
+    },
+    {
+      "content_hash": "2dd535bac85b8de611db222d199d123737c4e14def2857e494e1206c1044d08c",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W odniesieniu do agentów ubezpieczeniowych wpisanych do rejestru agentów na podstawie przepisów dotychczasowych, do których zastosowanie znajdzie art. 3 ust. 1 pkt 1 ustawy, zakład ubezpieczeń składa wniosek o zmianę wpisu w zakresie dotyczącym rodzaju agenta."
+    },
+    {
+      "content_hash": "239684407821b9a52416857c91bc31ae2da26ee637443b63f86f9ebddebbe515",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 15 stycznia 2019 r."
+    }
+  ],
+  "content_hash": "47271e205352a6d0b94954cc854c063eb1d4246288ff2c65b6e0a4975f77ab95",
   "eli": "DU/2022/2059",
   "metadata": {
     "act_type": "Obwieszczenie",

@@ -1,7 +1,288 @@
 {
   "address": "WDU20180001181",
-  "articles": [],
-  "content_hash": "126725826e91883364f6eda91c8e4ca0ec8e6dd39d5e44d7345dc4da34ea2b72",
+  "articles": [
+    {
+      "content_hash": "0b6cfa5a5621b94700397c7bd64a20f74b6e3317b6d31d3b3fda9dbe206a839a",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot prowadzący Rejestr Nowotworów Niezłośliwych Dużych Gruczołów Ślinowych, zwany dalej „rejestrem”, oraz sposób jego prowadzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "usługodawców obowiązanych do przekazywania danych do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób i termin przekazywania danych przez usługodawców, o których mowa w pkt 2, do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres i rodzaj danych przetwarzanych w rejestrze spośród danych określonych w art. 4 ust. 3 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzaje identyfikatorów przetwarzanych w rejestrze spośród identyfikatorów określonych w art. 17c ust. 2–5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "86563519a3e9eaa3522eaf504886af31c84f4ac07d2e3baf9ef8c6bc746025d6",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotem prowadzącym rejestr utworzony rozporządzeniem Ministra Zdrowia z dnia 9 września 2014 r. w sprawie Rejestru Nowotworów Niezłośliwych Dużych Gruczołów Ślinowych (Dz. U. poz. 1246) jest Szpital Kliniczny im. Heliodora Święcickiego Uniwersytetu Medycznego im. Karola Marcinkowskiego w Poznaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rejestr jest prowadzony z wykorzystaniem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "74b588f9edb49b50d0813b27edbb97cbd8792965fce1cb0b32d02439c1fe2953",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do przekazywania danych do rejestru są obowiązani usługodawcy udzielający świadczeń zdrowotnych w zakresie otolaryngologii lub onkologii laryngologicznej."
+    },
+    {
+      "content_hash": "d9fb9bd75245e49098b46a313f3a6f8310fb7c94d3d4a04c48deb7d68bcb14ac",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przekazywanie danych przez usługodawców odbywa się cztery razy w roku po zakończonym kwartale w terminie do 14. dnia następnego miesiąca kalendarzowego przypadającego po danym kwartale za pomocą dedykowanego systemu informatycznego."
+    },
+    {
+      "content_hash": "731e9d5c9cc60530744a845c05ec846322bc0581d7a93046ee8600ac7e8c50f0",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "płeć,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "wykształcenie,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer PESEL, a w przypadku osób, które nie mają nadanego numeru PESEL – numer paszportu albo innego dokumentu stwierdzającego tożsamość,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "datę urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "adres miejsca zamieszkania,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "datę pierwszego zgłoszenia do leczenia obejmującego: – zewnątrztorebkowe usunięcie guza lub – parotidektomię częściową płata powierzchownego, lub – parotidektomię boczną, lub – parotidektomię całkowitą z zachowaniem nVII, lub – usunięcie guza ślinianki podżuchwowej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane osobowe dotyczące usługobiorcy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rozległość guza,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "obecność porażenia nerwu twarzowego przed leczeniem,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "rodzaj wykonanego badania obrazowego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "wynik punkcji cienkoigłowej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "datę i rodzaj zabiegu operacyjnego,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wynik badania histopatologicznego, ze szczególnym uwzględnieniem stopnia dysplazji lub przemiany złośliwej,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "datę ostatniej obserwacji,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "datę potencjalnej wznowy,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "rozległość guza nawrotowego;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jednostkowe dane medyczne dotyczące usługobiorcy:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "identyfikator usługodawcy, o którym mowa w art. 17c ust. 3 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator miejsca udzielania świadczenia opieki zdrowotnej, o którym mowa w art. 17c ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator pracownika medycznego wprowadzającego dane do rejestru, o którym mowa w art. 17c ust. 5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rejestrze przetwarza się dane i identyfikatory obejmujące:"
+    },
+    {
+      "content_hash": "88f26399228f78a23e79547d635b425d79ba2b1375e1b121ce4e582314ce303b",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane przekazane do Szpitala Klinicznego im. Heliodora Święcickiego Uniwersytetu Medycznego im. Karola Marcinkowskiego w Poznaniu w okresie od dnia 1 stycznia 2018 r. do dnia wejścia w życie niniejszego rozporządzenia, zgodnie z wymaganiami określonymi w rozporządzeniu Ministra Zdrowia z dnia 23 marca 2016 r. w sprawie Rejestru Nowotworów Niezłośliwych Dużych Gruczołów Ślinowych (Dz. U. poz. 404), uważa się za przekazane w sposób zgodny z wymaganiami niniejszego rozporządzenia."
+    },
+    {
+      "content_hash": "2d1c6b03f4d637f4c3d145ff99677d8c8e93b436760ad53bbf3fb11540a04c49",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "f3b77e77f5977fcd4c8256211e7221cba2ab14c05a5f6d169932a89e5b0606df",
   "eli": "DU/2018/1181",
   "metadata": {
     "act_type": "Rozporządzenie",

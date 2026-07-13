@@ -1,7 +1,752 @@
 {
   "address": "WDU20160000483",
-  "articles": [],
-  "content_hash": "c74954abd4beb96cac5a34ed03ce49ed387243968eea4e15390de867d8cb5391",
+  "articles": [
+    {
+      "content_hash": "f0c03d72a5b1dc7e78f6539989c18e20bada48fe94743fa63ff673ce7e9167a2",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa zakres, sposób i tryb przekazywania danych do katalogu marek i typów pojazdów homologowanych oraz dopuszczonych do ruchu na terytorium Rzeczypospolitej Polskiej oraz ich udostępniania, a także gromadzenia danych w katalogu oraz ich weryfikacji."
+    },
+    {
+      "content_hash": "7f3fced7eed2d52739100a3c163105b13a78493d27307c0bda426c5e522bbe43",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyrektor Transportowego Dozoru Technicznego przekazuje do podmiotu odpowiedzialnego za prowadzenie katalogu elektroniczne kopie dokumentów, o których mowa w art. 80bh ust. 4 pkt 1 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, nie później jednak niż w ciągu 3 dni od dnia ich otrzymania lub sporządzenia. Przekazywane kopie zawierają dane, o których mowa w § 3, z wyjątkiem pkt 6–10, 37, 39–41, 44 i 46.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w postaci elektronicznej, za pośrednictwem systemu teleinformatycznego obsługującego centralną ewidencję pojazdów, nie później niż w ciągu 1 dnia roboczego od dnia złożenia wniosku o rejestrację pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dodatkowo w postaci papierowej, nie później niż w ciągu 4 dni roboczych od dnia wskazania takiej konieczności przez podmiot odpowiedzialny za prowadzenie katalogu."
+            }
+          ],
+          "text": "Organy rejestrujące przesyłają do podmiotu odpowiedzialnego za prowadzenie katalogu kopie dokumentów załączonych do wniosku o rejestrację pojazdu, dla którego nie opracowano danych w katalogu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane i informacje o pojeździe niezbędne do rejestracji i ewidencji pojazdu nieokreślone w dokumentach, o których mowa w ust. 1 i 2, opracowuje podmiot odpowiedzialny za prowadzenie katalogu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2a736cba4106fc42024a5cb5764cfaf496b57922c70865ee10f641c8541b95a4",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "markę;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "model (nazwę handlową);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "typ;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wariant;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wersję;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "rodzaj kodowania Rodzaj-Podrodzaj-Przeznaczenie;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kod Rodzaj-Podrodzaj-Przeznaczenie;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "rodzaj pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "podrodzaj pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "przeznaczenie pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "kategorię pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "nazwę podstawowego producenta pojazdu i producenta ostatniego etapu budowy pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "rodzaj dokumentu stanowiącego podstawę do opracowania pozycji katalogowej;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "numer dokumentu stanowiącego podstawę do opracowania pozycji katalogowej;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "odstępstwo od homologacji;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "datę wydania dokumentu stanowiącego podstawę do opracowania pozycji katalogowej;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "datę końca ważności dokumentu stanowiącego podstawę do opracowania pozycji katalogowej;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "liczbę miejsc siedzących;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "liczbę miejsc stojących;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "rodzaj zasilania silnika;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "rodzaj paliwa;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "rodzaj pierwszego paliwa alternatywnego;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "rodzaj drugiego paliwa alternatywnego;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "poziom emisji zanieczyszczeń (normy EURO);"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "pojemność skokową silnika;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "maksymalną moc netto silnika;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "maksymalną moc znamionową silnika elektrycznego;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "moc silnika pojazdu hybrydowego;"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "stosunek mocy silnika do masy własnej (dotyczy tylko motocykli);"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "średnie zużycie paliwa;"
+            },
+            {
+              "children": [],
+              "key": "31",
+              "kind": "punkt",
+              "label": "31)",
+              "text": "zużycie energii elektrycznej;"
+            },
+            {
+              "children": [],
+              "key": "32",
+              "kind": "punkt",
+              "label": "32)",
+              "text": "zamontowany katalizator/pochłaniacz;"
+            },
+            {
+              "children": [],
+              "key": "33",
+              "kind": "punkt",
+              "label": "33)",
+              "text": "indywidualne poziomy emisji CO dla każdego wymienionego w pkt 21–23 rodzaju paliwa;"
+            },
+            {
+              "children": [],
+              "key": "34",
+              "kind": "punkt",
+              "label": "34)",
+              "text": "kod zastosowanej technologii innowacyjnej lub grupy technologii innowacyjnych w celu redukcji emisji spalin;"
+            },
+            {
+              "children": [],
+              "key": "35",
+              "kind": "punkt",
+              "label": "35)",
+              "text": "redukcję emisji spalin w wyniku zastosowania technologii innowacyjnej lub grupy technologii innowacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "36",
+              "kind": "punkt",
+              "label": "36)",
+              "text": "maksymalną masę całkowitą;"
+            },
+            {
+              "children": [],
+              "key": "37",
+              "kind": "punkt",
+              "label": "37)",
+              "text": "dopuszczalną masę całkowitą;"
+            },
+            {
+              "children": [],
+              "key": "38",
+              "kind": "punkt",
+              "label": "38)",
+              "text": "masę pojazdu gotowego do jazdy;"
+            },
+            {
+              "children": [],
+              "key": "39",
+              "kind": "punkt",
+              "label": "39)",
+              "text": "masę własną;"
+            },
+            {
+              "children": [],
+              "key": "40",
+              "kind": "punkt",
+              "label": "40)",
+              "text": "maksymalną ładowność;"
+            },
+            {
+              "children": [],
+              "key": "41",
+              "kind": "punkt",
+              "label": "41)",
+              "text": "dopuszczalną ładowność;"
+            },
+            {
+              "children": [],
+              "key": "42",
+              "kind": "punkt",
+              "label": "42)",
+              "text": "maksymalną masę całkowitą ciągniętej przyczepy z hamulcem;"
+            },
+            {
+              "children": [],
+              "key": "43",
+              "kind": "punkt",
+              "label": "43)",
+              "text": "maksymalną masę całkowitą ciągniętej przyczepy bez hamulca;"
+            },
+            {
+              "children": [],
+              "key": "44",
+              "kind": "punkt",
+              "label": "44)",
+              "text": "największy dopuszczalny nacisk osi;"
+            },
+            {
+              "children": [],
+              "key": "45",
+              "kind": "punkt",
+              "label": "45)",
+              "text": "największy maksymalny nacisk osi;"
+            },
+            {
+              "children": [],
+              "key": "46",
+              "kind": "punkt",
+              "label": "46)",
+              "text": "dopuszczalną masę całkowitą zespołu pojazdów;"
+            },
+            {
+              "children": [],
+              "key": "47",
+              "kind": "punkt",
+              "label": "47)",
+              "text": "maksymalną masę całkowitą zespołu pojazdów;"
+            },
+            {
+              "children": [],
+              "key": "48",
+              "kind": "punkt",
+              "label": "48)",
+              "text": "liczbę osi;"
+            },
+            {
+              "children": [],
+              "key": "49",
+              "kind": "punkt",
+              "label": "49)",
+              "text": "rozstaw osi;"
+            },
+            {
+              "children": [],
+              "key": "50",
+              "kind": "punkt",
+              "label": "50)",
+              "text": "rozstaw kół osi kierowanej i rozstaw kół pozostałych osi;"
+            },
+            {
+              "children": [],
+              "key": "51",
+              "kind": "punkt",
+              "label": "51)",
+              "text": "maksymalny rozstaw kół;"
+            },
+            {
+              "children": [],
+              "key": "52",
+              "kind": "punkt",
+              "label": "52)",
+              "text": "minimalny rozstaw kół;"
+            },
+            {
+              "children": [],
+              "key": "53",
+              "kind": "punkt",
+              "label": "53)",
+              "text": "średni rozstaw kół."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Podmiot odpowiedzialny za prowadzenie katalogu opracowuje następujące dane dotyczące pojazdów:"
+    },
+    {
+      "content_hash": "605babb73c7b4aca4841a0e2344c82dea38f696f6a9a4521c608a4576cfdb38b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot odpowiedzialny za prowadzenie katalogu udostępnia Dyrektorowi Transportowego Dozoru Technicznego, organowi właściwemu w sprawach rejestracji pojazdów, stacjom kontroli pojazdów, zakładom ubezpieczeń oraz administratorowi centralnej ewidencji pojazdów, za pośrednictwem systemu teleinformatycznego obsługującego centralną ewidencję pojazdów, dane, o których mowa w § 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "markę;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "model (nazwę handlową);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "typ;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wariant;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wersję;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "rodzaj pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "podrodzaj pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "przeznaczenie pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "kategorię pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "nazwę podstawowego producenta pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "nazwę producenta ostatniego etapu budowy pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "rodzaj dokumentu stanowiącego podstawę do opracowania pozycji katalogowej;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "numer dokumentu stanowiącego podstawę do opracowania pozycji katalogowej;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "odstępstwa od homologacji;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "datę wydania dokumentu stanowiącego podstawę do opracowania pozycji katalogowej;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "datę końca terminu ważności dokumentu stanowiącego podstawę do opracowania pozycji katalogowej."
+            }
+          ],
+          "text": "Podmiot odpowiedzialny za prowadzenie katalogu udostępnia właściwym jednostkom organizacyjnym Policji, Inspekcji Transportu Drogowego oraz Żandarmerii Wojskowej, za pośrednictwem systemu teleinformatycznego obsługującego centralną ewidencję pojazdów, następujące dane dotyczące pojazdów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot odpowiedzialny za prowadzenie katalogu udostępnia administratorowi centralnej ewidencji pojazdów aktualizację danych, w sposób umożliwiający synchronizację tych danych z danymi zgromadzonymi w centralnej ewidencji pojazdów w czasie rzeczywistym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "40df7f5e27c35e42605fff6f5a375759f76c14586a54d58c86e96b1ef0c7f24d",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Danych zgromadzonych w katalogu nie usuwa się.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane są gromadzone w systemie teleinformatycznym podmiotu prowadzącego katalog.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzajów, podrodzajów, przeznaczenia pojazdów oraz rodzajów kodowania Rodzaj-Podrodzaj-Przeznaczenie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "paliw;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzajów zawieszeń;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "producentów pojazdów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "marek pojazdów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "modeli pojazdów;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "typów pojazdów;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "rodzajów dokumentu homologacji lub dopuszczenia do ruchu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "kategorii pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "sposobów produkcji;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "norm emisji spalin;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "rodzajów zasilania silnika;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "krajów."
+            }
+          ],
+          "text": "Podmiot odpowiedzialny za prowadzenie katalogu prowadzi katalog w sposób umożliwiający tworzenie słowników:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0aeec882dac42841f15fd55925533779e3ec0bcc843572346aa2bced2fcb5ebc",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot odpowiedzialny za prowadzenie katalogu weryfikuje dane gromadzone w katalogu z urzędu albo na wniosek administratora centralnej ewidencji pojazdów, zakładów ubezpieczeń, stacji kontroli pojazdów lub organu właściwego w sprawach rejestracji pojazdów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek, o którym mowa w ust. 1, składa się za pośrednictwem systemu teleinformatycznego obsługującego centralną ewidencję pojazdów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W wyniku weryfikacji danych gromadzonych w katalogu podmiot odpowiedzialny za jego prowadzenie niezwłocznie opracowuje dane w katalogu albo wskazuje pozycje w katalogu zawierające dane, których dotyczył wniosek.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2954ece8b635adf61c0f1faad584fe1fc135725dbc9664ea87f86d20d0d8a03b",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2017 r. Minister Cyfryzacji: A. Streżyńska"
+    }
+  ],
+  "content_hash": "c0463f5889bfd700399216d7a5ecdeaf8416223372b0a26bf3c1e19a4c6f8ee9",
   "eli": "DU/2016/483",
   "metadata": {
     "act_type": "Rozporządzenie",

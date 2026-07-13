@@ -1,7 +1,678 @@
 {
   "address": "WDU20220000121",
-  "articles": [],
-  "content_hash": "8741e38445e8e1688c15f6ae45e92eb1938848acc268e87d808eaa08c2925140",
+  "articles": [
+    {
+      "content_hash": "4bb1677c1f54ff07da4be358f3f49096e7be16e31b471840c3bf4734548729f2",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa program pilotażowy w zakresie wykorzystania spirometrów w podstawowej opiece zdrowotnej i ambulatoryjnej opiece specjalistycznej, zwany dalej „programem pilotażowym”."
+    },
+    {
+      "content_hash": "07c8e51f6598242da90f3d711cad5dd0c5c4bf8f294c78418279d133d60204b0",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "elektroniczny spirometr – urządzenie służące do wykonania badania czynnościowego układu oddechowego w sposób zdalny, umożliwiające uzyskanie wyniku pomiaru objętości i pojemności płuc podczas maksymalnego wdechu i wydechu pacjenta;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "platforma DOM – platformę cyfrową administrowaną przez ministra właściwego do spraw zdrowia umożliwiającą przekazywanie przez realizatora programu pilotażowego, zwanego dalej „realizatorem”, danych niezbędnych do jego ewaluacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "teleporada – świadczenie opieki zdrowotnej udzielane na odległość przy użyciu systemów teleinformatycznych lub systemów łączności."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "ec6c70bab361e62c298cc7a8efda25d736f4ab14eb2f5a154732a7fee06e71f7",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Celem programu pilotażowego jest ocena efektywności realizacji świadczeń opieki zdrowotnej z wykorzystaniem elektronicznych spirometrów jako narzędzia umożliwiającego badanie w sposób zdalny pacjenta ze stwierdzonymi zaburzeniami poziomu saturacji i tętna, w celu wykrywania potencjalnych zaburzeń czynności płuc."
+    },
+    {
+      "content_hash": "3601d30610df47144999c655ab550155d68958d7275997c9f8f1bda08540e09b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Program pilotażowy obejmuje świadczenia z zakresu podstawowej opieki zdrowotnej oraz ambulatoryjnej opieki specjalistycznej w zakresie świadczenia porada specjalistyczna – gruźlica i choroby płuc."
+    },
+    {
+      "content_hash": "3a4f656409c1abc48c056120566fa04e22f174bd034e5a2792f3edf437a3b951",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Świadczenia opieki zdrowotnej w ramach programu pilotażowego są udzielane świadczeniobiorcy w rozumieniu ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, który ukończył 18. rok życia, po przebytym zakażeniu wirusem SARS-CoV-2, ze stwierdzonymi zaburzeniami poziomu saturacji i tętna, w celu wykrywania potencjalnych zaburzeń czynności płuc, który został poinformowany przez realizatora o zakresie i zasadach realizacji świadczeń opieki zdrowotnej przewidzianych w programie pilotażowym i wyraził zgodę na udział w programie pilotażowym, zwanemu dalej „świadczeniobiorcą”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w ramach podstawowej opieki zdrowotnej – lekarz podstawowej opieki zdrowotnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w ramach ambulatoryjnej opieki specjalistycznej – lekarz specjalista w dziedzinie chorób płuc albo lekarz ze specjalizacją I stopnia w dziedzinie chorób płuc, albo lekarz w trakcie specjalizacji w dziedzinie chorób płuc."
+            }
+          ],
+          "text": "Kwalifikacji świadczeniobiorcy do programu pilotażowego dokonuje na podstawie kryteriów określonych w ust. 1 oraz przeprowadzonej diagnostyki:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w ramach świadczeń podstawowej opieki zdrowotnej przez lekarza podstawowej opieki zdrowotnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w ramach świadczeń opieki zdrowotnej w zakresie świadczenia porada specjalistyczna – gruźlica i choroby płuc przez lekarza, o którym mowa w ust. 2 pkt 2."
+            }
+          ],
+          "text": "Świadczeniobiorcy są badani przy użyciu elektronicznego spirometru minimum raz w miesiącu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Realizacja programu pilotażowego w ramach świadczeń podstawowej opieki zdrowotnej udzielanych przez lekarza podstawowej opieki zdrowotnej dotyczy wyłącznie świadczeniobiorców kontynuujących leczenie w ramach ambulatoryjnej opieki specjalistycznej w zakresie świadczenia porada specjalistyczna – gruźlica i choroby płuc rozpoczęte przed dniem rozpoczęcia programu pilotażowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przeprowadzenie badania w formie teleporady;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapoznanie się z wynikiem badania spirometrycznego zamieszczonego na platformie DOM;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sporządzenie opisu badania spirometrycznego przeprowadzonego z użyciem elektronicznego spirometru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zamieszczenie opisu, o którym mowa w pkt 3, na platformie DOM;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wypełnienie za pośrednictwem platformy DOM ankiet dotyczących udzielonego świadczenia."
+            }
+          ],
+          "text": "Realizacja świadczenia opieki zdrowotnej w ramach programu pilotażowego przez lekarza, o którym mowa w ust. 2, obejmuje:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "dc508e6d2389e49818c7f00dc606bb508cfc0c033e0add4a12e574b78d9f5ab5",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "realizuje umowę o udzielanie świadczeń opieki zdrowotnej w rodzaju podstawowa opieka zdrowotna lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "realizuje umowę o udzielanie świadczeń opieki zdrowotnej w rodzaju ambulatoryjna opieka specjalistyczna w zakresie świadczenia porada specjalistyczna – gruźlica i choroby płuc;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewnia możliwość wykorzystania w ramach realizacji programu pilotażowego elektronicznych spirometrów w liczbie od 10 do 50 sztuk;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zapewnia zainstalowanie i poprawne wykorzystanie przeglądarki internetowej Chrome od wersji 80.x, Edge od wersji"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "80",
+          "label": "80.",
+          "points": [],
+          "text": "x lub Firefox od wersji 72.x oraz minimalną szybkość transmisji danych na poziomie 2 Mb/s.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Realizatorem może być świadczeniodawca, który:"
+    },
+    {
+      "content_hash": "8aba11fd93ebb5267543fde882edd4b763a5c004c2b0c2f3f356372df44b7ad8",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "etap organizacji programu pilotażowego, który trwa do dwóch miesięcy od dnia wejścia w życie rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "etap realizacji programu pilotażowego, który trwa 6 miesięcy od dnia zakończenia etapu organizacji programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "etap ewaluacji programu pilotażowego, który trwa 3 miesiące od dnia zakończenia etapu realizacji programu pilotażowego."
+            }
+          ],
+          "text": "Okres realizacji programu pilotażowego obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokonanie przez ministra właściwego do spraw zdrowia, zwanego dalej „ministrem”, zakupu elektronicznych spirometrów na potrzeby realizacji programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wdrożenie przez ministra funkcjonalności platformy DOM umożliwiającej realizację programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przeprowadzenie przez ministra akcji promocyjnej dotyczącej wykorzystania elektronicznych spirometrów w ramach udzielanych świadczeń opieki zdrowotnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ogłoszenie przez ministra naboru, o którym mowa w § 11, i wybór realizatorów."
+            }
+          ],
+          "text": "Etap organizacji programu pilotażowego obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "realizację przez wybranych realizatorów świadczeń opieki zdrowotnej z zakresu podstawowej opieki zdrowotnej lub ambulatoryjnej opieki specjalistycznej w zakresie świadczenia porada specjalistyczna – gruźlica i choroby płuc przy wykorzystaniu elektronicznych spirometrów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "monitorowanie przez ministra realizacji programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "gromadzenie danych służących do wyliczenia wskaźników, o których mowa w § 12."
+            }
+          ],
+          "text": "Etap realizacji programu pilotażowego obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "analizę wskaźników, o których mowa w § 12;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sporządzenie przez ministra sprawozdania z realizacji programu pilotażowego na podstawie wskaźników, o których mowa w § 12, umożliwiającego dokonanie oceny, o której mowa w § 13."
+            }
+          ],
+          "text": "Etap ewaluacji programu pilotażowego obejmuje:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5969a8ea532c7225bcdc70d83a2873ffbb8990de55a18dd9e4edf5585ae2803c",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rozporządzeniu Ministra Zdrowia z dnia 24 września 2013 r. w sprawie świadczeń gwarantowanych z zakresu podstawowej opieki zdrowotnej (Dz. U. z 2021 r. poz. 540) i rozporządzeniu Ministra Zdrowia z dnia 12 sierpnia 2020 r. w sprawie standardu organizacyjnego teleporady w ramach podstawowej opieki zdrowotnej (Dz. U. poz. 1395 oraz z 2021 r. poz. 95, 231 i 427) – w zakresie świadczeń podstawowej opieki zdrowotnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rozporządzeniu Ministra Zdrowia z dnia 6 listopada 2013 r. w sprawie świadczeń gwarantowanych z zakresu ambulatoryjnej opieki specjalistycznej (Dz. U. z 2016 r. poz. 357, z późn. zm. ) – w zakresie świadczeń ambulatoryjnej opieki specjalistycznej."
+            }
+          ],
+          "text": "Program pilotażowy jest realizowany zgodnie z warunkami organizacji i realizacji świadczeń opieki zdrowotnej określonymi w:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przekazanie przez ministra realizatorom elektronicznych spirometrów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "udostępnienie świadczeniobiorcom przez realizatorów elektronicznych spirometrów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "realizację przez realizatorów świadczeń opieki zdrowotnej z zakresu podstawowej opieki zdrowotnej lub ambulatoryjnej opieki specjalistycznej w zakresie świadczenia porada specjalistyczna – gruźlica i choroby płuc, w stosunku do świadczeniobiorców przy użyciu elektronicznych spirometrów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wypełnianie zamieszczonych na platformie DOM ankiet, o których mowa w § 12 ust. 2, przez świadczeniobiorców i lekarzy, o których mowa w § 5 ust. 2, niezwłocznie po zakończeniu każdego zrealizowanego świadczenia opieki zdrowotnej z wykorzystaniem elektronicznych spirometrów."
+            }
+          ],
+          "text": "Sposób realizacji programu pilotażowego obejmuje wykonanie następujących czynności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "89db210903daa7a00ab92ff3070cdee4e3117ce58d2f9f5f9b868d0ced79ed13",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Programem pilotażowym jest objętych nie mniej niż 1000 świadczeniobiorców.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "art. 9 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2021 r. poz. 1050) – w zakresie świadczeń podstawowej opieki zdrowotnej lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "art. 29 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych – w zakresie świadczeń ambulatoryjnej opieki specjalistycznej w zakresie świadczenia porada specjalistyczna – gruźlica i choroby płuc."
+            }
+          ],
+          "text": "Świadczenia opieki zdrowotnej w ramach programu pilotażowego są udzielane przez realizatora wybranego przez świadczeniobiorcę w sposób określony w przepisach:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cc23fbb92b6620dc51ed2c9c8f67b17710ac1b0273731c728994b0aaeaba6632",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rozliczanie świadczeń opieki zdrowotnej realizowanych w ramach programu pilotażowego jest dokonywane na podstawie umów o udzielanie świadczeń opieki zdrowotnej z zakresu podstawowej opieki zdrowotnej albo ambulatoryjnej opieki specjalistycznej w zakresie świadczenia porada specjalistyczna – gruźlica i choroby płuc, zawartych przez realizatorów z Narodowym Funduszem Zdrowia na warunkach określonych w tych umowach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rozliczanie świadczeń, o których mowa w ust. 1, polegających na przeprowadzeniu jednego badania z wykorzystaniem elektronicznego spirometru odbywa się z wykorzystaniem dodatkowej jednostki rozliczeniowej, której cena jednostkowa wynosi 100 zł brutto.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Należność z wykorzystaniem dodatkowej jednostki rozliczeniowej, o której mowa w ust. 2, jest ustalana i rozliczana na podstawie umów, o których mowa w § 11 ust. 4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "889823a78d0ab77ecb0619e9a0d38f75f6120be7538b87837705b1a0dcd0de19",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Realizatorzy zostają wyłonieni w drodze otwartego naboru przeprowadzanego przez ministra.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informacja o rozpoczęciu naboru zostanie umieszczona na stronie internetowej urzędu obsługującego ministra.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Nabór jest prowadzony z uwzględnieniem kolejności zgłoszeń, do wyczerpania liczby elektronicznych spirometrów przeznaczonych do wykorzystania w ramach realizacji programu pilotażowego, dla wszystkich podmiotów, które spełniają warunki, o których mowa w § 6.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Minister, na podstawie wyników naboru, zawiera z wybranymi realizatorami umowy określające przedmiot umowy, zadania realizatora i termin realizacji przedmiotu umowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7dc6e142097e3240295f7a85b9ac1b039bc81b67952880ac004bc37d6e1f0cfe",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "liczba świadczeniobiorców objętych programem pilotażowym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczba realizatorów, którzy zrealizowali świadczenia opieki zdrowotnej w ramach programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczba porad oraz teleporad w zakresie podstawowej opieki zdrowotnej udzielonych w następstwie wykorzystania elektronicznych spirometrów przez realizatorów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "liczba porad w zakresie ambulatoryjnej opieki specjalistycznej udzielonych w związku z wykorzystaniem elektronicznych spirometrów przez realizatorów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "liczba skierowań wydanych w następstwie wykorzystania elektronicznych spirometrów przez realizatorów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "poziom satysfakcji świadczeniobiorców ze świadczeń opieki zdrowotnej udzielonych w ramach programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "ocena wpływu realizacji świadczeń opieki zdrowotnej przy wykorzystaniu elektronicznych spirometrów na organizację pracy podmiotów udzielających świadczeń opieki zdrowotnej w zakresie podstawowej opieki zdrowotnej lub ambulatoryjnej opieki specjalistycznej w zakresie świadczenia porada specjalistyczna – gruźlica i choroby płuc."
+            }
+          ],
+          "text": "Wskaźnikami realizacji programu pilotażowego są:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomiar wskaźników realizacji programu pilotażowego, o których mowa w ust. 1, jest dokonywany przez ministra na podstawie oceny danych zamieszczonych na platformie DOM oraz ankiet wypełnianych przez świadczeniobiorców oraz realizatorów programu pilotażowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "799235ff213b9e80613b850bb4f7c01581049b4596d843b46587b27c44ee0af4",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ocena wyników programu pilotażowego jest dokonywana przez ministra na podstawie sprawozdania, o którym mowa w § 7 ust. 4 pkt 2."
+    },
+    {
+      "content_hash": "b6ce8a77c4b0969c8b7767a981b210b0811dd5a698b232cfa6a8099dc879ce4f",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotem obowiązanym do finansowania w zakresie dodatkowej jednostki rozliczeniowej, o której mowa w § 10 ust. 2, jest minister.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podstawę przekazania środków wskazanych w § 10 ust. 2 stanowi rozliczenie określające liczbę opisanych badań złożone przez realizatora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "po przeprowadzeniu 50% badań z wykorzystaniem spirometru elektronicznego, w stosunku do liczby badań określonych w umowie, o której mowa w § 11 ust. 4;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po zakończeniu realizacji projektu w ramach programu pilotażowego."
+            }
+          ],
+          "text": "Rozliczenie realizator składa:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Minister przekazuje środki realizatorowi w terminie 30 dni od dnia otrzymania prawidłowo sporządzonego oraz zweryfikowanego i zaakceptowanego przez ministra rozliczenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b7711b4b1df6be277e090e01fccd450135ed7df76db5f540f29878b093a11fae",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmiotem obowiązanym do wdrożenia, monitorowania i ewaluacji programu pilotażowego jest minister."
+    },
+    {
+      "content_hash": "d683f5655497685bc593b25fc679a466a8f91bb8ead54bb2867f59456548aac1",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: A. Niedzielski"
+    }
+  ],
+  "content_hash": "811c8f12465ac6666a6c1da6ae0b037fe45159e1bfbeab499610545bed01153d",
   "eli": "DU/2022/121",
   "metadata": {
     "act_type": "Rozporządzenie",

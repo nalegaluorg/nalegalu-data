@@ -1,7 +1,214 @@
 {
   "address": "WDU20220002288",
-  "articles": [],
-  "content_hash": "1da40bc9b128a8152bdb95c35d2bc7fc2247e6780e0f4d32cec0f7f12b215663",
+  "articles": [
+    {
+      "content_hash": "0580162d9b99dd5f43027e82f387e4b0785e2fcc4cc56d05945c990e60189c8e",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa tryb i terminy przekazywania danych pomiędzy rejestrem PESEL a rejestrami centralnymi, o których mowa w art. 10 ust. 2 ustawy z dnia 24 września 2010 r. o ewidencji ludności, zwanej dalej „ustawą”."
+    },
+    {
+      "content_hash": "51be4897d24163587bd896cd06c9f9edc99b2e83057cf16ae27e8173cf1f2794",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Rejestr Dokumentów Paszportowych – w zakresie gromadzenia danych dotyczących dokumentów paszportowych, zwany dalej „RDP”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "centralny rejestr danych o nabyciu i utracie obywatelstwa polskiego – w zakresie gromadzenia danych dotyczących obywatelstwa, zwany dalej „CRDoNiUOP”;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Rejestr Dowodów Osobistych – w zakresie gromadzenia danych dotyczących dowodów osobistych, zwany dalej „RDO”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rejestr stanu cywilnego – w zakresie gromadzenia danych dotyczących rejestracji stanu cywilnego, zwany dalej „RSC”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Przez rejestry centralne rozumie się:"
+    },
+    {
+      "content_hash": "19b525231221ba0354c4b52831d7718987a3fc530e285a485250c23d96af15b9",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Z rejestru PESEL jest przekazywane zwrotnie do CRDoNiUOP, RDO, RDP i RSC potwierdzenie rejestracji danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Z RDO, RDP i RSC jest przekazywane zwrotnie do rejestru PESEL potwierdzenie przyjęcia danych, o których mowa w § 8.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "589a34a3431f0dacd26fac3130be8bf0dadc7a1dd089534f825cbe319a7a94e8",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Po wprowadzeniu przez właściwego wojewodę lub ministra właściwego do spraw wewnętrznych do CRDoNiUOP danych, o których mowa w art. 8 pkt 11 ustawy, zarejestrowane dane z CRDoNiUOP są przekazywane do rejestru PESEL."
+    },
+    {
+      "content_hash": "89b833bd8f32f97a6f2b5ccb1986c38da28bc882278b3865645a7d8c8b0b66e8",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po wprowadzeniu przez organ gminy właściwy do wydania dowodu osobistego do RDO daty odbioru dowodu osobistego przez obywatela polskiego z RDO są przekazywane do rejestru PESEL dane, o których mowa w art. 8 pkt 22 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po wprowadzeniu przez organ gminy właściwy do unieważnienia dowodu osobistego do RDO daty unieważnienia dowodu osobistego z RDO są przekazywane do rejestru PESEL dane, o których mowa w art. 8 pkt 22 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2cc6f081610bbfd8f7b706cc26e5a4d69f9b571ef46155c62a68eda7c9833394",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po wprowadzeniu przez organ paszportowy do RDP daty odbioru dokumentu paszportowego przez obywatela polskiego z RDP są przekazywane do rejestru PESEL dane, o których mowa w art. 8 pkt 23 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po wprowadzeniu przez organ paszportowy do RDP daty unieważnienia dokumentu paszportowego z RDP są przekazywane do rejestru PESEL dane, o których mowa w art. 8 pkt 23 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7b4fbf2cb22aff98923e3b915d04143ccae57d7af8e2949d1f2c3feb502c4435",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "o których mowa w art. 8 pkt 1–11, 13–15, 18 i 26 ustawy – przez kierownika urzędu stanu cywilnego właściwego do sporządzenia aktu urodzenia i dokonywania w nim zmian oraz do sporządzenia przypisku przy tym akcie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "o których mowa w art. 8 pkt 1, 7, 12, 13 i 26 ustawy – przez kierownika urzędu stanu cywilnego właściwego do sporządzenia aktu małżeństwa i dokonywania w nim zmian oraz do sporządzenia przypisku przy tym akcie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "o których mowa w art. 8 pkt 7, 13, 17, 19 i 26 ustawy – przez kierownika urzędu stanu cywilnego właściwego do sporządzenia aktu zgonu i dokonywania w nim zmian."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Po dokonaniu w RSC wpisów o urodzeniu, małżeństwie i zgonie, ich zmianach lub sporządzeniu przypisku przy akcie stanu cywilnego na podstawie zagranicznego dokumentu wydanego w państwie, w którym nie jest prowadzona rejestracja stanu cywilnego, do rejestru PESEL są przekazywane dane:"
+    },
+    {
+      "content_hash": "fbd8eae5a337e626004aa7a9510e7bc333959a6834feeddbc4d007d1a55105aa",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po zarejestrowaniu w rejestrze PESEL zmiany danych posiadacza dowodu osobistego, o których mowa w art. 46 ust. 1 pkt 2 ustawy z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2022 r. poz. 671), lub w przypadku zgonu lub utraty obywatelstwa polskiego dane z rejestru PESEL są przekazywane do RDO.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po zarejestrowaniu w rejestrze PESEL zmiany danych posiadacza dokumentu paszportowego, o których mowa w art. 12 ust. 1 pkt 1 lit. a–c oraz f i g ustawy z dnia 27 stycznia 2022 r. o dokumentach paszportowych (Dz. U. poz. 350 i 583), lub w przypadku zgonu lub utraty obywatelstwa polskiego dane z rejestru PESEL są przekazywane do RDP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Po nadaniu lub zmianie numeru PESEL przez ministra właściwego do spraw informatyzacji rejestr PESEL przekazuje numer PESEL do RSC.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "fbcac00a17a4e35747aebca159e8fe1dd277b76472f7976bae29e104c8505a72",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem określonym w komunikacie wydanym na podstawie art. 110a ustawy z dnia 27 stycznia 2022 r. o dokumentach paszportowych. Minister Cyfryzacji: wz. J. Cieszyński"
+    }
+  ],
+  "content_hash": "300394eb60a8f6818cb26a7ea7d986c55bf3e64fc1fa37432fbc6be7dc4eb455",
   "eli": "DU/2022/2288",
   "metadata": {
     "act_type": "Rozporządzenie",

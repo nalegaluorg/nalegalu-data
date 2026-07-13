@@ -1,7 +1,530 @@
 {
   "address": "WDU20230002622",
-  "articles": [],
-  "content_hash": "2a7848a1812f45671d7531213aecae37b8fa5253e6fa18d2c0dc4e982c4c589c",
+  "articles": [
+    {
+      "content_hash": "00449a74c9be120187e849c272af48ac87968a1cbf9144eb60d42f5368595af5",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokumentów elektronicznych zawierających akty normatywne i inne akty prawne kierowane do ogłoszenia w dziennikach urzędowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dzienników urzędowych wydawanych w postaci elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "środków komunikacji elektronicznej i informatycznych nośników danych używanych do udostępniania dzienników urzędowych oraz zbiorów aktów prawa miejscowego stanowionych przez powiat lub gminę lub zawartych w nich aktów normatywnych i innych aktów prawnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa wymagania techniczne dla:"
+    },
+    {
+      "content_hash": "62f204049ce4dd7c7d5790a162a9266a4859f9517659bba01fefb54c35136732",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "adres względny – adres określający położenie dokumentu elektronicznego względem katalogu głównego zawierającego akt podlegający ogłoszeniu w postaci zbioru dokumentów elektronicznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "metadane – zestaw logicznie powiązanych z dokumentem elektronicznym usystematyzowanych informacji opisujących ten dokument, ułatwiających jego wyszukiwanie, kontrolę, zrozumienie i długotrwałe przechowanie oraz zarządzanie nim;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "określenie struktury aktu prawnego zdefiniowanej w formacie XSD (schemacie XML),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ustalenie sposobu wizualizacji aktu prawnego, w rozumieniu przepisów wydanych na podstawie art. 16 ust. 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, zdefiniowane w szablonie wizualizacji określonym w formacie XSL,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "metadane opisujące wzór aktu zapisany w formacie XML."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wzór aktu – wzór dokumentu elektronicznego przekazywany do centralnego repozytorium wzorów dokumentów elektronicznych w rozumieniu art. 19b ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2023 r. poz. 57, 1123, 1234 i 1703), zawierający:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "5cb42828f2618d2c4924b0b0cc420793c5c806892371000d7e4e9516ead330cf",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty elektroniczne zawierające akty normatywne i inne akty prawne, podlegające ogłoszeniu na podstawie ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych, zwane dalej „aktami podlegającymi ogłoszeniu”, sporządza się w formacie XML.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokumenty elektroniczne, o których mowa w ust. 1, są zgodne z wzorami aktów ogłoszonymi w centralnym repozytorium wzorów dokumentów elektronicznych oraz na stronie internetowej, o której mowa w § 7 ust. 4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wzory aktów podlegających ogłoszeniu ustala Prezes Rady Ministrów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Informacja o ogłoszeniu nowego wzoru aktu w centralnym repozytorium wzorów dokumentów elektronicznych jest niezwłocznie udostępniana w Biuletynie Informacji Publicznej Kancelarii Prezesa Rady Ministrów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Organ upoważniony do wydania aktu podlegającego ogłoszeniu wprowadza do stosowania wzory aktów nie później niż w terminie 6 miesięcy od dnia ich ogłoszenia w centralnym repozytorium wzorów dokumentów elektronicznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "379d0fd3c19da4bd1c1cd5e5baf27aa52cfbce87304d2a7205b75d1c4dc52d69",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Struktura aktu prawnego zdefiniowana w schemacie XML jest zgodna ze strukturą aktów podlegających ogłoszeniu określoną w rozporządzeniu Prezesa Rady Ministrów z dnia 20 czerwca 2002 r. w sprawie „Zasad techniki prawodawczej” (Dz. U. z 2016 r. poz. 283).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "budowy aktu podlegającego ogłoszeniu, w szczególności podziału na jednostki redakcyjne i ich systematyzacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartości tekstowej poszczególnych jednostek systematyzacyjnych i ich nazw, o ile są tytułowane;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "włączonych w treść aktu podlegającego ogłoszeniu elementów zewnętrznych przechowywanych w osobnych dokumentach elektronicznych, w szczególności obrazów, znaków graficznych, map, wykresów, zwanych dalej „elementami zewnętrznymi”."
+            }
+          ],
+          "text": "W skład schematu XML wchodzą w szczególności znaczniki XML zawierające mechanizmy do przedstawienia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Mechanizmy do przedstawienia elementów zewnętrznych przyjmują postać adresów względnych wobec katalogu zawierającego akty podlegające ogłoszeniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Elementy zewnętrzne są włączone do aktu podlegającego ogłoszeniu w postaci umożliwiającej osiągnięcie jakości prezentacji niepozostawiającej wątpliwości co do ich zawartości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "12fb633ca94a0e8e9f3a3e8457b0752a7bc163dce00474b8ff6c9a3e55907d83",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pliku XML o strukturze specyficznej dla danego rodzaju załącznika wraz ze schematem zdefiniowanym w formacie XSD oraz wygenerowaną na podstawie tego pliku wizualizacją w formacie PDF zgodnym z minimalnymi wymaganiami dla systemów teleinformatycznych określonymi w przepisach wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, zwanymi dalej „minimalnymi wymaganiami dla systemów teleinformatycznych”;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "umożliwia konwersję do pliku PDF,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "umożliwia, bez konieczności dokonywania zmian w dokumencie, wydruk treści w formacie A4 w jakości prezentacji niepozostawiającej wątpliwości co do treści dokumentu;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pliku XML w jednym z formatów określonych w minimalnych wymaganiach dla systemów teleinformatycznych, którego postać:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pliku PDF generowanego w sposób umożliwiający przeszukiwanie tekstu dokumentu, którego postać umożliwia, bez konieczności dokonywania zmian w dokumencie, wydruk treści w formacie A4 w jakości prezentacji niepozostawiającej wątpliwości co do treści dokumentu."
+            }
+          ],
+          "text": "Załącznik do aktu podlegającego ogłoszeniu może być przekazany do ogłoszenia w postaci:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W uzasadnionych przypadkach załączniki, o których mowa w ust. 1 pkt 2 i 3, mogą być przekazane w innym formacie arkusza, który został uprzednio uzgodniony z organem wydającym dziennik urzędowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Mechanizmy do przedstawienia załączników, o których mowa w ust. 1, przyjmują postać adresów względnych wobec katalogu zawierającego akty podlegające ogłaszaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dopuszczalna wielkość załącznika wynosi 20 MB.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W uzasadnionych przypadkach możliwe jest przekazywanie większych załączników o wielkości uprzednio uzgodnionej z organem wydającym dziennik urzędowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Załączniki posiadają nagłówek zgodny ze standardem wizualizacji określonym w załączniku nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ab91b7237a49889c4a9dd7835d1d5189b9979fb04250bf2a1fc470f4077f4b00",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty elektroniczne, o których mowa w § 3 ust. 1, wraz z załącznikami oraz elementami zewnętrznymi są opatrywane przez organ upoważniony do wydania aktu podlegającego ogłoszeniu kwalifikowanym podpisem elektronicznym zgodnym z formatem XML Advanced Electronic Signatures (XAdES).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Załącznik do aktu podlegającego ogłoszeniu może być opatrzony kwalifikowanym podpisem elektronicznym zgodnym z formatem PDF Advanced Electronic Signatures (PAdES) po uprzednim uzgodnieniu z organem wydającym dziennik urzędowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kwalifikowany podpis elektroniczny składa się zgodnie z wymogami określonymi w przepisach rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 z dnia 23 lipca 2014 r. w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym oraz uchylającego dyrektywę 1999/93/WE (Dz. Urz. UE L 257 z 28.08.2014, str. 73).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b52a9856ac8b1a4ccd86cf807e6cc98c6ceb671895b8819477a54d843de0473b",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę dziennika urzędowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "godło Rzeczypospolitej Polskiej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwę organu wydającego dziennik urzędowy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "odnośniki do poszczególnych pozycji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "odnośniki do narzędzi służących do wyszukiwania ogłoszonych aktów podlegających ogłoszeniu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "informację o dostępie i sposobie zabezpieczania."
+            }
+          ],
+          "text": "Strona główna dziennika urzędowego zawiera wyłącznie informacje związane z aktami podlegającymi ogłoszeniu, w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odnośniki do certyfikatów osób upoważnionych do podpisywania aktów podlegających ogłoszeniu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odnośniki do aplikacji służących do weryfikacji podpisów, o których mowa w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "inne informacje, odnośnie do których obowiązek zamieszczenia wynika z odrębnych przepisów."
+            }
+          ],
+          "text": "Organ wydający dziennik urzędowy umieszcza na stronie głównej dziennika urzędowego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Organ wydający dziennik urzędowy umieszcza odnośnik do strony głównej dziennika urzędowego na podmiotowej stronie Biuletynu Informacji Publicznej, o której mowa w art. 9 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Rządowe Centrum Legislacji umieszcza na stronie internetowej www.dziennikiurzedowe.gov.pl odnośniki do stron głównych dzienników urzędowych, o których mowa w ust. 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bd156da0c56a9930ecadd77149f2d74cd90fb7ba7255efd53ccb101c380b1143",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Akty podlegające ogłoszeniu ogłasza się w formacie PDF albo w formacie XML, o którym mowa w § 3, w sposób umożliwiający wizualizację treści w postaci pliku PDF.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Autentyczność i integralność dzienników urzędowych, zbiorów aktów prawa miejscowego stanowionych przez powiat lub gminę oraz innych aktów podlegających ogłoszeniu jest zagwarantowana kwalifikowanym podpisem elektronicznym organu lub osoby upoważnionej przez organ wydający dziennik urzędowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2143693a4714c135902b6de0edeb1b3437a1703b4a9dc51b95900f1c2294e014",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "środki komunikacji elektronicznej spełniające wymagania określone w minimalnych wymaganiach dla systemów teleinformatycznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informatyczne nośniki danych spełniające wymagania określone w przepisach wydanych na podstawie art. 5 ust. 2c i ust. 3 pkt 5 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do udostępniania dzienników urzędowych, zbiorów aktów prawa miejscowego stanowionych przez powiat lub gminę oraz innych aktów podlegających ogłoszeniu są używane:"
+    },
+    {
+      "content_hash": "edee472ede057fec7409bae260b30baa4eb8386f65ab99a07149202d1e723eb3",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "czynność ogłaszania aktów podlegających ogłoszeniu, o której mowa w § 8 ust. 1, realizowana jest wyłącznie przy użyciu formatu PDF;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stosuje się wymagania dotyczące sporządzania aktów podlegających ogłoszeniu w postaci dokumentów elektronicznych określone w załączniku nr 3 do rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do czasu stosowania wzoru aktu, o którym mowa w § 3 ust. 2:"
+    },
+    {
+      "content_hash": "41094529f72b106dd67a0c6715879eeb0ba37e7f73dc2583e5b6ac93bd23ac9b",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do czasu wejścia w życie przepisów wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne stosuje się wymagania dotyczące formatów danych oraz środków komunikacji elektronicznej określone w załączniku nr 4 do rozporządzenia."
+    },
+    {
+      "content_hash": "379c7ce9b032105856baafc91628c95e71f1e66a360c2df61717a65a004608fd",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2012 r. STANDARD WIZUALIZACJI NAGŁÓWKA ZAŁĄCZNIKÓW"
+    }
+  ],
+  "content_hash": "ee3fc12a2911a21b58fc2cd6d7fa297a822acb22304c1593afb3a7558a51ac02",
   "eli": "DU/2023/2622",
   "metadata": {
     "act_type": "Obwieszczenie",

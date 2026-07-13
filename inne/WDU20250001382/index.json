@@ -1,7 +1,2916 @@
 {
   "address": "WDU20250001382",
-  "articles": [],
-  "content_hash": "9dceafa3d865a2fa96b383cdc6a8fbf198da1b027f35114a113ed80b24a05317",
+  "articles": [
+    {
+      "content_hash": "457f00d7f5683d0f0492e44350cfb1960e3f09ac9eb1ee0d7f6e4ad63aeb8b3d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "warunki przyłączenia do sieci, w tym wymagania techniczne w zakresie przyłączania do sieci instalacji skroplonego gazu ziemnego, instalacji magazynowych, sieci przesyłowych lub dystrybucyjnych oraz gazociągów bezpośrednich;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób prowadzenia obrotu paliwami gazowymi;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zakres, warunki i sposób bilansowania systemu gazowego oraz prowadzenia z użytkownikami tego systemu rozliczeń wynikających z niezbilansowania paliw gazowych dostarczonych i pobranych z systemu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zakres, warunki i sposób zarządzania ograniczeniami w systemie gazowym;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "warunki współpracy pomiędzy operatorami systemów gazowych, w tym z innymi przedsiębiorstwami energetycznymi, w zakresie prowadzenia ruchu sieciowego oraz postępowania w sytuacjach awaryjnych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "parametry jakościowe paliw gazowych i standardy jakościowe obsługi odbiorców;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "sposób załatwiania reklamacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "00d1c664aebcb065da8077a58d798005f1b8eb571d7df930eb07c0025f81e8b7",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "instrukcja – instrukcję ruchu i eksploatacji sieci przesyłowej lub instrukcję ruchu i eksploatacji sieci dystrybucyjnej w rozumieniu art. 9g ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "moc przyłączeniowa – planowaną, maksymalną godzinową możliwość dostarczania lub odbierania paliwa gazowego, służącą do zaprojektowania przyłącza, określoną w umowie o przyłączenie do sieci;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przepustowość techniczna systemu gazowego – maksymalną ciągłą przepustowość systemu gazowego, w ramach której operator systemu przesyłowego gazowego lub operator systemu dystrybucyjnego gazowego może świadczyć usługi przesyłania paliw gazowych lub dystrybucji tych paliw;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przepustowość zarezerwowana systemu gazowego – przepustowość systemu przesyłowego gazowego lub systemu dystrybucyjnego gazowego zarezerwowaną w związku z zawartymi przez operatora systemu gazowego umowami o świadczenie usług przesyłania paliw gazowych lub ich dystrybucji oraz umowami o przyłączenie do sieci gazowej, o ile nie upłynął przewidywany w nich termin zawarcia umowy, na podstawie której miało nastąpić dostarczanie paliw gazowych, lub innymi wynikającymi z instrukcji zobowiązaniami operatorów, które są związane z rezerwowaniem przepustowości;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przyłącze do sieci gazowej – odcinek sieci od gazociągu zasilającego do armatury odcinającej służący do przyłączenia do sieci gazowej urządzeń lub instalacji podmiotu przyłączanego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "punkt wejścia do systemu gazowego – miejsce wprowadzania paliw gazowych do systemu gazowego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "punkt wyjścia z systemu gazowego – miejsce odbioru paliw gazowych z systemu gazowego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "nominacja – wcześniejsze powiadomienie przedsiębiorstwa energetycznego, które zajmuje się przesyłaniem lub dystrybucją paliw gazowych, przez użytkownika systemu gazowego o faktycznej ilości paliwa gazowego, którą użytkownik systemu gazowego zamierza wprowadzić do systemu gazowego lub z niego odebrać;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "punkt wirtualny – punkt leżący między punktem wejścia do systemu przesyłowego gazowego a punktem wyjścia z systemu przesyłowego gazowego, o niesprecyzowanej fizycznej lokalizacji, w którym następuje obrót paliwami gazowymi;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "wirtualny punkt wejścia do systemu przesyłowego – miejsce umownego wprowadzania paliw gazowych do systemu przesyłowego gazowego;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wirtualny punkt wyjścia z systemu przesyłowego gazowego – miejsce umownego odbioru paliw gazowych z systemu przesyłowego gazowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "f4718a9104362a7572d675f2e86651711561b3c78726854978437675621bbf07",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "grupa A – podmioty, których urządzenia, instalacje i sieci będą bezpośrednio przyłączane do sieci przesyłowej lub sieci dystrybucyjnej wysokiego ciśnienia, z wyłączeniem podmiotów, o których mowa w pkt 3;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "podgrupa I – podmioty, które będą odbierać gaz ziemny wysokometanowy lub propan-butan w ilości nie większej niż 10 m /h albo gaz ziemny zaazotowany w ilościach nie większych niż 25 m /h,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podgrupa II – pozostałe podmioty;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "grupa B – podmioty, których urządzenia, instalacje i sieci będą przyłączane do sieci dystrybucyjnej innej niż wymieniona w pkt 1, z wyłączeniem podmiotów, o których mowa w pkt 3, z podziałem na podgrupy:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "grupa C – podmioty zajmujące się przesyłaniem lub dystrybucją paliw gazowych, ich wytwarzaniem, przetwarzaniem lub wydobywaniem, magazynowaniem paliw gazowych oraz skraplaniem lub regazyfikacją skroplonego gazu ziemnego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci oraz warunki przyłączania do sieci"
+      ],
+      "text": "Podmioty ubiegające się o przyłączenie do sieci gazowej dzieli się na grupy przyłączeniowe według następujących kryteriów:"
+    },
+    {
+      "content_hash": "3447ffb7ea312a2ff14c8e9bc27017b5d0bc4995e2a14f64abfa0ddbb2927a0e",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci oraz warunki przyłączania do sieci"
+      ],
+      "text": "Przyłączenie podmiotu do sieci następuje na podstawie umowy o przyłączenie do sieci, o której mowa w art. 7 ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, zwanej dalej „ustawą”, i po spełnieniu warunków przyłączenia do sieci, zwanych dalej „warunkami przyłączenia”."
+    },
+    {
+      "content_hash": "caa9a1cfcc61749dca09a122f2458d88819b0b779f0e818b7d2b601a9e989132",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci oraz warunki przyłączania do sieci"
+      ],
+      "text": "Wymagania techniczne w zakresie przyłączania do sieci instalacji skroplonego gazu ziemnego, instalacji magazynowych, sieci przesyłowych lub dystrybucyjnych oraz gazociągów bezpośrednich określa załącznik do rozporządzenia."
+    },
+    {
+      "content_hash": "15f08135dc0966e778e89e9a644dfaaf86322847c98ba86c230f0372ad78b9b2",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot ubiegający się o przyłączenie do sieci, zwany dalej „wnioskodawcą”, składa wniosek o określenie warunków przyłączenia w przedsiębiorstwie energetycznym zajmującym się przesyłaniem lub dystrybucją paliw gazowych, do którego sieci ubiega się o przyłączenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy wniosek, o którym mowa w ust. 1, nie spełnia wymogów określonych w § 7, przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych, w terminie 7 dni od daty wpłynięcia wniosku, wzywa wnioskodawcę do jego uzupełnienia w terminie nie krótszym niż 21 dni. Jeżeli wniosek nie zostanie uzupełniony w wyznaczonym terminie, przedsiębiorstwo energetyczne pozostawia go bez rozpatrzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wzór wniosku o określenie warunków przyłączenia ustala oraz udostępnia w swojej siedzibie i na swojej stronie internetowej przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przepisy ust. 1–3 stosuje się odpowiednio w przypadku zwiększenia zapotrzebowania na moc przyłączeniową lub zmiany dotychczasowych warunków i parametrów technicznych pracy urządzeń, instalacji lub sieci.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci oraz warunki przyłączania do sieci"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "01bef8e017e3ec52b7653e60f83e98f736b46d342f0ac3deed16cd38646ad47c",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oznaczenie wnioskodawcy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "planowanego terminu rozpoczęcia odbioru lub dostarczania paliwa gazowego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "punktu wyjścia z systemu gazowego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "przewidywanego rocznego zapotrzebowania na paliwa gazowe,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "mocy przyłączeniowej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "przeznaczenia paliwa gazowego."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "określenie:"
+            }
+          ],
+          "text": "Wniosek o określenie warunków przyłączenia powinien zawierać:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określenie punktu wejścia do systemu gazowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "określenie minimalnego i maksymalnego godzinowego, dobowego oraz rocznego zapotrzebowania na paliwo gazowe, a także przewidywanej charakterystyki rocznego jego poboru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "określenie wymagań w okresie rozruchu podłączonej sieci lub instalacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "określenie wymaganego ciśnienia minimalnego i maksymalnego w miejscu odbioru paliwa gazowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "określenie parametrów jakościowych paliwa gazowego lub warunków jego dostarczania, jeżeli specyfika pracy urządzeń, instalacji lub sieci wnioskodawcy umożliwia odbieranie i dostarczanie paliwa gazowego o parametrach jakościowych odmiennych niż określone w § 38;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "informację o konieczności zapewnienia usługi nawaniania paliwa gazowego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "informację o możliwości korzystania z innych źródeł energii w przypadku przerw lub ograniczeń w dostarczaniu paliwa gazowego."
+            }
+          ],
+          "text": "Wniosek o określenie warunków przyłączenia dla wnioskodawcy zaliczanego do grupy przyłączeniowej A i grupy przyłączeniowej B podgrupa II powinien zawierać dane i informacje, o których mowa w ust. 1, oraz:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przewidywanej ilości paliwa gazowego dostarczanego do sieci lub z niej odbieranego w roku, w którym ma nastąpić przyłączenie do sieci, oraz w dwóch kolejnych latach;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wymaganego maksymalnego i minimalnego ciśnienia paliwa gazowego w miejscu jego dostarczania lub odbioru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "minimalnego i maksymalnego godzinowego zapotrzebowania na paliwa gazowe;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rodzaju paliwa gazowego dostarczanego do systemu gazowego oraz prognozy zmienności jego składu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "charakterystyki pracy oraz pojemności czynnej instalacji magazynowej, w przypadku wnioskodawców będących przedsiębiorstwami energetycznymi zajmującymi się magazynowaniem paliw gazowych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sezonowej charakterystyki dostaw do sieci gazu z instalacji skroplonego gazu ziemnego, w przypadku wnioskodawców będących przedsiębiorstwami energetycznymi zajmującymi się skraplaniem gazu ziemnego lub regazyfikacją skroplonego gazu ziemnego."
+            }
+          ],
+          "text": "Wniosek o określenie warunków przyłączenia dla wnioskodawcy zaliczanego do grupy przyłączeniowej C powinien zawierać dane i informacje, o których mowa w ust. 1, oraz określenie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oświadczenie wnioskodawcy o posiadaniu tytułu prawnego do korzystania z obiektu, w którym będą używane przyłączane urządzenia, instalacje lub sieci;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "plan zabudowy lub szkic sytuacyjny określający usytuowanie obiektu, w którym będą używane przyłączane urządzenia, instalacje lub sieci, względem istniejącej sieci, usytuowanie sąsiednich obiektów oraz propozycję lokalizacji punktu wyjścia z systemu gazowego – w przypadku gdy wnioski te nie dotyczą przyłączenia urządzeń, instalacji lub sieci w istniejącym punkcie wejścia do systemu gazowego lub w istniejącym punkcie wyjścia z systemu gazowego."
+            }
+          ],
+          "text": "Do wniosków, o których mowa w ust. 1 i 2, należy dołączyć:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Do wniosków, o których mowa w ust. 3, które nie dotyczą przyłączenia urządzeń, instalacji lub sieci w istniejącym punkcie wejścia do systemu gazowego lub w istniejącym punkcie wyjścia z systemu gazowego, należy dołączyć projekt zagospodarowania działki lub terenu sporządzony na kopii aktualnej mapy zasadniczej lub na mapie jednostkowej przyjętej do państwowego zasobu geodezyjnego i kartograficznego, z zaznaczonymi przyłączanymi urządzeniami, instalacjami lub sieciami.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Jeżeli wniosek, o którym mowa w ust. 2, dotyczy przyłączenia do sieci dystrybucyjnej o maksymalnym ciśnieniu roboczym (MOP) wyższym niż 0,5 MPa, należy do niego dołączyć uzasadnienie w zakresie wymaganego przez wnioskodawcę ciśnienia roboczego oraz specyfikację techniczną przyłączanych instalacji lub urządzeń.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci oraz warunki przyłączania do sieci"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bf9c62f286f61fc54505c4ac27b6f240ab3ffead91ed01eb2219a6bd1f113ec7",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "miejsce przyłączenia urządzeń, instalacji lub sieci oraz ich parametry techniczne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zakres niezbędnych zmian w sieci związanych z przyłączeniem do sieci gazowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "parametry techniczne przyłącza do sieci gazowej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "minimalne i maksymalne ciśnienie dostarczania i odbioru paliwa gazowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wymagania dotyczące układu pomiarowo-rozliczeniowego oraz miejsca jego zainstalowania;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "moc przyłączeniową;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "charakterystykę dostarczania i odbioru paliwa gazowego, w tym przewidywane minimalne i maksymalne godzinowe, dobowe oraz roczne ilości jego dostarczania i odbioru, o ile ich określenie było wymagane we wniosku o określenie warunków przyłączenia, z zastrzeżeniem że dla wnioskodawcy zaliczanego do grupy przyłączeniowej C wytwarzającego biometan charakterystykę tę określa się na podstawie danych historycznych i bieżących;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "miejsce rozgraniczenia własności sieci przedsiębiorstwa energetycznego i instalacji podmiotu przyłączanego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wymagania dotyczące wyposażenia stacji gazowej lub układu pomiarowo-rozliczeniowego , rodzaju tego układu, a także telemetrii oraz ochrony przeciwkorozyjnej."
+            }
+          ],
+          "text": "Warunki przyłączenia określają w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Warunki przyłączenia wydawane wnioskodawcy zaliczanemu do grupy przyłączeniowej B podgrupy I nie zawierają informacji, o których mowa w ust. 1 pkt 2, 7 i 9.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci oraz warunki przyłączania do sieci"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "aa184f2f053f8159008fe9eaa3e7c405299d8ea432c294ac14db61519afb4c9d",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "30 dni od dnia złożenia kompletnego wniosku przez wnioskodawcę zaliczanego do grupy przyłączeniowej B podgrupy I;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "60 dni od dnia złożenia kompletnego wniosku przez wnioskodawcę zaliczanego do grupy przyłączeniowej A lub grupy przyłączeniowej B podgrupy II;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "90 dni od dnia złożenia kompletnego wniosku przez wnioskodawcę zaliczanego do grupy przyłączeniowej C."
+            }
+          ],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych wydaje warunki przyłączenia w terminie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy wydanie warunków przyłączenia jest uzależnione od uzyskania warunków przyłączenia od innego przedsiębiorstwa energetycznego, terminy, o których mowa w ust. 1, przedłuża się o okres niezbędny do uzyskania tych warunków od innego przedsiębiorstwa energetycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne, o którym mowa w ust. 1, informuje niezwłocznie wnioskodawcę o konieczności uzyskania warunków przyłączenia od innego przedsiębiorstwa energetycznego i terminie ich wydania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne informuje niezwłocznie wnioskodawcę o innym terminie wydania warunków przyłączenia, w przypadku gdy z istotnych powodów nie może być dotrzymany termin, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku wniosków o określenie warunków przyłączenia do sieci gazowej dla obszarów lub miejscowości niezgazyfikowanych, dla których przedsiębiorstwo energetyczne przygotowuje szczegółową koncepcję gazyfikacji, nie stosuje się przepisu ust. 1, pod warunkiem poinformowania wnioskodawcy przez to przedsiębiorstwo, w terminie 14 dni od dnia złożenia wniosku, o innym terminie wydania warunków przyłączenia wraz z uzasadnieniem wskazania tego terminu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci oraz warunki przyłączania do sieci"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "fdfbaa76efd6399b55ce0da8fbcf65797e88a971a715740eccd088e059c15af4",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku odmowy wydania warunków przyłączenia z powodu braku warunków technicznych lub ekonomicznych, o których mowa w art. 7 ust. 1 ustawy, przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych informuje niezwłocznie wnioskodawcę o odmowie ich wydania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Na żądanie wnioskodawcy, o którym mowa w ust. 1, przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych przedstawia informacje o działaniach, jakie muszą być podjęte w zakresie rozbudowy sieci, aby nastąpiło przyłączenie do sieci.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci oraz warunki przyłączania do sieci"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e5d9f3d1df1ba7985227384183b51264ccaa82e504a8464fb816ca558e2d4603",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych, na wniosek podmiotu, który nie posiada tytułu prawnego do korzystania z obiektu, w którym będą używane przyłączane urządzenia, instalacje i sieci, informuje go o możliwości przyłączenia do sieci.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informacja, o której mowa w ust. 1, jest wydawana w terminie, o którym mowa w § 9 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Kryteria podziału na grupy podmiotów ubiegających się o przyłączenie do sieci oraz warunki przyłączania do sieci"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "23ff235b4548c79c743c3c0ea7c7cde3a213c74d5bcca92dfe8e8dbe4b23f837",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób prowadzenia obrotu paliwami gazowymi"
+      ],
+      "text": "Przedsiębiorstwo energetyczne prowadzi obrót paliwami gazowymi na warunkach określonych w ustawie, koncesji, taryfie i umowie sprzedaży paliwa gazowego lub umowie kompleksowej."
+    },
+    {
+      "content_hash": "40075b59398977245025736e99cda34a79458deccf884bad844908f17e370ab8",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu realizacji umów sprzedaży paliwa gazowego oraz umów kompleksowych odbiorcy składają nominacje do przedsiębiorstwa energetycznego zajmującego się obrotem paliwami gazowymi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisu ust. 1 nie stosuje się do odbiorców końcowych zaliczanych do grupy przyłączeniowej B podgrupy I.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób prowadzenia obrotu paliwami gazowymi"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "20412813cd7cde7ae750d6fefd40cde9d6a132482c2f2a9b9c0393834b35619d",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odbiorca końcowy zawiera umowę sprzedaży z nowym sprzedawcą;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odbiorca końcowy wypowiada umowę sprzedaży dotychczasowemu sprzedawcy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nowy sprzedawca informuje dotychczasowego sprzedawcę i przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych o dniu rozpoczęcia przez niego sprzedaży paliw gazowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych dokonuje odczytu wskazań układu pomiarowo-rozliczeniowego w celu dokonania rozliczeń odbiorcy końcowego z dotychczasowym sprzedawcą;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych niezwłocznie przekazuje dane pomiarowe dotychczasowemu i nowemu sprzedawcy."
+            }
+          ],
+          "text": "W przypadku zmiany sprzedawcy przez odbiorcę końcowego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Odczytu, o którym mowa w ust. 1 pkt 4, dokonuje się nie później niż w ciągu 5 dni roboczych od ostatniego dnia obowiązywania umowy sprzedaży zawartej z dotychczasowym sprzedawcą. W przypadku braku możliwości dokonania tego odczytu przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych dokonuje oszacowania ilości sprzedanego paliwa gazowego według stanu na ostatni dzień obowiązywania umowy sprzedaży zawartej z dotychczasowym sprzedawcą.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych udostępnia procedurę zmiany sprzedawcy w swojej siedzibie i publikuje ją na swojej stronie internetowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób prowadzenia obrotu paliwami gazowymi"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "402f2b46a545bc056c8663f894a1b03d58921d8f8e48a2296ff1e4783065318d",
+      "key": "14a",
+      "label": "§ 14a.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób prowadzenia obrotu paliwami gazowymi"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "ffbbc49a9b2d902f5182b79eb3dc58662e342c8ab82e7058e2433eddd7b0e658",
+      "key": "14b",
+      "label": "§ 14b.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Sposób prowadzenia obrotu paliwami gazowymi"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "37de09d66d873b99061a966a2029eef8ef18cb52fbf0b80df0973fdc48a0a1f0",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych świadczy usługi przesyłania lub dystrybucji paliw gazowych na warunkach określonych w koncesji, taryfie, umowie o świadczenie usług przesyłania lub dystrybucji paliw gazowych oraz w instrukcji."
+    },
+    {
+      "content_hash": "6e1acdbca4b5437321b36293a29c2b42f9a68ca55cd308e309b445dfa83c46cc",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w sposób ciągły, w tym ciągły warunkowy, o ile w umowie o świadczenie usług przesyłania lub dystrybucji paliw gazowych strony nie postanowiły, że usługa ta może być świadczona w sposób przerywany, w tym przerywany warunkowy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z zapewnieniem parametrów jakościowych, o których mowa w § 38."
+            }
+          ],
+          "text": "Świadczenie usług przesyłania lub dystrybucji paliw gazowych odbywa się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w sposób przerywany;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z zapewnieniem parametrów jakościowych, o których mowa w § 38 ust. 1."
+            }
+          ],
+          "text": "Świadczenie usług dystrybucji paliw gazowych z wykorzystaniem infrastruktury, o której mowa w art. 28 ust. 2 ustawy z dnia 20 maja 2021 r. o zmianie ustawy – Prawo energetyczne oraz niektórych innych ustaw (Dz. U. poz. 1093, z późn. zm. ), która jest zasilana wyłącznie z kopalni, której charakterystyka pracy nie zapewnia ciągłości dostaw paliw gazowych, a przyłączenie do alternatywnego źródła zasilania zapewniającego ciągłość dostaw paliw gazowych nie jest technicznie możliwe lub ekonomicznie uzasadnione, odbywa się:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "080106a786fee3852a63eb5ff2506b0ef233df48ce5a5021a9e392469a6094c7",
+      "key": "16a",
+      "label": "§ 16a.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sprzedawcy – między punktem wejścia do systemu przesyłowego gazowego lub wirtualnym punktem wejścia do systemu przesyłowego gazowego a punktem wirtualnym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odbiorcy – między punktem wirtualnym a punktem wyjścia z systemu przesyłowego gazowego lub wirtualnym punktem wyjścia z systemu przesyłowego gazowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "W przypadku gdy obrót paliwami gazowymi będzie prowadzony w punkcie wirtualnym, przedsiębiorstwo energetyczne zajmujące się przesyłaniem paliw gazowych świadczy usługę przesyłania na rzecz:"
+    },
+    {
+      "content_hash": "304623d03349684985915d60e21b8a4b91a0beb81d2d60807f2037f66555dce9",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "instaluje na własny koszt układ pomiarowo-rozliczeniowy w miejscu określonym w umowie o przyłączenie do sieci – w przypadku odbiorców zaliczanych do grupy przyłączeniowej B podgrupy I;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przez całą dobę przyjmuje od odbiorców zgłoszenia dotyczące awarii lub zakłóceń w dostarczaniu paliw gazowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "niezwłocznie przystępuje do likwidacji występujących w sieci gazowej awarii i usuwania zakłóceń w dostarczaniu paliw gazowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "powiadamia użytkowników systemu gazowego o przewidywanym terminie wznowienia dostarczania paliw gazowych, przerwanego z powodu awarii sieci gazowej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "7 dni przed dniem planowanej przerwy w dostarczaniu paliw gazowych dla odbiorców zaliczanych do grupy przyłączeniowej B podgrupy I,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "14 dni przed dniem planowanej przerwy w dostarczaniu paliw gazowych dla pozostałych odbiorców;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "powiadamia użytkowników systemu gazowego o terminach i czasie trwania planowanych przerw w dostarczaniu paliw gazowych w formie ogłoszeń prasowych, internetowych, komunikatów radiowych lub telewizyjnych, w inny sposób zwyczajowo przyjęty na danym terenie lub w drodze indywidualnych zawiadomień, przekazanych na piśmie, telefonicznie bądź za pomocą innego środka telekomunikacji co najmniej na:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "odpłatnie podejmuje stosowne czynności w sieci gazowej w celu umożliwienia bezpiecznego wykonania przez użytkownika systemu gazowego lub inny podmiot prac w obszarze oddziaływania tej sieci."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "Przedsiębiorstwo energetyczne, świadcząc usługę przesyłania lub dystrybucji:"
+    },
+    {
+      "content_hash": "94d7fa43272db8b6e801372ee5db8b84c226679f4f7ad877ca9dd123c1fac83a",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "Użytkownicy systemu przesyłowego lub dystrybucyjnego składają nominacje przedsiębiorstwu energetycznemu zajmującemu się przesyłaniem lub dystrybucją paliw gazowych, z którym zawarli umowę o świadczenie usług przesyłania lub dystrybucji paliw gazowych, na warunkach określonych w instrukcji. Nominacje te podlegają zatwierdzeniu przez przedsiębiorstwo energetyczne."
+    },
+    {
+      "content_hash": "ac983cb6808495f1f9a1e294ead65acbf099591979320e9fe2ab4f8d92b6e3ad",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "Przedsiębiorstwo energetyczne zajmujące się magazynowaniem paliw gazowych, skraplaniem gazu ziemnego lub regazyfikacją skroplonego gazu ziemnego świadczy usługi magazynowania paliw gazowych, skraplania gazu ziemnego lub regazyfikacji skroplonego gazu ziemnego na warunkach określonych w koncesji, taryfie lub umowie o świadczenie usługi magazynowania paliw gazowych, skraplania gazu ziemnego lub regazyfikacji skroplonego gazu ziemnego."
+    },
+    {
+      "content_hash": "1ec2d600a55ceee9e1a03fd58001275acbbaa91bdd8f71f7cca325d7f3582cb0",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "Świadczenie usług magazynowania paliw gazowych, skraplania gazu ziemnego oraz regazyfikacji skroplonego gazu ziemnego odbywa się w sposób ciągły, o ile w umowie o świadczenie usług magazynowania paliw gazowych, skraplania gazu ziemnego lub regazyfikacji skroplonego gazu ziemnego strony nie postanowiły, że usługa ta może być świadczona w sposób przerywany."
+    },
+    {
+      "content_hash": "c2160dbd955cf9bb454d85d2a197c67811ade97e0b586f036dbb11764e7973bf",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "niezwłocznie przystępuje do likwidacji awarii i usuwania zakłóceń w pracy instalacji magazynowej lub instalacji skroplonego gazu ziemnego, lub instalacji regazyfikacji skroplonego gazu ziemnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "powiadamia użytkowników systemu gazowego o przewidywanym terminie likwidacji awarii i usunięcia zakłóceń w pracy instalacji magazynowej lub instalacji skroplonego gazu ziemnego, lub instalacji regazyfikacji skroplonego gazu ziemnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "powiadamia użytkowników systemu gazowego o terminach i czasie trwania planowanych przerw w pracy instalacji magazynowej lub instalacji skroplonego gazu ziemnego, lub instalacji regazyfikacji skroplonego gazu ziemnego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "odpłatnie podejmuje stosowne czynności w instalacji magazynowej lub w instalacji skroplonego gazu ziemnego, lub w instalacji regazyfikacji skroplonego gazu ziemnego w celu umożliwienia bezpiecznego wykonania przez użytkownika systemu gazowego lub inny podmiot prac w obszarze oddziaływania tej instalacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "Przedsiębiorstwo energetyczne świadczące usługę magazynowania paliw gazowych, skraplania gazu ziemnego lub regazyfikacji skroplonego gazu ziemnego:"
+    },
+    {
+      "content_hash": "6b7f370b0c5ffa08f2aaff7745c5c8a303347ebb8c24efd9d89464482baf3683",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "Realizacja umów przesyłowych lub dystrybucyjnych, o ile strony nie uzgodniły inaczej, ruch sieciowy i eksploatacja sieci gazowej odbywają się zgodnie z instrukcją, opracowaną i udostępnioną przez właściwego operatora."
+    },
+    {
+      "content_hash": "eaeb766a8954c533095660073070410790db88d483e15796c968f717fd29b275",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "Operator systemu gazowego zapewnia dostęp do połączeń międzysystemowych, w zakresie posiadanych zdolności przesyłowych lub dystrybucyjnych, na warunkach uzgodnionych z operatorami systemów gazowych krajów sąsiadujących z terytorium Rzeczypospolitej Polskiej, z wykorzystaniem mechanizmu udostępniania zdolności przesyłowych spełniającego wymagania niedyskryminacji i przejrzystości, przy uwzględnieniu przepisów rozporządzenia Komisji (UE) 2017/459 z dnia 16 marca 2017 r. ustanawiającego kodeks sieci dotyczący mechanizmów alokacji zdolności w systemach przesyłowych gazu i uchylającego rozporządzenie (UE) nr 984/2013 (Dz. Urz. UE L 72 z 17.03.2017, str. 1)."
+    },
+    {
+      "content_hash": "f519d54e72ac41aa929d300ea2eec319299ca3ecfb71af191109c39ca5831e9f",
+      "key": "23a",
+      "label": "§ 23a.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Warunki świadczenia usług przesyłania, dystrybucji, magazynowania paliw gazowych i skraplania gazu ziemnego, prowadzenia ruchu sieciowego i eksploatacji sieci oraz korzystania z systemu gazowego i połączeń międzysystemowych"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "f089d81c74c18bad03e0269617c84bb050afe65386750a273ac57f3b5e01262f",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Zakres, warunki i sposób bilansowania systemu gazowego i prowadzenia z użytkownikami tego systemu rozliczeń wynikających z niezbilansowania paliw gazowych dostarczonych i pobranych z systemu"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "68371424f15531e1a8b8f2215b0a35c21c624b858d91f8da226efe15dac33b95",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Zakres, warunki i sposób bilansowania systemu gazowego i prowadzenia z użytkownikami tego systemu rozliczeń wynikających z niezbilansowania paliw gazowych dostarczonych i pobranych z systemu"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "5e261fab30c02fb7cf02e7d32ed733ecb76114c559c2486142672319330882b1",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Zakres, warunki i sposób bilansowania systemu gazowego i prowadzenia z użytkownikami tego systemu rozliczeń wynikających z niezbilansowania paliw gazowych dostarczonych i pobranych z systemu"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "48140b77a6c4d235ab5c949c91ab408d44ae22af0120896fa88a4c6f9d5d461a",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Zakres, warunki i sposób bilansowania systemu gazowego i prowadzenia z użytkownikami tego systemu rozliczeń wynikających z niezbilansowania paliw gazowych dostarczonych i pobranych z systemu"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "378e7a114a2aba6fd7aad3391bbab69eecbc60e7d1f0c12c9cf272d3f0bd2a49",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Operator systemu dystrybucyjnego gazowego bilansuje system gazowy w taki sposób, aby ilość paliwa gazowego dostarczonego przez operatora do punktów wyjścia z systemu dystrybucyjnego gazowego odpowiadała ilości paliwa gazowego dostarczonego przez użytkowników systemu dystrybucyjnego gazowego do punktów wejścia do tego systemu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Operator systemu dystrybucyjnego gazowego, w celu zapewnienia bilansowania systemu dystrybucyjnego, może nabyć paliwo gazowe na potrzeby bilansowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku niezbilansowania ilości paliwa gazowego dostarczanego i pobranego z systemu gazowego operator systemu dystrybucyjnego gazowego podejmuje działania mające na celu stabilizację pracy tego systemu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Zakres, warunki i sposób bilansowania systemu gazowego i prowadzenia z użytkownikami tego systemu rozliczeń wynikających z niezbilansowania paliw gazowych dostarczonych i pobranych z systemu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "86e4281d5c6fed82f4a9c3cdb22546f913e83368901288f12aa4cfee9873cff2",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapobiega powstawaniu ograniczeń w systemie przesyłowym lub dystrybucyjnym gazowym lub w systemie magazynowym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "eliminuje ograniczenia przepustowości technicznej, rozbudowując zdolności przesyłowe, dystrybucyjne i pojemności magazynowe oraz modernizując sieci gazowe lub instalacje;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "likwiduje awarie oraz steruje ruchem systemu przesyłowego lub dystrybucyjnego gazowego lub instalacji magazynowej."
+            }
+          ],
+          "text": "Operator systemu przesyłowego lub dystrybucyjnego gazowego oraz operator systemu magazynowego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W sytuacji wystąpienia ograniczeń w systemie magazynowym operator systemu magazynowego w pierwszej kolejności oferuje pojemności magazynowe podmiotom zobowiązanym do utrzymywania zapasów obowiązkowych gazu ziemnego zgodnie z przepisami ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym (Dz. U. z 2024 r. poz. 1281 oraz z 2025 r. poz. 1168 i 1303).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Zakres, warunki i sposób zarządzania ograniczeniami w systemie gazowym"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3e09a4bd2db6a7b390b84b2c0ddb3ea20a3cc4a86dbeab5bd921bd00cb65b3c2",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "co najmniej minimalne ciśnienie paliwa gazowego określone w umowie o świadczenie usług przesyłania lub dystrybucji w punkcie wyjścia z systemu gazowego, umożliwiające właściwą pracę tego systemu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dotrzymanie parametrów jakościowych paliw gazowych, o których mowa w § 38 – o ile użytkownik systemu gazowego zapewnił w punkcie wejścia do systemu gazowego minimalne ciśnienie oraz parametry jakościowe paliwa gazowego;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapewnia:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kontroluje parametry jakościowe paliwa gazowego, ciśnienie tego paliwa i wielkość strumienia, w wyznaczonych punktach, oraz dostosowuje konfigurację pracy systemu gazowego w celu zapewnienia bezpieczeństwa jego funkcjonowania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Zakres, warunki i sposób zarządzania ograniczeniami w systemie gazowym"
+      ],
+      "text": "Operator systemu przesyłowego lub dystrybucyjnego gazowego w szczególności:"
+    },
+    {
+      "content_hash": "2ac62bb81d59746a4bb70717e34f370af1a8c5150dff2f626f32a08dabf1ef31",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Zakres, warunki i sposób zarządzania ograniczeniami w systemie gazowym"
+      ],
+      "text": "Użytkownik systemu gazowego, który zawarł z przedsiębiorstwem energetycznym zajmującym się przesyłaniem lub dystrybucją paliw gazowych umowę o przesyłanie lub dystrybucję paliwa gazowego, dostarcza do punktu wejścia do systemu gazowego paliwo gazowe o co najmniej minimalnym ciśnieniu określonym w umowie o świadczenie usług przesyłania lub dystrybucji paliw gazowych oraz o parametrach jakościowych, o których mowa w § 38."
+    },
+    {
+      "content_hash": "c10bd3c5c3deb7bf6289b821229879e8d9d78cbb1f0f19be390dcc3e96573f95",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli użytkownik systemu dystrybucyjnego gazowego wykorzystuje miesięcznie mniej niż 80 % przepustowości zarezerwowanej systemu gazowego przez 6 kolejnych miesięcy, w tym w okresie od grudnia do marca roku następnego, operator systemu dystrybucyjnego gazowego może odebrać prawo do niewykorzystywanej przez niego przepustowości pod warunkiem poinformowania użytkownika systemu dystrybucyjnego gazowego o takim zamiarze przynajmniej na 2 tygodnie przed odebraniem prawa do niewykorzystanej przez niego przepustowości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Operator systemu dystrybucyjnego gazowego oferuje uzyskaną przepustowość, o której mowa w ust. 1, w pierwszej kolejności tym użytkownikom systemu gazowego, których zapotrzebowanie nie zostało zrealizowane z powodu ograniczonej przepustowości technicznej systemu gazowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Zakres, warunki i sposób zarządzania ograniczeniami w systemie gazowym"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4223b2d8c12fb345e7c0c139214c69f8d8e715a0ec9b408839bdfcd92fc7a36c",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Warunki współpracy między operatorami systemów gazowych, w tym z innymi przedsiębiorstwami energetycznymi, w zakresie prowadzenia ruchu sieciowego oraz postępowania w sytuacjach awaryjnych"
+      ],
+      "text": "Przedsiębiorstwa energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych, magazynowaniem paliw gazowych, skraplaniem gazu ziemnego lub regazyfikacją skroplonego gazu ziemnego oraz sprzedawcy paliw gazowych współpracują ze sobą w zakresie niezbędnym dla stabilnego i ciągłego funkcjonowania systemu gazowego oraz zapewnienia parametrów jakościowych paliw gazowych, o których mowa w § 38."
+    },
+    {
+      "content_hash": "d9324c87846e26dcd628cfa45dc31463c77ef1693b24178d1b2a188c8945e06c",
+      "key": "33a",
+      "label": "§ 33a.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Warunki współpracy między operatorami systemów gazowych, w tym z innymi przedsiębiorstwami energetycznymi, w zakresie prowadzenia ruchu sieciowego oraz postępowania w sytuacjach awaryjnych"
+      ],
+      "text": "W celu zapewnienia stabilnego i ciągłego funkcjonowania systemu gazowego w ramach współpracy, o której mowa w § 33, przedsiębiorstwa energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych mogą, po wzajemnym uzgodnieniu, łączyć w grupy punktów międzysystemowe fizyczne punkty łączące systemy gazowe, pod warunkiem że fizyczne punkty należące do danej grupy są połączone hydraulicznie po stronie operatora systemu dystrybucyjnego gazowego w sposób zapewniający wzajemną całkowitą lub częściową zastępowalność międzysystemowych fizycznych punktów wyjścia wchodzących w skład danej grupy punktów."
+    },
+    {
+      "content_hash": "2ab00911f7ecaf142b866ff865127ceed9a60c2d1fd8a511d3fdb64b7e90ed7f",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "prowadzenia ruchu sieciowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "funkcjonowania sieci przesyłowej i dystrybucyjnej gazowej oraz planowania i prowadzenia ruchu tych sieci;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "planowania technicznych możliwości pokrycia zapotrzebowania na paliwa gazowe;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zapobiegania i usuwania awarii lub zagrożeń bezpiecznego funkcjonowania sieci gazowych oraz odtwarzania sieci uszkodzonych w wyniku awarii;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "planowania rozwoju sieci gazowych oraz sporządzania planów rozwoju, o których mowa w art. 16 ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sposobu i zakresu przekazywania danych dotyczących funkcjonowania sieci gazowych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "(uchylony);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "informacji dotyczących ilości paliwa gazowego, które są przekazywane pomiędzy systemem przesyłowym a dystrybucyjnym na rzecz poszczególnych użytkowników systemu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wyników pomiarów ilości i jakości paliwa gazowego."
+                }
+              ],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "procedur przekazywania:"
+            }
+          ],
+          "text": "Operator systemu przesyłowego gazowego współpracuje z operatorami systemów dystrybucyjnych gazowych oraz innymi przedsiębiorstwami energetycznymi zajmującymi się przesyłaniem lub dystrybucją paliw gazowych w zakresie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pracy sieci przesyłowej, dystrybucyjnej, instalacji magazynowej lub instalacji skroplonego gazu ziemnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapobiegania i usuwania awarii lub zagrożeń bezpiecznego funkcjonowania sieci gazowych lub instalacji oraz odtworzenia tych sieci lub instalacji uszkodzonych w wyniku awarii;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "planowania rozwoju sieci gazowych lub instalacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakresu i sposobu przekazywania danych o sieciach gazowych lub instalacjach oraz zakresie tych danych."
+            }
+          ],
+          "text": "Przedsiębiorstwa energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych współpracują z przedsiębiorstwami energetycznymi zajmującymi się magazynowaniem paliw gazowych lub skraplaniem, lub regazyfikacją skroplonego gazu ziemnego w zakresie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "planowania rozwoju sieci gazowych lub instalacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "planowania technicznych możliwości pokrycia zapotrzebowania na paliwa gazowe;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przedsięwzięć racjonalizujących zużycie paliw gazowych."
+            }
+          ],
+          "text": "Przedsiębiorstwa energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych, magazynowaniem paliw gazowych lub skraplaniem, lub regazyfikacją skroplonego gazu ziemnego współpracują z przedsiębiorcami energetycznymi zajmującymi się obrotem paliwami gazowymi w zakresie:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Warunki współpracy między operatorami systemów gazowych, w tym z innymi przedsiębiorstwami energetycznymi, w zakresie prowadzenia ruchu sieciowego oraz postępowania w sytuacjach awaryjnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c59c8d843b073de71cabe01be1d4155b213c8b2807f568242ff6b05131d44dc0",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Warunki współpracy między operatorami systemów gazowych, w tym z innymi przedsiębiorstwami energetycznymi, w zakresie prowadzenia ruchu sieciowego oraz postępowania w sytuacjach awaryjnych"
+      ],
+      "text": "Operatorzy systemów gazowych oraz przedsiębiorstwa energetyczne współpracują ze sobą w zakresie koordynacji rozwoju systemu gazowego, w szczególności przekazując aktualizowane, nie rzadziej niż raz w roku, informacje dotyczące planowanych inwestycji oraz prognoz zapotrzebowania na paliwa gazowe."
+    },
+    {
+      "content_hash": "43508a581800070cb82d0096fe0b7e9cd7f160ff418c33056cfce11d92597611",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Warunki współpracy między operatorami systemów gazowych, w tym z innymi przedsiębiorstwami energetycznymi, w zakresie prowadzenia ruchu sieciowego oraz postępowania w sytuacjach awaryjnych"
+      ],
+      "text": "Zakres oraz harmonogram remontów i prac eksploatacyjnych urządzeń, instalacji i sieci mających wpływ na ruch i eksploatację sieci, do której są przyłączone, wymagają uzgodnienia z przedsiębiorstwem energetycznym eksploatującym tę sieć."
+    },
+    {
+      "content_hash": "03b68619593a3e3093bfc0c52009e79cc17ecf06cce15a05aa5d511bbdc574e9",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Warunki współpracy między operatorami systemów gazowych, w tym z innymi przedsiębiorstwami energetycznymi, w zakresie prowadzenia ruchu sieciowego oraz postępowania w sytuacjach awaryjnych"
+      ],
+      "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych powiadamia przedsiębiorstwa energetyczne zarządzające systemami gazowymi współpracującymi o wystąpieniu awarii mogącej mieć wpływ na prace ich urządzeń, instalacji lub sieci, a w szczególności o przewidywanym czasie jej trwania i o jej zakresie."
+    },
+    {
+      "content_hash": "775d049f061b374ab7a1c507f49060cdf3aee285f50cf75c46309b08c5e6b810",
+      "key": "37a",
+      "label": "§ 37a.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Operator systemu przesyłowego gazowego w celu zapewnienia bezpieczeństwa, stabilności i integralności systemu przesyłowego gazowego oraz w celu bezpiecznej eksploatacji sieci przesyłowej korzysta z pojemności instalacji magazynowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się magazynowaniem paliw gazowych udostępnia operatorowi systemu przesyłowego gazowego część pojemności czynnej instalacji magazynowej oraz moc zatłaczania i odbioru, która jest niezbędna do realizacji zadań operatora systemu przesyłowego gazowego, na warunkach określonych w umowie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Operator systemu przesyłowego gazowego do dnia 15 października każdego roku informuje przedsiębiorstwo energetyczne zajmujące się magazynowaniem paliw gazowych o niezbędnej do realizacji jego zadań pojemności czynnej instalacji magazynowych, mocy odbioru i mocy ich napełniania na rok następny.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Warunki współpracy między operatorami systemów gazowych, w tym z innymi przedsiębiorstwami energetycznymi, w zakresie prowadzenia ruchu sieciowego oraz postępowania w sytuacjach awaryjnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a02cac6ef826a7488fb9521118532d56014124945c745692ee6ddf19f57a7cb6",
+      "key": "38",
+      "label": "§ 38.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawartość siarkowodoru nie powinna przekraczać 7,0 mg/m ;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartość siarki merkaptanowej nie powinna przekraczać 16,0 mg/m ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartość siarki całkowitej nie powinna przekraczać 40,0 mg/m ;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zawartość par rtęci nie powinna przekraczać 30,0 µg/m ;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "od dnia 1 kwietnia do dnia 30 września nie więcej niż +3,7 °C,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "od dnia 1 października do dnia 31 marca nie więcej niż –5 °C;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "temperatura punktu rosy wody przy ciśnieniu 5,5 MPa powinna wynosić:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "34,0 MJ/m – dla paliw gazowych przesyłanych sieciami gazu ziemnego wysokometanowego grupy E o wartości liczby Wobbego z zakresu od 45,0 MJ/m włącznie do 56,9 MJ/m ,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "30,0 MJ/m – dla paliw gazowych przesyłanych sieciami gazu ziemnego zaazotowanego podgrupy Lw o wartości liczby Wobbego z zakresu od 37,5 MJ/m włącznie do 45,0 MJ/m ,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "26,0 MJ/m – dla paliw gazowych przesyłanych sieciami gazu ziemnego zaazotowanego podgrupy Ls o wartości liczby Wobbego z zakresu od 32,5 MJ/m włącznie do 37,5 MJ/m ,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "22,0 MJ/m – dla paliw gazowych przesyłanych sieciami gazu ziemnego zaazotowanego podgrupy Ln o wartości liczby Wobbego z zakresu od 27,0 MJ/m włącznie do 32,5 MJ/m ,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "18,0 MJ/m – dla paliw gazowych przesyłanych sieciami gazu ziemnego zaazotowanego podgrupy Lm o wartości liczby Wobbego z zakresu od 23,0 MJ/m włącznie do 27,0 MJ/m ;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "ciepło spalania powinno wynosić nie mniej niż:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "temperatura punktu rosy wody w obszarze sieci gazowej, do której następuje wprowadzenie paliwa gazowego, wynosi więcej niż –8 °C,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "paliwo to będzie stanowiło źródło zasilania instalacji magazynowej – dla których zawartość tlenu w paliwach gazowych nie powinna przekraczać 0,2 % [mol/mol];"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zawartość tlenu nie powinna przekraczać 0,5 % [mol/mol], z wyjątkiem paliw gazowych wprowadzanych do sieci, w których:"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zawartość ditlenku węgla nie powinna przekraczać 3,0 % [mol/mol];"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zawartość pyłu o średnicy cząstek większej niż 10 µm nie powinna przekraczać 1,0 mg/m ;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "zawartość siloksanów całkowitych nie powinna przekraczać 0,3 mg/m w przeliczeniu na krzem;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "gęstość względna powinna wynosić nie mniej niż 0,555 i nie więcej niż 0,700;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "zawartość wodoru nie powinna przekraczać 0,0 % [mol/mol];"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "zawartość tlenku węgla nie powinna przekraczać 0,1 % [mol/mol];"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "zawartość związków chloru (jako chlor całkowity) nie powinna przekraczać 1,0 mg/m ;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "zawartość związków fluoru (jako fluor całkowity) nie powinna przekraczać 10,0 mg/m ;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "zawartość amoniaku nie powinna przekraczać 2,0 mg/m ."
+            }
+          ],
+          "text": "Ustala się następujące parametry jakościowe paliw gazowych przesyłanych sieciami przesyłowymi i dystrybucyjnymi gazowymi:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1a",
+          "label": "1a.",
+          "points": [],
+          "text": "Dopuszcza się zawartość wodoru w paliwach gazowych inną niż określona w ust. 1 pkt 12, ale nie wyższą niż 10 % [mol/mol], w przypadku gdy urządzenia układu pomiarowo-rozliczeniowego, instalacje i sieci są dostosowane do przesyłania paliw gazowych o wyższej zawartości wodoru w sposób zapewniający bezpieczeństwo urządzeń odbiorców końcowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1b",
+          "label": "1b.",
+          "points": [],
+          "text": "Parametry jakościowe, o których mowa w ust. 1 pkt 1–3, paliw gazowych przesyłanych sieciami przesyłowymi i dystrybucyjnymi gazowymi określa się przed procesem nawonienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1c",
+          "label": "1c.",
+          "points": [],
+          "text": "Dopuszcza się możliwość przekroczenia parametrów jakościowych określonych w ust. 1 w zakresie wynikającym z dopuszczalnego błędu pomiaru urządzenia układu pomiarowo-rozliczeniowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Liczbę Wobbego, o której mowa w ust. 1, określa się jako stosunek ciepła spalania odniesionego do jednostki objętości paliwa gazowego do pierwiastka kwadratowego jego gęstości względnej, w tych samych warunkach odniesienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "1,0 % (V/V) – dla paliw gazowych przesyłanych sieciami gazu ziemnego wysokometanowego grupy E;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "1,2 % (V/V) – dla paliw gazowych przesyłanych sieciami gazu ziemnego zaazotowanego podgrupy Lw;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "1,3 % (V/V) – dla paliw gazowych przesyłanych sieciami gazu ziemnego zaazotowanego podgrupy Ls;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "1,5 % (V/V) – dla paliw gazowych przesyłanych sieciami gazu ziemnego zaazotowanego podgrupy Ln i Lm."
+            }
+          ],
+          "text": "Przedsiębiorstwa energetyczne zajmujące się dystrybucją paliw gazowych dostarczają do odbiorców przyłączonych do sieci dystrybucyjnej o ciśnieniu roboczym (MOP) nie wyższym niż 0,5 MPa paliwa gazowe spełniające parametry jakościowe w zakresie intensywności zapachu, który powinien być wyraźnie wyczuwalny, gdy stężenie paliw gazowych w powietrzu osiągnie wartość:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3a",
+          "label": "3a.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych, w przypadku wprowadzania paliw gazowych do sieci gazowych o ciśnieniu roboczym (MOP) nie wyższym niż 0,5 MPa może przyjąć metodologię określania ciepła spalania paliw gazowych dla wyznaczonych obszarów jako średnią ważoną wartości ciepła spalania paliw gazowych dla wszystkich źródeł zasilających dany obszar.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ciśnienie – 101,325 kPa,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "temperatura – 298,15 K (25 °C);"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla procesu spalania:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ciśnienie – 101,325 kPa,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "temperatura – 273,15 K (0 °C)."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla objętości:"
+            }
+          ],
+          "text": "Parametry, o których mowa w ust. 1, są określone dla następujących warunków odniesienia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Na żądanie odbiorcy przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych może dostarczać paliwa gazowe o innych parametrach jakościowych niż określone w ust. 1 i 3, pod warunkiem że nie spowoduje to zakłóceń pracy w systemie gazowym oraz pogorszenia warunków dostawy paliwa gazowego do pozostałych odbiorców oraz parametrów jakościowych tego paliwa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5a",
+          "label": "5a.",
+          "points": [],
+          "text": "Jeżeli w przypadku, o którym mowa w § 16 ust. 2, zapewnienie parametrów jakościowych, o których mowa w ust. 1, nie jest technicznie możliwe lub ekonomicznie uzasadnione, przedsiębiorstwo energetyczne zajmujące się dystrybucją paliw gazowych może dostarczać paliwo gazowe o innych parametrach jakościowych niż określone w ust. 1, pod warunkiem że nie spowoduje to zakłóceń pracy w systemie gazowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5b",
+          "label": "5b.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się dystrybucją paliw gazowych informuje odbiorcę paliw gazowych o dostarczaniu paliwa gazowego, o którym mowa w ust. 5a, przed rozpoczęciem dostaw, w terminie umożliwiającym wypowiedzenie przez tego odbiorcę umowy kompleksowej na podstawie art. 28 ust. 9 ustawy z dnia 20 maja 2021 r. o zmianie ustawy – Prawo energetyczne oraz niektórych innych ustaw.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zawartości siarkowodoru, siarki merkaptanowej i siarki całkowitej – co najmniej raz na 30 minut,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "temperatury punktu rosy wody – co najmniej raz na 30 minut,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ciepła spalania i górnej liczby Wobbego – co najmniej raz na 30 minut,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "zawartości par rtęci – niezwłocznie w przypadku powzięcia informacji o możliwości jej wystąpienia, nie rzadziej niż raz w roku,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "zawartości tlenu i ditlenku węgla – co najmniej raz na 30 minut,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "zawartości pyłu o średnicy cząstek większej niż 10 µm – niezwłocznie w przypadku powzięcia informacji o możliwości jego wystąpienia, nie rzadziej niż raz na rok,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "gęstości względnej – co najmniej raz na 30 minut,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "zawartości siloksanów całkowitych, wodoru, tlenku węgla, związków chloru, związków fluoru oraz amoniaku – niezwłocznie w przypadku powzięcia informacji o możliwości ich wystąpienia, nie rzadziej niż raz na 6 miesięcy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wejścia lub wirtualnych punktach wejścia do systemu przesyłowego gazowego w miejscu odbioru paliwa gazowego sprowadzonego na terytorium Rzeczypospolitej Polskiej w ramach nabycia wewnątrzwspólnotowego lub importu, w zakresie:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odazotowania, w zakresie ciepła spalania i górnej liczby Wobbego – co najmniej raz na 30 minut."
+            }
+          ],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem paliw gazowych określa wartości poszczególnych parametrów jakościowych, o których mowa w ust. 1, w punktach:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawartości siarkowodoru, siarki merkaptanowej i siarki całkowitej – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "temperatury punktu rosy wody – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ciepła spalania i górnej liczby Wobbego – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zawartości par rtęci – niezwłocznie w przypadku powzięcia informacji o możliwości jej wystąpienia, nie rzadziej niż raz w roku;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zawartości tlenu i ditlenku węgla – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zawartości pyłu o średnicy cząstek większej niż 10 µm – niezwłocznie w przypadku powzięcia informacji o możliwości jej wystąpienia, nie rzadziej niż raz w roku;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "gęstości względnej – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zawartości siloksanów całkowitych, wodoru, tlenku węgla, związków chloru, związków fluoru oraz amoniaku – niezwłocznie w przypadku powzięcia informacji o możliwości jej wystąpienia, nie rzadziej niż raz na 6 miesięcy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "intensywności zapachu paliw gazowych – co najmniej raz na 2 tygodnie."
+            }
+          ],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się dystrybucją paliw gazowych określa wartości poszczególnych parametrów jakościowych, o których mowa w ust. 1 i 3, w punktach wejścia do sieci dystrybucyjnej gazowej, w których następuje mieszanie strumieni paliwa gazowego, o ile niemożliwe jest przypisanie wartości danej wielkości w danym punkcie na podstawie wartości określonej w innych punktach tej sieci lub sieci przesyłowej gazowej, do której jest ona przyłączona, w zakresie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7a",
+          "label": "7a.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawartości siarkowodoru, siarki merkaptanowej i siarki całkowitej – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "temperatury punktu rosy wody – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ciepła spalania i górnej liczby Wobbego – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zawartości par rtęci – co najmniej raz na rok;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zawartości tlenu i ditlenku węgla – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zawartości pyłu o średnicy cząstek większej niż 10 µm – co najmniej raz na rok;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "gęstości względnej – co najmniej raz na 30 minut;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zawartości siloksanów całkowitych, wodoru, tlenku węgla, związków chloru, związków fluoru oraz amoniaku – co najmniej raz na 6 miesięcy."
+            }
+          ],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się wytwarzaniem biometanu wykonuje badania poszczególnych parametrów jakościowych, o których mowa w ust. 1, w punktach wejścia do systemu przesyłowego i dystrybucyjnego, w zakresie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7b",
+          "label": "7b.",
+          "points": [],
+          "text": "Wyniki pomiarów są przekazywane odpowiednio operatorowi systemu przesyłowego gazowego lub dystrybucyjnego gazowego. W przypadku gdy wynik pomiaru, o którym mowa w ust. 7a, wykaże niespełnienie któregokolwiek z badanych parametrów jakościowych (negatywny wynik), przedsiębiorstwo energetyczne zajmujące się wytwarzaniem biometanu jest obowiązane do niezwłocznego dokonania drugiego pomiaru w celu weryfikacji pierwszego pomiaru. Negatywny wynik drugiego pomiaru powoduje wstrzymanie odbioru paliwa gazowego przez operatora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawartości siarkowodoru, siarki merkaptanowej lub siarki całkowitej – co najmniej raz w miesiącu w przypadku wydobywania gazu ziemnego ze złoża zasiarczonego oraz raz na rok w przypadku wydobywania gazu ziemnego ze złoża niezasiarczonego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartości par rtęci – co najmniej raz na 2 miesiące w przypadku wydobywania gazów ziemnych zawierających związki rtęci w ilości powyżej 30 µg/m oraz raz na rok w przypadku wydobywania gazów ziemnych zawierających związki rtęci w ilości do 30 µg/m ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "temperatury punktu rosy wody – co najmniej raz na dobę;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ciepła spalania i górnej liczby Wobbego – co najmniej raz na dobę."
+            }
+          ],
+          "text": "Przedsiębiorstwo energetyczne wydobywające gaz ziemny w kopalni wykonuje badania poszczególnych parametrów jakościowych, o których mowa w ust. 1, w punktach wejścia do systemu przesyłowego gazowego w miejscu dostarczenia gazu ziemnego z kopalni, w zakresie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawartości siarkowodoru, siarki merkaptanowej i siarki całkowitej – co najmniej raz na rok w okresie odbioru paliw gazowych z magazynu lub co najmniej raz na miesiąc w przypadku, gdy stwierdzi się, że zawartość siarkowodoru w paliwach gazowych opuszczających magazyn jest wyższa niż w paliwach gazowych wprowadzonych do magazynu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "temperatury punktu rosy wody – co najmniej raz na tydzień w okresie odbioru paliw gazowych z magazynu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ciepła spalania i górnej liczby Wobbego – co najmniej raz na dobę."
+            }
+          ],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się magazynowaniem paliw gazowych wykonuje badania poszczególnych parametrów jakościowych, o których mowa w ust. 1, w punktach wejścia do systemu przesyłowego gazowego w miejscu odbioru paliw gazowych z podziemnych magazynów gazu, w zakresie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Przedsiębiorstwa energetyczne, o których mowa w ust. 8 i 9, niezwłocznie przekazują wyniki pomiarów parametrów jakościowych, o których mowa w tych ustępach, przedsiębiorstwu energetycznemu zajmującemu się przesyłaniem paliw gazowych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Parametry jakościowe paliw gazowych, standardy jakościowe obsługi odbiorców oraz sposób załatwiania reklamacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ee524ca602ff240a1353c1530ddf8c53345484eb3455ef3a7000e68219c18d3f",
+      "key": "39",
+      "label": "§ 39.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych dokonuje bieżącej kontroli parametrów jakościowych w sposób umożliwiający prawidłowe rozliczenie użytkowników systemu gazowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy dla paliw gazowych nie zostały zachowane parametry jakościowe, o których mowa w § 38, przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych może odmówić przyjęcia takich paliw w celu ich przesyłania lub dystrybucji, chyba że świadcząc usługę dodatkową, uzyska dla tych paliw parametry jakościowe, o których mowa w § 38.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot wprowadzający biometan do sieci jest odpowiedzialny za zapewnienie parametrów jakościowych wymaganych przez operatora w punkcie wejścia do systemu gazowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Parametry jakościowe paliw gazowych, standardy jakościowe obsługi odbiorców oraz sposób załatwiania reklamacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0bc0f0295f32a46ec72877957876c354847f3700495d4f3084a32b2d1a196950",
+      "key": "40",
+      "label": "§ 40.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych w celu dokonywania rozliczeń paliw gazowych może wyznaczyć obszary rozliczeniowe, w ramach których określi średnią ważoną wartość ciepła spalania paliw gazowych lub w ramach których może wykorzystywać metody obliczeniowe w celu określenia ciepła spalania w poszczególnych punktach systemu gazowego określonych przez operatora tego systemu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomiar ciepła spalania przeprowadza się w punktach systemu gazowego określonych przez operatora tego systemu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych może przyjąć taką metodologię określania ciepła spalania paliw gazowych dla wyznaczonych obszarów, aby wyznaczona średnia wartość ciepła spalania paliw gazowych dla danej doby nie różniła się więcej niż o ±3 % od wartości ciepła spalania paliw gazowych określonej w którymkolwiek punkcie danego obszaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3a",
+          "label": "3a.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się dystrybucją paliw gazowych w przypadku wprowadzania biometanu do sieci w wyznaczonym obszarze rozliczeniowym zapewnia, aby wyznaczona dla tego obszaru średnia wartość ciepła spalania paliw gazowych dla danej doby nie różniła się więcej niż o ±4 % od wartości ciepła spalania paliw gazowych określonej w którymkolwiek punkcie tego obszaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych publikuje na swojej stronie internetowej wyniki pomiarów w punktach, o których mowa w ust. 2, oraz określoną dla danego obszaru rozliczeniowego wartość ciepła spalania paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem paliw gazowych może przyjąć taką metodologię określania ciepła spalania paliw gazowych dla punktów wyjścia, aby wyznaczona średnia wartość ciepła spalania paliw gazowych dla danej doby nie różniła się więcej niż o ±3 % od tej średniej wartości ciepła spalania paliw gazowych zmierzonej w danym punkcie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Parametry jakościowe paliw gazowych, standardy jakościowe obsługi odbiorców oraz sposób załatwiania reklamacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c835ea368d3d193c2b3152550a0b25f9217a63d47797fe783d6d314dc19f636a",
+      "key": "41",
+      "label": "§ 41.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przyjmuje od odbiorców zgłoszenia i reklamacje dotyczące dostarczania paliw gazowych z sieci gazowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rozpatruje wnioski lub reklamacje odbiorców w terminie 14 dni od dnia złożenia wniosku lub zgłoszenia reklamacji, z wyłączeniem spraw określonych w pkt 4, które są rozpatrywane w terminie 14 dni od zakończenia stosownych kontroli i pomiarów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pokrywa koszty badań parametrów jakościowych, o których mowa w § 38, nieodpłatnie udziela informacji dotyczących rozliczeń oraz aktualnych taryf;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "na wniosek odbiorcy, dokonuje sprawdzenia dotrzymania parametrów jakościowych paliw gazowych dostarczanych z sieci gazowej, wykonując odpowiednie pomiary; w przypadku zgodności zmierzonych parametrów ze standardami określonymi w § 38 oraz w umowie koszty sprawdzenia i pomiarów ponosi odbiorca na zasadach określonych w taryfie;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "udziela odbiorcy, z którym ma zawartą umowę, bonifikaty za niedotrzymanie parametrów jakościowych, o których mowa w § 38, w wysokości określonej w taryfie, w terminie 30 dni od dnia ustania zdarzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Parametry jakościowe paliw gazowych, standardy jakościowe obsługi odbiorców oraz sposób załatwiania reklamacji"
+      ],
+      "text": "Przedsiębiorstwo energetyczne w zakresie standardów jakościowych obsługi odbiorców odpowiednio do zakresu prowadzonej działalności:"
+    },
+    {
+      "content_hash": "b96b3834bc461ce6dead083b573a1141384b91768f48cd8fe766a962180a4e6e",
+      "key": "42",
+      "label": "§ 42.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych zapewnia odczyty układów pomiarowo-rozliczeniowych i przekazuje dane niezbędne do dokonania rozliczeń podmiotowi, z którym zawarło umowę o świadczenie usługi przesyłania lub dystrybucji paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne, o którym mowa w ust. 1, umożliwia podmiotowi, z którym ma zawartą umowę o świadczenie usług przesyłania lub dystrybucji, wgląd do wskazań układu pomiarowo-rozliczeniowego oraz dokumentów stanowiących podstawę rozliczeń za dostarczone paliwa gazowe, a także do wyników kontroli prawidłowości wskazań tego układu za okres nie dłuższy niż ostatnie 12 miesięcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych po zakończeniu dostarczania paliw gazowych, a także w razie wymiany układu pomiarowo-rozliczeniowego w trakcie ich dostarczania wydaje podmiotowi, z którym zawarło umowę o świadczenie usługi przesyłania lub dystrybucji, dokument zawierający dane identyfikujące układ pomiarowo-rozliczeniowy oraz udostępnia jego dane pomiarowe na dzień zakończenia dostarczania tych paliw lub demontażu układu pomiarowo-rozliczeniowego .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uczestniczenia w odczycie wskazań układu pomiarowo-rozliczeniowego przed jego demontażem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wglądu do wskazań układu pomiarowo-rozliczeniowego oraz dokumentów stanowiących podstawę rozliczeń za dostarczone paliwa gazowe, a także do wyników kontroli prawidłowości wskazań tego układu będących w posiadaniu przedsiębiorstwa energetycznego zajmującego się obrotem paliwami gazowymi."
+            }
+          ],
+          "text": "Odbiorca ma prawo:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Parametry jakościowe paliw gazowych, standardy jakościowe obsługi odbiorców oraz sposób załatwiania reklamacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "cafe6dd325424cae2458db11c4a9d70c7b2959fc3f2eb122c3e9480d89910751",
+      "key": "43",
+      "label": "§ 43.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Na żądanie odbiorcy przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych dokonuje sprawdzenia prawidłowości działania układu pomiarowo-rozliczeniowego , którego jest właścicielem, nie później niż w ciągu 14 dni od dnia zgłoszenia żądania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Odbiorca, o którym mowa w ust. 1, ma prawo żądać laboratoryjnego sprawdzenia prawidłowości działania układu pomiarowo-rozliczeniowego . Układ pomiarowo-rozliczeniowy powinien zostać przekazany do badania laboratoryjnego w terminie 7 dni od dnia zgłoszenia takiego żądania przez odbiorcę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Badania, o których mowa w ust. 2, przeprowadzane są w laboratorium badawczym posiadającym akredytację jednostki certyfikującej, uzyskaną na zasadach i w trybie określonych w ustawie z dnia 30 sierpnia 2002 r. o systemie oceny zgodności (Dz. U. z 2023 r. poz. 215).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Odbiorca pokrywa koszty sprawdzenia prawidłowości działania układu pomiarowo-rozliczeniowego oraz badania laboratoryjnego wykonanego na jego żądanie tylko w przypadku, gdy nie stwierdzono nieprawidłowości w działaniu elementów układu pomiarowo-rozliczeniowego .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W ciągu 30 dni od dnia otrzymania wyniku badania laboratoryjnego, o którym mowa w ust. 2, odbiorca może zlecić wykonanie dodatkowej ekspertyzy badanego uprzednio układu pomiarowo-rozliczeniowego . Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych umożliwia przeprowadzenie takiej ekspertyzy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku stwierdzenia nieprawidłowości w działaniu układu pomiarowo-rozliczeniowego , z wyłączeniem nielegalnego poboru paliwa gazowego, przedsiębiorstwo energetyczne pokrywa koszty sprawdzenia prawidłowości działania układu pomiarowo-rozliczeniowego oraz badania laboratoryjnego, o których mowa w ust. 2, a także dokonuje na własny koszt korekty należności za dostarczone paliwo gazowe na zasadach i w terminach określonych w taryfie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Parametry jakościowe paliw gazowych, standardy jakościowe obsługi odbiorców oraz sposób załatwiania reklamacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bcb955d5fcf13cafd66a358ef3cbd79716dc85ab23e4e709a2d74151954792c9",
+      "key": "44",
+      "label": "§ 44.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Odbiorca paliw gazowych umożliwia sprawdzenie prawidłowości działania układu pomiarowo-rozliczeniowego przedsiębiorstwu energetycznemu zajmującemu się przesyłaniem lub dystrybucją paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Odbiorca ponosi koszty sprawdzenia układu pomiarowo-rozliczeniowego , którego jest właścicielem, w przypadku stwierdzenia nieprawidłowości w jego działaniu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Parametry jakościowe paliw gazowych, standardy jakościowe obsługi odbiorców oraz sposób załatwiania reklamacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c6c193702ea7e984cb6869b13031d93dd53d7b02fa2b6da696066d04815af799",
+      "key": "45",
+      "label": "§ 45.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 9 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Warunki przyłączenia wydane przed dniem wejścia w życie rozporządzenia zachowują ważność przez okres w nich oznaczony."
+    },
+    {
+      "content_hash": "892fc98added325293f6bebda555248bf445c3e7da1b073902854b1033ee24c6",
+      "key": "46",
+      "label": "§ 46.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku punktów wejścia do systemu przesyłowego gazowego w miejscach odbioru gazu ziemnego z kopalń gazu ziemnego istniejących w dniu wejścia w życie niniejszego rozporządzenia, w których nie istnieją warunki techniczne do badania parametrów jakościowych zgodnie z wymogami rozporządzenia, częstotliwość badań parametrów jakościowych określoną w § 38 ust. 8 stosuje się od dnia 1 stycznia 2012 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku punktów wejścia do systemu przesyłowego gazowego w miejscach odbioru gazu ziemnego z podziemnych magazynów gazu istniejących w dniu wejścia w życie niniejszego rozporządzenia, w których nie istnieją warunki techniczne do badania parametrów jakościowych zgodnie z wymogami rozporządzenia, częstotliwość badań parametrów jakościowych określoną w § 38 ust. 9 stosuje się od dnia 1 stycznia 2012 r.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 9 Przepisy przejściowe i końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a01df1e846de3648fb9ed46b1cfff83dc5cf79c6266b19ebf337774c971bb3ab",
+      "key": "47",
+      "label": "§ 47.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "urządzeń, instalacji i sieci podmiotów zaliczanych do grupy przyłączeniowej A, bezpośrednio przyłączanych do sieci przesyłowej gazowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "urządzeń, instalacji i sieci podmiotów zaliczanych do grupy przyłączeniowej A oraz grupy przyłączeniowej B podgrupy II, bezpośrednio przyłączanych do sieci dystrybucyjnej gazowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "urządzeń, instalacji i sieci podmiotów zaliczanych do grupy przyłączeniowej C."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "2. Wymagania techniczne obowiązują wszystkie podmioty przyłączane lub występujące z wnioskiem o określenie warunków przyłączenia do sieci gazowej o ciśnieniu co najmniej 0,5 MPa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "3. Przyłączanie do sieci gazowej urządzeń, instalacji i sieci nowych podmiotów lub modernizacja urządzeń, instalacji i sieci podmiotów już przyłączonych nie może spowodować pogorszenia parametrów jakościowych paliwa gazowego określonych w § 38 rozporządzenia oraz warunków przesyłania lub dystrybucji paliwa gazowego w tych sieciach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "4. Szczegółowe wymagania techniczne dotyczące przyłączania do sieci przesyłowej gazowej lub sieci dystrybucyjnej gazowej określa operator systemu w instrukcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "5. Urządzenia, instalacje lub sieci bezpośrednio przyłączane do sieci dystrybucyjnej stanowiącej infrastrukturę, o której mowa w art. 28 ust. 2 ustawy z dnia 20 maja 2021 r. o zmianie ustawy – Prawo energetyczne oraz niektórych innych ustaw (Dz. U. poz. 1093, z późn. zm. ), lub do zamkniętego systemu dystrybucyjnego, o którym mowa w art. 9da ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, z późn. zm. ), spełniają wymagania techniczne określone przez przedsiębiorstwo energetyczne zajmujące się dystrybucją paliw gazowych w instrukcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "6. Nowy punkt wejścia do systemu przesyłowego gazowego lub nowy punkt wyjścia z systemu przesyłowego gazowego umiejscawia się bezpośrednio przy istniejącej sieci przesyłowej, z uwzględnieniem istniejących, realizowanych i planowanych elementów infrastruktury sieci przesyłowej oraz uwarunkowań terenowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wymagania techniczne w zakresie przyłączania do sieci przesyłowej gazowej urządzeń i instalacji podmiotów zaliczanych do grupy przyłączeniowej A",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "1. Urządzenia pomiarowe, w tym urządzenia do pomiaru ciśnienia oraz strumienia objętości paliwa gazowego, zainstalowane w punkcie odbioru tego paliwa z sieci przesyłowej gazowej spełniają wymagania określone przez operatora systemu przesyłowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "urządzenia zabezpieczające przed przepływem rewersyjnym, jeśli podmiot przyłączany pobiera paliwo bez dodatkowej redukcji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "urządzenia umożliwiające rejestrację i transmisję danych o strumieniu objętości i ciśnieniu tego paliwa, zgodnie z wymaganiami określonymi w części 5."
+            }
+          ],
+          "text": "2. W punkcie odbioru paliwa gazowego z sieci przesyłowej gazowej instaluje się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "3. W punkcie odbioru paliwa gazowego z sieci przesyłowej gazowej mogą być zainstalowane układy zabezpieczające urządzenia punktu wyjścia z systemu przesyłowego przed nadmiernym wzrostem przepływu paliwa gazowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "4. Za zainstalowanie urządzeń, o których mowa w pkt 2.1 i 2.2, odpowiada przedsiębiorstwo energetyczne zajmujące się przesyłaniem paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "5. Urządzenia i instalacje podmiotów przyłączanych są wyposażone w urządzenia regulacji ciśnienia oraz zabezpieczające przed nadmiernym wzrostem ciśnienia. Za zainstalowanie tych urządzeń odpowiada podmiot przyłączany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "6. Urządzenia i instalacje podmiotów przyłączanych inne niż określone w pkt 2.7 i 2.8 nie mogą być przyłączane do sieci przesyłowej gazowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "7. Urządzenia i instalacje o mocy przyłączeniowej 45 000 m /h lub większej nieprzyłączone do sieci gazowej dystrybucyjnej mogą być przyłączone do sieci przesyłowej o średnicy mniejszej niż DN 1300.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "8. Urządzenia i instalacje służące wyłącznie do zasilania pojazdów gazem ziemnym, niezależnie od ich mocy, mogą być przyłączane do sieci gazowej przesyłowej o średnicy mniejszej niż DN 1300.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wymagania techniczne w zakresie przyłączania do sieci dystrybucyjnej gazowej urządzeń i instalacji podmiotów zaliczanych do grupy przyłączeniowej A i B podgrupy II",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "1. Urządzenia pomiarowe, w tym urządzenia do pomiaru ciśnienia oraz strumienia objętości paliwa gazowego, zainstalowane w punkcie odbioru paliwa gazowego z sieci dystrybucyjnej gazowej powinny spełniać wymagania określone przez operatora systemu dystrybucyjnego w instrukcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "2. W punkcie odbioru paliwa gazowego z sieci dystrybucyjnej gazowej powinny być zainstalowane układy filtracyjne oraz układy zabezpieczające urządzenia pomiarowe przed nadmiernym wzrostem przepływu paliwa gazowego oraz przed przepływem rewersyjnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "3. W punkcie odbioru paliwa gazowego z sieci dystrybucyjnej gazowej powinny być zainstalowane urządzenia umożliwiające rejestrację i transmisję danych o strumieniu objętości i ciśnieniu paliwa gazowego, zgodnie z wymaganiami określonymi w części 5.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "4. Za zainstalowanie urządzeń, o których mowa w pkt 3.1–3.3, odpowiada przedsiębiorstwo energetyczne zajmujące się dystrybucją paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "5. Urządzenia i instalacje podmiotów przyłączanych powinny być zabezpieczone przed nadmiernym wzrostem ciśnienia. Za zainstalowanie tych urządzeń odpowiada odbiorca końcowy paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "6. Urządzenia oraz instalacje mogą zostać przyłączone do sieci dystrybucyjnej o ciśnieniu roboczym (MOP) wyższym niż 0,5 MPa w przypadku, gdy moc przyłączeniowa przekracza 10 000 m /h i jednocześnie jest to uzasadnione specyfikacją techniczną przyłączanych urządzeń oraz instalacji lub charakterystyką pracy systemu dystrybucyjnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "7. Urządzenia oraz instalacje przyłączone do sieci o ciśnieniu roboczym (MOP) nie wyższym niż 0,5 MPa nie mogą być przełączone do sieci dystrybucyjnej o ciśnieniu roboczym (MOP) wyższym niż 0,5 MPa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wymagania techniczne w zakresie przyłączania do sieci przesyłowej lub dystrybucyjnej gazowej urządzeń, instalacji i sieci podmiotów zaliczanych do grupy przyłączeniowej C",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "1. Wymagania techniczne w zakresie przyłączenia do sieci gazowej urządzeń, instalacji i sieci podmiotów zajmujących się przesyłaniem lub dystrybucją paliw gazowych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "1.1. W punkcie odbioru paliwa gazowego z sieci gazowej powinny być zainstalowane układy zabezpieczające urządzenia punktu wyjścia z systemu przesyłowego przed nadmiernym wzrostem przepływu paliwa gazowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "1.2. W punkcie odbioru paliwa gazowego z sieci gazowej powinny być zainstalowane urządzenia zabezpieczające przed przepływem rewersyjnym, jeśli podmiot przyłączany pobiera paliwo bez dodatkowej redukcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "1.3. W punkcie odbioru paliwa gazowego z sieci gazowej powinny być zainstalowane urządzenia umożliwiające rejestrację i transmisję do odpowiedniego przedsiębiorstwa energetycznego zajmującego się przesyłaniem lub dystrybucją paliw gazowych danych o strumieniu objętości i ciśnieniu paliwa gazowego, zgodnie z wymaganiami określonymi w pkt 5.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "1.4. Za zainstalowanie urządzeń, o których mowa w pkt 4.1.1 i 4.1.2, odpowiada przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych, do którego sieci jest przyłączana inna sieć gazowa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "1.5. Sieć gazowa przyłączana do sieci o wyższym ciśnieniu powinna być wyposażona w urządzenia do regulacji ciśnienia oraz urządzenia zabezpieczające przed jego nadmiernym wzrostem. Za zainstalowanie tych urządzeń odpowiada przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych w przyłączanej sieci.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "1.6. Przyłączana sieć dystrybucyjna gazowa powinna być wyposażona w urządzenia i instalacje do nawaniania w celu zapewnienia parametrów intensywności zapachu zgodnie z § 38 rozporządzenia. Za zainstalowanie tych urządzeń odpowiada przedsiębiorstwo energetyczne zajmujące się dystrybucją paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "1.7. Do sieci przesyłowej gazowej o średnicy DN 1300 lub większej mogą być przyłączane wyłącznie urządzenia i instalacje, z wykorzystaniem których prowadzona jest działalność w zakresie przesyłania paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "2. Wymagania techniczne dla przyłączenia do sieci gazowej instalacji magazynowania paliw gazowych oraz instalacji skroplonego gazu ziemnego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "2.1. Urządzenia pomiarowe, w tym urządzenia do pomiaru ciśnienia, strumienia objętości oraz parametrów jakościowych paliwa gazowego, zainstalowane w punkcie wprowadzania paliwa gazowego do sieci gazowej powinny spełniać wymagania określone przez operatora systemu gazowego w instrukcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "2.2. W punkcie wprowadzania paliw gazowych do sieci gazowej powinny być zainstalowane urządzenia umożliwiające uzdatnianie paliwa gazowego do parametrów określonych w § 38 rozporządzenia, układy zabezpieczające urządzenia punktu wejścia do systemu przesyłowego przed nadmiernym wzrostem przepływu paliwa gazowego oraz przed przepływem rewersyjnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "2.3. W punkcie wprowadzania paliwa gazowego do sieci gazowej powinny być zainstalowane urządzenia umożliwiające rejestrację i transmisję danych o strumieniu objętości i ciśnieniu paliwa gazowego oraz parametrach jakościowych, zgodnie z wymaganiami określonymi w pkt 5 oraz instrukcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "2.4. Za zainstalowanie urządzeń, o których mowa w pkt 4.2.1–4.2.3, odpowiada odpowiednio operator przyłączanej instalacji magazynowania paliw gazowych lub instalacji skroplonego gazu ziemnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "3. Wymagania techniczne dla przyłączenia do sieci gazowej instalacji wytwarzających biometan:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "3.1. Przed punktem wejścia biometanu do systemu gazowego lub na sieci przesyłowej lub dystrybucyjnej gazowej, w uzasadnionych przypadkach, instaluje się urządzenia służące do przystosowania parametrów jakościowych biometanu do parametrów jakościowych paliw gazowych przesyłanych sieciami przesyłowymi lub dystrybucyjnymi, o których mowa w § 38 rozporządzenia, w tym w szczególności urządzenia służące do zwiększenia kaloryczności biometanu przez dodanie do niego innych rodzajów gazu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "3.2. Na sieci dystrybucyjnej gazowej w miejscu przyłączenia instaluje się instalacje sprężania umożliwiające zatłoczenie biometanu do sieci o wyższym ciśnieniu, chyba że operator systemu dystrybucyjnego wskaże w warunkach przyłączenia, że budowa takiej instalacji nie jest wymagana.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "3.3. Przed punktem wejścia biometanu do systemu gazowego przedsiębiorstwo energetyczne zajmujące się produkcją biometanu instaluje urządzenia do badania jakości paliwa gazowego oraz instalację rewersyjną umożliwiającą zawrócenie biometanu o niewłaściwych parametrach do jego wytwórcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Układy pomiarowo-rozliczeniowe powinny być zgodne z obowiązującymi przepisami oraz spełniać wymagania określone przez przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Wymagania techniczne dla systemów telekomunikacji i wymiany informacji",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bieżących wartości parametrów mierzonych w danym punkcie wprowadzania paliwa gazowego lub jego odbioru, w szczególności informacji o strumieniu objętości i ciśnieniu tego paliwa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "danych pomiarowych niezbędnych do dokonywania rozliczeń, zgodnie z wymaganiami określonymi przez operatora systemu w instrukcji."
+            }
+          ],
+          "text": "1. Urządzenia, instalacje i sieci podmiotów przyłączonych do sieci gazowej powinny być wyposażone w urządzenia telemetryczne niezbędne do przekazywania do operatora systemu gazowego właściwego dla miejsca przyłączenia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "do wymiany informacji niezbędnych dla bilansowania systemu, prowadzenia ruchu sieciowego, rozliczeń powinny zapewnić wymagane bezpieczeństwo, poufność i niezawodność przekazywania informacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przez operatorów systemów gazowych do prowadzenia ruchu sieciowego powinny umożliwiać wzajemną wymianę danych dotyczących prowadzenia tego ruchu."
+            }
+          ],
+          "text": "2. Systemy teleinformatyczne wykorzystywane:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "3. Systemy telekomunikacyjne i teleinformatyczne powinny być zabezpieczone przed negatywnymi skutkami awarii sieci elektroenergetycznej i wyposażone w układy podtrzymujące ich funkcjonowanie w razie wystąpienia awarii.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 9 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . WYMAGANIA TECHNICZNE W ZAKRESIE PRZYŁĄCZANIA DO SIECI INSTALACJI SKROPLONEGO GAZU ZIEMNEGO, INSTALACJI MAGAZYNOWYCH, SIECI PRZESYŁOWYCH LUB DYSTRYBUCYJNYCH ORAZ GAZOCIĄGÓW BEZPOŚREDNICH 1. Ogólne wymagania techniczne w zakresie przyłączania do sieci 1.1. Określa się wymagania techniczne w zakresie przyłączania do sieci przesyłowej gazowej i sieci dystrybucyjnej gazowej:"
+    }
+  ],
+  "content_hash": "331028039d6a62f295037d75be560d356b4d240de55b18fe1efadb1a8cd297fc",
   "eli": "DU/2025/1382",
   "metadata": {
     "act_type": "Obwieszczenie",

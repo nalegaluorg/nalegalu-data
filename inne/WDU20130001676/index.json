@@ -1,7 +1,635 @@
 {
   "address": "WDU20130001676",
-  "articles": [],
-  "content_hash": "e66fbe2f28b604623ee5900880cef5e440f6dab38e9b45df341ce2cee71941c9",
+  "articles": [
+    {
+      "content_hash": "1ca4623cd47148f5759abdc58e67f8e9dea6d56b056e940767a3bce6b01bd24e",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa warunki i tryb rejestracji odbiorników radiofonicznych i telewizyjnych."
+    },
+    {
+      "content_hash": "c09f584e3394dae402403410e1004cefbdd1f1fc64997276d9d6451f07f2803b",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rejestracji odbiorników radiofonicznych i telewizyjnych, zwanych dalej „odbiornikami”, dokonuje operator wyznaczony, w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. poz. 1529), na podstawie zgłoszenia podmiotu posiadającego odbiorniki, zwanego dalej „użytkownikiem”."
+    },
+    {
+      "content_hash": "6551abeefc3f8a6d20212fd13e79be07d06144dee71a218d5bdb201b8c5c0ded",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Zgłoszenie składa się w terminie 14 dni od dnia wejścia w posiadanie odbiorników."
+    },
+    {
+      "content_hash": "653981413689d0b3cc765581069958cb3c832768128d2ca21606fa83df010d2c",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bezpośrednio w placówce pocztowej operatora wyznaczonego, z wyłączeniem placówek prowadzonych przez agentów pocztowych, w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe, albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przesyłką listową, z wykorzystaniem strony internetowej operatora wyznaczonego do wypełnienia zgłoszenia."
+            }
+          ],
+          "text": "Złożenie zgłoszenia następuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzór zgłoszenia rejestracji odbiorników radiofonicznych i telewizyjnych albo zgłoszenia zmiany danych, zwanego dalej „zgłoszeniem”, określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e0caa50f0b9a10f4c9e6c1996ca79b17bf3a33b333ea3bcf75e3cf9d5763027d",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku złożenia zgłoszenia w sposób, o którym mowa w § 4 ust. 1 pkt 1, upoważniony pracownik operatora wyznaczonego potwierdza przyjęcie zgłoszenia datownikiem i swoim podpisem oraz wpisuje datę i godzinę przyjęcia zgłoszenia. Operator wyznaczony zwraca użytkownikowi, opatrzony potwierdzeniem przyjęcia, oryginał zgłoszenia, zachowując jego kopię.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Opatrzony potwierdzeniem przyjęcia oryginał złożonego zgłoszenia stanowi potwierdzenie złożenia zgłoszenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przyjmując zgłoszenie, operator wyznaczony nadaje użytkownikowi indywidualny numer identyfikacyjny użytkownika i wydaje zawiadomienie o nadaniu tego numeru.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "de7229195a741bc758e03ed3138408df84a0440cd5df02a9d4032d4895ad864d",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Operator wyznaczony umożliwia użytkownikowi podanie, za pośrednictwem strony internetowej, danych niezbędnych do sporządzenia zgłoszenia, przez udostępnienie elektronicznego formularza do wypełnienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię, nazwisko lub nazwę;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "miejsce zamieszkania albo siedzibę i adres;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer PESEL – w przypadku osób fizycznych objętych rejestrem PESEL i nieprowadzących działalności gospodarczej, a w przypadku cudzoziemców nieposiadających tego numeru, rodzaj i numer dokumentu potwierdzającego tożsamość;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "NIP – w przypadku podmiotów obowiązanych do posiadania NIP na podstawie ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2012 r. poz. 1314 oraz z 2013 r. poz. 2);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "miejsce używania odbiorników;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "osobą fizyczną używającą odbiorników w gospodarstwie domowym lub w samochodzie stanowiącym jej własność albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podmiotem leczniczym niebędącym przedsiębiorcą w rozumieniu przepisów o działalności leczniczej, sanatorium, żłobkiem, publiczną albo niepubliczną jednostką organizacyjną systemu oświaty, publiczną albo niepubliczną uczelnią, domem pomocy społecznej, albo"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "innym podmiotem;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "informację, czy jest:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rodzaj i liczbę odbiorników, przy czym osoba lub podmiot, o którym mowa w pkt 6 lit. a i b, w przypadku posiadania odbiornika radiofonicznego lub telewizyjnego, wykazuje dla każdego z nich cyfrę 1, niezależnie od liczby używanych odbiorników danego rodzaju, a w przypadku ich braku – cyfrę 0;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "adres poczty elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "adres do korespondencji."
+            }
+          ],
+          "text": "W przypadku złożenia zgłoszenia w sposób, o którym mowa w § 4 ust. 1 pkt 2, użytkownik wypełnia elektroniczny formularz zamieszczony na stronie internetowej operatora wyznaczonego, podając dane niezbędne do sporządzenia przez niego zgłoszenia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Operator wyznaczony potwierdza otrzymanie, za pośrednictwem strony internetowej, danych niezbędnych do sporządzenia zgłoszenia, przesyłając niezwłocznie, na wskazany przez użytkownika adres poczty elektronicznej, informację o otrzymaniu danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy dane niezbędne do złożenia zgłoszenia są niekompletne, operator wyznaczony przekazuje, na adres poczty elektronicznej użytkownika, informację o konieczności uzupełnienia zgłoszenia, podając adres poczty elektronicznej, na jaki niezbędne dane mają zostać przekazane.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku nieuzupełnienia zgłoszenia w terminie 7 dni od dnia otrzymania informacji, o której mowa w ust. 4, zgłoszenie pozostawia się bez rozpoznania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W terminie 4 dni roboczych od dnia wypełnienia elektronicznego formularza przez użytkownika operator wyznaczony wysyła przesyłką listową niebędącą rejestrowaną na wskazany przez użytkownika adres do korespondencji sporządzony formularz zgłoszenia, w celu złożenia podpisu, wraz z kopertą zwrotną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W terminie 14 dni od dnia otrzymania zgłoszenia użytkownik odsyła nadawcy podpisane zgłoszenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "W przypadku niedokonania przez użytkownika czynności, o których mowa w ust. 7, zgłoszenie pozostawia się bez rozpoznania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "W terminie 7 dni od dnia otrzymania podpisanego zgłoszenia operator wyznaczony nadaje użytkownikowi indywidualny numer identyfikacyjny użytkownika. O nadaniu numeru identyfikacyjnego wraz z podaniem numeru rachunku bankowego do dokonywania wpłat z tytułu opłaty abonamentowej operator wyznaczony zawiadamia użytkownika przesyłką listową niebędącą rejestrowaną. Informacja o numerze rachunku bankowego jest również przesyłana na wskazany przez użytkownika adres poczty elektronicznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f58f6b3c6c20e8a1d75343323a4f1cd00119d070ebe30ac1a71da86332c649ba",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wzór zawiadomienia o nadaniu indywidualnego numeru identyfikacyjnego użytkownika, o którym mowa w § 5 ust. 3 i § 6 ust. 9, określa załącznik nr 2 do rozporządzenia."
+    },
+    {
+      "content_hash": "e115e4fea72b6e9ec2e030d23587dfb8080498f76570100fa6ee6bc2889cb1bd",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgłoszenia w terminie 9 dni od dnia podania, za pośrednictwem strony internetowej operatora wyznaczonego, danych niezbędnych do sporządzenia zgłoszenia lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawiadomienia o nadaniu indywidualnego numeru identyfikacyjnego użytkownika, w terminie 14 dni od dnia odesłania operatorowi wyznaczonemu podpisanego zgłoszenia – użytkownik niezwłocznie zawiadamia, listownie lub na adres poczty elektronicznej wskazanej na stronie internetowej, operatora wyznaczonego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku nieotrzymania:"
+    },
+    {
+      "content_hash": "c58b949c8d61016b89749c70af65db1b7bbd3b1950c3e3ff413bf1b3c7600f0a",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dowodem zarejestrowania odbiorników jest zawiadomienie, o którym mowa w § 5 ust. 3 albo § 6 ust. 9."
+    },
+    {
+      "content_hash": "5b7bba363c265e1cca252bab516815ce4d43c6381d2ddfc3075975d530783c1b",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku złożenia zgłoszenia w sposób, o którym mowa w § 4 ust. 1 pkt 1, dzień nadania indywidualnego numeru identyfikacyjnego użytkownika w placówce pocztowej operatora wyznaczonego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku złożenia zgłoszenia w sposób, o którym mowa w § 4 ust. 1 pkt 2, dzień podania przez użytkownika, za pośrednictwem strony internetowej operatora wyznaczonego, danych niezbędnych do sporządzenia zgłoszenia, z zastrzeżeniem dokonania czynności, o których mowa w § 6 ust. 7."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Datą zarejestrowania odbiorników jest:"
+    },
+    {
+      "content_hash": "99e73e872c57267886a2d1a642ec141592f6dd7d2aaed896068c7061a9e8c9a7",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "złożenie, w placówce pocztowej operatora wyznaczonego, zgłoszenia wypełnionego w części dotyczącej zmiany danych, wraz z podaniem indywidualnego numeru identyfikacyjnego użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przesłanie przesyłką listową, z wykorzystaniem strony internetowej operatora wyznaczonego do wypełnienia zgłoszenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "O zmianie danych zawartych w zgłoszeniu, o zgubieniu lub zniszczeniu dowodu zarejestrowania odbiorników, o którym mowa w § 9, oraz o zaprzestaniu używania odbiorników użytkownik niezwłocznie powiadamia operatora wyznaczonego przez:"
+    },
+    {
+      "content_hash": "addab06821df0ab772b0a49aaa201b0d0914f2c1c45a8a0e593cae7c61f64100",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w § 11 pkt 1, upoważniony pracownik operatora wyznaczonego potwierdza przyjęcie zgłoszenia datownikiem i swoim podpisem oraz wpisuje datę i godzinę złożenia zgłoszenia. Operator wyznaczony zwraca użytkownikowi opatrzony potwierdzeniem przyjęcia oryginał złożonego zgłoszenia, zachowując sobie jego kopię.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Opatrzony potwierdzeniem przyjęcia oryginał złożonego zgłoszenia, o którym mowa w ust. 1, stanowi potwierdzenie złożenia zgłoszenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przyjmując zgłoszenie, operator wyznaczony wydaje użytkownikowi zawiadomienie o zatwierdzeniu przeprowadzonej zmiany danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1f0bad345c6f0ddbd83d5af33eb40bfcc8f23d8222a09d4da5a25f932165b4e0",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Operator wyznaczony umożliwia użytkownikowi powiadomienie o zmianie danych zawartych w zgłoszeniu, o zgubieniu lub zniszczeniu dowodu zarejestrowania odbiorników, o którym mowa w § 9, oraz o zaprzestaniu używania odbiorników, za pośrednictwem strony internetowej, przez udostępnienie elektronicznego formularza do wypełnienia tymi danymi i informacjami.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "indywidualny numer identyfikacyjny użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "imię, nazwisko lub nazwę;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "miejsce zamieszkania albo siedzibę i adres;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "miejsce używania odbiorników;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzaj i liczbę odbiorników, przy czym osoba lub podmiot, o którym mowa w § 6 ust. 2 pkt 6 lit. a i b, w przypadku posiadania odbiornika radiofonicznego lub telewizyjnego wykazuje dla każdego z nich cyfrę 1, niezależnie od liczby używanych odbiorników danego rodzaju, a w przypadku ich braku – cyfrę 0;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zgubienie lub zniszczenie dowodu zarejestrowania;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zaprzestanie używania odbiorników – wyrejestrowanie odbiorników;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "adres poczty elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "adres do korespondencji."
+            }
+          ],
+          "text": "W przypadku, o którym mowa w § 11 pkt 2, użytkownik wypełnia, za pośrednictwem strony internetowej operatora wyznaczonego, elektroniczny formularz, podając dane niezbędne do sporządzenia zgłoszenia przez operatora po ich zmianie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Operator wyznaczony potwierdza otrzymanie powiadomienia o zmianie danych, przesyłając niezwłocznie, na wskazany przez użytkownika adres poczty elektronicznej, informację o otrzymaniu powiadomienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W terminie 4 dni roboczych od daty wypełnienia elektronicznego formularza operator wyznaczony wysyła przesyłką listową niebędącą rejestrowaną na wskazany przez użytkownika adres do korespondencji sporządzone zgłoszenie, w celu złożenia podpisu, wraz z kopertą zwrotną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W terminie 14 dni od dnia otrzymania zgłoszenia użytkownik odsyła nadawcy podpisane zgłoszenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku niedokonania przez użytkownika czynności, o których mowa w ust. 5, zmiana danych nie zostaje zatwierdzona.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W terminie 7 dni od dnia otrzymania podpisanego wniosku operator wyznaczony przesyła użytkownikowi zawiadomienie o zatwierdzeniu przeprowadzonej zmiany danych przesyłką listową niebędącą rejestrowaną.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6496836e9d2d79773b9c788ad7f96e249e7c56a3793bee6730026600a8995c58",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wzór zawiadomienia o zatwierdzeniu przeprowadzonej zmiany danych, o którym mowa w § 12 ust. 3 i § 13 ust. 7, określa załącznik nr 3 do rozporządzenia."
+    },
+    {
+      "content_hash": "5767bf660bb8f9f7165aae3a165bc4f95baade9d5318decd5f20a92dd5f9d2a6",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgłoszenia w terminie 9 dni od daty podania, za pośrednictwem strony internetowej operatora wyznaczonego, danych niezbędnych do sporządzenia zgłoszenia lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawiadomienia o zatwierdzeniu przeprowadzonej aktualizacji danych, w terminie 14 dni od dnia odesłania operatorowi wyznaczonemu podpisanego zgłoszenia – użytkownik niezwłocznie zawiadamia, listownie lub na adres poczty elektronicznej wskazanej na stronie internetowej, operatora wyznaczonego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku nieotrzymania:"
+    },
+    {
+      "content_hash": "9bbb0753e24079189f3a824b74a6323522d94b7473d733ffbe8ad1a426f4093a",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dowodem zmiany danych jest zawiadomienie o zatwierdzeniu przeprowadzonej zmiany danych, o którym mowa w § 12 ust. 3 i § 13 ust. 7."
+    },
+    {
+      "content_hash": "c71640181ec9bddb00094ceac587e15b8ecf2e70ccae37f2c806d97f388c89db",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku, o którym mowa w § 11 pkt 1, jest dzień wydania zawiadomienia o zatwierdzeniu zmiany danych w placówce pocztowej operatora wyznaczonego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku, o którym mowa w § 11 pkt 2, jest dzień podania, za pośrednictwem strony internetowej operatora wyznaczonego, danych niezbędnych do wypełnienia wniosku, z zastrzeżeniem dopełnienia obowiązków, o których mowa w § 13 ust. 5."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Datą zgłoszenia zmiany danych:"
+    },
+    {
+      "content_hash": "00bdfd58055cba77418960a3e79e7e8d5e8c6ede20cf87862a60f61e62b55db9",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Indywidualne numery identyfikacyjne użytkownika wydane na podstawie dotychczas obowiązujących przepisów zachowują ważność.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dotychczasowe wzory formularzy: „Wniosku o rejestrację odbiorników radiofonicznych/telewizyjnych”, „Zawiadomienia o nadaniu indywidualnego numeru identyfikacyjnego użytkownikowi odbiorników radiofonicznych/telewizyjnych” i „Formularza zgłoszenia zmiany danych” mogą być stosowane do wyczerpania zapasów, nie dłużej jednak niż do dnia 1 kwietnia 2014 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Złożone i nierozpatrzone do czasu wejścia w życie niniejszego rozporządzenia wnioski o rejestrację odbiorników radiofonicznych/telewizyjnych oraz zgłoszenia zmiany danych są rozpatrywane według przepisów dotychczasowych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9875c86f24fb57353b4e18101d2c4fdc4e0eab8999bfdf6fdbd3f178680fe223",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2014 r. Minister Administracji i Cyfryzacji: R. Trzaskowski Załączniki do rozporządzenia Ministra Administracji i Cyfryzacji z dnia ... (poz. . ... ) Załącznik nr 1 WZÓR wzóR Zgłoszenie rejestracji odbiorników radiofonicznych i telewizyjnych albo zmiany danych ORYGINAŁ / KOPIA strona strona 1 1 strona 2 strona 2 Załącznik nr 2 WZÓR wzóR Zawiadomienie o nadaniu indywidualnego numeru identyfikacyjnego użytkownika Poczta Polska S.A. zawiadamia .. ....................................................... . ........ .... o nadaniu niżej wymienionego indywidualnego numeru identyfikacyjnego użytkownika  oraz numeru konta bankowego do dokonywania wpłat abonamentowych RTV . zgodnie z rozporządzeniem Ministra Administracji i Cyfryzacji z dnia 17 grudnia 2013 r. w sprawie warunków i trybu rejestracji odbiorników radiofonicznych i telewizyjnych (Dz. U. poz. 1676). Użytkownik jest (zaznaczyć X):  osobą fizyczną używającą odbiorników radiofonicznych lub telewizyjnych w gospodarstwie domowym lub w samochodzie stanowiącym jej własność;  podmiotem leczniczym niebędącym przedsiębiorcą w rozumieniu przepisów o działalności leczniczej, sanatorium, żłobkiem, publiczną albo niepubliczną jednostką organizacyjną systemu oświaty, publiczną albo niepubliczną uczelnią, domem pomocy społecznej;  innym podmiotem. Rodzaj i liczba odbiorników : .. r adiofonicznych .. telewizyjnych  Załącznik nr 3 WZÓR wzóR Zawiadomienie o zatwierdzeniu przeprowadzonej zmiany danych Poczta Polska S.A. zawiadamia ......................................................................................... .... . . . o zatwierdzeniu przeprowadzonej zmiany danych: . w zakresie . ............... .... zgodnie z rozporządzeniem Ministra Administracji i Cyfryzacji z dnia 17 grudnia 2013 r. w sprawie warunków i trybu rejestracji odbiorników radiofonicznych i telewizyjnych (Dz. U. poz. 1676). .."
+    }
+  ],
+  "content_hash": "3c7b27d19649d6d6027a8b52a7beb7ae70e1f48b3ba789a01958aa9bc3588a74",
   "eli": "DU/2013/1676",
   "metadata": {
     "act_type": "Rozporządzenie",

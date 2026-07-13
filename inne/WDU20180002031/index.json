@@ -1,7 +1,1424 @@
 {
   "address": "WDU20180002031",
-  "articles": [],
-  "content_hash": "8ea9fce27da26cd2923ab9a08ca7387f1fb3d272ad1ebbbe43316ed986dd0d42",
+  "articles": [
+    {
+      "content_hash": "cb593208649653863512a4378139d418579f1c862cb601da14b492013bfdcf57",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymagania dotyczące opracowywania map zagrożenia powodziowego oraz map ryzyka powodziowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "skalę map zagrożenia powodziowego oraz map ryzyka powodziowego, w tym skalę wizualizacji tych map."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "2e641f9649a8ec2153630fe62550f672c0773bc7c03681cfc9dc24786b34e3bd",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obszarze zagrożenia powodziowego – rozumie się przez to obszary, o których mowa w art. 169 ust. 2 ustawy z dnia 20 lipca 2017 r. – Prawo wodne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "klasach użytkowania terenu – rozumie się przez to formy gospodarczego wykorzystania powierzchni terenu, wyznaczone na potrzeby opracowania map ryzyka powodziowego w celu ustalenia rodzaju działalności gospodarczej wykonywanej na obszarze zagrożenia powodziowego oraz określenia wartości potencjalnych strat powodziowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "2a47e37ca9843379203a032a6d0aed0c762c0b0bacf32074fb2d2776fbfd2ca7",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Mapy zagrożenia powodziowego oraz mapy ryzyka powodziowego opracowuje się w postaci elektronicznej obejmującej bazę danych przestrzennych oraz wersje kartograficzne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Bazę danych przestrzennych map zagrożenia powodziowego i map ryzyka powodziowego opracowuje się w postaci warstw wektorowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Mapy zagrożenia powodziowego oraz mapy ryzyka powodziowego opracowuje się w układzie współrzędnych płaskich prostokątnych PL-1992, o którym mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2017 r. poz. 2101 oraz z 2018 r. poz. 650 i 1669), zwanym dalej „układem współrzędnych płaskich prostokątnych PL-1992”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Mapy zagrożenia powodziowego oraz mapy ryzyka powodziowego w wersji kartograficznej opracowuje się w podziale arkuszowym map topograficznych w skali 1:10 000 w układzie współrzędnych płaskich prostokątnych PL-1992.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "PDF, zawierających treść tych map wraz z elementami pozaramkowymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "GEOTIFF, obejmujących główną ramkę danych zawierającą treść tych map."
+            }
+          ],
+          "text": "Mapy zagrożenia powodziowego oraz mapy ryzyka powodziowego w wersji kartograficznej opracowuje się w postaci plików rastrowych w formacie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Podkład topograficzny dla map zagrożenia powodziowego oraz map ryzyka powodziowego w wersji kartograficznej stanowią mapy topograficzne w skali 1:10 000 lub ortofotomapy o terenowej wartości piksela nie większej niż 0,5 m.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "eeaa531703a20503b39d883d18d7f58b2938b61cf5cb18a192b1bca235d68b47",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wizualizacje map zagrożenia powodziowego oraz map ryzyka powodziowego opracowuje się w układzie współrzędnych płaskich prostokątnych PL-1992.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "1:3 000 000 oraz 1:1 500 000 – dla obszaru dorzecza Wisły i obszaru dorzecza Odry;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "1:250 000 – dla obszarów dorzeczy Dniestru, Banówki i Świeżej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "1:500 000 – dla obszaru dorzecza Dunaju, dla regionów wodnych Czadeczki i Czarnej Orawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "1:25 000 – dla obszaru dorzecza Dunaju, dla regionu wodnego Morawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "1:750 000 – dla obszaru dorzecza Łaby;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "1:1 000 000 – dla obszarów dorzeczy Niemna i Pregoły."
+            }
+          ],
+          "text": "Wizualizacje map zagrożenia powodziowego oraz map ryzyka powodziowego opracowuje się oddzielnie dla każdego z obszarów dorzeczy w następujących skalach:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wizualizacje map zagrożenia powodziowego oraz map ryzyka powodziowego opracowuje się w formacie PDF w rozmiarze arkusza 297 × 210 mm.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "70d05ea482c1280986444c5dbf0e3ec7262eb1ee1c8a7040252368e64b7875b5",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "mapę zagrożenia powodziowego przedstawiającą głębokość wody;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mapę zagrożenia powodziowego przedstawiającą prędkość przepływu wody."
+            }
+          ],
+          "text": "Mapy zagrożenia powodziowego w wersji kartograficznej opracowuje się w dwóch zestawach tematycznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Mapy zagrożenia powodziowego, o których mowa w ust. 1, opracowuje się oddzielnie dla każdego z obszarów zagrożenia powodziowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Mapę zagrożenia powodziowego, o której mowa w ust. 1 pkt 2, opracowuje się dla miast będących siedzibą władz samorządu województwa lub wojewody, miast na prawach powiatu i innych miast o liczbie mieszkańców przekraczającej 100 000 osób, położonych na obszarach, o których mowa w art. 169 ust. 2 pkt 1 i 2 ustawy z dnia 20 lipca 2017 r. – Prawo wodne, dla powodzi od strony rzek.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2cf2d75eb882c1e3b2baed5b609687af88104a39f5892a51fb32c3d6a1e6f94b",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "głębokości wody;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "obszaru zagrożenia powodziowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "maksymalnych rzędnych zwierciadła wody wynikających z matematycznego modelowania hydraulicznego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rzędnych korony wałów przeciwpowodziowych w przekrojach poprzecznych, które zostaną wykorzystane do obliczeń modelowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "cieków naturalnych i kanałów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "nazw cieków naturalnych i kanałów;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kilometrażu rzeki oznaczonego co 0,5 km;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zasadniczego trójstopniowego podziału terytorialnego państwa oraz granicy państwa;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "nazw miejscowości."
+            }
+          ],
+          "text": "Przy opracowywaniu map zagrożenia powodziowego, o których mowa w § 5 ust. 1 pkt 1, uwzględnia się oznaczenie na tych mapach:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "prędkości przepływu wody;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kierunków przepływu wody;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "elementów wymienionych w ust. 1 pkt 2–9."
+            }
+          ],
+          "text": "Przy opracowywaniu map zagrożenia powodziowego, o których mowa w § 5 ust. 1 pkt 2, uwzględnia się oznaczenie na tych mapach:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "65794a606cb08fb888105402b4f28e8d5b8c1b0ac644504b99f1653acd6d40f4",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kilometrażu brzegu morskiego oznaczonego co 0,5 km;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "granic pasa technicznego brzegu morskiego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "granic pasa ochronnego brzegu morskiego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "granic portów i przystani morskich;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "elementów wymienionych w § 6 ust. 1."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Przy opracowywaniu map zagrożenia powodziowego, o których mowa w § 5 ust. 1 pkt 1, dla powodzi od strony morza, w tym morskich wód wewnętrznych, uwzględnia się oznaczenie na tych mapach:"
+    },
+    {
+      "content_hash": "594a4ed6c8615adf80753ded611eb0c4aece01fc44912aef914bc4a0b756508a",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przy opracowywaniu map zagrożenia powodziowego, o których mowa w § 5 ust. 1, można uwzględnić oznaczenie na tych mapach także elementów innych niż wymienione w § 6 ust. 1, ust. 2 pkt 1 i 2 oraz § 7 pkt 1–4, jeżeli wynika to ze specyfiki obszaru zagrożenia powodziowego lub powodzi."
+    },
+    {
+      "content_hash": "2207209d1cd898e16f2e8140f82fb20b09de5d4742dbca60f136b8e51bd5b7cc",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Obszar zagrożenia powodziowego wyznacza się na podstawie rzędnych zwierciadła wody, uzyskanych w wyniku matematycznego modelowania hydraulicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "modelowanie jednowymiarowe – za pomocą jednowymiarowego modelu przepływu (1D), w którym wektor prędkości ma jedną niezerową składową;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "modelowanie dwuwymiarowe – za pomocą dwuwymiarowego modelu przepływu (2D), w którym wektor prędkości ma dwie niezerowe składowe."
+            }
+          ],
+          "text": "Matematyczne modelowanie hydrauliczne wykonuje się jako:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Modelowanie dwuwymiarowe wykonuje się dla miast określonych w § 5 ust. 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dla terenów innych niż miasta określone w § 5 ust. 3 wykonuje się modelowanie jednowymiarowe, z tym że zamiast modelowania jednowymiarowego można wykonać modelowanie dwuwymiarowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadkach przewidzianych do modelowania dwuwymiarowego zamiast modelowania dwuwymiarowego można wykonać modele hybrydowe (1D/2D), składające się z jednowymiarowego modelu przepływu (1D) dla koryt cieków oraz dwuwymiarowego modelu przepływu (2D) dla obszarów zalewowych od strony cieków naturalnych i kanałów oraz od strony morza, w tym morskich wód wewnętrznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "81107dd9fa96ff722f3678f08a727af66defd2f6c7f1c52b6aeaf979c1ffcde7",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przyjmuje się przepływ lub poziom wody o prawdopodobieństwie wystąpienia 1%, czyli raz na 100 lat;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uwzględnia się całkowite zniszczenie wału przeciwpowodziowego lub wału przeciwsztormowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Przy wyznaczaniu obszarów, o których mowa w art. 169 ust. 2 pkt 3 lit. a i b ustawy z dnia 20 lipca 2017 r. – Prawo wodne:"
+    },
+    {
+      "content_hash": "cb670f3be2df20ca762d362e9f324d6a53d94ed3bec92566af18f2722f432e35",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "głębokość wody mniejsza lub równa 0,5 m – wskazująca na niskie zagrożenie dla ludzi i obiektów budowlanych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "głębokość wody większa niż 0,5 m, a mniejsza lub równa 2 m – wskazująca na średnie zagrożenie dla ludzi ze względu na możliwość ewakuacji na wyższe piętra budynków, ale wysokie ze względu na straty materialne;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "głębokość wody większa niż 2 m, a mniejsza lub równa 4 m – wskazująca na wysokie zagrożenie dla ludzi i bardzo wysokie ze względu na straty materialne; zalaniu mogą podlegać nie tylko partery, ale również pierwsze piętra budynków;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "głębokość wody większa niż 4 m – wskazująca na bardzo wysokie zagrożenie dla ludzi i bardzo wysokie zagrożenie wystąpienia całkowitych strat materialnych."
+            }
+          ],
+          "text": "Na mapach zagrożenia powodziowego, o których mowa w § 5 ust. 1 pkt 1, głębokość wody oznacza się w następujących przedziałach:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "prędkość przepływu wody mniejsza lub równa 0,5 m/s – prędkość mała; woda ma niewielką zdolność oddziaływania na obiekty;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "prędkość przepływu wody większa niż 0,5 m/s, a mniejsza lub równa 1 m/s – prędkość średnia; woda ma umiarkowaną zdolność oddziaływania na obiekty, jest w stanie przemieszczać obiekty o niewielkich rozmiarach i masie oraz stanowi zagrożenie dla ludzi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "prędkość przepływu wody większa niż 1 m/s, a mniejsza lub równa 2 m/s – prędkość duża; woda ma silną zdolność oddziaływania na obiekty, jest w stanie przemieszczać obiekty o dużych rozmiarach i masie oraz stanowi poważne zagrożenie dla ludzi;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "prędkość przepływu wody większa niż 2 m/s – prędkość bardzo duża; woda ma bardzo silną zdolność oddziaływania na obiekty, jest w stanie przemieszczać obiekty o bardzo dużych rozmiarach i masie oraz naruszać strukturę obiektów statycznych, a także stanowi bardzo poważne zagrożenie dla ludzi."
+            }
+          ],
+          "text": "Na mapach zagrożenia powodziowego, o których mowa w § 5 ust. 1 pkt 2, prędkość przepływu wody oznacza się w następujących przedziałach:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Głębokość wody uzyskuje się w wyniku modelowania jednowymiarowego albo modelowania dwuwymiarowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Prędkość przepływu wody i kierunki przepływu wody uzyskuje się w wyniku modelowania dwuwymiarowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "288c46b7e502bd7a96b080783d92730b9bf7270ec119f454b6bbbe850e3b65f8",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "mapę ryzyka powodziowego przedstawiającą potencjalnie negatywne skutki dla życia i zdrowia ludzi oraz wartości potencjalnych strat powodziowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mapę ryzyka powodziowego przedstawiającą potencjalnie negatywne skutki dla środowiska, dziedzictwa kulturowego i działalności gospodarczej."
+            }
+          ],
+          "text": "Mapy ryzyka powodziowego w wersji kartograficznej opracowuje się w dwóch zestawach tematycznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Mapy ryzyka powodziowego, o których mowa w ust. 1, opracowuje się oddzielnie dla każdego z obszarów zagrożenia powodziowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ca0464877d272d7a967b29bf90f2291b24db9fb79172bfb6f75d6b3b6614dc85",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szacunkowej liczby mieszkańców, którzy mogą być dotknięci powodzią;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "budynków mieszkalnych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "szpitali,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "szkół,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "przedszkoli,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "żłobków,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "hoteli,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "centrów handlowo-usługowych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "jednostek Policji,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "jednostek ochrony przeciwpożarowej,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "jednostek Straży Granicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "domów pomocy społecznej, placówek zapewniających całodobową opiekę osobom niepełnosprawnym, przewlekle chorym lub osobom w podeszłym wieku i hospicjów,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "zakładów karnych, zakładów poprawczych i aresztów śledczych;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "obiektów o szczególnym znaczeniu społecznym, w tym:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wartości potencjalnych strat powodziowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "elementów wymienionych w § 6 ust. 1 pkt 2 i 5–9."
+            }
+          ],
+          "text": "Przy opracowywaniu map ryzyka powodziowego, o których mowa w § 12 ust. 1 pkt 1, uwzględnia się oznaczenie na tych mapach:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "terenów zabudowy mieszkaniowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "terenów przemysłowych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "terenów komunikacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "lasów,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "terenów rekreacyjno-wypoczynkowych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "gruntów ornych i upraw trwałych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "użytków zielonych,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "wód powierzchniowych,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "pozostałych terenów;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "następujących klas użytkowania terenu:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ujęć wód powierzchniowych i wód podziemnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stref ochronnych ujęć wody;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "kąpielisk;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "obszarów Natura 2000, parków narodowych oraz rezerwatów przyrody;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "ogrodów zoologicznych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zabytków nieruchomych, w szczególności objętych formami ochrony zabytków, o których mowa w art. 7 pkt 1 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2017 r. poz. 2187 oraz z 2018 r. poz. 10 i 1669);"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zabytków wpisanych na Listę dziedzictwa światowego, o której mowa w art. 11 ust. 2 Konwencji w sprawie ochrony światowego dziedzictwa kulturalnego i naturalnego, przyjętej w Paryżu dnia 16 listopada 1972 r. przez Konferencję Generalną Organizacji Narodów Zjednoczonych dla Wychowania, Nauki i Kultury na jej siedemnastej sesji (Dz. U. z 1976 r. poz. 190);"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "pomników zagłady, o których mowa w art. 2 ustawy z dnia 7 maja 1999 r. o ochronie terenów byłych hitlerowskich obozów zagłady (Dz. U. z 2015 r. poz. 2120);"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "skansenów i muzeów wpisanych do Państwowego Rejestru Muzeów, o którym mowa w art. 13 ustawy z dnia 21 listopada 1996 r. o muzeach (Dz. U. z 2018 r. poz. 720 i 1669);"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "bibliotek, których zbiory tworzą narodowy zasób biblioteczny, o którym mowa w art. 6 ust. 1 ustawy z dnia 27 czerwca 1997 r. o bibliotekach (Dz. U. z 2018 r. poz. 574 i 1669);"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "archiwów, których zbiory tworzą narodowy zasób archiwalny, o którym mowa w art. 2 ust. 1 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2018 r. poz. 217, 357, 398 i 650);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przemysł energetyczny,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "produkcja i obróbka metali,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "przemysł mineralny,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "przemysł chemiczny,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "gospodarka odpadami,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "inne rodzaje działalności, obejmujące: – produkcję i przetwórstwo papieru oraz drewna, – intensywny chów lub hodowlę drobiu i świń, – produkcję i przetwarzanie surowców roślinnych i zwierzęcych;"
+                }
+              ],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "instalacji mogących w razie wystąpienia powodzi spowodować znaczne zanieczyszczenie poszczególnych elementów przyrodniczych albo środowiska jako całości, na których prowadzenie jest wymagane uzyskanie pozwolenia zintegrowanego, o którym mowa w art. 181 ust. 1 pkt 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2018 r. poz. 799, z późn. zm. ), w następujących kategoriach działalności przemysłowej:"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "zakładów przemysłowych, których instalacje nie wymagają uzyskania pozwolenia zintegrowanego, o którym mowa w art. 181 ust. 1 pkt 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, a które mogą stwarzać zagrożenie, w tym zakładów stwarzających zagrożenie wystąpienia poważnej awarii przemysłowej w rozumieniu art. 3 pkt 48a tej ustawy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "oczyszczalni ścieków,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przepompowni ścieków,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "składowisk odpadów,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "cmentarzy;"
+                }
+              ],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "potencjalnych ognisk zanieczyszczeń wód, w szczególności:"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "elementów wymienionych w § 6 ust. 1 pkt 2 i 5–9."
+            }
+          ],
+          "text": "Przy opracowywaniu map ryzyka powodziowego, o których mowa w § 12 ust. 1 pkt 2, uwzględnia się oznaczenie na tych mapach:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "63f43c587a6487f5a7d269809dba929c568b61432ae369469c203aa9af1e129e",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przy opracowywaniu map ryzyka powodziowego, o których mowa w § 12 ust. 1 pkt 1, dla powodzi od strony morza, w tym morskich wód wewnętrznych, uwzględnia się oznaczenie na tych mapach elementów wymienionych w § 6 ust. 1 pkt 2 i 5–9, § 7 pkt 1–4 i § 13 ust. 1 pkt 1–4.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przy opracowywaniu map ryzyka powodziowego, o których mowa w § 12 ust. 1 pkt 2, dla powodzi od strony morza, w tym morskich wód wewnętrznych, uwzględnia się oznaczenie na tych mapach elementów wymienionych w § 6 ust. 1 pkt 2 i 5–9, § 7 pkt 1–4 i § 13 ust. 2 pkt 1–15.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c970c6e67ca10c1fe0cd40b22aaba72a7603dd6f79864d2569c136f32bc0c340",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przy opracowywaniu map ryzyka powodziowego, o których mowa w § 12 ust. 1, można uwzględnić oznaczenie na tych mapach również elementów innych niż wymienione w § 6 ust. 1 pkt 2 i 5–9, § 7 pkt 1–4 i § 13 ust. 1 pkt 1–4 oraz ust. 2 pkt 1–15, jeżeli wynika to ze specyfiki obszaru zagrożenia powodziowego lub powodzi."
+    },
+    {
+      "content_hash": "a387aa44df54b3df4f22ae78842e170d6219699f7f16b6df1d30afb1938dfa06",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Na mapach ryzyka powodziowego, o których mowa w § 12 ust. 1 pkt 1, oznacza się budynki mieszkalne, o których mowa w § 13 ust. 1 pkt 2, i obiekty o szczególnym znaczeniu społecznym, o których mowa w § 13 ust. 1 pkt 3, znajdujące się na obszarach, dla których głębokość wody jest mniejsza lub równa 2 m oraz dla których głębokość wody jest większa niż 2 m.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wartości potencjalnych strat powodziowych, o których mowa w § 13 ust. 1 pkt 4, określa się dla klas użytkowania terenu, o których mowa w § 13 ust. 2 pkt 1 lit. a–g.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "dcbddc2ffd191b0a2c70e64e04567e96f8c0d952a94577ae5610a3411a31af6a",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tytuł opracowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "godło arkusza mapy i nazwę arkusza mapy w skali 1:10 000 w układzie współrzędnych płaskich prostokątnych PL-1992;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "główną ramkę danych zawierającą treść mapy zgodnie z § 6–8 i § 13–15;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "siatkę kartograficzną odnoszącą się do głównej ramki danych w układzie mapy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "siatkę kilometrową odnoszącą się do głównej ramki danych w układzie mapy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wyloty siatki układu współrzędnych płaskich prostokątnych PL-UTM, o którym mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "skalę i podziałkę liniową;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "objaśnienia znaków;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "podział arkuszowy map topograficznych w skali 1:10 000, w układzie współrzędnych płaskich prostokątnych PL-1992,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zasadniczy trójstopniowy podział terytorialny państwa oraz granicę państwa,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "obszar działania jednostek organizacyjnych Państwowego Gospodarstwa Wodnego Wody Polskie – regionalnych zarządów gospodarki wodnej i zarządów zlewni;"
+                }
+              ],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "ramkę danych określoną jako „układ arkuszy”, z zaznaczonym zasięgiem głównej ramki danych:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "układach odniesienia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "aktualności podkładu topograficznego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "aktualności hydrograficznej opracowania,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "organach właściwych do sporządzenia i zatwierdzenia mapy,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wykonawcy mapy,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "dacie i numerze wydania mapy."
+                }
+              ],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "informację o:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Każdy arkusz wersji kartograficznej mapy zagrożenia powodziowego oraz mapy ryzyka powodziowego zawiera w szczególności następujące elementy:"
+    },
+    {
+      "content_hash": "4f6914c88f0e18d9cfcd7025c5b9ffb228ec18c6d76cdc1342eb6c5ad163dd1a",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bazy danych dotyczące państwowego rejestru granic i powierzchni jednostek podziałów terytorialnych kraju, o którym mowa w art. 4 ust. 1a pkt 4 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "bazy danych dotyczące państwowego rejestru nazw geograficznych, o którym mowa w art. 4 ust. 1a pkt 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "bazy danych dotyczące obiektów topograficznych o szczegółowości zapewniającej tworzenie standardowych opracowań kartograficznych w skali 1:10 000, o których mowa w art. 4 ust. 1a pkt 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ortofotomapy, o których mowa w art. 4 ust. 1a pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, o terenowej wielkości piksela równej 0,5 m;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "mapy topograficzne w skali 1:10 000, o których mowa w art. 4 ust. 1e pkt 3 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "mapy hydrograficzne, o których mowa w przepisach wydanych na podstawie art. 9a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, w skali 1:50 000;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "mapy sozologiczne, o których mowa w przepisach wydanych na podstawie art. 9a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, w skali 1:50 000;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "numeryczny model terenu, o którym mowa w art. 4 ust. 1a pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, o interwale siatki równym 1 m i dokładności wysokościowej nie mniejszej niż 0,2 m, wykonany metodą lotniczego skaningu laserowego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "numeryczny model pokrycia terenu, o którym mowa w przepisach wydanych na podstawie art. 19 ust. 1 pkt 10 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, o interwale siatki punktów wysokościowych 1 m i dokładności wysokościowej nie mniejszej niż 0,2 m, wykonany metodą lotniczego skaningu laserowego;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "krajowy rejestr urzędowy podziału terytorialnego kraju, o którym mowa w art. 47 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2018 r. poz. 997, 1000, 1629 i 1669);"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "Mapę Podziału Hydrograficznego Polski w skali 1:10 000;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wykaz kąpielisk, o którym mowa w art. 44 ust. 3 ustawy z dnia 20 lipca 2017 r. – Prawo wodne;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "informacje z systemu informacyjnego gospodarowania wodami, o którym mowa w art. 329 ustawy z dnia 20 lipca 2017 r. – Prawo wodne;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "bazy danych hydrogeologicznych, o których mowa w art. 380 pkt 3 ustawy z dnia 20 lipca 2017 r. – Prawo wodne;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "mapę obszaru Natura 2000, o której mowa w art. 28 ust. 10 pkt 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2018 r. poz. 1614);"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "centralny rejestr form ochrony przyrody, o którym mowa w art. 113 ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "rejestr wniosków o wydanie pozwolenia zintegrowanego oraz wydanych pozwoleń zintegrowanych, o którym mowa w art. 212 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "rejestr zakładów, których działalność może być przyczyną wystąpienia poważnej awarii, w tym zakładów o zwiększonym ryzyku i zakładów o dużym ryzyku, o którym mowa w art. 29 pkt 4 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2018 r. poz. 1471 i 1479);"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "rejestr zabytków, o którym mowa w art. 8 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "gminną ewidencję zabytków, o której mowa w art. 22 ust. 4 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "dane statystyczne Głównego Urzędu Statystycznego."
+            }
+          ],
+          "text": "Przy opracowywaniu map zagrożenia powodziowego lub map ryzyka powodziowego wykorzystuje się w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku braku danych, o których mowa w ust. 1 pkt 4, 8 i 9, lub stwierdzenia w nich zmian w ukształtowaniu terenu, mających istotny wpływ na poziom zagrożenia powodziowego, jest możliwe wykorzystanie innych dostępnych danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane z rejestrów i ewidencji, o których mowa w ust. 1 pkt 19 i 20, zaznacza się na mapach ryzyka powodziowego w przypadku dostępności danych w postaci warstwy wektorowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3a0f577cc9dd487f546d0ff9b922bb5b458f15edbf63a0bcabcf9da240118b00",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Gospodarki Morskiej i Żeglugi Śródlądowej: M. Gróbarczyk"
+    }
+  ],
+  "content_hash": "4a4b95ba282b7911960fddc225ccb3ce9dd9675700634dfa32bfc6ae15ad938c",
   "eli": "DU/2018/2031",
   "metadata": {
     "act_type": "Rozporządzenie",

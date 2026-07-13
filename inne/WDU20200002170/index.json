@@ -1,7 +1,490 @@
 {
   "address": "WDU20200002170",
-  "articles": [],
-  "content_hash": "2082ea2ca00d190acf2d9054ecafafd9f446ce7dc909378c02817489b865628b",
+  "articles": [
+    {
+      "content_hash": "81c66cfc48d8d79f42732e3808cf42db90d0d9e49b112591173bd91970bec04d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa procedurę przyznawania danych dostępowych, w tym szczegółowy zakres danych zawartych we wniosku o przyznanie danych dostępowych i sposób potwierdzania tożsamości osoby, której wniosek dotyczy, w przypadku gdy wniosek nie został uwierzytelniony w sposób, o którym mowa w art. 71 ust. 3 ustawy z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej."
+    },
+    {
+      "content_hash": "10aa341ac7653b9f9db8fa77fae645247af4fb49ec66cd45d8071d9a040007b7",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawie – należy przez to rozumieć ustawę z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "SIO – należy przez to rozumieć system informacji oświatowej, o którym mowa w art. 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "organie przyznającym dane dostępowe – należy przez to rozumieć podmiot właściwy do przyznawania danych dostępowych, o którym mowa w art. 70 ust. 1 lub 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rejestrze TERYT – należy przez to rozumieć krajowy rejestr urzędowy podziału terytorialnego kraju, o którym mowa w art. 47 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2020 r. poz. 443 i 1486)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "b54c97de05530e94ee8ad453331384adafb2b5db7916aad8f09e4524f2d3626e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "szkoła publiczna albo niepubliczna,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "placówka oświatowa publiczna albo niepubliczna,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "inna jednostka wykonująca zadania z zakresu oświaty,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "regionalna izba obrachunkowa,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "rektor uczelni,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "kurator oświaty;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określenie rodzaju jednostki, której wniosek dotyczy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "określenie typu szkoły lub rodzaju placówki oświatowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "określenie rodzaju organu prowadzącego szkołę lub placówkę oświatową: – jednostka samorządu terytorialnego, – minister, – osoba prawna inna niż jednostka samorządu terytorialnego, – osoba fizyczna,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "określenie województwa, powiatu, gminy i miejscowości, w której znajduje się siedziba podmiotu zobowiązanego do przekazywania danych do Rejestru Szkół i Placówek Oświatowych, zwanego dalej „RSPO”, z użyciem identyfikatorów i nazw jednostek podziału terytorialnego i nazw miejscowości rejestru TERYT;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku wniosku dyrektora szkoły lub placówki oświatowej:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w przypadku wniosku wójta gminy (burmistrza, prezydenta miasta), starosty i marszałka województwa, dyrektora okręgowej komisji egzaminacyjnej, dyrektora (kierownika) jednostki organizacyjnej, o której mowa w art. 1 ust. 1 pkt 2 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2019 r. poz. 2215), dyrektora (kierownika) jednostki obsługi ekonomiczno-administracyjnej szkół i placówek oświatowych oraz prezesa zarządu izby rzemieślniczej – określenie województwa, powiatu, gminy i miejscowości, w której znajduje się siedziba danego podmiotu zobowiązanego do przekazywania danych do bazy danych SIO, z użyciem identyfikatorów i nazw jednostek podziału terytorialnego i nazw miejscowości rejestru TERYT;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w przypadku wniosku prezesa regionalnej izby obrachunkowej – określenie województwa, powiatu, gminy i miejscowości, w której znajduje się siedziba regionalnej izby obrachunkowej, z użyciem identyfikatorów i nazw jednostek podziału terytorialnego i nazw miejscowości rejestru TERYT;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "określenie nazwy uczelni,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "informację, czy uczelnia jest uczelnią publiczną czy niepubliczną,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "określenie numeru, pod którym uczelnia jest wpisana do rejestru uczelni niepublicznych i związków uczelni niepublicznych prowadzonego przez ministra właściwego do spraw szkolnictwa wyższego – w przypadku uczelni niepublicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "określenie województwa, powiatu, gminy i miejscowości, w której znajduje się siedziba uczelni, z użyciem identyfikatorów i nazw jednostek podziału terytorialnego i nazw miejscowości rejestru TERYT;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "w przypadku wniosku rektora uczelni:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "w przypadku wniosku kuratora oświaty – określenie województwa, powiatu, gminy i miejscowości, w której znajduje się siedziba urzędu kuratora oświaty, z użyciem identyfikatorów i nazw jednostek podziału terytorialnego i nazw miejscowości rejestru TERYT;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "określenie organu prowadzącego szkołę lub placówkę oświatową oraz numer RSPO szkoły lub placówki oświatowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "określenie zakresu dostępu do bazy danych SIO odpowiednio do: RSPO, zbioru danych szkół i placówek oświatowych, zbioru danych jednostek, zbioru danych o uczniach, zbioru danych o nauczycielach;"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "w przypadku wniosku osoby upoważnionej, o której mowa w art. 68 ust. 2 ustawy:"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "w przypadku osoby upoważnionej, o której mowa w art. 68 ust. 2 ustawy, przez wójta (burmistrza, prezydenta miasta) oraz ministra prowadzącego szkoły lub placówki oświatowe – przyznanie uprawnienia do potwierdzania prawdziwości danych, o którym mowa w art. 50 ust. 3 i 4–7 ustawy."
+            }
+          ],
+          "text": "Wniosek o przyznanie danych dostępowych, o którym mowa w art. 71 ust. 1 ustawy, zwany dalej „wnioskiem”, poza danymi, o których mowa w art. 71 ust. 2 ustawy, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "datę udzielenia upoważnienia pracownikowi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "imię i nazwisko osoby, która udzieliła upoważnienia pracownikowi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "okres, na który zostało udzielone upoważnienie pracownikowi."
+            }
+          ],
+          "text": "W przypadku wniosku osoby upoważnionej do przyznawania danych dostępowych, o której mowa w art. 70 ust. 1 i 2 ustawy, wniosek ten zawiera dodatkowo odpowiednio:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "badc7746134bfc080641201c15c11fe9ad42dbe78b0733779fd1e4f9afb376a0",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wniosek składa się za pomocą aplikacji internetowej SIO.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Na adres poczty elektronicznej osoby, której mają być przyznane dane dostępowe, jest przesyłana automatycznie wygenerowana przez system teleinformatyczny SIO informacja o wpływie wniosku.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "762e932c08aed4a8a47347bdef8dee698b68169667b1fff6709aae20cc9c515f",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Organ przyznający dane dostępowe niezwłocznie od dnia wpływu wniosku przesyła na adres poczty elektronicznej osoby, której mają być przyznane dane dostępowe, informację o rozpoczęciu rozpatrywania wniosku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Organ przyznający dane dostępowe rozpatruje wniosek w terminie 5 dni roboczych od dnia wysłania informacji, o której mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b2be4cb86fdfd4fe61f0a6cbc43b1c830acc563d0093c53d026a77fc52822890",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "danymi zgromadzonymi w RSPO lub danymi będącymi w posiadaniu organów administracji publicznej – w przypadku wniosków dyrektorów szkół i placówek oświatowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "danymi będącymi w posiadaniu organów administracji publicznej – w przypadku wniosków kierowników innych jednostek wykonujących zadania z zakresu oświaty, prezesów regionalnych izb obrachunkowych, rektorów uczelni i kuratorów oświaty;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "danymi zawartymi w upoważnieniu – w przypadku wniosków osób upoważnionych, o których mowa w art. 68 ust. 2 ustawy, oraz wniosków osób upoważnionych do przyznawania danych dostępowych, o których mowa w art. 70 ust. 1 i 2 ustawy."
+            }
+          ],
+          "text": "Organ przyznający dane dostępowe sprawdza poprawność danych zawartych we wniosku przez porównanie tych danych z:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku stwierdzenia poprawności danych zawartych we wniosku organ przyznający dane dostępowe niezwłocznie przesyła na adres poczty elektronicznej osoby, której mają być przyznane dane dostępowe, informację o stwierdzeniu poprawności danych zawartych we wniosku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku stwierdzenia, że dane zawarte we wniosku są niepoprawne, organ przyznający dane dostępowe niezwłocznie przesyła na adres poczty elektronicznej osoby, której mają być przyznane dane dostępowe, informację o nienadaniu wnioskowi biegu wraz z informacją o stwierdzonej niepoprawności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Osoba, której wnioskowi nie nadano biegu, może ponownie złożyć wniosek.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "579c280a753c895f698311c9d3e8104853cfec39a168aadf02206f404b73f471",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku gdy wniosek nie został uwierzytelniony w sposób, o którym mowa w art. 71 ust. 3 ustawy, w terminie 5 dni roboczych od dnia otrzymania informacji o stwierdzeniu poprawności danych zawartych we wniosku osoba, której mają być przyznane dane dostępowe, zgłasza się w siedzibie organu przyznającego dane dostępowe w celu potwierdzenia swojej tożsamości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Na uzasadniony wniosek osoby, której mają być przyznane dane dostępowe, organ przyznający dane dostępowe przedłuża termin zgłoszenia w celu potwierdzenia tożsamości, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "We wniosku, o którym mowa w ust. 2, osoba, której mają być przyznane dane dostępowe, wskazuje termin, w którym zgłosi się w siedzibie organu upoważniającego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Jeżeli osoba, której mają być przyznane dane dostępowe, nie zgłosi się w siedzibie organu przyznającego dane dostępowe w terminie, o którym mowa w ust. 1 lub 3, wniosek zostaje odrzucony.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Osoba, której wniosek został odrzucony, może ponownie złożyć wniosek.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f4c2dd76738be7ba8cd88de31c709a6cc6f970467efae0c65e717bfd5b19b9f1",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu potwierdzenia tożsamości osoba, której mają być przyznane dane dostępowe, przedstawia organowi przyznającemu dane dostępowe dokument tożsamości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "państwa członkowskiego Unii Europejskiej, państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym lub Konfederacji Szwajcarskiej lub członkiem rodziny takiego obywatela – dokument podróży w rozumieniu art. 3 pkt 3 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2020 r. poz. 35 i 2023) albo inny dokument potwierdzający tożsamość i obywatelstwo, o którym mowa w art. 9 ust. 1 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2019 r. poz. 293 oraz z 2020 r. poz. 2023);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "państwa trzeciego lub bezpaństwowca – kartę pobytu, polski dokument tożsamości cudzoziemca lub dokument „zgoda na pobyt tolerowany” w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach."
+            }
+          ],
+          "text": "Przez dokument tożsamości, o którym mowa w ust. 1, należy rozumieć dowód osobisty lub inny dokument potwierdzający tożsamość, a w przypadku cudzoziemca będącego obywatelem:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku stwierdzenia, że osoba, której mają być przyznane dane dostępowe, nie jest osobą, za którą się podaje, organ przyznający dane dostępowe odrzuca wniosek.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "56a7233b7e8fcc066d95c65b8783e6f799c6202c9f0325caa687fcfb87a28ba7",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Po stwierdzeniu poprawności danych zawartych we wniosku, a w przypadku gdy wniosek nie został uwierzytelniony w sposób, o którym mowa w art. 71 ust. 3 ustawy, także po potwierdzeniu tożsamości osoby w sposób, o którym mowa w § 8, dane dostępowe są pozyskiwane z SIO przez osobę upoważnioną, o której mowa w art. 68 ust. 1 i 2 ustawy, oraz przez osobę upoważnioną do przyznawania danych dostępowych, o której mowa w art. 70 ust. 1 i 2 ustawy, po podaniu przez nią danych potwierdzających jej tożsamość."
+    },
+    {
+      "content_hash": "e0d70428710f211379e3e47e0cdad7778e10ef24ecb34a991d6491663509e794",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wnioski o udzielenie upoważnienia do dostępu do bazy danych SIO złożone i nierozpatrzone przed dniem wejścia w życie rozporządzenia pozostawia się bez rozpatrzenia."
+    },
+    {
+      "content_hash": "d3d59fb725d82425b94398149e6f43d159dfd339ffdaac0920cb0db0151a73d8",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 24 lipca 2017 r."
+    }
+  ],
+  "content_hash": "9d5693b1aa72d85b89416de840fff57d909a8c90c5dc835017394a790bf3fa99",
   "eli": "DU/2020/2170",
   "metadata": {
     "act_type": "Obwieszczenie",

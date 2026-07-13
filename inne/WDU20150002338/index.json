@@ -1,7 +1,341 @@
 {
   "address": "WDU20150002338",
-  "articles": [],
-  "content_hash": "f5c91e7c65e033c94397425951df1a27211622346ce3c0bd192e1e2098929f4b",
+  "articles": [
+    {
+      "content_hash": "b5412a53ade1b4d844dd295238e79cd95d8248efa4a3507db31a06520131a729",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa szczegółowy sposób wyliczenia wysokości marginesu wypłacalności dla działu I i grup ubezpieczeń działu I załącznika do ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. poz. 1844) oraz minimalną wysokość kapitału gwarancyjnego dla działu I załącznika do tej ustawy."
+    },
+    {
+      "content_hash": "6dfda5f0e8ed8dfa29253b12b2084a97477b1342c60d086d0149d0b1ec70d1dc",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawa o działalności ubezpieczeniowej i reasekuracyjnej ‒ ustawę z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "reasekuracja czynna ‒ reasekurację czynną i retrocesję czynną;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rezerwa składek ‒ rezerwę składek, o której mowa w art. 277 ust. 3 pkt 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rezerwa na ryzyka niewygasłe ‒ rezerwę na ryzyka niewygasłe, o której mowa w art. 277 ust. 3 pkt 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rezerwa ubezpieczeń na życie ‒ rezerwę ubezpieczeń na życie, o której mowa w art. 277 ust. 3 pkt 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "rezerwa ubezpieczeń na życie, gdy ryzyko lokaty ponosi ubezpieczający ‒ rezerwę ubezpieczeń na życie, gdy ryzyko lokaty ponosi ubezpieczający, o której mowa w art. 277 ust. 3 pkt 6 ustawy o działalności ubezpieczeniowej i reasekuracyjnej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rezerwa na niewypłacone odszkodowania i świadczenia ‒ rezerwę na niewypłacone odszkodowania i świadczenia, o której mowa w art. 277 ust. 3 pkt 3 ustawy o działalności ubezpieczeniowej i reasekuracyjnej;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "dzień przeglądu – ostatni dzień okresu, którego dotyczy doroczny przegląd, o którym mowa w art. 21a dyrektywy 2003/41/WE Parlamentu Europejskiego i Rady z dnia 3 czerwca 2003 r. w sprawie działalności instytucji pracowniczych programów emerytalnych oraz nadzoru nad takimi instytucjami (Dz. Urz. UE L 235 z 23.09.2003, str. 10, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 4, str. 350)."
+            }
+          ],
+          "text": "Użyte w rozporządzeniu określenia oznaczają:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rezerwa matematyczna brutto ‒ sumę wartości brutto rezerw techniczno-ubezpieczeniowych, o których mowa w ust. 1 pkt 3‒6, z ubezpieczeń bezpośrednich i reasekuracji czynnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rezerwa matematyczna na udziale własnym ‒ rezerwę matematyczną brutto, pomniejszoną o udział reasekuratorów i retrocesjonariuszy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wielkość ryzyka brutto zakładu ubezpieczeń na życie ‒ różnicę pomiędzy wynikającą z umowy ubezpieczenia wartością świadczeń z tytułu śmierci a rezerwą matematyczną brutto, która dotyczy ryzyka śmierci oraz zobowiązań, które wygasają z chwilą śmierci;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wielkość ryzyka na udziale własnym zakładu ubezpieczeń na życie ‒ wielkość ryzyka brutto zakładu ubezpieczeń na życie, pomniejszoną o udział reasekuratorów i retrocesjonariuszy."
+            }
+          ],
+          "text": "W odniesieniu do działalności zakładu ubezpieczeń na życie w zakresie ubezpieczeń, o których mowa w dziale I grupy 1‒4 załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, użyte w rozporządzeniu określenia oznaczają:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "składki przypisanej brutto w okresie 12 miesięcy, kończącym się w dniu, na który obliczany jest margines wypłacalności, z ubezpieczeń bezpośrednich i reasekuracji czynnej, z uwzględnieniem storn,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "składki przypisanej brutto w okresie 12 miesięcy, kończącym się w dniu, na który obliczany jest margines wypłacalności, pomniejszonej o wartość rezerwy składek brutto na ostatni dzień powyższego okresu i powiększonej o wartość rezerwy składek brutto na pierwszy dzień powyższego okresu, z uwzględnieniem storn;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kwota składki ‒ większą z dwóch wielkości:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wartość rezerwy na niewypłacone odszkodowania i świadczenia na udziale własnym ‒ wartość rezerwy na niewypłacone odszkodowania i świadczenia brutto, pomniejszoną o udział reasekuratorów i retrocesjonariuszy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "długość okresu porównawczego wynosi 36 miesięcy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ostatnim dniem okresu porównawczego jest dzień, na który obliczany jest margines wypłacalności;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przeciętna roczna kwota odszkodowań i świadczeń ‒ jedną trzecią sumy odszkodowań i świadczeń wypłaconych brutto z ubezpieczeń bezpośrednich i reasekuracji czynnej w okresie porównawczym, kosztów likwidacji szkód dotyczących okresu porównawczego i wartości rezerwy na niewypłacone odszkodowania i świadczenia brutto na ostatni dzień okresu porównawczego, pomniejszonej o zwroty otrzymane w okresie porównawczym i wartość rezerwy na niewypłacone odszkodowania i świadczenia brutto na pierwszy dzień okresu porównawczego, przy czym:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "sumy odszkodowań i świadczeń na udziale własnym (po potrąceniu udziału reasekuratorów i retrocesjonariuszy) wypłaconych w okresie porównawczym, kosztów likwidacji szkód dotyczących okresu porównawczego i wartości rezerwy na niewypłacone odszkodowania i świadczenia na udziale własnym na ostatni dzień okresu porównawczego, pomniejszonej o zwroty otrzymane w okresie porównawczym i wartość rezerwy na niewypłacone odszkodowania na udziale własnym na pierwszy dzień okresu porównawczego, oraz"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "sumy odszkodowań i świadczeń brutto wypłaconych w okresie porównawczym, kosztów likwidacji szkód dotyczących okresu porównawczego i wartości rezerwy na niewypłacone odszkodowania i świadczenia brutto na ostatni dzień okresu porównawczego, pomniejszonej o zwroty otrzymane w okresie porównawczym i wartość rezerwy na niewypłacone i świadczenia brutto na pierwszy dzień okresu porównawczego ‒ przy czym długość okresu porównawczego wynosi 36 miesięcy lub odpowiada okresowi całej działalności, gdy zakład ubezpieczeń na życie prowadzi działalność krócej niż 3 lata; jeżeli powyższy stosunek procentowy jest mniejszy niż 50% i jest liczbą nieujemną, jako wielkość współczynnika reasekuracyjnego przyjmuje się 50%; jeżeli powyższy stosunek procentowy jest większy niż 100% albo jest liczbą ujemną, albo gdy kwota w mianowniku powyższego stosunku jest równa zero, jako wielkość współczynnika reasekuracyjnego przyjmuje się 100%."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "współczynnik reasekuracyjny ‒ stosunek procentowy:"
+            }
+          ],
+          "text": "W odniesieniu do działalności zakładu ubezpieczeń na życie w zakresie ubezpieczeń, o których mowa w dziale I grupa 5 załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, użyte w rozporządzeniu określenia oznaczają:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do wyliczania równowartości w złotych kwot KG, Tl i T2 wyrażonych w euro przyjmuje się kurs średni walut obcych ogłoszony przez Narodowy Bank Polski w pierwszym dniu roboczym danego roku kalendarzowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e610c8d4f82efdc02b6ef907eba0b5358b5412753b3f2780a41bc549ae9f924b",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kwoty KG, służącej do określenia minimalnej wysokości kapitału gwarancyjnego, wynosi 3 000 000 euro;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kwot Tl i T2, stosowanych przez zakład ubezpieczeń na życie do obliczenia marginesu wypłacalności, wynosi odpowiednio 50 000 000 euro i 35 000 000 euro."
+            }
+          ],
+          "text": "Obowiązująca wartość:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku przedstawienia przez Komisję Europejską Parlamentowi Europejskiemu i Radzie, zgodnie z art. 21a dyrektywy 2003/41/WE Parlamentu Europejskiego i Rady z dnia 3 czerwca 2003 r. w sprawie działalności instytucji pracowniczych programów emerytalnych oraz nadzoru nad takimi instytucjami, zwanej dalej „dyrektywą 2003/41/WE”, informacji o zmienionej kwocie funduszu gwarancyjnego, o którym mowa w art. 17c dyrektywy 2003/41/WE, obowiązująca wartość kwoty KG ulega zmianie. Nowa obowiązująca wartość kwoty KG jest ustalana przez zwiększenie kwoty, o której mowa w ust. 1 pkt 1, o procentową wielkość zmiany indeksu cen konsumpcyjnych, publikowanego przez Urząd Statystyczny Unii Europejskiej, w okresie od dnia 31 grudnia 2009 r. do dnia przeglądu, z zaokrągleniem w górę do wielokrotności 100 000 euro.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Komisja Nadzoru Finansowego ogłasza w Dzienniku Urzędowym Komisji Nadzoru Finansowego nową obowiązującą wartość kwoty KG, o której mowa w ust. 2, niezwłocznie po uzyskaniu informacji o przedstawieniu przez Komisję Europejską Parlamentowi Europejskiemu i Radzie, zgodnie z art. 21a dyrektywy 2003/41/WE, informacji o zmienionej kwocie funduszu gwarancyjnego, o którym mowa w art. 17c dyrektywy 2003/41/WE.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Nowa obowiązująca wartość kwoty KG, o której mowa w ust. 2, ma zastosowanie od początku następnego roku obrotowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8db80f297b59181d0391dcf7d4590cf3072265ae54661e2397ab96aa14a40c51",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Sposób wyliczenia i wysokość marginesu wypłacalności"
+      ],
+      "text": "Margines wypłacalności zakładu ubezpieczeń na życie jest równy sumie kwot określających marginesy wypłacalności dla poszczególnych grup ubezpieczeń działu I, obliczonych zgodnie z § 5–7."
+    },
+    {
+      "content_hash": "e302a1213ec9604515363c9bac67088d6c3273b909a2558e7ec1398f54f7cfe5",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Sposób wyliczenia i wysokość marginesu wypłacalności"
+      ],
+      "text": "Zakład ubezpieczeń na życie oblicza margines wypłacalności dla grup 1, 2 i 4 działu I załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, w sposób określony w załączniku nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "4e9109d9aff1f4c52c4df600278a3f823912da46d6ee6a18dc5cff7a0eefa693",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Sposób wyliczenia i wysokość marginesu wypłacalności"
+      ],
+      "text": "Zakład ubezpieczeń na życie oblicza margines wypłacalności dla grupy 3 działu I załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, w sposób określony w załączniku nr 2 do rozporządzenia."
+    },
+    {
+      "content_hash": "30b1b74d28845b14300b613cf219b3f8dbebb579b0e2a7ba39fd8c4acefbbedf",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Sposób wyliczenia i wysokość marginesu wypłacalności"
+      ],
+      "text": "Zakład ubezpieczeń na życie oblicza margines wypłacalności dla grupy 5 działu I załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, w sposób określony w załączniku nr 3 do rozporządzenia."
+    },
+    {
+      "content_hash": "1336cd281c85d25fd04659600b28a6d3f792d8b2361b3d9ec998cf367a11c6fd",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Minimalna wysokość kapitału gwarancyjnego"
+      ],
+      "text": "Minimalna wysokość kapitału gwarancyjnego dla zakładu ubezpieczeń na życie wykonującego działalność w formie spółki akcyjnej lub spółki europejskiej jest równa równowartości w złotych obowiązującej wartości kwoty KG."
+    },
+    {
+      "content_hash": "44d6c24757174b9fb8c8ee81a758ab4299f57a081f1f6053aa68cca1f864930a",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Minimalna wysokość kapitału gwarancyjnego"
+      ],
+      "text": "Minimalna wysokość kapitału gwarancyjnego dla zakładu ubezpieczeń na życie wykonującego działalność w formie towarzystwa ubezpieczeń wzajemnych jest równa równowartości w złotych 75% obowiązującej wartości kwoty KG."
+    },
+    {
+      "content_hash": "892f44e007ea445a182467b7a1aa6277c977a563b2bd537a4141a0bbbadbdebf",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2016 r. Minister Finansów: P. Szałamacha Załączniki do rozporządzenia Ministra Finansów z dnia 22 grudnia 2015 r. (poz."
+    }
+  ],
+  "content_hash": "ab918bdb939b47d457a439bb0e9675dacf41c3c3ae89ece6782358e7e6214ae3",
   "eli": "DU/2015/2338",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,723 @@
 {
   "address": "WDU20220001065",
-  "articles": [],
-  "content_hash": "6bb26d57cf000d0b4e9fdb51a97a4c76524f796abdabecbe832b9dfac8f914f4",
+  "articles": [
+    {
+      "content_hash": "9bb9a0cd784534e88d7799aa137154d21bb28e7bdf80d3c6ac22035af6c14044",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zabezpieczenie przeciwpożarowe lasów dostosowuje się do kategorii zagrożenia pożarowego lasów oraz stopnia zagrożenia pożarowego lasów lub prognozowanego stopnia zagrożenia pożarowego lasów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kategoria zagrożenia pożarowego lasów obejmuje lasy o podobnym poziomie podatności na pożar, ustalonym na podstawie częstotliwości występowania pożarów, warunków drzewostanowych i klimatycznych oraz czynników antropogenicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Stopień zagrożenia pożarowego lasów jest to poziom prawdopodobieństwa zaistnienia pożaru w danym dniu, w zależności od dynamicznych zmian pogodowych i wilgotności ściółki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Prognozowany stopień zagrożenia pożarowego lasów jest to prognozowany poziom prawdopodobieństwa zaistnienia pożaru, zależny od dynamicznych zmian pogodowych i wilgotności ściółki.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "82854c56628f2b3d9f22c8e20ec23fe7a2c4f6ac6f2507d4bbc375e97c9790f9",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "I kategoria zagrożenia pożarowego – duże zagrożenie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "II kategoria zagrożenia pożarowego – średnie zagrożenie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "III kategoria zagrożenia pożarowego – małe zagrożenie."
+            }
+          ],
+          "text": "Ustala się następujące kategorie zagrożenia pożarowego lasów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sposób zaliczania lasów do kategorii zagrożenia pożarowego lasów jest określony w załączniku nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2a",
+          "label": "2a.",
+          "points": [],
+          "text": "Zaliczenia lasów do kategorii zagrożenia pożarowego lasów dokonuje się dla obszaru każdego nadleśnictwa albo parku narodowego w planach urządzenia lasu, uproszczonych planach urządzenia lasu albo planach ochrony parku narodowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "36fd7aa61f401db0348598a174c51953625f08597353aaf57be9b591e8dfc70b",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "0. stopień zagrożenia pożarowego – brak zagrożenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "1. stopień zagrożenia pożarowego – małe zagrożenie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "2. stopień zagrożenia pożarowego – średnie zagrożenie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "3. stopień zagrożenia pożarowego – duże zagrożenie."
+            }
+          ],
+          "text": "Ustala się następujące stopnie zagrożenia pożarowego lasów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "0. prognozowany stopień zagrożenia pożarowego – brak zagrożenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "1. prognozowany stopień zagrożenia pożarowego – małe zagrożenie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "2. prognozowany stopień zagrożenia pożarowego – średnie zagrożenie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "3. prognozowany stopień zagrożenia pożarowego – duże zagrożenie."
+            }
+          ],
+          "text": "Ustala się następujące prognozowane stopnie zagrożenia pożarowego lasów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dla lasów, w których udział typów siedliskowych lasu terenów górskich jest większy niż 50%, nie jest wymagane oznaczanie stopnia oraz prognozowanego stopnia zagrożenia pożarowego lasów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Stopień oraz prognozowany stopień zagrożenia pożarowego lasów oznacza się dla strefy prognostycznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kategorii zagrożenia pożarowego lasów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "występowania dużych, zwartych obszarów leśnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "warunków przyrodniczo-leśnych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "jednorodności pod względem klimatycznym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "składu gatunkowego drzewostanów oraz rozmieszczenia i udziału poszczególnych gatunków;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "występowania na terenach leśnych siedlisk, w tym siedlisk szczególnie zagrożonych pożarem (bór suchy, bór świeży, bór wilgotny, bór mieszany świeży, bór mieszany wilgotny i las łęgowy);"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "liczby i powierzchni pożarów lasów powstałych w okresie ostatnich 10 lat poprzedzających wyznaczenie stref;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zapewnienia łączności radiotelefonicznej w obrębie strefy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "występowania dużych aglomeracji miejskich, rejonów przemysłowych lub obszarów o dużym nasileniu ruchu turystycznego."
+            }
+          ],
+          "text": "Strefa prognostyczna jest to obszar nadleśnictwa albo grupy nadleśnictw, wraz z parkami narodowymi, wyznaczany na podstawie następujących kryteriów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Stopień oraz prognozowany stopień zagrożenia pożarowego lasów oznacza się w okresie od dnia 1 marca, nie wcześniej jednak niż po ustąpieniu pokrywy śnieżnej, do dnia 30 września.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Stopień zagrożenia pożarowego lasów oznacza się o godzinie 9 i 13 danego dnia. Prognozowany stopień zagrożenia pożarowego lasów oznacza się o godzinie 9 na godzinę 13 i na godzinę 9 dnia następnego oraz koryguje się go o godzinie 13 na godzinę 9 dnia następnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Metoda oznaczania stopnia oraz prognozowanego stopnia zagrożenia pożarowego lasów jest określona w załączniku nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "325c1eca769a2da75dc2ac46741eb3da1801e43295146d96ffc98a1d87db62b0",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W lasach o powierzchni powyżej 300 ha zaliczonych do I lub II kategorii zagrożenia pożarowego, w okresach oznaczonego dla tych lasów 1., 2. lub 3. stopnia lub prognozowanego stopnia zagrożenia pożarowego lasów, jest wymagane prowadzenie obserwacji mającej na celu wczesne wykrycie pożaru, zawiadomienie o jego powstaniu, a także podjęcie działań ratowniczych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ze stałych punktów obserwacji naziemnej, zwanych dalej „punktami obserwacyjnymi”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przez naziemne patrole przeciwpożarowe;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przez patrole lotnicze."
+            }
+          ],
+          "text": "Obserwacja lasów, o której mowa w ust. 1, może być prowadzona następującymi sposobami:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od godziny 9 do godziny 11 – w przypadku oznaczenia na godzinę 9 1., 2. albo 3. prognozowanego stopnia zagrożenia pożarowego lasów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od godziny 11 do godziny 13 – w przypadku oznaczenia o godzinie 9 1., 2. albo 3. stopnia zagrożenia pożarowego lasów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "od godziny 13 do godziny 15 – w przypadku oznaczenia o godzinie 9 na godzinę 13 1., 2. albo 3. prognozowanego stopnia zagrożenia pożarowego lasów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "od godziny 15 do godziny przed zachodem słońca – w przypadku oznaczenia o godzinie 13 1., 2. albo 3. stopnia zagrożenia pożarowego lasów."
+            }
+          ],
+          "text": "Obserwacja lasów, o której mowa w ust. 1, jest prowadzona:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "02cf12ae19e6bb98e50cebe2933b0c134b04581b442c93b46404cb47ea9ae984",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Punktami obserwacyjnymi są wieże obserwacyjne lub stanowiska obserwacyjne usytuowane na obiektach lub wzniesieniach, pozwalające na prowadzenie obserwacji w promieniu co najmniej 10 km.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "urządzenia umożliwiające wykrycie pożaru oraz ustalenie miejsca i czasu jego powstania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "środki łączności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "książkę meldunków o zauważonych pożarach i o powiadamianiu o nich;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "instrukcję postępowania dla osoby prowadzącej obserwację, wskazującą w szczególności sposób postępowania w razie wykrycia pożaru oraz obowiązki podczas prowadzenia obserwacji."
+            }
+          ],
+          "text": "Punkty obserwacyjne wyposaża się w:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Położenie punktów obserwacyjnych w lasach zaliczonych do I kategorii zagrożenia pożarowego powinno zapewniać możliwość prowadzenia obserwacji lasu co najmniej z dwóch punktów obserwacyjnych w celu ustalenia miejsca powstania pożaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "1 000 ha – zaliczonych do I kategorii zagrożenia pożarowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "2 000 ha – zaliczonych do II kategorii zagrożenia pożarowego."
+            }
+          ],
+          "text": "Jeżeli obserwacja lasu jest prowadzona jednym ze sposobów, o których mowa w § 4 ust. 2 pkt 2 i 3, wówczas nie jest wymagane prowadzenie obserwacji z punktów obserwacyjnych lasów o powierzchni do:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Prowadzenie obserwacji lasów przez naziemne patrole przeciwpożarowe jest wymagane w razie nieprowadzenia obserwacji pozostałymi sposobami, o których mowa w § 4 ust. 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "809af190f969c3a4139c0358133962bf8eb8a9ba234d491c170eef237acb722e",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W uzasadnionych wypadkach, w lasach zaliczonych do III kategorii zagrożenia pożarowego prowadzi się obserwację sposobami, o których mowa w § 4 ust. 2 pkt 2 i 3, uzgodnionymi z właściwym miejscowo komendantem wojewódzkim Państwowej Straży Pożarnej; w odniesieniu do lasów użytkowanych przez jednostki organizacyjne podległe albo nadzorowane przez Ministra Obrony Narodowej – powiadamia się Wojskową Ochronę Przeciwpożarową."
+    },
+    {
+      "content_hash": "5b1a45a318413430a66224a4bcec56ec07a0b3b8f6191693d6115789d6c4b6cd",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Drogi leśne, wykorzystywane jako dojazdy pożarowe, powinny być oznakowane i utrzymane w sposób zapewniający ich przejezdność.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nawierzchnię gruntową lub utwardzoną o nośności co najmniej 10 ton i nacisku osi 5 ton;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "promienie zewnętrzne łuków o długości co najmniej 11 m;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "odstęp pomiędzy koronami drzew o szerokości co najmniej 6 m, zachowany do wysokości 4 m od nawierzchni jezdni;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "jezdnię o szerokości co najmniej 3 m;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "plac manewrowy o wymiarach co najmniej 20 × 20 m – w przypadku drogi bez przejazdu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "mijanki o szerokości co najmniej 3 m i długości 23 m, położone w odległości nie większej niż 300 m od siebie, z zapewnieniem z nich wzajemnej widoczności – w przypadku dróg jednopasmowych."
+            }
+          ],
+          "text": "Drogi, o których mowa w ust. 1, budowane lub przebudowywane, powinny mieć następujące parametry:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "17c8fb0147b77b0b2d48371e76688511f8319d10d91d7f33e4a81dc46ff020ab",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "750 m – dla lasów zaliczonych do I kategorii zagrożenia pożarowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "1 500 m – dla lasów zaliczonych do II lub III kategorii zagrożenia pożarowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Odległość pomiędzy dowolnym punktem położonym w lesie a najbliższą drogą publiczną, z wyłączeniem autostrad i dróg ekspresowych, lub drogą, o której mowa w § 7 ust. 1, nie powinna przekraczać:"
+    },
+    {
+      "content_hash": "a841d02234997040266af7dd7c6e46cdf0e7bb84b7493bf96c50146a5255071a",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zabezpieczeniu przeciwpożarowemu lasów położonych przy obiektach mogących stanowić zagrożenie pożarowe dla lasów służą pasy przeciwpożarowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zwarte obszary leśne o powierzchni powyżej 10 000 ha zaliczone do I lub II kategorii zagrożenia pożarowego można rozdzielać pasami przeciwpożarowymi, tworzącymi miejsca do prowadzenia działań ratowniczych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "eaecf56e1d7ee14ed550da2ee054801435b3a8c042e6ae9de9366f6721835a90",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pas przeciwpożarowy typu A – oddzielający las od dróg publicznych, dróg dojazdowych niebędących drogami publicznymi do zakładu przemysłowego lub magazynowego, obiektów magazynowych i użyteczności publicznej pas gruntu o szerokości 30 m, przyległy do granicy pasa drogowego albo obiektu, pozbawiony martwych drzew, leżących gałęzi i nieokrzesanych ściętych lub powalonych drzew;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pas przeciwpożarowy typu B – oddzielający las od parkingów, zakładów przemysłowych i dróg poligonowych pas gruntu o szerokości 30 m, przyległy do granicy obiektu albo drogi, spełniający wymogi, o których mowa w pkt 1, z tym że w odległości od 2 do 5 m od granicy obiektu albo drogi zakłada się bruzdę o szerokości 2 m oczyszczoną do warstwy mineralnej; bruzdę może stanowić inna powierzchnia pozbawiona materiałów palnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pas przeciwpożarowy typu C – oddzielający las od obiektów na terenach poligonów wojskowych pas gruntu o szerokości od 30 do 100 m, przyległy do granicy obiektu, spełniający wymogi, o których mowa w pkt 1, z tym że bezpośrednio przy obiekcie zakłada się bruzdę o szerokości od 5 do 30 m oczyszczoną do warstwy mineralnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pas przeciwpożarowy typu D – rozdzielający duże zwarte obszary leśne pas gruntu o szerokości od 30 do 100 m, spełniający wymogi, o których mowa w pkt 1, z bruzdą o szerokości od 3 do 30 m oczyszczoną do warstwy mineralnej; pasy rozdzielające zwarte obszary leśne zakłada się wzdłuż wytypowanych dróg, umożliwiających prowadzenie działań ratowniczych, a drzewostany na tym pasie muszą mieć udział ponad 50% gatunków liściastych."
+            }
+          ],
+          "text": "Wyróżnia się cztery podstawowe rodzaje pasów przeciwpożarowych wykonywanych następującymi sposobami:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Szczegółowych ustaleń dotyczących wykonania pasów, o których mowa w ust. 1 pkt 3, dokonują zarządcy lasów w uzgodnieniu z właściwymi terytorialnie kierownikami jednostek podległych i nadzorowanych przez Ministra Obrony Narodowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Szczegółowych ustaleń dotyczących wykonania pasów, o których mowa w ust. 1 pkt 4, dokonują zarządcy lasów w uzgodnieniu z właściwym miejscowo komendantem wojewódzkim Państwowej Straży Pożarnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W wypadkach szczególnego zagrożenia pożarowego dla lasów można urządzać inne rodzaje pasów przeciwpożarowych, zgodnie z zasadami gospodarki leśnej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "20fd21a5468730ac85907bff9c3eb382fa2fb41160b1eba3efb2f1209878f30a",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Na każde 10 000 ha lasu lub dla nadleśnictwa albo parku narodowego organizuje się co najmniej jedną bazę sprzętu do gaszenia pożarów lasów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla lasów zaliczonych do I kategorii zagrożenia pożarowego – 10 gaśnic lub hydronetek plecakowych, 30 łopat, 20 tłumic, 2 pługi do wyorywania pasów przeciwpożarowych, samochód patrolowo-gaśniczy albo przyczepa ze zbiornikiem na wodę o pojemności minimum 400 l z możliwością podawania środka gaśniczego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla lasów zaliczonych do II kategorii zagrożenia pożarowego – 10 gaśnic lub hydronetek plecakowych, 20 łopat, 10 tłumic, pług do wyorywania pasów przeciwpożarowych, samochód patrolowo-gaśniczy albo przyczepa ze zbiornikiem na wodę o pojemności co najmniej 200 l;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dla lasów zaliczonych do III kategorii zagrożenia pożarowego – 10 gaśnic lub hydronetek plecakowych, 10 łopat, 10 tłumic, pług do wyorywania pasów przeciwpożarowych."
+            }
+          ],
+          "text": "Wyposażenie bazy sprzętu do gaszenia pożarów lasów stanowią w szczególności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d429c2217de0d48e31ec605216365049c813cf34457ef79aa41eb1a67949a1bc",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Zakaz wstępu do lasu wprowadza się przy 3. stopniu zagrożenia pożarowego, jeżeli przez kolejnych 5 dni wilgotność ściółki mierzona o godzinie 9 będzie niższa od 10%."
+    },
+    {
+      "content_hash": "4d078cd80c9ed62296279dd659eee6a1e8332822f9901adf4fa1189c21e07470",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Ochrony Środowiska, Zasobów Naturalnych i Leśnictwa z dnia 16 sierpnia 1999 r. w sprawie szczegółowych zasad zabezpieczenia przeciwpożarowego lasów (Dz. U. poz. 824)."
+    },
+    {
+      "content_hash": "bc6f1eecc0ed498684ac74e9ade8800e6bdc28560bf67cc67c2866ae240d4e77",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia ."
+    }
+  ],
+  "content_hash": "75c9bb3f84583e6424c933b45a4a8d7c8a2ea1cb2df7356245cb6812619dc9fd",
   "eli": "DU/2022/1065",
   "metadata": {
     "act_type": "Obwieszczenie",

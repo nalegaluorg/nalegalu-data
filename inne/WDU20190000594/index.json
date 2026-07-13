@@ -1,7 +1,1785 @@
 {
   "address": "WDU20190000594",
-  "articles": [],
-  "content_hash": "87b55b3757cc9a9a6a01f374baa1b2d9a7d050abc21dd4f9a39fbf9276939481",
+  "articles": [
+    {
+      "content_hash": "de51ea166ea20c9976c02a9a76d05404d3d79e2feb8d787d8315aa87b1a4eb89",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa warunki techniczne pojazdów specjalnych i używanych do celów specjalnych Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Ochrony Państwa, Krajowej Administracji Skarbowej, Służby Więziennej i straży pożarnej, zwanych dalej „pojazdami”."
+    },
+    {
+      "content_hash": "aefac0539992fee1a279349c764738d661585ff0b4c821658dd0062f727bfa17",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "regulaminach EKG ONZ – rozumie się przez to regulaminy Europejskiej Komisji Gospodarczej Organizacji Narodów Zjednoczonych, stanowiące załączniki do Porozumienia dotyczącego przyjęcia jednolitych wymagań technicznych dla pojazdów kołowych, wyposażenia i części, które mogą być stosowane w tych pojazdach, oraz wzajemnego uznawania homologacji udzielonych na podstawie tych wymagań, sporządzonego w Genewie dnia 20 marca 1958 r. (Dz. U. z 2001 r. poz. 1135 i 1136);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szerokości pojazdu – rozumie się przez to szerokość pojazdu w pozycji przeznaczonej do ruchu drogowego, nieobejmującą lusterek zewnętrznych, świateł umieszczonych na bokach pojazdu oraz elementów elastycznych wykonanych z gumy lub z innych tworzyw sztucznych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ustawie – rozumie się przez to ustawę z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pojeździe czterokołowym – rozumie się przez to czterokołowiec lub czterokołowiec lekki;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "umowie ADR – rozumie się przez to Umowę europejską dotyczącą międzynarodowego przewozu drogowego towarów niebezpiecznych (ADR), sporządzoną w Genewie dnia 30 września 1957 r. (Dz. U. z 2017 r. poz. 1119 oraz z 2018 r. poz. 135) wraz ze zmianami obowiązującymi od daty ich wejścia w życie w stosunku do Rzeczypospolitej Polskiej, podanymi do publicznej wiadomości we właściwy sposób;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "pojeździe bazowym – rozumie się przez to pojazd, na którego bazie jest budowany pojazd specjalny lub używany do celów specjalnych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zakłóceniach radioelektrycznych – rozumie się przez to wszelkie zjawiska radioelektryczne, które mogą mieć negatywny wpływ na działanie pojazdu lub części, lub oddzielnych zespołów technicznych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "1a536a58be5e40556ea78be454acaa1b692a9183869a41410c798be3089af7cc",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "świadectwo homologacji typu pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "świadectwo homologacji typu WE pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "świadectwo dopuszczenia indywidualnego WE pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dopuszczenie jednostkowe pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "decyzję administracyjną właściwego organu, uznającą świadectwo homologacji typu wydane na dany typ pojazdu przez właściwy organ państwa członkowskiego Unii Europejskiej innego niż Rzeczpospolita Polska;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "decyzję administracyjną właściwego organu, uznającą dopuszczenie jednostkowe pojazdu udzielone na dany pojazd przez właściwy organ państwa członkowskiego Unii Europejskiej zgodnie z procedurą."
+            }
+          ],
+          "text": "Pojazd jest budowany z wykorzystaniem pojazdu bazowego, dla którego wydano jeden z następujących dokumentów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pojazdu budowanego z wykorzystaniem pojazdu bazowego o przeznaczeniu wojskowym, na którego wytwarzanie lub obrót jest wymagana koncesja;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pojazdu przeznaczonego do użytkowania w strefach działań wojennych lub strefach o podwyższonym zagrożeniu terrorystycznym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "skutera śnieżnego."
+            }
+          ],
+          "text": "Wymogu w zakresie dokumentacji określonej w ust. 1 nie stosuje się dla:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli jest to niezbędne dla dostosowania pojazdu do wykonywania specjalnej funkcji lub przystosowania w sposób szczególny do przewozu osób lub ładunków, konstrukcja oraz parametry techniczne pojazdu mogą odbiegać od danych pojazdu bazowego określonych w dokumentach, o których mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ecef5af38b1cb41f443189f3741095a327ed4e23a3ed62e8ebdeab8557adfa1e",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Szerokość pojazdu nie przekracza 3,5 m.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ma światła obrysowe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jest oznakowany w sposób widoczny dla uczestników ruchu znakiem w kształcie koła, sporządzonym z materiału odblaskowego o barwie żółtej samochodowej z przodu pojazdu i czerwonej z tyłu pojazdu, z wpisanym czarnym trójkątem równobocznym, a w przypadku przyczepy tylko jednym znakiem umieszczonym z tyłu."
+            }
+          ],
+          "text": "Pojazd o szerokości przekraczającej 2,6 m:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymiary i masa pojazdu oraz naciski na osie pojazdu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "cec71b5640c9ef0c7a974f13ef1ebffe46b58fd6f51018492228be3f80172967",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Znak, o którym mowa w § 4 ust. 2 pkt 2, umieszcza się wierzchołkiem trójkąta do góry z przodu i z tyłu pojazdu, po lewej stronie, w odległości do 400 mm od bocznej płaszczyzny jego obrysu oraz nie wyżej niż 1800 mm i nie niżej niż 600 mm od powierzchni jezdni, a wyjątkowo w innym miejscu wynikającym z konstrukcji pojazdu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzór znaku służącego do oznakowania pojazdu o szerokości przekraczającej 2,6 m jest określony w załączniku nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymiary i masa pojazdu oraz naciski na osie pojazdu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2207123efb36d5e06ea486d59604db1ec17b532e0b5f3de304bdd0c9baf26123",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Maksymalna masa całkowita pojazdu, rozkład tej masy na osie oraz masa przypadająca na każdą z osi nie przekraczają maksymalnych wartości określonych przez producenta pojazdu bazowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku konieczności przekroczenia parametrów technicznych, o których mowa w ust. 1, producent pojazdu dokona niezbędnych modyfikacji pojazdu bazowego w taki sposób, aby nie zostały przekroczone maksymalne wartości parametrów technicznych zastosowanych przedmiotów wyposażenia lub części poszczególnych układów pojazdu określone przez ich producentów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nacisk gąsienicy między skrajnymi krążkami bieżnymi nie przekracza 40 kN (4 t) na 1 m , przy czym przy mechanizmie półgąsienicowym lub przy zastosowaniu dwóch gąsienic, jedna za drugą, nacisk ten nie przekracza 60 kN (6 t), pod warunkiem że odległość między środkami powierzchni styku z jezdnią pierwszej gąsienicy lub kół przedniej osi a środkami powierzchni styku z jezdnią drugiej gąsienicy wynosi co najmniej 3 m;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "gąsienice nie mają ostrych krawędzi lub, w przypadku gdy je mają, są wyposażone w odpowiednie nakładki ochronne."
+            }
+          ],
+          "text": "W pojazdach z gąsienicowym układem jezdnym:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymiary i masa pojazdu oraz naciski na osie pojazdu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8a6c0ff2b7a361f10728b5c5325808e2b47c8540636034b2b100c03b57d561bf",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "urządzenie zapłonu iskrowego nie wytwarza nadmiernych zakłóceń radioelektrycznych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "szczelny, niezależnie od warunków zewnętrznych oraz drgań występujących podczas pracy pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zabezpieczony przed możliwością zetknięcia z przeszkodami znajdującymi się na drodze oraz przed nadmiernym nagrzewaniem, tarciem i innymi nienaturalnymi warunkami,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zabezpieczony przed korozją;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "układ zasilania jest:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nie jest umieszczony w kabinie kierowcy lub w pomieszczeniu przeznaczonym do przewozu osób ani też bezpośrednio do niego nie przylega, zaś przegroda lub ścianka oddzielająca zbiornik od tych pomieszczeń jest wykonana z materiału niepalnego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "jest tak umieszczony, aby w razie jego uszkodzenia lub przelania paliwo nie ściekało na elementy układu wydechowego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nie ma wlewu paliwa w kabinie kierowcy, w pomieszczeniu przeznaczonym do przewozu osób, w komorze silnika lub bagażniku, a jeżeli jest umieszczony z boku pojazdu, to korek wlewu paliwa w położeniu zamkniętym nie wystaje poza obrys nadwozia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "jest odporny na korozję,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "gwarantuje szczelność potwierdzoną badaniem przeprowadzonym przez producenta, przy ciśnieniu równym dwukrotnemu ciśnieniu roboczemu, ale nie mniejszym niż 0,3 bara nadciśnienia, przy czym: – każda nadwyżka ciśnienia lub każde ciśnienie przekraczające ciśnienie robocze jest automatycznie kompensowane za pomocą odpowiednich urządzeń, w szczególności zaworów, – konstrukcja zaworów ma zapobiegać ryzyku powstania pożaru, – paliwo nie może wyciekać przez korek wlewu lub przez urządzenie kompensujące nadwyżkę ciśnienia nawet wtedy, gdy zbiornik będzie odwrócony, jednakże dopuszcza się nieznaczne przesączenia paliwa, jeśli nie przekraczają one 30 g/min, oraz skroplenia lub zroszenia,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "jest umieszczony w taki sposób, aby był jak najlepiej zabezpieczony przed skutkami zderzenia czołowego lub uderzenia w tył pojazdu, a w jego pobliżu nie ma żadnych wystających części, w szczególności ostrych krawędzi;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zbiornik paliwa, z zastrzeżeniem wymagań dla zbiorników na gaz, w tym również zbiornik paliwa niezależnej instalacji grzewczej:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "instalacja elektryczna jest zabezpieczona przed uszkodzeniem mechanicznym wskutek tarcia o inne elementy pojazdu, a także przed korozją;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ma możliwość jazdy do tyłu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "poziom hałasu zewnętrznego mierzony podczas postoju pojazdu z odległości 0,5 m nie przekracza wartości, które są określone w załączniku nr 2 do rozporządzenia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wylot rury wydechowej nie jest skierowany w stronę otworów wlotowych urządzeń wentylacji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "spaliny przechodzą przez tłumik wydechu;"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "układ wydechowy w pojeździe napędzanym silnikiem spalinowym spełnia następujące warunki:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "jest pneumatyczne,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ma nośność dostosowaną do nacisku koła oraz jest dostosowane do maksymalnej prędkości pojazdu, a ciśnienie w ogumieniu jest zgodne z zaleceniami producenta dla danej opony i obciążenia pojazdu, z tym że dla opon oznakowanych jako śniegowe, zgodnie z Regulaminem nr 109 EKG ONZ – Jednolite wymagania dotyczące homologacji produkcji bieżnikowanych opon pneumatycznych do pojazdów użytkowych i ich przyczep i Regulaminem nr 108 EKG ONZ – Jednolite wymagania dotyczące homologacji produkcji bieżnikowanych opon pneumatycznych do pojazdów silnikowych i ich przyczep w sprawie opon bieżnikowanych, dopuszcza się niespełnianie dostosowania do maksymalnej prędkości pojazdu pod warunkiem, że są one dostosowane co najmniej do prędkości równej 160 km/h, a w pojeździe umieszczono nalepkę ostrzegawczą o maksymalnej prędkości tych opon tak, aby była ona widoczna oraz czytelna dla kierowcy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ma tę samą konstrukcję oraz tę samą rzeźbę bieżnika na kołach jednej osi."
+                }
+              ],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "ogumienie:"
+            }
+          ],
+          "text": "Pojazd spełnia następujące warunki techniczne:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Maksymalne wartości poziomu hałasu zewnętrznego są określone w załączniku nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 3 lit. a–c i pkt 5 nie stosuje się do motocykla i skutera śnieżnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 6 nie stosuje się do skutera śnieżnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pkt 8 nie stosuje się do pojazdów z gąsienicowym układem jezdnym."
+            }
+          ],
+          "text": "Wymagań określonych w ust. 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Pojazd o nacisku osi kierowanej lub sumie nacisków osi kierowanych przekraczających 45 kN (4,5 t) ma układ kierowniczy z mechanizmem wspomagającym, który w razie uszkodzenia tego mechanizmu zapewni możliwość kierowania pojazdem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki techniczne pojazdu i przyczepy przeznaczonej do łączenia z tym pojazdem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "33f6ec371c7537cfd1ac739f33f0aa458b68c065c7c552a269d20240d6f8b6f1",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jest szczelne, przewietrzane i ogrzewane, jeżeli jest pomieszczeniem zamkniętym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "siedzenia są przymocowane do nadwozia, również gdy są przesuwane, w sposób uniemożliwiający niezamierzone zmiany ich położenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "elementy konstrukcji oraz zabudowy nie mają ostrych krawędzi;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "prędkościomierz oraz drogomierz są umieszczone w polu widzenia kierowcy."
+            }
+          ],
+          "text": "Wnętrze pojazdu przeznaczone dla kierowcy oraz do przewozu osób spełnia następujące warunki:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w razie ich rozbicia nie powstają ostre odpryski;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przednia szyba zapewnia kierowcy pełną i wyraźną widoczność bez zniekształcenia obrazu, a w razie rozbicia zapewnia jeszcze dostateczną widoczność drogi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przednia szyba i przednie boczne szyby mają współczynnik przepuszczalności światła nie mniejszy niż 70%; przepisu nie stosuje się do szyb kuloodpornych, a także przednich bocznych szyb pojazdów Agencji Bezpieczeństwa Wewnętrznego w trakcie realizacji zadań wysokiego ryzyka oraz konwojowania szczególnie niebezpiecznych osób pozbawionych wolności;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nie odbijają światła w sposób powodujący oślepianie innych uczestników ruchu drogowego."
+            }
+          ],
+          "text": "Szyby pojazdu spełniają następujące warunki:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wycieraczki przedniej szyby, w liczbie zapewniającej dostateczne pole widzenia kierowcy, działają samoczynnie. Wycieraczek nie stosuje się w pojazdach posiadających przednią szybę o takich wymiarach i kształcie, że kierowca, bez zmiany pozycji, może obserwować drogę w inny sposób niż przez tę szybę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Lusterka zewnętrzne, co najmniej jedno po lewej i jedno po prawej stronie pojazdu, mają zapewniać kierującemu niezbędną dla bezpieczeństwa ruchu widoczność drogi z tyłu pojazdu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "87 dB (A) – w odniesieniu do motocykla i skutera śnieżnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "96 dB (A) – w odniesieniu do pozostałych pojazdów."
+            }
+          ],
+          "text": "Sygnał dźwiękowy o ciągłym tonie posiada poziom dźwięku mierzony podczas postoju pojazdu z odległości 3 m nie mniejszy niż:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki techniczne pojazdu i przyczepy przeznaczonej do łączenia z tym pojazdem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "25fa8fabec872880f7e28afd1d72ba77d941a5025507f8b4aee067176c72180e",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kabinę lub ramę ochronną, z tym że ten warunek nie dotyczy motocykli, skuterów śnieżnych oraz pojazdów czterokołowych, których masa bez obciążenia nie przekracza 400 kg;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dodatkową tabliczkę trwale umieszczoną w miejscu łatwo dostępnym wewnątrz pojazdu, zawierającą co najmniej dane o producencie, roku produkcji oraz numerze identyfikacyjnym pojazdu (VIN) lub numerze nadwozia, podwozia lub ramy, naniesione w sposób trwały;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "gaśnicę umieszczoną w miejscu łatwo dostępnym, przy czym pojazd przewożący powyżej 15 osób jest wyposażony w dwie gaśnice; przepisu nie stosuje się do motocykla oraz skutera śnieżnego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "trójkąt do ustawiania na drodze, przeznaczony do ostrzegania o obecności unieruchomionego pojazdu; przepisu nie stosuje się do motocykla jednośladowego oraz skutera śnieżnego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "tabliczkę wskazującą dopuszczalną liczbę przewożonych osób łącznie z kierowcą;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "urządzenie zabezpieczające przed uruchomieniem przez osoby nieupoważnione."
+            }
+          ],
+          "text": "Pojazd ma:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzór tabliczki wskazującej dopuszczalną liczbę przewożonych osób łącznie z kierowcą jest określony w załączniku nr 3 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki techniczne pojazdu i przyczepy przeznaczonej do łączenia z tym pojazdem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4e73f99936bfbaf9af88e158088a5cb36da1a5b05610345f1eb786a7c29bc198",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "drogowe – pojazd samochodowy, którego konstrukcja umożliwia rozwijanie prędkości przekraczającej 40 km/h;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mijania – pojazd samochodowy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przednie – pojazd samochodowy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "tylne – pojazd samochodowy i przyczepa;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kierunkowskazy:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "hamowania „stop” – pojazd samochodowy i przyczepa;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pozycyjne przednie – pojazd samochodowy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "pozycyjne tylne – pojazd samochodowy i przyczepa;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "odblaskowe tylne inne niż trójkątne – pojazd samochodowy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "odblaskowe tylne trójkątne – przyczepa;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "odblaskowe przednie – przyczepa."
+            }
+          ],
+          "text": "Pojazd ma co najmniej następujące światła zewnętrzne:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "drogowe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mijania, jeżeli jest to wskazane ze względu na wyposażenie pojazdu w stały lub odejmowalny osprzęt umieszczony z przodu; dodatkowa para świateł może być umieszczona na wysokości nie większej niż 3000 mm od powierzchni jezdni, pod warunkiem że połączenia elektryczne uniemożliwiają równoczesne włączenie obu par świateł;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pozycyjne przednie, jeżeli jest to wskazane ze względu na wyposażenie pojazdu w stały lub odejmowalny osprzęt umieszczony z przodu; dodatkowa para świateł jest umieszczona nie niżej niż 400 mm od powierzchni jezdni, lecz nie wyżej niż 1900 mm, a jeżeli konstrukcja pojazdu nie pozwala na zachowanie tej wysokości – nie wyżej niż 2100 mm od powierzchni jezdni."
+            }
+          ],
+          "text": "Pojazd, z wyłączeniem motocykla, pojazdu czterokołowego oraz skutera śnieżnego, ma po dwa światła, o których mowa w ust. 1, z tym że dopuszcza się trzy światła hamowania „stop” oraz cztery światła:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obrysowe zamiast pozycyjnych – pojazd samochodowy gąsienicowy i półgąsienicowy, pojazd samochodowy o asymetrycznej konstrukcji oraz przyczepa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odblaskowe zamiast pozycyjnych – przyczepa oraz skuter śnieżny;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "mijania – umieszczone na wysokości nie większej niż 1500 mm od powierzchni jezdni, a jeżeli konstrukcja pojazdu nie pozwala na zachowanie tej wysokości – nie niżej niż 500 mm od powierzchni jezdni;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "tylne odblaskowe inne niż trójkątne, w tym również cztery światła umieszczone na wysokości nie większej niż 1200 mm od powierzchni jezdni, a jeżeli konstrukcja pojazdu nie pozwala na zachowanie tej wysokości – na wysokości nie większej niż 1500 mm od powierzchni jezdni, jednak nie niżej niż 250 mm;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "robocze, przeznaczone do oświetlenia miejsca pracy, lub szperacz."
+            }
+          ],
+          "text": "Pojazdy mogą mieć światła:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "światła przeznaczone do oświetlania drogi przed pojazdem są umieszczone w sposób umożliwiający łatwą regulację kierunku strumienia świetlnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "światła tego samego rodzaju mają takie same właściwości świetlne i są umieszczone symetrycznie względem podłużnej płaszczyzny symetrii pojazdu, przy czym warunku symetrii rozmieszczenia świateł nie stosuje się do świateł oświetlających tylną tablicę rejestracyjną, pojedynczych świateł cofania i świateł przeciwmgłowych tylnych oraz do pojazdów o asymetrycznej konstrukcji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nie oślepiają innych uczestników ruchu; warunku nie stosuje się do świateł drogowych."
+            }
+          ],
+          "text": "Światła pojazdu spełniają następujące warunki:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki techniczne pojazdu i przyczepy przeznaczonej do łączenia z tym pojazdem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7bb8a134185646e5570b1e8c264bd02beb26dd4d3172b48bde815b13b88b0a07",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pojazd ma układ hamulcowy, zwany dalej „hamulcami”, którego skuteczność hamowania określa się za pomocą wskaźnika będącego stosunkiem siły hamowania do siły wynikającej z dopuszczalnej masy całkowitej pojazdu lub stosunkiem opóźnienia hamowania, uzyskanego na drodze poziomej o nawierzchni twardej, suchej i czystej, do przyspieszenia ziemskiego. Przepisu nie stosuje się do skutera śnieżnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wskaźnik skuteczności hamowania nie jest mniejszy niż minimalne wartości wskaźników skuteczności hamowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Minimalne wartości wskaźników skuteczności hamowania są określone w załączniku nr 4 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Hamulce uważa się za sprawne, jeżeli wymagana skuteczność jest uzyskiwana bez nadmiernego odchylenia prostoliniowego toru ruchu pojazdu i nadmiernych drgań.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "regulowania intensywności hamowania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "hamowania z miejsca kierowcy i trzymania urządzenia kierowniczego przynajmniej jedną ręką;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "hamulec roboczy działający na wszystkie koła – przeznaczony do zmniejszania prędkości pojazdu i zatrzymywania go w sposób niezawodny, szybki i skuteczny, niezależnie od jego prędkości i obciążenia oraz od kąta wzniesienia lub spadku jezdni, z możliwością:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "regulowania intensywności hamowania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "hamowania z miejsca kierowcy i trzymania urządzenia kierowniczego przynajmniej jedną ręką;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "hamulec awaryjny działający na koła co najmniej jednej osi pojazdu, przeznaczony do zatrzymania pojazdu w razie awarii hamulca roboczego, z możliwością:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "działania podczas nieobecności kierowcy, przy czym robocze części hamulca pozostają w położeniu zahamowania wyłącznie za pomocą urządzenia mechanicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "hamowania z miejsca kierowcy."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "hamulec postojowy, przeznaczony do unieruchamiania pojazdu na wzniesieniu i spadku, z możliwością:"
+            }
+          ],
+          "text": "Pojazd samochodowy ma następujące rodzaje hamulców:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Hamulec postojowy, o którym mowa w ust. 5 pkt 3, nie jest wymagany, jeżeli hamulec awaryjny, o którym mowa w ust. 5 pkt 2, spełnia warunki określone dla hamulca postojowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dwa niezależne hamulce łącznie działające na wszystkie koła;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "hamulec postojowy działający na koło lub koła co najmniej jednej osi, przy czym hamulec ten może mieć wspólne części z jednym z hamulców wymienionych w pkt 1 i ma być niezależny od hamulca działającego na koło lub koła drugiej osi."
+            }
+          ],
+          "text": "Trzykołowy pojazd samochodowy o dopuszczalnej masie całkowitej nieprzekraczającej 1 t ma:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Motocykl ma dwa niezależne hamulce, z których jeden działa co najmniej na przednie koło lub koła, a drugi – co najmniej na tylne koło lub koła.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Motocykl z bocznym wózkiem musi mieć hamulce, o których mowa w ust. 8, z tym że jeśli skuteczność hamowania spełnia wymagania określone w lp. 2 tabeli stanowiącej załącznik nr 4 do rozporządzenia, hamulec działający na koło wózka nie jest wymagany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "spełniający wymagania określone w ust. 5 pkt 1,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "uruchamiany z miejsca kierowcy jednym ruchem łącznie z hamulcem roboczym pojazdu ciągnącego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zapewniający samoczynne zatrzymanie przyczepy w razie zerwania podczas jazdy połączenia z pojazdem ciągnącym;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "hamulec roboczy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "działający również wtedy, gdy przyczepa jest odłączona od pojazdu ciągnącego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "uruchamiany z zewnątrz, a w odniesieniu do przyczepy przystosowanej do przewozu osób uruchamiany również z wnętrza przyczepy; przez uruchamianie rozumie się również zwalnianie hamulca."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "hamulec postojowy:"
+            }
+          ],
+          "text": "Przyczepa ma następujące rodzaje hamulców:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Przepisu ust. 10 nie stosuje się do przyczepy lekkiej, pod warunkiem że niezależnie od urządzenia łączącego ta przyczepa ma dodatkowe połączenie w postaci łańcucha lub linki; to połączenie w razie zerwania głównego urządzenia łączącego będzie zapobiegało dotykaniu jezdni przez dyszel i zapewniało niezbędną kierowalność przyczepy. Jeżeli jednak dopuszczalna masa całkowita przyczepy lekkiej jest większa niż połowa masy własnej pojazdu ciągnącego, musi ona spełniać wymagania określone w ust. 12.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "W przyczepie o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 t, przeznaczonej do ciągnięcia przez pojazd, którego dopuszczalna masa całkowita wynosi nie mniej niż 1,33 dopuszczalnej masy całkowitej przyczepy, dopuszcza się hamulec roboczy typu bezwładnościowego (najazdowy), działający co najmniej na koła jednej osi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [],
+          "text": "Przepisu ust. 12 nie stosuje się do naczepy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [],
+          "text": "Skuter śnieżny ma hamulec roboczy i postojowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki techniczne pojazdu i przyczepy przeznaczonej do łączenia z tym pojazdem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4777c275c0fab6e7fa2f3327be8b2ac78cbe2c44afff6b7cedfb5215602c512f",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Hamulce pojazdu zachowują wymaganą sprawność niezależnie od drgań i wpływów atmosferycznych, na jakie są narażone w normalnych warunkach eksploatacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "równoczesne uruchomienie hamulców roboczego i awaryjnego nie wpływa ujemnie na działanie żadnego z nich zarówno w przypadku, gdy oba hamulce są sprawne, jak i w przypadku uszkodzenia jednego z nich;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku uszkodzenia hamulca roboczego w pojeździe samochodowym jest zapewniona możliwość hamowania takiej liczby kół przez działanie na hamulec roboczy, aby skuteczność hamowania nie była mniejsza niż 30% wymaganej skuteczności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w pojeździe, w którym można uzyskać skuteczność hamowania wymaganą dla hamulca awaryjnego, nie wymaga się jego oddzielnego sterowania;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "działanie hamulca roboczego jest odpowiednio rozłożone między osie i jest jednakowe dla kół tej samej osi;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zużycie hamulców jest łatwo kompensowane za pomocą systemu ręcznej lub samoczynnej regulacji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "elementy układu hamulcowego mają taki zapas ruchu, aby po nagrzaniu hamulców lub po osiągnięciu określonego stopnia zużycia elementów ciernych było możliwe hamowanie bez konieczności natychmiastowej regulacji;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "jeżeli przy użyciu hamulca uruchamianego za pomocą energii znajdującej się w zbiorniku hamowanie z wymaganą skutecznością nie jest możliwe bez użycia zgromadzonej energii, pojazd wyposaża się poza manometrem w urządzenie wysyłające świetlne lub akustyczne sygnały ostrzegające o obniżeniu zapasu energii do poziomu równego 65% lub mniejszego niż 65% normalnego poziomu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "w przypadku hamulca pneumatycznego połączenie pojazdu ciągnącego z przyczepą składa się co najmniej z dwóch przewodów: zasilającego i sterującego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "w przypadku hamulca hydraulicznego zbiorniczek płynu hamulcowego jest umieszczony w miejscu łatwo dostępnym do kontroli;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "hamulec postojowy zapewnia unieruchomienie całkowicie obciążonego pojazdu na wzniesieniu i spadku o nachyleniu co najmniej 16%, a całkowicie obciążonego zespołu pojazdów – na wzniesieniu i spadku o nachyleniu co najmniej 8%;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "hamulce skutera śnieżnego uważa się za sprawne, jeżeli w czasie hamowania następuje blokada gąsienicy napędowej; wymóg musi być spełniony przy prędkości około 30 km/h mierzonej według wskazań prędkościomierza."
+            }
+          ],
+          "text": "Hamulce ponadto spełniają następujące warunki:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Warunki techniczne pojazdu i przyczepy przeznaczonej do łączenia z tym pojazdem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3ef4f14587cae056eafa191d565e1d0fca009cb168eefd16bf20e71385fae05b",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "gaz sprężony (CNG) – 26 MPa,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "gaz skroplony (LPG) – 3,0 MPa,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "gaz skroplony schłodzony (LNG) – 2,7 MPa;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "instalacja jest projektowana na ciśnienie wynoszące:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "złącza instalacji, przez które płynie gaz, znajdują się w miejscach łatwo dostępnych dla kontroli ich szczelności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przełączanie zasilania jest możliwe z miejsca kierującego pojazdem bez konieczności wyłączania silnika;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w pojeździe z silnikiem o zapłonie samoczynnym instalacja gwarantuje odcięcie dopływu gazu do silnika po osiągnięciu jego maksymalnej prędkości obrotowej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "instalacja jest zabezpieczona przed korozją;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "budowa instalacji umożliwia przeprowadzanie badań okresowych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "elementy i zespoły instalacji narażone na uszkodzenie mechaniczne są odpowiednio zabezpieczone;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "elementy instalacji nie wystają poza obrys pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "elementy instalacji, w których znajduje się lub przez które przepływa gaz, nie są umieszczone bez pełnego osłonięcia w pomieszczeniu przeznaczonym do przewozu osób; wymogu nie stosuje się do ścianek zbiornika i przewodów gazowych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "dopływ gazu do układu dolotowego, gdy silnik nie pracuje oraz po przełączeniu na inne paliwo, jest zatrzymany; dopuszczalna zwłoka wynosi 2 s;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "przez element instalacji, w którym znajduje się gaz, nie płynie prąd elektryczny;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "układ elektryczny wchodzący w skład instalacji jest zabezpieczony przed przeciążeniem i wyposażony co najmniej w jeden bezpiecznik dostępny bez użycia narzędzi;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "wylot rury wydechowej nie jest skierowany w stronę jakiegokolwiek elementu instalacji;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "w pojeździe zasilanym gazem skroplonym schłodzonym przedział, w którym jest umieszczony zbiornik, ma system detekcji gazu, a w kabinie kierowcy znajduje się wskaźnik poziomu paliwa oraz sygnalizacja świetlna detektora gazu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "gaz sprężony (CNG) – Regulamin nr 110 EKG ONZ – Jednolite przepisy dotyczące homologacji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "gaz skroplony (LPG) – Regulamin nr 67 EKG ONZ – Jednolite przepisy dotyczące I. Homologacji specjalnego wyposażenia pojazdów kategorii M i N wykorzystujących w układzie napędowym skroplony gaz ropopochodny (LPG); II. Homologacji pojazdów kategorii M i N wyposażonych w specjalny układ wykorzystujący w układach napędowych skroplony gaz ropopochodny w zakresie montażu tego wyposażenia uzupełniony serią poprawek 01,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "gaz skroplony schłodzony (LNG) – Regulamin nr 110 EKG ONZ – Jednolite przepisy dotyczące homologacji."
+                }
+              ],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "elementy składowe instalacji oraz ich parametry są zgodne z regulaminami:"
+            }
+          ],
+          "text": "Warunki techniczne dla instalacji zasilania silnika pojazdu przystosowanego do zasilania gazem są następujące:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pojemnik na gaz umieszczony na stałe w pojeździe, zwany dalej „zbiornikiem”, oraz wymienny pojemnik na gaz, zwany dalej „butlą”, spełniają wymagania określone w warunkach technicznych dozoru technicznego oraz są zbadane i dopuszczone do eksploatacji przez organ właściwej jednostki dozoru technicznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zbiorniki oraz butle są zainstalowane tak, aby były maksymalnie chronione przed skutkami zderzeń, w tym głównie od przodu i tyłu pojazdu, a w przypadku ich umieszczenia w przestrzeni ładunkowej samochodu ciężarowego są zabezpieczone przed uszkodzeniem ładunkiem oraz przez operacje załadunkowo-wyładunkowe;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zbiorniki na gaz skroplony oraz butle są skutecznie osłonięte przed działaniem promieni słonecznych; przepisu nie stosuje się do zbiorników homologowanych według serii poprawek 01 do Regulaminu nr 67 EKG ONZ – Jednolite przepisy dotyczące I. Homologacji specjalnego wyposażenia pojazdów kategorii M i N wykorzystujących w układzie napędowym skroplony gaz ropopochodny (LPG); II. Homologacji pojazdów kategorii M i N wyposażonych w specjalny układ wykorzystujący w układach napędowych skroplony gaz ropopochodny w zakresie montażu tego wyposażenia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w przypadku samochodów osobowych i samochodów ciężarowych o dopuszczalnej masie całkowitej do 3,5 t: – w kierunku wzdłużnym do przodu – 20 g, – w kierunku poprzecznym – 8 g,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w przypadku autobusów o dopuszczalnej masie całkowitej do 5 t i samochodów ciężarowych o dopuszczalnej masie całkowitej od 3,5 t do 12 t: – w kierunku wzdłużnym do przodu – 10 g, – w kierunku poprzecznym – 5 g,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w przypadku pozostałych autobusów i samochodów ciężarowych: – w kierunku wzdłużnym do przodu – 6,6 g, – w kierunku poprzecznym – 5 g;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "mocowanie zbiorników oraz butli do pojazdu ma zabezpieczać je przed ich przemieszczeniem, przy działaniu na pojazd przyspieszenia wyrażonego iloczynem liczby i przyspieszenia ziemskiego „g”:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "elementy mocowania oraz części pojazdu przylegające do zbiorników oraz butli są oddzielone od niego elastyczną przekładką nieabsorbującą wilgoci;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zbiorniki są umieszczone tak, aby była możliwość łatwego odczytu stanu napełnienia;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zbiorniki i butle są umieszczone tak, aby była możliwość łatwego odczytu danych dotyczących oznaczeń identyfikacyjnych oraz cech legalizacji;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zbiorniki na gaz skroplony oraz butle są umieszczone tak, aby w pozycji roboczej wypływ gazu następował w stanie ciekłym;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zbiorniki oraz butle nie są instalowane w przedniej części pojazdu, w komorze silnika oraz w przestrzeni pasażerskiej;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "w pobliżu zbiorników oraz butli nie znajdują się sztywne elementy o ostrych krawędziach;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "odległość zbiorników oraz butli od układu wydechowego jest nie mniejsza niż 0,1 m, jeśli nie jest zastosowana osłona termiczna;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "zbiorniki na gaz skroplony łączone w zespoły i połączone z jednym przewodem zasilającym są wyposażone w zawory jednokierunkowe i zawory bezpieczeństwa przewodów gazowych, z tym że nie wymaga się stosowania jednokierunkowych zaworów bezpieczeństwa przewodów gazowych, jeśli ciśnienie zwrotne samoczynnego zaworu odcinającego przekracza 0,5 MPa w położeniu zamkniętym;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w przypadku obudów osłaniających zawory zbiorniki są fabrycznie do takiego osłonięcia przystosowane,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "obudowy całkowite posiadają co najmniej dwa otwory wentylacyjne,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "obudowy osłaniające jedynie zawory zbiorników posiadają co najmniej jeden otwór wentylacyjny,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "otwory wentylacyjne, o których mowa w lit. b i c, spełniają następujące warunki: – powierzchnia przekroju dla przepływu gazu jest nie mniejsza niż 4,5 cm , – wyloty nie są skierowane w stronę układu wydechowego, nie mogą uchodzić do wnęki koła oraz, w przypadku gazu płynnego, są skierowane do dołu;"
+                }
+              ],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "zbiorniki zamontowane w przestrzeni zamkniętej pojazdu są umieszczone w gazoszczelnej obudowie całkowitej lub są wyposażone w gazoszczelną obudowę osłaniającą jedynie zawory, przy czym:"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "obudowy osłaniające zawory zbiorników oraz przewody układu przewietrzania obudów wykazują gazoszczelność przy nadciśnieniu 0,01 MPa; w trakcie próby wymienione elementy nie mogą wykazywać odkształceń, a dopuszczalny wypływ gazu nie przekracza 100 cm /h;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "mechanizm zamykania obudów uniemożliwia jego przypadkowe otwarcie;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "ręczny zawór odcinający zbiornika instalacji na gaz skroplony jest umieszczony w miejscu łatwo dostępnym i wyraźnie oznaczonym, a jego użycie jest możliwe bez stosowania narzędzi."
+            }
+          ],
+          "text": "Warunki techniczne dla pojemników na gaz w pojeździe przystosowanym do zasilania gazem są następujące:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Nie dopuszcza się jakichkolwiek przeróbek zbiorników oraz butli.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w instalacji stosuje się przewody metalowe bez szwów, stalowe lub miedziane do gazu skroplonego oraz wyłącznie stalowe do gazu sprężonego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przewody stalowe są wykonane ze stali nierdzewnej lub stali z pokryciem antykorozyjnym; dopuszcza się stosowanie przewodów sztywnych wykonanych z materiału niemetalowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przewody stosowane w instalacji gazu sprężonego schłodzonego są wykonane ze stali nierdzewnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przewody miedziane są na całej długości zabezpieczone osłoną gumową lub z tworzywa sztucznego;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "mogły być łatwo kontrolowane,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nie ocierały się o elementy pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "odległość od układu wydechowego nie była mniejsza niż 0,1 m, jeżeli nie stosuje się ekranu termicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "nie przebiegały w pobliżu miejsc do podnoszenia pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "mocowanie wykluczało ich wibrację;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przewody są ułożone tak, aby:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "w przypadku braku możliwości spełnienia wymagań określonych w pkt 5 lit. a, b i e dopuszcza się odstępstwo dla przewodu łączącego zbiornik z reduktorem, pod warunkiem dodatkowego zabezpieczenia go przed korozją i uszkodzeniami mechanicznymi oraz wentylacji przestrzeni, w której jest umieszczony;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "przewody metalowe łączące elementy instalacji, które w czasie eksploatacji pojazdu mogą podlegać wzajemnym przemieszczeniom, są ukształtowane w pętle o promieniu krzywizny dostosowanym do średnicy przewodu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "przewody nie są spawane lub lutowane oraz łączone ciśnieniowymi złączami zatrzaskowymi;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "przewody metalowe są łączone za pomocą znormalizowanych złączy z kielichem lub pierścieniem samozaciskającym, a liczba złączy jest ograniczona do minimum;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "średnica zewnętrzna przewodu sztywnego w zastosowaniu do gazu skroplonego nie przekracza 12 mm, a grubość jego ścianki wynosi co najmniej 0,8 mm;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "przyspieszenie bądź opóźnienie ruchu pojazdu nie wywiera wpływu na pracę reduktora;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "odległość reduktora od układu wydechowego nie jest mniejsza niż 0,1 m, jeżeli nie jest stosowany ekran termiczny."
+            }
+          ],
+          "text": "Warunki techniczne dla elementów instalacji pojazdu przystosowanego do zasilania gazem innych niż określone w ust. 1 i 2 są następujące:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Dodatkowe warunki techniczne dla pojazdu przystosowanego do zasilania gazem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "dd22277a6c5b3d5c946048e89c8545362f00af965ff1170d19cd5f135b7a60b5",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pojazd przeznaczony do przewozu drogowego towarów niebezpiecznych spełnia dodatkowo warunki techniczne (konstrukcyjne) określone w części 9 „Wymagania dotyczące konstrukcji i dopuszczenia pojazdów” umowy ADR.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rozrzut odłamków nie następował bezpośrednio w płaszczyźnie poziomej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "do 6,5 m – dla ładunku do 2 kg TNT,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "do 9,0 m – dla ładunku do 5 kg TNT."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "strefa niebezpieczna dla ludzi związana z oddziaływaniem fali uderzeniowej (ciśnienie powyżej 0,1 atm), mierzona od centrum wybuchu, wynosiła:"
+            }
+          ],
+          "text": "Pojazd, o którym mowa w ust. 1, przeznaczony do przewozu materiałów i przedmiotów wybuchowych uzbrojonych jest zbudowany w sposób potwierdzony pozytywnym wynikiem badań weryfikacyjnych pojazdu przeprowadzonych z wykorzystaniem ładunków wybuchowych przez jednostkę akredytowaną, zapewniający takie umieszczenie ładunku wybuchowego, aby:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Dodatkowe warunki techniczne dla pojazdu przeznaczonego do przewozu drogowego towarów niebezpiecznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8693d00e1bef070162bf7b24dd75911689ce4529d42fe91020dbe61e260ff224",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 2 lutego 2019 r. Minister Spraw Wewnętrznych i Administracji: wz. K. Kozłowski Minister Obrony Narodowej: M. Błaszczak Minister Finansów: wz. T. Robaczyński Minister Sprawiedliwości: Z. Ziobro Załączniki do rozporządzenia Ministrów: Spraw Wewnętrznych i Administracji, Obrony Narodowej, Finansów oraz Sprawiedliwości z dnia 22 marca 2019 r. (poz. …) Załącznik nr 1 Dziennik WZÓR Ustaw ZNAKU SŁUŻĄCEGO DO OZNAKOWANIA – 12 – POJAZDU O SZEROKOŚCI Poz. 594 PRZEKRACZAJĄCEJ 2,6 M A. Znak umieszczany z przodu pojazdu. WZÓR ZNAKU SŁUŻĄCEGO DO OZNAKOWANIA POJAZDU O SZEROKOŚCI PRZEKRACZAJĄCEJ 2,6 M A. Znak umieszczany z przodu pojazdu. 180 mm – barwa czarna – materiał odblaskowy, barwa żółta samochodowa B. Znak umieszczany z tyłu pojazdu. B. Znak umieszczany z tyłu pojazdu. 180 mm – barwa czarna – materiał odblaskowy, barwa czerwona samochodowa MAKSYMALNE WARTOŚCI POZIOMU HAŁASU ZEWNĘTRZNEGO Rodzaj silnika o zapłonie Lp. Rodzaj pojazdu iskrowym samoczynnym 1 Motocykl o pojemności skokowej: – nieprzekraczającej 125 cm 94 dB (A) – – większej niż 125 cm 96 dB (A) – 2 Samochód osobowy 93 dB (A) 96 dB (A) 3 Pojazd samochodowy o dopuszczalnej masie 93 dB (A) 102 dB (A) całkowitej nieprzekraczającej 3,5 t, z wyjątkiem samochodu osobowego 4 Inny pojazd samochodowy 98 dB (A) 108 dB (A) Załącznik nr 3 WZÓR TABLICZKI WSKAZUJĄCEJ DOPUSZCZALNĄ LICZBĘ PRZEWOŻONYCH OSÓB ŁĄCZNIE Z KIEROWCĄ WZÓR TABLICZKI WSKAZUJĄCEJ DOPUSZCZALNĄ LICZBĘ PRZEWOŻONYCH OSÓB ŁĄCZNIE Z KIEROWCĄ MINIMALNE WARTOŚCI WSKAŹNIKÓW SKUTECZNOŚCI HAMOWANIA Hamowanie przy użyciu Wartość Lp. Rodzaj pojazdu hamulca wskaźnika w % 1 Motocykl koła tylnego 25 obu kół 40 2 Motocykl z bocznym wózkiem koła tylnego/kół tylnych 25 oraz motocykl trójkołowy obu kół/wszystkich kół 40 3 Pojazd czterokołowy kół tylnych 25 wszystkich kół 40 4 Samochód osobowy, karetka sanitarna, autobus roboczego 50 awaryjnego 25 5 Samochód ciężarowy i ciągnik samochodowy roboczego 45 o dopuszczalnej masie całkowitej do 3,5 t awaryjnego 22 6 Samochód ciężarowy i ciągnik samochodowy roboczego 43 o dopuszczalnej masie całkowitej powyżej 3,5 t awaryjnego 22 7 Przyczepa (naczepa) roboczego 40 o dopuszczalnej masie całkowitej do 3,5 t 8 Przyczepa (naczepa) roboczego 40 o dopuszczalnej masie całkowitej powyżej 3,5 t w razie awarii 20 9 Pojazd samochodowy inny niż wymieniony roboczego 40 w lp. 1–8 awaryjnego 20"
+    }
+  ],
+  "content_hash": "5494938e7204b45a4a128ec69bda73636003f471c0d1c87a115685cc75cb05be",
   "eli": "DU/2019/594",
   "metadata": {
     "act_type": "Rozporządzenie",

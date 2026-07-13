@@ -1,7 +1,923 @@
 {
   "address": "WDU20240001389",
-  "articles": [],
-  "content_hash": "c734c51a9ec30892ed79f75eb889fbef420e82a3c3dd579162a3cba88522e37c",
+  "articles": [
+    {
+      "content_hash": "bf2f0abeb9c546097b2785ea43912aa7ba99e5f011faca9cd565b5082d119edf",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "standard bezpieczeństwa dostaw energii elektrycznej do odbiorców końcowych rozumiany jako dopuszczalny oczekiwany czas braku dostaw mocy elektrycznej do odbiorców końcowych, wyrażony w godzinach na rok;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "procedurę ogłaszania okresu przywołania na rynku mocy oraz przypadki, w których operator może nie ogłaszać okresu przywołania na rynku mocy mimo obniżenia się nadwyżki mocy dostępnej w procesach planowania dobowego pracy systemu poniżej wartości wymaganej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dni i godziny, w których może wystąpić okres przywołania na rynku mocy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób wyznaczania wielkości mocy dostarczonej w wyniku czasowego ograniczenia mocy pobieranej z sieci elektroenergetycznej przez jednostki rynku mocy redukcji zapotrzebowania;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sposób dokonania demonstracji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wymagania w zakresie dopuszczalności prowadzenia obrotu obowiązkami mocowymi i ich realokacji, w tym minimalną wielkość tego obowiązku, która może być przeniesiona;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sposób obliczenia jednostkowej stawki kary za niewykonanie obowiązku mocowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa szczegółowe warunki i sposób wykonania obowiązku mocowego, jego rozliczania i demonstrowania oraz szczegółowe warunki zawierania transakcji na rynku wtórnym, obejmujące:"
+    },
+    {
+      "content_hash": "4b21a5f4da3e990af9ca388a92a2f36fffa0559fffb50628f2d0d81b65a0d542",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bilansowanie dobowe – działania operatora prowadzone w procesie planowania dobowego pracy systemu w dobie n-1, w wyniku których dla doby n ustala się stany pracy jednostek wytwórczych oraz wielkości ich obciążeń w celu zrównoważenia wytwarzania energii elektrycznej z zapotrzebowaniem sieci i zapewnienia wymaganych rezerw mocy oraz zarządzania ograniczeniami systemowymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "aktualizacja bilansu dobowego – działania operatora prowadzone w procesie planowania dobowego pracy systemu w dobie n, w wyniku których operator dokonuje zaktualizowania sporządzonego w dobie n-1 bilansu dobowego dla doby n;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapotrzebowanie sieci – zapotrzebowanie na moc odbiorców przyłączonych do sieci przesyłowej i dystrybucyjnej oraz bezpośrednio do urządzeń, instalacji lub sieci przedsiębiorstw energetycznych innych niż operator lub operator systemu dystrybucyjnego, powiększone o straty w sieci przesyłowej i dystrybucyjnej oraz pomniejszone o moc bezpośrednio dostarczaną przez jednostki wytwórcze do odbiorców z pominięciem sieci należącej do innych przedsiębiorstw energetycznych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "c3c8106da9ab21fcb52d4b80854df213858b953b03bdac6bafeefe90bdb336c2",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapotrzebowaniem sieci oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "minimalną rezerwą zdolności wytwórczych, obliczoną jako 1,2-krotność mocy osiągalnej netto największej pod względem mocy zainstalowanej jednostki wytwórczej przyłączonej do systemu, wyrażoną w MW, oraz"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "planowanym saldem wymiany międzynarodowej z państwami innymi niż wymienione w art. 6 ust. 6 ustawy z dnia 8 grudnia 2017 r. o rynku mocy, zwanej dalej „ustawą”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Standard bezpieczeństwa dostaw energii elektrycznej do odbiorców końcowych"
+      ],
+      "text": "Standard bezpieczeństwa dostaw energii elektrycznej do odbiorców końcowych wynosi 3 godziny na rok, przy czym przez godzinę zaliczaną do standardu bezpieczeństwa uznaje się godzinę, w której dopuszcza się wystąpienie braku możliwości zrównoważenia sumarycznej mocy osiągalnej netto jednostek wytwórczych przyłączonych do systemu z:"
+    },
+    {
+      "content_hash": "6fc3990e63f88c74ea4276947e4978dfbefe19a95342cbaf081691a72ba198a1",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Operator ogłasza okres przywołania na rynku mocy po ustaleniu, w procesie bilansowania dobowego lub po dokonaniu aktualizacji bilansu dobowego, że nadwyżka sumarycznej mocy osiągalnej netto jednostek wytwórczych przyłączonych do systemu, pomniejszonej o ubytki mocy wynikające z prowadzonych remontów, postojów awaryjnych, warunków atmosferycznych i ograniczeń sieciowych oraz o moc osiągalną netto jednostek wytwórczych przyłączonych do systemu niezaoferowaną operatorowi, ponad zapotrzebowanie sieci, wynosi mniej niż wielkość wymagana, określona zgodnie z art. 9g ust. 4 pkt 9 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834 i 859), zwanej dalej „ustawą – Prawo energetyczne”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Ustalając wysokość nadwyżki, o której mowa w ust. 1, operator uwzględnia planowane saldo wymiany międzynarodowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Okres przywołania na rynku mocy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9ef6966b1a2b7998b10a287f1be68dd63f4e85604c685cc38b59c7b02655dbcb",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w procesie bilansowania dobowego lub po dokonaniu aktualizacji bilansu dobowego nadwyżka sumarycznej mocy osiągalnej netto jednostek wytwórczych przyłączonych do systemu, pomniejszona o ubytki mocy wynikające z prowadzonych remontów, postojów awaryjnych, warunków atmosferycznych i ograniczeń sieciowych oraz o moc osiągalną netto jednostek wytwórczych przyłączonych do systemu niezaoferowaną dla operatora, ponad zapotrzebowanie sieci nie jest niższa niż 1100 MW oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uzna, że nie ma zagrożenia dla pokrycia zapotrzebowania sieci."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Okres przywołania na rynku mocy"
+      ],
+      "text": "Operator może nie ogłaszać okresu przywołania na rynku mocy, jeżeli:"
+    },
+    {
+      "content_hash": "e92aa2a23fab543c52a4012f8394d4862366935469280df00c49d502311f0d6a",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "7.00–8.00,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "8.00–9.00,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "9.00–10.00,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "10.00–11.00,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "11.00–12.00,"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "12.00–13.00,"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "13.00–14.00,"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "14.00–15.00,"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "15.00–16.00,"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "16.00–17.00,"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "17.00–18.00,"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "18.00–19.00,"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "19.00–20.00,"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "20.00–21.00,"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "21.00–22.00 – w dniach przypadających od poniedziałku do piątku, z wyłączeniem dni ustawowo wolnych od pracy."
+            }
+          ],
+          "text": "Okres przywołania na rynku mocy ogłasza się wyłącznie dla następujących godzin:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla jednej godziny albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla wielu godzin, jeżeli operator stwierdzi wystąpienie więcej niż jednego okresu przywołania na rynku mocy w danej dobie."
+            }
+          ],
+          "text": "Ogłoszenie okresu przywołania na rynku mocy może nastąpić:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Okres przywołania na rynku mocy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f62e86a7ee915e2716f7fe684cf227dddc9e770f9a41dc127720a6f3cf3891b4",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wielkość mocy dostarczonej w wyniku czasowego ograniczenia mocy pobieranej z sieci elektroenergetycznej przez jednostkę rynku mocy redukcji zapotrzebowania wyznacza się odrębnie dla każdej pełnej godziny czasowego ograniczenia jako różnicę między profilem bazowym a rzeczywistą wielkością dostaw energii elektrycznej zmierzoną we wszystkich punktach pomiarowych tej jednostki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli na podstawie zawartych umów o świadczenie usług przesyłania lub dystrybucji energii elektrycznej lub przepisów odrębnych, odbiorca energii elektrycznej ma prawo czasowego wprowadzania energii elektrycznej do sieci elektroenergetycznej, rzeczywista wielkość dostaw mocy może być mniejsza od zera. Przypadek taki uwzględnia się jako dodatkowe ograniczenie wielkości mocy pobieranej z tej sieci.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli jednostka rynku mocy redukcji zapotrzebowania składa się z więcej niż jednej jednostki fizycznej redukcji zapotrzebowania, wyznacza się jeden łączny profil bazowy dla tej jednostki rynku mocy oraz jedną sumaryczną rzeczywistą wielkość dostaw energii elektrycznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wyznaczanie mocy dostarczanej przez jednostki rynku mocy redukcji zapotrzebowania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "108ba0e35495d732a57557c4bd24465bde5be4ecb5554649fca11b1abaed1481",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Profil bazowy wyznacza się z zastosowaniem metody profilu historycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "okres przywołania na rynku mocy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przeprowadzenie testowego okresu przywołania na rynku mocy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "przeprowadzenie testu redukcji zapotrzebowania,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "realizacja usługi interwencyjnego ofertowego zwiększenia poboru mocy przez odbiorców, o której mowa w instrukcji określonej w art. 9g ust. 4 ustawy – Prawo energetyczne – w przypadku gdy dostawca mocy złożył wniosek, o którym mowa w ust. 4 – dla tej samej lub innej jednostki rynku mocy, w skład której wchodzi co najmniej jedna jednostka fizyczna, która jednocześnie wchodzi w skład jednostki rynku mocy, dla której jest wyznaczany profil odniesienia, i"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "profilu odniesienia będącego szeregiem wartości średnich arytmetycznych rzeczywistych wielkości dostaw energii elektrycznej do jednostki rynku mocy, wyznaczonych dla każdej godziny wskazanej zgodnie z § 6 ust. 1, z odrzuceniem wartości największej i najmniejszej w każdej z tych godzin, w okresie odniesienia bezpośrednio poprzedzającym dzień, dla którego jest wyznaczany profil odniesienia, obejmującym 10 kolejnych dni, o których mowa w § 6 ust. 1, w których nie wystąpiła którakolwiek z niżej określonych sytuacji:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "korekty wyznaczonej jako różnica średniej wartości rzeczywistych wielkości dostaw energii elektrycznej dla piątej, czwartej i trzeciej godziny poprzedzających rozpoczęcie pierwszej godziny, dla której jest wyznaczana wielkość mocy dostarczonej przez jednostkę redukcji zapotrzebowania w danym dniu, i średniej wielkości dostaw energii elektrycznej w tych samych godzinach, wynikającej z profilu odniesienia, o którym mowa w pkt 1, z zastrzeżeniem, że w godzinie, dla której jest wyznaczana wielkość mocy dostarczonej przez jednostkę redukcji zapotrzebowania, wartość korekty może stanowić maksymalnie 20 % wartości profilu odniesienia dla tej godziny."
+            }
+          ],
+          "text": "Profil bazowy wyznaczany z zastosowaniem metody profilu historycznego równa się sumie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Korekty, o której mowa w ust. 2 pkt 2, nie stosuje się dla jednostki rynku mocy, w odniesieniu do której dostawca mocy złożył wniosek o niestosowanie korekty dla danej jednostki rynku mocy na dany okres dostaw w procesie zastąpienia jednostki redukcji zapotrzebowania planowanej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dostawca mocy, nie później niż 3 dni po dniu, dla którego jest wyznaczany profil, o którym mowa w ust. 1, może zwrócić się do operatora z wnioskiem o odrzucenie przy wyznaczaniu profilu odniesienia dnia, w którym była realizowana usługa, o której mowa w ust. 2 pkt 1 lit. d.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wyznaczanie mocy dostarczanej przez jednostki rynku mocy redukcji zapotrzebowania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "dfc46185ce4487e9536c24a7155232d4430754010a461846b98bfd7749af3e3c",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "złoży wniosek do operatora o stosowanie wobec danej jednostki rynku mocy redukcji zapotrzebowania metody profilu planowanego oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "osiągnie przez okres co najmniej 30 kolejnych dni kalendarzowych poprawność planowania, o której mowa w § 10 ust. 5, dla danej jednostki rynku mocy redukcji zapotrzebowania."
+            }
+          ],
+          "text": "Profil bazowy może być wyznaczany z zastosowaniem metody profilu planowanego, w przypadku gdy dostawca mocy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "utraty poprawności planowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nieprzekazania planów dostaw energii elektrycznej dla okresu 5 kolejnych dni kalendarzowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "złożenia przez dostawcę mocy do operatora wniosku o zaniechanie stosowania metody profilu planowanego."
+            }
+          ],
+          "text": "Metodę profilu planowanego stosuje się od pierwszego dnia miesiąca następującego po potwierdzeniu przez operatora osiągnięcia poprawności planowania do dnia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przekazania dostawcy mocy przez operatora informacji o utracie poprawności planowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nieprzekazania planów, o których mowa w ust. 2 pkt 2;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "złożenia wniosku, o którym mowa w ust. 2 pkt 3."
+            }
+          ],
+          "text": "Po wystąpieniu przypadku, o którym mowa w ust. 2, wobec danej jednostki rynku mocy redukcji zapotrzebowania stosuje się metodę profilu historycznego od dnia następującego po dniu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wystąpienie przypadku, o którym mowa w ust. 2, nie stanowi przeszkody do ponownego złożenia wniosku do operatora o stosowanie wobec danej jednostki rynku mocy redukcji zapotrzebowania metody profilu planowanego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wyznaczanie mocy dostarczanej przez jednostki rynku mocy redukcji zapotrzebowania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9d22ab1027be899a92488241ad34b2f0e4c12b21cbc34efdf4bbabb2f2bae09d",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu wykazania poprawności planowania dla danej jednostki rynku mocy redukcji zapotrzebowania dostawca mocy przekazuje operatorowi plany dostaw energii elektrycznej, wskazujące ilości energii elektrycznej dostarczanej do jednostki rynku mocy w każdej godzinie, co najmniej dla godzin, o których mowa w § 6 ust. 1, sporządzane nie później niż do godziny 18.00 w dniu poprzedzającym dzień, którego te plany dotyczą.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po zakończeniu każdego miesiąca, w którym dostawca mocy przekazał plany dostaw energii elektrycznej, operator weryfikuje poprawność planowania przez wyznaczenie średniego odchylenia względnego zgłaszanych planów dostaw energii elektrycznej od rzeczywistych wielkości dostaw energii elektrycznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Średnie odchylenie względne określające odchylenie zgłaszanych planów dostaw energii elektrycznej od rzeczywistych wielkości dostaw energii elektrycznej dla jednostki rynku mocy redukcji zapotrzebowania wyznacza się zgodnie ze wzorem: ∑ | | ∆ = ∙100 % 𝑚 gdzie poszczególne symbole oznaczają: ∆ – średnie odchylenie względne, wyrażone w %, 𝐸 – planowaną wielkość dostaw energii elektrycznej dla godziny n, wyrażoną w MWh, 𝐸 – rzeczywistą wielkość dostaw energii elektrycznej dla godziny n, wyrażoną w MWh, 𝑚 – całkowitą liczbę analizowanych godzin.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Operator informuje dostawcę mocy o osiągnięciu albo o nieosiągnięciu poprawności planowania w ciągu 7 dni od zakończenia miesiąca, w którym dostawca mocy przekazał plany dostaw energii elektrycznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Jeżeli w badanym okresie obejmującym 30 kolejnych dni kalendarzowych dla godzin, o których mowa w § 6 ust. 1, średnie odchylenie względne, o którym mowa w ust. 3, nie przekracza 15 %, dostawca mocy osiąga poprawność planowania w odniesieniu do jednostki rynku mocy redukcji zapotrzebowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Dostawca mocy traci poprawność planowania w odniesieniu do danej jednostki rynku mocy redukcji zapotrzebowania, jeżeli po zakończeniu miesiąca, w którym przekazywał operatorowi plany dostaw energii elektrycznej dotyczące tej jednostki, średnie odchylenie względne, o którym mowa w ust. 3, przekracza 15 %.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W okresie stosowania wobec danej jednostki rynku mocy redukcji zapotrzebowania metody profilu planowanego jako profil bazowy, na potrzeby wyznaczenia wielkości mocy dostarczonej w wyniku czasowego ograniczenia zużycia energii elektrycznej, przyjmuje się zgłoszony plan dostaw energii elektrycznej dotyczący tej jednostki.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wyznaczanie mocy dostarczanej przez jednostki rynku mocy redukcji zapotrzebowania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "cf45e3e1872f1604c15ebe9e4e67afd0b4680a07250b1a211c8e2cb9d6bff5de",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Demonstracja zdolności wykonania obowiązku mocowego"
+      ],
+      "text": "Zdolność do wykonania obowiązku mocowego, o której mowa w art. 67 ust. 1 ustawy, wykazuje się wyłącznie dla godzin wskazanych zgodnie z § 6 ust. 1."
+    },
+    {
+      "content_hash": "a7061295bb22dc2074302dc53a2331a6d885ca7076388ab358d79aee9ea54d82",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jednostki rynku mocy wytwórczej wykazuje się przez wskazanie jednej godziny, w której ta jednostka wytwarzała i dostarczała do systemu energię elektryczną w wielkości nie mniejszej niż największa łączna godzinowa wielkość obowiązku mocowego tej jednostki w kwartale dostaw wynikająca ze wszystkich umów mocowych dotyczących tej jednostki;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "składającej się wyłącznie z jednostek fizycznych redukcji zapotrzebowania uczestniczących aktywnie w bilansowaniu systemu w ramach mechanizmu centralnego bilansowania mocy wytwórczej wykazuje się przez wskazanie oferty redukcji obciążenia, obejmującej co najmniej jedną godzinę, złożonej w odniesieniu do tej jednostki, przyjętej przez operatora i wykonanej na zasadach określonych w instrukcji, o której mowa w art. 9g ust. 4 ustawy – Prawo energetyczne,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "innej niż określona w lit. a wykazuje się przez wskazanie jednej godziny, w której ta jednostka, na polecenie operatora, ograniczyła czasowo moc pobieraną z sieci elektroenergetycznej w wielkości nie mniejszej niż największa łączna godzinowa wielkość obowiązku mocowego tej jednostki w kwartale dostaw wynikająca ze wszystkich umów mocowych dotyczących tej jednostki."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jednostki rynku mocy redukcji zapotrzebowania:"
+            }
+          ],
+          "text": "Zdolność do wykonania obowiązku mocowego w przypadku:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uzyskania pozytywnego wyniku testowego okresu przywołania na rynku mocy lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykonania pełnego skorygowanego obowiązku mocowego w okresie przywołania na rynku mocy – w trakcie którego jednostka rynku mocy była objęta obowiązkiem mocowym, także w przypadku, gdy wielkość obowiązku mocowego danej jednostki rynku mocy w danym testowym okresie przywołania na rynku mocy lub wielkość skorygowanego obowiązku mocowego danej jednostki rynku mocy w danym okresie przywołania na rynku mocy była mniejsza od największej łącznej godzinowej wielkości obowiązku mocowego tej jednostki w danym kwartale dostaw wynikającej ze wszystkich umów mocowych dotyczących tej jednostki."
+            }
+          ],
+          "text": "Uznaje się również, że jednostka rynku mocy wykazała zdolność do wykonania obowiązku mocowego, o której mowa w art. 67 ust. 1 ustawy, w przypadku:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Testowy okres przywołania na rynku mocy ogłasza się nie później niż 8 godzin przed rozpoczęciem testowego okresu przywołania na rynku mocy, dla jednej dowolnej godziny wybranej przez operatora z godzin, o których mowa w § 6 ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "do operatora, jeżeli ograniczenia sieciowe lub polecenia ruchowe dotyczą operatora, lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "do operatora systemu dystrybucyjnego, w przypadkach innych niż wymienione w pkt 1, i informuje o tym operatora."
+            }
+          ],
+          "text": "Jeżeli w pierwszym i drugim miesiącu danego kwartału dostarczenie mocy przez daną jednostkę rynku mocy w wymaganej wielkości było niemożliwe przez więcej niż 75 % liczby godzin, w których można dokonywać demonstracji, ze względu na ograniczenia sieciowe lub polecenia ruchowe operatora lub operatora systemu dystrybucyjnego, dostawca mocy, nie później niż 14 dni przed zakończeniem kwartału, może wystąpić z wnioskiem o usunięcie ograniczeń sieciowych lub zaprzestanie wydawania poleceń ruchowych uniemożliwiających dokonanie demonstracji:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Usunięcie ograniczeń sieciowych lub zaprzestanie wydawania poleceń ruchowych umożliwiające dokonanie demonstracji powinno obejmować nie mniej niż 75 % liczby godzin w okresie pozostałym od dnia złożenia wniosku, o którym mowa w ust. 4, do końca danego kwartału.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku nieusunięcia przez właściwego operatora systemu elektroenergetycznego ograniczeń sieciowych lub niezaprzestania wydawania poleceń ruchowych uniemożliwiających dokonanie demonstracji w terminie 14 dni od dnia złożenia wniosku, o którym mowa w ust. 4, uznaje się, że zdolność do wykonania obowiązku mocowego została wykazana.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Demonstracja zdolności wykonania obowiązku mocowego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5894303ae6923b61291517d901287da1754f2eaf228eef34e009f0237df7b4a6",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli jednostka rynku mocy redukcji zapotrzebowania, o której mowa w § 12 ust. 1 pkt 2 lit. b, jest wykorzystywana do świadczenia na rzecz operatora usługi systemowej obejmującej redukcję zużycia energii na polecenie operatora, świadczenie takiej usługi może zostać wskazane jako czas, w którym jednostka dostarczała moc do systemu, jeżeli w danym kwartale objętym umową mocową nastąpiło czasowe ograniczenie zużycia energii elektrycznej w wielkości wymaganej do realizacji tej usługi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli w pierwszym i drugim miesiącu danego kwartału realizacja usługi, o której mowa w ust. 1, nie doszła do skutku ze względu na brak polecenia operatora, dostawca mocy, nie później niż 14 dni przed zakończeniem danego kwartału, może zwrócić się do operatora z wnioskiem o wydanie takiego polecenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli jednostka rynku mocy redukcji zapotrzebowania, o której mowa w § 12 ust. 1 pkt 2 lit. b, nie jest wykorzystywana do świadczenia na rzecz operatora usługi systemowej obejmującej redukcję zużycia energii na polecenie operatora, a w odniesieniu do tej jednostki rynku mocy w pierwszym i drugim miesiącu danego kwartału nie został ogłoszony testowy okres przywołania na rynku mocy lub okres przywołania na rynku mocy, w trakcie którego jednostka rynku mocy była objęta obowiązkiem mocowym, dostawca mocy, nie później niż 14 dni przed zakończeniem danego kwartału, może zwrócić się do operatora z wnioskiem o ogłoszenie testowego okresu przywołania na rynku mocy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Jeżeli w danym kwartale dostawca mocy złożył wniosek, o którym mowa w ust. 2 lub 3, a operator nie później niż do końca kwartału odpowiednio nie wydał polecenia wykonania usługi, o której mowa w ust. 1, lub nie ogłosił testowego okresu przywołania na rynku mocy jednostce rynku mocy redukcji zapotrzebowania, uznaje się, że zdolność do wykonania obowiązku mocowego została wykazana przez tę jednostkę.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Demonstracja zdolności wykonania obowiązku mocowego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "79152569f8f839e35d4f7ea4401aaac3289ae25e291f6a337cf0b41bd44d9af9",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Obrót wtórny obowiązkiem mocowym i realokacja wielkości wykonanego obowiązku mocowego odbywa się w odniesieniu do godzin, o których mowa w § 6 ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minimalna wielkość obowiązku mocowego przenoszonego w ramach obrotu wtórnego obowiązkiem mocowym i minimalna wielkość wykonania obowiązku mocowego rozliczanego w ramach realokacji wielkości wykonanego obowiązku mocowego wynosi 0,001 MW.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obejmować okresu krótszego niż jedna godzina;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dotyczyć innych godzin niż godziny, o których mowa w § 6 ust. 1;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "być mniejszy niż 0,001 MW."
+            }
+          ],
+          "text": "W ramach obrotu wtórnego obowiązkiem mocowym lub realokacji wielkości wykonanego obowiązku mocowego każdy obowiązek mocowy może podlegać dowolnej liczbie podziałów, przy czym podzielony obowiązek mocowy nie może:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wynikającego z certyfikatu wydanego dla tej jednostki iloczynu jej mocy osiągalnej netto oraz wartości korekcyjnego współczynnika dyspozycyjności, o którym mowa w art. 18 ustawy, albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mocy osiągalnej netto tej jednostki, z zastrzeżeniem, że w takim przypadku wartość iloczynu, o którym mowa w pkt 1, może być przekroczona dla nie więcej niż 300 godzin w roku kalendarzowym."
+            }
+          ],
+          "text": "Obowiązek mocowy jednostki rynku mocy może zostać przeniesiony na inną jednostkę rynku mocy, jeżeli łączna godzinowa wielkość obowiązku mocowego jednostki rynku mocy, na którą obowiązek mocowy jest przenoszony, nie przekroczy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przepisu ust. 4 nie stosuje się do realokacji wielkości wykonanego obowiązku mocowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Warunki zawierania transakcji na rynku wtórnym"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "faaec30256452fade8f62ab5df641cc251340fd363756abb6f689a5cd0fa7ab2",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jednostkową stawkę kary za niewykonanie obowiązku mocowego obowiązującą w roku dostaw n oblicza się zgodnie ze wzorem: 𝑃𝐾𝐵 𝑆𝐾 =0,3∙ 𝐸 gdzie poszczególne symbole oznaczają: 𝑆𝐾 – jednostkową stawkę kary w roku dostaw n, wyrażoną w zł/MWh, 𝑃𝐾𝐵 – wartość produktu krajowego brutto w Polsce, za rok kalendarzowy przypadający na 2 lata przed rokiem dostaw n, określoną w cenach bieżących, opublikowaną przez Prezesa Głównego Urzędu Statystycznego, wyrażoną w zł, 𝐸 – ilość zużywanej energii elektrycznej w roku kalendarzowym przypadającym na 2 lata przed rokiem dostaw n, opublikowaną przez Prezesa Głównego Urzędu Statystycznego w dokumencie „Zużycie paliw i nośników energii”, wyrażoną w MWh.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jednostkowa stawka kary jest ustalana z dokładnością do 0,01 zł/MWh.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Stawka kary za niewykonanie obowiązku mocowego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3baae4e470760cc8190ae297ce80260542b741ac4f6924a9b99cd46e28856580",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Przepisy przejściowy i końcowy"
+      ],
+      "text": "W sprawach wykazywania zdolności do wykonania obowiązku mocowego dotyczącej III kwartału 2024 r. stosuje przepisy dotychczasowe."
+    },
+    {
+      "content_hash": "3129565adb3efb810f805f100b9e7e838e48b0d78d22b9f756c79d1a1d1707e0",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Przepisy przejściowy i końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 października 2024 r. Minister Klimatu i Środowiska: P. Hennig-Kloska"
+    }
+  ],
+  "content_hash": "c556ed3cfdbc809f5819c6e3ce864b15727b13784c673a7c72980eae3e35ffb0",
   "eli": "DU/2024/1389",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,367 @@
 {
   "address": "WDU20250000461",
-  "articles": [],
-  "content_hash": "17402711a264531137ec76f9e2dc3ac2fcc9984d3c880f7ec81e3c8a8dcd25c1",
+  "articles": [
+    {
+      "content_hash": "045ef407c88ff17a8dae8a36c86e6ccea7964f8239706ad975c2ae46f05b50fe",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób przesyłania za pomocą środków komunikacji elektronicznej ksiąg podatkowych, części tych ksiąg oraz dowodów księgowych w postaci elektronicznej, zwanych dalej „księgami”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wymagania techniczne dla informatycznych nośników danych, na których księgi mogą być zapisane i przekazywane."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "5232495a6e6623de22e0d5a18fee337a5ae8460862e019e483e13672e3b9c1a2",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Księgi mogą być przesyłane za pomocą oprogramowania interfejsowego dostępnego na stronie, której adres jest podany w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kwalifikowanym podpisem elektronicznym albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podpisem zaufanym, albo"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "innym podpisem elektronicznym zapewniającym autentyczność ksiąg, jeżeli są przesyłane przez podatnika będącego osobą fizyczną."
+            }
+          ],
+          "text": "Księgi przesyłane w sposób, o którym mowa w ust. 1, są opatrywane:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2a",
+          "label": "2a.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "identyfikator podatkowy NIP albo identyfikator podatkowy numer PESEL;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "imię (pierwsze);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwisko;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę urodzenia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zeznaniu o wysokości uzyskanego przychodu, wysokości dokonanych odliczeń i należnego ryczałtu od przychodów ewidencjonowanych (PIT-28),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zeznaniu o wysokości osiągniętego dochodu (poniesionej straty) (PIT-36),"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zeznaniu o wysokości osiągniętego dochodu (poniesionej straty) (PIT-36L),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "zeznaniu o wysokości osiągniętego dochodu (poniesionej straty) (PIT-37),"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "zeznaniu o wysokości osiągniętego dochodu (poniesionej straty) (PIT-38),"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "zeznaniu o wysokości osiągniętego dochodu (poniesionej straty) (PIT-39),"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "rocznym obliczeniu podatku przez organ rentowy (PIT-40A) – za rok podatkowy o dwa lata wcześniejszy niż rok przesyłania księgi albo wartość „0” (zero), gdy za ten rok podatkowy nie złożono żadnego z wymienionych zeznań lub obliczeń."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wysokość przychodu wykazanego odpowiednio w:"
+            }
+          ],
+          "text": "Podpis elektroniczny, o którym mowa w ust. 2 pkt 3, jest oparty na zestawie unikalnych danych w postaci elektronicznej dotyczących podatnika przesyłającego księgę, obejmującym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3a",
+          "label": "3a.",
+          "points": [],
+          "text": "Dowodem złożenia ksiąg jest urzędowe poświadczenie odbioru wytworzone i udostępnione nadawcy przez system teleinformatyczny organu administracji skarbowej po uprzednim przeprowadzeniu prawidłowej weryfikacji struktury logicznej, poprawności danych i podpisu elektronicznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Struktura logiczna urzędowego poświadczenia odbioru ksiąg jest udostępniana w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "447557a583bd644f6ab7f5bcef511566380ed73e69a028a26583dd566652e304",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oznakowane w sposób pozwalający na jednoznaczną identyfikację nośnika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przystosowane do przenoszenia pomiędzy powszechnie dostępnymi urządzeniami odczytującymi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dostosowane do przechowywania w temperaturze 18–22 °C przy wilgotności względnej 40–50 %."
+            }
+          ],
+          "text": "Informatyczne nośniki danych, na których księgi mogą być zapisane i przekazywane, są:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informatyczne nośniki danych, o których mowa w ust. 1, powinny zapewniać możliwość wiernego odczytywania danych w urządzeniach produkowanych przez różnych producentów, właściwych dla danego typu nośnika.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "899e3f62ffa50118f5c6625cd4dea62c1be6f9028fc5cafca794eb1f4c6a21a0",
+      "key": "3a",
+      "label": "§ 3a.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "identyfikator podatkowy NIP albo identyfikator podatkowy numer PESEL;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "imię (pierwsze);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwisko;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę urodzenia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "poz. 45 zeznania o wysokości uzyskanego przychodu, wysokości dokonanych odliczeń i należnego ryczałtu od przychodów ewidencjonowanych za rok (PIT-28),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "poz. 90 zeznania o wysokości osiągniętego dochodu (poniesionej straty) w roku podatkowym (PIT-36) albo poz. 141, jeżeli podatnik w zeznaniu występuje jako małżonek,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "poz. 13 lub poz. 18 zeznania o wysokości osiągniętego dochodu (poniesionej straty) w roku podatkowym (PIT-36L),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "poz. 64 zeznania o wysokości osiągniętego dochodu (poniesionej straty) w roku podatkowym (PIT-37) albo poz. 95, jeżeli podatnik w zeznaniu występuje jako małżonek,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "poz. 24 zeznania o wysokości osiągniętego dochodu (poniesionej straty) w roku podatkowym (PIT-38),"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "poz. 20 zeznania o wysokości osiągniętego dochodu (poniesionej straty) w roku podatkowym (PIT-39),"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "poz. 57 rocznego obliczenia podatku od dochodu uzyskanego przez podatnika w roku podatkowym (PIT-40),"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "poz. 38 rocznego obliczenia podatku przez organ rentowy za rok podatkowy (PIT-40A) – za rok podatkowy o dwa lata wcześniejszy niż rok przesyłania księgi, albo wartość „0” (zero), gdy za ten rok podatkowy nie złożono żadnego z wymienionych zeznań lub obliczeń; przepis § 2 ust. 5 stosuje się odpowiednio."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kwotę przychodu wykazaną, odpowiednio, w:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do dnia 31 grudnia 2018 r. podatnik będący osobą fizyczną może również opatrywać księgi przesyłane w sposób, o którym mowa w § 2 ust. 1, zestawem unikalnych danych w postaci elektronicznej dotyczących tego podatnika obejmującym:"
+    },
+    {
+      "content_hash": "995e99cdcfb3c62fc80b78900c962584daf4578221bdf5e7e75856d21a126a61",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 lipca 2016 r. (uchylony)"
+    }
+  ],
+  "content_hash": "05f768e8e0732d5184c17d7a2e4f18c33cf4d70e8253f52fb799f39f9aadd263",
   "eli": "DU/2025/461",
   "metadata": {
     "act_type": "Obwieszczenie",

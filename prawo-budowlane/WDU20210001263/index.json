@@ -1,7 +1,168 @@
 {
   "address": "WDU20210001263",
-  "articles": [],
-  "content_hash": "db6e2de5297aff7603c9aabb85ef95b1c3380df3a2dabe03a50e86b32ad99f4c",
+  "articles": [
+    {
+      "content_hash": "02b4bedb9379e164270a308018074c501904024cbab9cc64e1a2222c6c927dea",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wniosków o pozwolenie na budowę;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "decyzji o pozwoleniu na budowę."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rejestr wniosków o pozwolenie na budowę i decyzji o pozwoleniu na budowę, zwany dalej „rejestrem wniosków i decyzji”, jest prowadzony w częściach dotyczących:"
+    },
+    {
+      "content_hash": "40df46380255e3afab4ea58675cc7564a65a0429a6fc567eeb28638ca604f6a7",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane w rejestrze wniosków i decyzji oraz w rejestrze zgłoszeń dotyczących budowy, o której mowa w art. 29 ust. 1 pkt 1–3 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, zwanym dalej „rejestrem zgłoszeń”, zamieszcza się pod kolejnym numerem."
+    },
+    {
+      "content_hash": "fd1306c7d63306c89001c8e10f68e89e6dbe6740a896482d3acc4085aedfe042",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wprowadzenie danych w rejestrze wniosków i decyzji oraz w rejestrze zgłoszeń, prowadzonych w formie elektronicznej, wymaga identyfikacji oraz uwierzytelnienia osoby wprowadzającej dane.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Organ wyższego stopnia nad organem prowadzącym rejestr wniosków i decyzji oraz rejestr zgłoszeń, prowadzonych w formie elektronicznej, nadaje osobie upoważnionej do wprowadzania danych do tych rejestrów unikalny identyfikator, certyfikat potwierdzający tożsamość osoby wprowadzającej dane oraz hasło, które pozwala tej osobie na pierwsze zalogowanie się do systemu oraz ustalenie własnego hasła.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Identyfikacja następuje poprzez wprowadzenie przez osobę upoważnioną do wprowadzania danych do rejestru wniosków i decyzji oraz do rejestru zgłoszeń, prowadzonych w formie elektronicznej, unikalnego identyfikatora.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Uwierzytelnienie dokonywane jest na podstawie hasła podanego przez osobę upoważnioną do wprowadzania danych do rejestru wniosków i decyzji oraz do rejestru zgłoszeń, prowadzonych w formie elektronicznej, oraz przy wykorzystaniu certyfikatu potwierdzającego tożsamość tej osoby, wystawionego przez Głównego Inspektora Nadzoru Budowlanego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d0cf86edb29430ae8e82a45930ce5baa38320593d1ce469ccccf73e3298ab2f2",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W rejestrze wniosków i decyzji oraz w rejestrze zgłoszeń, prowadzonych w formie elektronicznej, stosuje się zabezpieczenia uniemożliwiające zmianę wprowadzonych danych oraz utratę tych danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Korekty błędów danych w rejestrze wniosków i decyzji oraz w rejestrze zgłoszeń, prowadzonych w formie elektronicznej, mogą być dokonywane przez upoważnionych pracowników organu wyższego stopnia nad organem prowadzącym te rejestry.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Rejestr wniosków i decyzji oraz rejestr zgłoszeń, prowadzone w formie elektronicznej, są prowadzone w sposób umożliwiający jednoznaczne odróżnienie skorygowanych danych od danych wprowadzonych po raz pierwszy do tych rejestrów. Przy korekcie błędu podaje się datę tej korekty oraz dane osoby, która jej dokonuje.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "591f73da0cf6a6dc97d5d7fe33c1852a14f4dabdf7cdc9d927203f0701aab528",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rejestr wniosków i decyzji oraz rejestr zgłoszeń, prowadzone w formie elektronicznej, są prowadzone w sposób umożliwiający publikowanie danych w prowadzonym przez Głównego Inspektora Nadzoru Budowlanego systemie teleinformatycznym pod nazwą Wyszukiwarka Rejestr Wniosków Decyzji i Zgłoszeń.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Publikowane dane przygotowane są w formie dostępnej cyfrowo w rozumieniu art. 5 ustawy z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych (Dz. U. poz. 848).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c29149f3293a1ee89316631fc9caa42872d37f4c65a739af14963ec2e1e11e50",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W rejestrze wniosków i decyzji oraz w rejestrze zgłoszeń, dotyczących terenów zamkniętych, prowadzonych w postaci papierowej, dane wprowadza się w sposób czytelny, z podaniem daty wprowadzenia danych oraz z czytelnym podpisem osoby wprowadzającej dane.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Korekty błędów w danych wprowadzonych w rejestrach, o których mowa w ust. 1, dokonuje się poprzez skreślenie dotychczasowej treści z zachowaniem czytelności błędnego zapisu i wpisanie obok danych poprawnych z datą poprawki oraz czytelnym podpisem osoby dokonującej korekty. Nie poprawia się pojedynczych liter lub cyfr.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a05b2dc5e6fb3a82239be7420ae12da83ff3259335127a154136cee98f7ee2d3",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Rozwoju, Pracy i Technologii: J. Gowin"
+    }
+  ],
+  "content_hash": "17cf4ca57da3cae443ba5f962d67da04cfd9f6f2956ca7b93f0752370bee2f7e",
   "eli": "DU/2021/1263",
   "metadata": {
     "act_type": "Rozporządzenie",

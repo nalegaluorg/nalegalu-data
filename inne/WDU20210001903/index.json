@@ -1,7 +1,282 @@
 {
   "address": "WDU20210001903",
-  "articles": [],
-  "content_hash": "ffb9825cee9607fa206f6f6f8f37d38a5218d2d542a0f550e9ace64179496421",
+  "articles": [
+    {
+      "content_hash": "230a4edf5f1c3226dd5a96fd34ec32f24ade527a3ae20e855460d8f4a41c5e1d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób prowadzenia Rejestru Dowodów Osobistych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób przetwarzania danych biometrycznych, w zakresie odcisków palców, gromadzonych w Rejestrze Dowodów Osobistych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób i zakres danych przekazywanych z Rejestru Dowodów Osobistych do rejestru PESEL, Krajowego Systemu Informacyjnego Policji i Systemu Informacyjnego Schengen."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "3745f502a14859990b0f982c8f2623ce430f8e6245304072555cc58589f2053c",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "RDO – Rejestr Dowodów Osobistych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "SIS – System Informacyjny Schengen, o którym mowa w art. 2 pkt 15 ustawy z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym (Dz. U. z 2021 r. poz. 1041);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ustawa – ustawę z dnia 6 sierpnia 2010 r. o dowodach osobistych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "KSI – Krajowy System Informatyczny, o którym mowa w art. 2 pkt 11 ustawy z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "KSIP – Krajowy System Informacyjny Policji, o którym mowa w art. 21nb ust. 1 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2021 r. poz. 1882)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "8b90a90128e9b66b698e17715e638b1a8912bcdf58a0872d85d798ff75afe3a8",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Organ gminy wprowadza do RDO dane bezpośrednio, w trybie teletransmisji. RDO przekazuje zwrotnie komunikat zawierający potwierdzenie wprowadzenia danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane w RDO zapisuje się wielkimi literami. Dopuszcza się zapisywanie danych dotyczących numeru domu lub lokalu małą literą, o ile taka numeracja występuje.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a961f0a78c141f8ac31b2396f555a8eb88df3def8fd6034b57ea7f7c32f03b58",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu zapewnienia poufności danych biometrycznych w zakresie odcisków palców gromadzonych w RDO, dane te są przetwarzane w formie zaszyfrowanej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Szyfrowanie danych biometrycznych w zakresie odcisków palców jest dokonywane z zastosowaniem algorytmów i długości kluczy zgodnych z polityką świadczenia usług dla dowodu osobistego z warstwą elektroniczną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Klucze są generowane i przechowywane w urządzeniu spełniającym wymagania bezpieczeństwa zgodnie z profilem bezpieczeństwa bezpiecznych urządzeń do składania podpisu określonym w normie PN-EN 419211-2:2013, po stronie podmiotu dokonującego personalizacji dowodu osobistego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Potwierdzenie wiarygodności kluczy jest realizowane z wykorzystaniem certyfikatu klucza publicznego wydanego w ramach polityki certyfikacji spełniającej wymagania określone w normach wprowadzających serię norm ETSI EN 319 411.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dane biometryczne w zakresie odcisków palców gromadzone w RDO mogą być przetwarzane w postaci niezaszyfrowanej w trakcie procesu ich pobierania oraz personalizacji dowodu osobistego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 5, minister właściwy do spraw informatyzacji oraz minister właściwy do spraw wewnętrznych, każdy w zakresie swojej właściwości, zapewniają stosowanie mechanizmów, które gwarantują ochronę przed nieuprawnionym dostępem do tych danych, w tym w szczególności ich kopiowanie, oraz zapewniają rejestrowanie wszelkich działań dokonywanych na tych danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5e9ecd4c0a6f69a71a91f2df2324a07373bf3c0d800ed4ee5286444e936eb4b2",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po wprowadzeniu przez organ gminy do RDO daty odbioru przez obywatela dowodu osobistego z RDO do rejestru PESEL są przekazywane dane określone w art. 56 ust. 1 pkt 4 lit. a–c ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku unieważnienia dowodu osobistego z RDO do rejestru PESEL są przekazywane dane określone w art. 56 ust. 1 pkt 4 lit. a oraz lit. d tiret piąte ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku zawieszenia certyfikatów zamieszczonych w warstwie elektronicznej dowodu osobistego z RDO do rejestru PESEL są przekazywane dane określone w art. 56 ust. 1 pkt 4 lit. a oraz lit. d tiret dziewiąte ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku cofnięcia zawieszenia certyfikatów zamieszczonych w warstwie elektronicznej dowodu osobistego z RDO do rejestru PESEL są przekazywane dane określone w art. 56 ust. 1 pkt 4 lit. a i b ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Z RDO do SIS są przekazywane dane określone w art. 56 ust. 1 pkt 6 lit. a ustawy dotyczące skradzionych, przywłaszczonych lub utraconych blankietów dowodów osobistych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku unieważnienia dowodu osobistego z powodu utraty z RDO do SIS są przekazywane dane określone w art. 28 pkt 2, pkt 6, w zakresie daty urodzenia posiadacza dowodu osobistego, i pkt 7 ustawy oraz w art. 56 ust. 1 pkt 4 lit. a, c i d tiret pierwsze i piąte ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W przypadku zawieszenia certyfikatów zamieszczonych w warstwie elektronicznej dowodu osobistego z RDO do SIS są przekazywane dane określone w art. 28 pkt 2, pkt 6, w zakresie daty urodzenia posiadacza dowodu osobistego, i pkt 7 ustawy oraz w art. 56 ust. 1 pkt 4 lit. a, c i d tiret pierwsze i dziewiąte ustawy, w zakresie daty zawieszenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "W przypadku cofnięcia zawieszenia certyfikatów zamieszczonych w warstwie elektronicznej dowodu osobistego, zmiany przyczyny unieważnienia z powodu utraty na inną przyczynę unieważnienia lub zwrotu utraconego dowodu osobistego z RDO do SIS jest przekazywany komunikat o konieczności usunięcia wpisu dotyczącego dowodu osobistego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "W przypadku zwrotu dowodu osobistego, wcześniej zgłoszonego jako utracony, z RDO do KSIP są przekazywane dane określone w art. 56 ust. 1 pkt 4 lit. d tiret piętnaste i szesnaste ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "00bdbf2c899f36b1238089b935bfacc1c9d45a33b2718a7168a31b8c98e84ca2",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przekazywanie danych między RDO a rejestrem PESEL, SIS i KSIP następuje przy wykorzystaniu systemów teleinformatycznych. Rejestr PESEL, SIS i KSIP przekazują zwrotnie komunikat zawierający potwierdzenie przekazania danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przekazywanie danych między RDO a rejestrem PESEL i KSIP odbywa się bezpośrednio w czasie rzeczywistym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przekazywanie danych między RDO a SIS odbywa się za pośrednictwem KSI.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "51cd04bc21f315bad8fdae0bc9bce520dce647d1d7666688b5d900c03fd016f9",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem określonym w komunikacie wydanym na podstawie art. 3a ustawy z dnia 14 kwietnia 2021 r. o zmianie ustawy o dowodach osobistych oraz niektórych innych ustaw (Dz. U. poz. 1000 i 1393). Minister Cyfryzacji: wz. A. Andruszkiewicz"
+    }
+  ],
+  "content_hash": "bac075e11d171403edf0746ef5b2d4aae5fb64b9d0edb00801ecf6548f016f9e",
   "eli": "DU/2021/1903",
   "metadata": {
     "act_type": "Rozporządzenie",

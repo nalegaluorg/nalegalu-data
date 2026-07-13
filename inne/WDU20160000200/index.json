@@ -1,7 +1,275 @@
 {
   "address": "WDU20160000200",
-  "articles": [],
-  "content_hash": "69d25e4c2d9efbfef567b0491b07f0a2d935f6d6df7dc1d27793ee2e8ded959b",
+  "articles": [
+    {
+      "content_hash": "a4277e382d83bed244cce2efc2b17ec7f06b36736eaf53aac876375cfd692cf8",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "korekt finansowych, o których mowa w art. 24 ust. 5 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wydatków poniesionych nieprawidłowo, stanowiących pomniejszenie, o którym mowa w art. 24 ust. 9 pkt 1 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020, zwanych dalej „pomniejszeniem”,"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "warunki obniżania wartości:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stawki procentowe stosowane przy obniżaniu wartości korekt finansowych i pomniejszeń, zwane dalej „stawkami procentowymi” – związane z udzielaniem zamówień realizowanych ze środków publicznych w ramach projektów objętych współfinansowaniem w zakresie polityki spójności w perspektywie finansowej 2014–2020 zgodnie z warunkami wynikającymi z ustawy z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (Dz. U. z 2015 r. poz. 2164) albo z umowy o dofinansowanie projektu, albo z decyzji o dofinansowaniu projektu, zwanych dalej „zamówieniami”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "4f256dc47efe5dab7fb46d0ae5477885d82a113aa9e41b9a7b9fd238ad962428",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wartość korekty finansowej związanej z nieprawidłowością indywidulaną stwierdzoną w danym zamówieniu jest równa wartości wydatków objętych współfinansowaniem UE poniesionych w ramach tego zamówienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wartość pomniejszenia związanego z nieprawidłowością indywidualną stwierdzoną w danym zamówieniu jest równa kwocie wydatków kwalifikowalnych poniesionych w ramach tego zamówienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9f74b7dad6276ea22d813b072db2595d3ec5fce6e95f04e2d487f4434b44c7aa",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wartość korekty finansowej lub pomniejszenia może zostać obniżona, jeżeli anulowanie całości współfinansowania UE lub całości wydatków kwalifikowalnych poniesionych w ramach zamówienia jest niewspółmierne do charakteru i wagi nieprawidłowości indywidualnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Charakter i wagę nieprawidłowości indywidualnej ocenia się odrębnie dla każdego zamówienia, biorąc pod uwagę stopień naruszenia zasad uczciwej konkurencji, równego traktowania wykonawców, przejrzystości i niedyskryminacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d9706474120ae467df1f154eb0478efb1a6872875cb91f05ec2cd507f70b1748",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku gdy jest możliwe precyzyjne wskazanie kwoty wydatków poniesionych nieprawidłowo związanej ze stwierdzoną nieprawidłowością indywidualną wartość korekty finansowej jest równa wartości współfinansowania UE w ramach tej kwoty, a w przypadku pomniejszenia – wartości wydatków kwalifikowalnych równej tej kwocie."
+    },
+    {
+      "content_hash": "9ac341ecbb262d43e6680b6c40d34540437757cde1a296a33a59ff0ca55e1633",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku obniżenia wartości korekty finansowej: Wk = W% × Wkw × Wś, gdzie znaczenie poszczególnych symboli jest następujące: Wk – wartość korekty finansowej, Wkw – wartość faktycznie poniesionych wydatków kwalifikowalnych dla danego zamówienia, Wś – procentowa wartość współfinansowania UE, W% – stawka procentowa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku obniżenia wartości pomniejszenia: Wp = W% × Wkw, gdzie znaczenie poszczególnych symboli jest następujące: Wp – wartość pomniejszenia, Wkw – wartość faktycznie poniesionych wydatków kwalifikowalnych dla danego zamówienia, W% – stawka procentowa."
+            }
+          ],
+          "text": "W przypadku gdy skutki finansowe stwierdzonej nieprawidłowości indywidualnej są pośrednie, rozproszone, trudne do oszacowania lub gdy nieprawidłowość indywidualna mogłaby zniechęcić potencjalnych wykonawców do złożenia oferty lub wniosku o udział w postępowaniu o udzielenie zamówienia obniżenie wartości korekty finansowej lub obniżenie wartości pomniejszenia oblicza się według wzorów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Stawki procentowe stosowane przy obniżaniu wartości korekt finansowych i pomniejszeń dla poszczególnych kategorii nieprawidłowości indywidualnych są określone w załączniku do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "94d19b166d454367c0bdcf15fd1ccecd48b308880662ed6381b995d9e3c448ca",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku stwierdzenia nieprawidłowości indywidualnej, dla której w załączniku do rozporządzenia nie określono stawki procentowej, stosuje się stawkę procentową odpowiadającą najbliższej rodzajowo kategorii nieprawidłowości indywidualnych."
+    },
+    {
+      "content_hash": "3c86f06c874b4b506455b962d8b94640eb518ffb0b35bc7b79fbe562c92ab7d5",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku kategorii nieprawidłowości indywidualnych, której w załączniku do rozporządzenia przypisano więcej niż jedną stawkę procentową, zastosowanie stawki procentowej o niższej wysokości niż maksymalna wysokość dla danej kategorii nieprawidłowości indywidualnych jest możliwe wyłącznie wtedy, gdy jest to uzasadnione charakterem i wagą stwierdzonej nieprawidłowości indywidualnej."
+    },
+    {
+      "content_hash": "88c032b4d235498f6c5e80745e10aa58901f2616418db7baa19344480b05eac2",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Stosowanie stawek procentowych o niższej wysokości niż maksymalna wysokość dla danej nieprawidłowości indywidualnej nie jest możliwe w stosunku do podmiotów, które, mimo otrzymania wyniku kontroli lub audytu dotyczącego projektów realizowanych przez te podmioty w ramach danego programu operacyjnego, stwierdzających wystąpienie nieprawidłowości indywidualnej, powtórnie popełniają taką samą nieprawidłowość indywidualną w postępowaniach o udzielenie zamówienia wszczętych po dniu otrzymania wyniku kontroli lub audytu."
+    },
+    {
+      "content_hash": "98ca0d568c95745d5c4e9f050dec0e71d0fba552367b97edc0697356e1715ee4",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku stwierdzenia w ramach jednego zamówienia kilku nieprawidłowości indywidualnych wartość korekt finansowych lub pomniejszeń nie podlega sumowaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 1, do wszystkich stwierdzonych nieprawidłowości indywidualnych stosuje się jedną korektę finansową lub jedno pomniejszenie o najwyższej wartości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b4d4b2a97d0b0fa696f2346c271d23eed231b396022dda2e7162fe7faf02cedc",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Nie jest możliwe obniżenie wartości korekty finansowej lub pomniejszenia w przypadku stwierdzenia nieprawidłowości indywidualnych, które wiążą się z przypadkami nadużyć finansowych lub celowego uprzywilejowania jednego z wykonawców, stwierdzonych w prawomocnie zakończonym postępowaniu sądowym lub zakończonym decyzją ostateczną postępowaniu administracyjnym."
+    },
+    {
+      "content_hash": "efa0d6f54d07d21b3371ae17e86d252d050c0a791b6fa1acefae9b546c00105d",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku zamówień, których wartość nie przekracza kwot określonych w przepisach wydanych na podstawie art. 11 ust. 8 ustawy z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych, przy ocenie wagi nieprawidłowości indywidualnej bierze się pod uwagę również ich transgraniczny charakter.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Transgraniczny charakter mają zamówienia, które stanowią lub mogą stanowić przedmiot zainteresowania podmiotów mających siedzibę w innym państwie członkowskim Unii Europejskiej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szacowaną wartość zamówienia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "specyfikę sektora gospodarki oraz rodzaj działalności gospodarczej, w ramach których zamówienie jest realizowane;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "strukturę rynku dla produktu będącego przedmiotem zamówienia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "lokalizację miejsca wykonania zamówienia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "złożenie oferty przez wykonawcę z innego państwa członkowskiego Unii Europejskiej lub wyrażenie zainteresowania zamówieniem przez wykonawcę z takiego państwa."
+            }
+          ],
+          "text": "Oceny, czy zamówienie może stanowić przedmiot zainteresowania podmiotów mających siedzibę w innym państwie członkowskim Unii Europejskiej, dokonuje się, biorąc pod uwagę łącznie następujące czynniki:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bd63010b28d958a01b0b9254e0e83ab25954f1f33aa321dfdb20c2648c93fbcb",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Rozwoju: M. Morawiecki … M M W W W W W W W W W W W W W W W W W W W W W W W W"
+    }
+  ],
+  "content_hash": "7b9e7736e4d55c6094991f5b65cf5d4fd4ba7383c211307988baa2efad246288",
   "eli": "DU/2016/200",
   "metadata": {
     "act_type": "Rozporządzenie",

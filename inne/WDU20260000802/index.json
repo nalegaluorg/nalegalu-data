@@ -1,7 +1,592 @@
 {
   "address": "WDU20260000802",
-  "articles": [],
-  "content_hash": "85d0c3b0d3e58c4cec3cb338862a263b7e6f56dd74aa1c8db37139b2e5dec1ba",
+  "articles": [
+    {
+      "content_hash": "7550123581c3e188682ae84543c4a06ebaff6d6251de2e3c38eea32e412634cb",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szczegółowe warunki udzielania pomocy uczniom objętym Rządowym programem pomocy uczniom niepełnosprawnym w formie dofinansowania zakupu podręczników, materiałów edukacyjnych i materiałów ćwiczeniowych w latach 2026–2028 ustanowionym uchwałą nr 140 Rady Ministrów z dnia 15 czerwca 2026 r. w sprawie Rządowego programu pomocy uczniom niepełnosprawnym w formie dofinansowania zakupu podręczników, materiałów edukacyjnych i materiałów ćwiczeniowych w latach 2026–2028;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "formy i zakres pomocy, o której mowa w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "tryb postępowania w sprawie udzielania pomocy, o której mowa w pkt 1."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "f96235391cd560e6509e7a386d16a9d0da1bf851f54558b58c8e1bc579897612",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podręczniki do kształcenia ogólnego – podręczniki do zajęć edukacyjnych z zakresu kształcenia ogólnego, w tym podręczniki do kształcenia specjalnego, dopuszczone do użytku szkolnego przez ministra właściwego do spraw oświaty i wychowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "materiały edukacyjne do kształcenia ogólnego – materiały edukacyjne do kształcenia ogólnego, o których mowa w art. 3 pkt 24 lit. a ustawy z dnia 7 września 1991 r. o systemie oświaty;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "materiały edukacyjne do kształcenia zawodowego – materiały edukacyjne do kształcenia zawodowego, o których mowa w art. 3 pkt 24 lit. b ustawy z dnia 7 września 1991 r. o systemie oświaty;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "materiały ćwiczeniowe – materiały ćwiczeniowe, o których mowa w art. 3 pkt 25 ustawy z dnia 7 września 1991 r. o systemie oświaty;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "opiekunowie ucznia – rodziców ucznia, prawnych opiekunów, rodziców zastępczych, osoby prowadzące rodzinny dom dziecka, dyrektorów placówek opiekuńczo-wychowawczych, dyrektorów regionalnych placówek opiekuńczo-terapeutycznych oraz opiekunów faktycznych w rozumieniu ustawy z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2026 r. poz. 508)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "aff6ef794dd5a346cdd3bf65763005b7fdf6610390f70fd67e5c3a953cc52eed",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "słabowidzącym,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "niesłyszącym,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "słabosłyszącym,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "z niepełnosprawnością intelektualną w stopniu lekkim,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "z niepełnosprawnością ruchową, w tym z afazją,"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "z autyzmem, w tym z zespołem Aspergera,"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "z niepełnosprawnościami sprzężonymi, w przypadku gdy są to niepełnosprawności spośród niepełnosprawności, o których mowa odpowiednio w pkt 1–6,"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "z niepełnosprawnością intelektualną w stopniu umiarkowanym lub znacznym,"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "z niepełnosprawnościami sprzężonymi, w przypadku gdy są to niepełnosprawności spośród niepełnosprawności, o których mowa odpowiednio w pkt 1–6 i 8 – posiadającym orzeczenie o potrzebie kształcenia specjalnego, o którym mowa w art. 127 ust. 10 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2025 r. poz. 1043, z późn. zm. ), albo orzeczenie o potrzebie kształcenia specjalnego, o którym mowa w art. 312 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Przepisy wprowadzające ustawę – Prawo oświatowe (Dz. U. z 2017 r. poz. 60, z późn. zm. )."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W latach szkolnych 2026/2027–2028/2029 pomoc w formie dofinansowania zakupu podręczników do kształcenia ogólnego, materiałów edukacyjnych do kształcenia ogólnego, materiałów edukacyjnych do kształcenia zawodowego oraz materiałów ćwiczeniowych jest udzielana uczniom:"
+    },
+    {
+      "content_hash": "801d2afad53b6c408df196eccc2783a5f347d3ffa63a5f9fd37abe9faa6d5a34",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "uczniom, o których mowa w § 3 pkt 1–7, uczęszczającym w roku szkolnym: – 2026/2027 do liceum ogólnokształcącego, technikum, branżowej szkoły I stopnia, branżowej szkoły II stopnia, czteroletniej ogólnokształcącej szkoły muzycznej II stopnia, klasy VI dotychczasowej sześcioletniej ogólnokształcącej szkoły muzycznej II stopnia prowadzonej w czteroletniej ogólnokształcącej szkole muzycznej II stopnia, liceum sztuk plastycznych lub klas VI–IX ogólnokształcącej szkoły baletowej, – 2027/2028 lub 2028/2029 do liceum ogólnokształcącego, technikum, branżowej szkoły I stopnia, branżowej szkoły II stopnia, czteroletniej ogólnokształcącej szkoły muzycznej II stopnia, liceum sztuk plastycznych lub klas VI–IX ogólnokształcącej szkoły baletowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "uczniom, o których mowa w §3 pkt 8 i 9, uczęszczającym w roku szkolnym 2026/2027, 2027/2028 lub 2028/2029 do szkoły specjalnej przysposabiającej do pracy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podręczników do kształcenia ogólnego, materiałów edukacyjnych do kształcenia ogólnego oraz materiałów ćwiczeniowych jest udzielana:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "2026/2027 do technikum, branżowej szkoły I stopnia, branżowej szkoły II stopnia, czteroletniej ogólnokształcącej szkoły muzycznej II stopnia, klasy VI dotychczasowej sześcioletniej ogólnokształcącej szkoły muzycznej II stopnia prowadzonej w czteroletniej ogólnokształcącej szkole muzycznej II stopnia, liceum sztuk plastycznych lub klas VI–IX ogólnokształcącej szkoły baletowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "2027/2028 lub 2028/2029 do technikum, branżowej szkoły I stopnia, branżowej szkoły II stopnia, czteroletniej ogólnokształcącej szkoły muzycznej II stopnia, liceum sztuk plastycznych lub klas VI–IX ogólnokształcącej szkoły baletowej."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "materiałów edukacyjnych do kształcenia zawodowego jest udzielana uczniom, o których mowa w § 3 pkt 1–7, uczęszczającym w roku szkolnym:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W latach szkolnych 2026/2027–2028/2029 pomoc w formie dofinansowania zakupu:"
+    },
+    {
+      "content_hash": "6f4a602314a2040318eab62c57ee4a35982bad5453723c41ff5d1f3d6177c89b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "2026/2027 do liceum ogólnokształcącego, technikum, czteroletniej ogólnokształcącej szkoły muzycznej II stopnia, klasy VI dotychczasowej sześcioletniej ogólnokształcącej szkoły muzycznej II stopnia prowadzonej w czteroletniej ogólnokształcącej szkole muzycznej II stopnia, liceum sztuk plastycznych lub klas VI–IX ogólnokształcącej szkoły baletowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "2027/2028 lub 2028/2029 do liceum ogólnokształcącego, technikum, czteroletniej ogólnokształcącej szkoły muzycznej II stopnia, liceum sztuk plastycznych lub klas VI–IX ogólnokształcącej szkoły baletowej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "534 zł – dla ucznia, o którym mowa w § 3 pkt 1–7, uczęszczającego w roku szkolnym:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "468 zł – dla ucznia, o którym mowa w § 3 pkt 1–7, uczęszczającego w roku szkolnym 2026/2027, 2027/2028 lub 2028/2029 do branżowej szkoły I stopnia lub branżowej szkoły II stopnia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "270 zł – dla ucznia, o którym mowa w § 3 pkt 8 i 9, uczęszczającego w roku szkolnym 2026/2027, 2027/2028 lub 2028/2029 do szkoły specjalnej przysposabiającej do pracy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wysokość pomocy, o której mowa w § 4, wynosi niewięcej niż:"
+    },
+    {
+      "content_hash": "0ad696fd7cd5666accf21fa57290fbd1eb96f73fa23dcf998a958a341c0d3944",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pomoc, o której mowa w § 4, jest udzielana na wniosek opiekuna ucznia albo pełnoletniego ucznia albo na wniosek nauczyciela, pracownika socjalnego lub innej osoby za zgodą opiekuna ucznia albo pełnoletniego ucznia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek o udzielenie pomocy, o której mowa w § 4, składa się do dyrektora szkoły, do której uczeń będzie uczęszczał odpowiednio w roku szkolnym 2026/2027, 2027/2028 lub 2028/2029.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wniosek o udzielenie pomocy, o której mowa w § 4, uczniowi szkoły prowadzonej przez jednostkę samorządu terytorialnego, osobę prawną niebędącą jednostką samorządu terytorialnego albo osobę fizyczną składa się w terminie ustalonym odpowiednio przez wójta, burmistrza albo prezydenta miasta – właściwego ze względu na siedzibę szkoły.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "czteroletniej ogólnokształcącej szkoły muzycznej II stopnia, klasy VI dotychczasowej sześcioletniej ogólnokształcącej szkoły muzycznej II stopnia prowadzonej w czteroletniej ogólnokształcącej szkole muzycznej II stopnia, liceum sztuk plastycznych lub klas VI–IX ogólnokształcącej szkoły baletowej – prowadzonych przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szkoły rolniczej prowadzonej przez ministra właściwego do spraw rolnictwa,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "szkoły leśnej prowadzonej przez ministra właściwego do spraw środowiska,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "szkoły morskiej prowadzonej przez ministra właściwego do spraw gospodarki morskiej,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "szkoły żeglugi śródlądowej prowadzonej przez ministra właściwego do spraw żeglugi śródlądowej,"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "szkoły rybołówstwa prowadzonej przez ministra właściwego do spraw rybołówstwa,"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "szkoły prowadzącej kształcenie zawodowe prowadzonej przez ministra właściwego do spraw zawodu określonego w klasyfikacji zawodów szkolnictwa branżowego, o którym mowa w art. 8 ust. 14a ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe – składa się w terminie ustalonym przez ministra prowadzącego szkołę."
+            }
+          ],
+          "text": "Wniosek o udzielenie pomocy, o której mowa w § 4, uczniowi:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię (imiona) i nazwisko ucznia, o którym mowa w § 3, oraz adres jego miejsca zamieszkania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę i adres siedziby szkoły oraz klasę, do której uczeń, o którym mowa w § 3, będzie uczęszczał odpowiednio w roku szkolnym 2026/2027, 2027/2028 lub 2028/2029;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dyrektora placówki opiekuńczo-wychowawczej lub dyrektora regionalnej placówki opiekuńczo-terapeutycznej – adres siedziby tej placówki,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nauczyciela lub pracownika socjalnego – adres siedziby podmiotu będącego miejscem ich pracy;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "imię (imiona) i nazwisko osoby, o której mowa w ust. 1, składającej wniosek o udzielenie pomocy, o której mowa w § 4, oraz adres jej miejsca zamieszkania, a w przypadku wniosku składanego przez:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę wydania i numer orzeczenia o potrzebie kształcenia specjalnego ucznia, o którym mowa w § 3."
+            }
+          ],
+          "text": "Wniosek o udzielenie pomocy, o której mowa w § 4, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Do wniosku o udzielenie pomocy, o której mowa w § 4, składanego przez nauczyciela, pracownika socjalnego lub inną osobę za zgodą opiekuna ucznia albo pełnoletniego ucznia dołącza się tę zgodę.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7451df874b8ed7aa14eb75e2e1f07644815ef9da2fe7d3d1fe61159c5ec64a7c",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyrektor szkoły prowadzonej przez jednostkę samorządu terytorialnego, osobę prawną niebędącą jednostką samorządu terytorialnego albo osobę fizyczną sporządza listę uczniów uprawnionych do otrzymania pomocy, o której mowa w § 4, i przekazuje ją odpowiednio wójtowi, burmistrzowi albo prezydentowi miasta – właściwemu ze względu na siedzibę szkoły.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dyrektor szkoły, o której mowa w § 6 ust. 4, prowadzonej przez ministra sporządza listę uczniów uprawnionych do otrzymania pomocy, o której mowa w § 4, i przekazuje ją ministrowi prowadzącemu szkołę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Lista uczniów, o której mowa odpowiednio w ust. 1 i 2, zawiera imię (imiona) i nazwisko ucznia uprawnionego do otrzymania pomocy, o której mowa w § 4, nazwę i adres siedziby szkoły oraz klasę, do której uczeń będzie uczęszczał odpowiednio w roku szkolnym 2026/2027, 2027/2028 lub 2028/2029.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4450c533e632c5abe61bf2d3f552a8e60c133d0b71f2b46670ab5649706c753a",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Środki finansowe na udzielenie pomocy, o której mowa w § 4, dla uczniów szkoły prowadzonej przez gminę są przekazywane na rachunek bankowy tej szkoły odpowiednio przez wójta, burmistrza albo prezydenta miasta – właściwego ze względu na siedzibę szkoły.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Środki finansowe na udzielenie pomocy, o której mowa w § 4, dla uczniów szkoły, o której mowa w § 6 ust. 4, prowadzonej przez ministra są przekazywane na rachunek bankowy tej szkoły przez ministra prowadzącego szkołę.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "64c99503c09e3c364fd0035bc4f8e030fb050afa2ddf8a97aae86dcdd691b9e6",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku szkoły prowadzonej przez gminę i szkoły, o której mowa w § 6 ust. 4, prowadzonej przez ministra dyrektor tej szkoły zwraca opiekunowi ucznia albo pełnoletniemu uczniowi koszty zakupu podręczników do kształcenia ogólnego, materiałów edukacyjnych do kształcenia ogólnego, materiałów edukacyjnych do kształcenia zawodowego lub materiałów ćwiczeniowych do wysokości pomocy, o której mowa w § 5, po przedłożeniu dowodu zakupu tych podręczników lub materiałów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku szkoły prowadzonej przez jednostkę samorządu terytorialnego inną niż gmina, osobę prawną niebędącą jednostką samorządu terytorialnego albo osobę fizyczną odpowiednio wójt, burmistrz albo prezydent miasta – właściwy ze względu na siedzibę szkoły – zwraca opiekunowi ucznia albo pełnoletniemu uczniowi koszty zakupu podręczników do kształcenia ogólnego, materiałów edukacyjnych do kształcenia ogólnego, materiałów edukacyjnych do kształcenia zawodowego lub materiałów ćwiczeniowych do wysokości pomocy, o której mowa w § 5, po przedłożeniu dowodu zakupu tych podręczników lub materiałów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dowodem zakupu podręczników do kształcenia ogólnego, materiałów edukacyjnych do kształcenia ogólnego, materiałów edukacyjnych do kształcenia zawodowego lub materiałów ćwiczeniowych, o którym mowa w ust. 1 i 2, jest faktura VAT wystawiona imiennie na opiekuna ucznia albo pełnoletniego ucznia, rachunek, paragon lub oświadczenie o zakupie tych podręczników lub materiałów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do oświadczenia, o którym mowa w ust. 3, dołącza się informację o rozliczeniu wydatków na zakup podręczników do kształcenia ogólnego, materiałów edukacyjnych do kształcenia ogólnego, materiałów edukacyjnych do kształcenia zawodowego lub materiałów ćwiczeniowych wyłącznie w ramach Rządowego programu pomocy uczniom niepełnosprawnym w formie dofinansowania zakupu podręczników, materiałów edukacyjnych i materiałów ćwiczeniowych w latach 2026–2028, o którym mowa w § 1 pkt 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię (imiona) i nazwisko ucznia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę i adres siedziby szkoły;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "klasę, do której uczeń będzie uczęszczał odpowiednio w roku szkolnym 2026/2027, 2027/2028 lub 2028/2029;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykaz zakupionych podręczników lub materiałów i koszty ich zakupu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "datę zakupu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "podpis osoby, która dokonała zakupu."
+            }
+          ],
+          "text": "W przypadku zakupu podręczników do kształcenia ogólnego, materiałów edukacyjnych do kształcenia ogólnego, materiałów edukacyjnych do kształcenia zawodowego lub materiałów ćwiczeniowych dla grupy uczniów koszty zakupu tych podręczników lub materiałów zwraca się opiekunowi ucznia albo pełnoletniemu uczniowi do wysokości pomocy, o której mowa w § 5, po przedłożeniu potwierdzenia zakupu tych podręczników lub materiałów, które zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Potwierdzenie zakupu, o którym mowa w ust. 5, wystawia podmiot, który dokonał zakupu, na podstawie faktury VAT i listy uczniów, dla których dokonano zakupu podręczników do kształcenia ogólnego, materiałów edukacyjnych do kształcenia ogólnego, materiałów edukacyjnych do kształcenia zawodowego lub materiałów ćwiczeniowych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "90f9b4f26aca10db12f0d3a164c8900155a2bf7ef4cc915f9c2e73584c082694",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia."
+    }
+  ],
+  "content_hash": "542fb35e8b37c5c89b135246f4e72532ca808f9b5615a03cd125f456e902a034",
   "eli": "DU/2026/802",
   "metadata": {
     "act_type": "Rozporządzenie",

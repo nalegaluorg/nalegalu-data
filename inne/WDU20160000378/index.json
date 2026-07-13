@@ -1,7 +1,285 @@
 {
   "address": "WDU20160000378",
-  "articles": [],
-  "content_hash": "4c123dfb13970b5e63094fdad23a07dd09d579e2cc72747e669238faf49459f4",
+  "articles": [
+    {
+      "content_hash": "a8b12e50247a7d603acb37f425bf022fb1b23198ec3944b1401eaef3f9f34d6e",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa zakres danych gromadzonych w informatycznych bazach danych przez Polską Izbę Ubezpieczeń w zakresie statystyki ubezpieczeniowej."
+    },
+    {
+      "content_hash": "1395afbd48ebff680dbc3f74d6357f905cae61282f5b11e33f2ebfa8f60ac8ac",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ubezpieczeń działu I załącznika do ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ubezpieczeń działu II załącznika do ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W informatycznych bazach danych gromadzi się dane dotyczące:"
+    },
+    {
+      "content_hash": "ee601364393623bcb1e6a2053f0002e11de1e043e7ee768ce6fce8e19c5526cd",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane, o których mowa w § 2, nie obejmują danych osobowych."
+    },
+    {
+      "content_hash": "f5ecbce1d9c5622a958c01db7c55ff452250299d69fb47c3e37086aa993d8115",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kwotę składki przypisanej brutto w podziale na umowy ubezpieczenia, zwane dalej „umowami”, zawierane indywidualnie i grupowo;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "umowy zawierane za pośrednictwem: agentów ubezpieczeniowych, multiagentów ubezpieczeniowych, brokerów ubezpieczeniowych, pracowników etatowych zakładów ubezpieczeń, Internetu, infolinii zakładów ubezpieczeń, banków i innych podmiotów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "grupy ubezpieczeń działu I załącznika do ustawy;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kwotę składki przypisanej brutto z umów opłacanych okresowo i jednorazowo oraz kwotę składki przypisanej brutto, którą ubezpieczający jest obowiązany zapłacić w okresie 12 miesięcy od dnia zawarcia umowy, w podziale na:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ubezpieczenia zaliczane do ubezpieczeń indywidualnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ubezpieczenia zaliczane do ubezpieczeń grupowych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ubezpieczenia zawierane za pośrednictwem: agentów ubezpieczeniowych, multiagentów ubezpieczeniowych, brokerów ubezpieczeniowych, pracowników etatowych zakładów ubezpieczeń, Internetu, infolinii zakładów ubezpieczeń, banków i innych podmiotów,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "jednostki podziału terytorialnego kraju,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "grupy ubezpieczeń działu I załącznika do ustawy;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczbę umów oraz liczbę ubezpieczonych w podziale na:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wartości rezerw techniczno-ubezpieczeniowych w podziale na grupy ubezpieczeń działu I załącznika do ustawy w ujęciu brutto i na udziale własnym zakładów ubezpieczeń,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wartości i liczby wypłaconych świadczeń i odszkodowań w podziale na ubezpieczenia zaliczane do ubezpieczeń indywidualnych i ubezpieczeń grupowych."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacje dotyczące przebiegu szkodowości:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dane, o których mowa w § 2 pkt 1, obejmują:"
+    },
+    {
+      "content_hash": "2f7adf9f38c276bc8fb0a03acdc2288ec84a04cc55850e52ad5222fc41423861",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kwotę składki przypisanej brutto w podziale na umowy zawierane indywidualnie i grupowo;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "umowy zawierane za pośrednictwem: agentów ubezpieczeniowych, multiagentów ubezpieczeniowych, brokerów ubezpieczeniowych, pracowników etatowych zakładów ubezpieczeń, Internetu, infolinii zakładów ubezpieczeń, banków i innych podmiotów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "grupy ubezpieczeń działu II załącznika do ustawy;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kwotę składki przypisanej brutto w podziale na:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ubezpieczenia zaliczane do ubezpieczeń indywidualnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ubezpieczenia zaliczane do ubezpieczeń grupowych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ubezpieczenia zawierane za pośrednictwem: agentów ubezpieczeniowych, multiagentów ubezpieczeniowych, brokerów ubezpieczeniowych, pracowników etatowych zakładów ubezpieczeń, Internetu, infolinii zakładów ubezpieczeń, banków i innych podmiotów,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "jednostki podziału terytorialnego kraju,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "grupy ubezpieczeń działu II załącznika do ustawy;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczbę umów oraz liczbę ubezpieczonych w podziale na:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wartości rezerw techniczno-ubezpieczeniowych w podziale na grupy ubezpieczeń działu II załącznika do ustawy w ujęciu brutto i na udziale własnym zakładów ubezpieczeń,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wartości i liczby wypłaconych świadczeń i odszkodowań."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacje dotyczące przebiegu szkodowości:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dane, o których mowa w § 2 pkt 2, obejmują:"
+    },
+    {
+      "content_hash": "b04dd81d714844e8dcfab93ba44371beb1848ed0c4b7ecac7ecffdb01c269938",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Finansów: P. Szałamacha"
+    }
+  ],
+  "content_hash": "92043884c8533608ed869c89a8f92eb553da87582610ad62a8331b9400bcadb8",
   "eli": "DU/2016/378",
   "metadata": {
     "act_type": "Rozporządzenie",

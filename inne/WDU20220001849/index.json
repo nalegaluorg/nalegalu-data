@@ -1,7 +1,783 @@
 {
   "address": "WDU20220001849",
-  "articles": [],
-  "content_hash": "5ea860b96dade34bbb6a96759426b092a0a0d52c2fa8001c19148a22b5335633",
+  "articles": [
+    {
+      "content_hash": "3eb7a27dc230d56b09ca770fb35005cffd3fe2118d3c11efff67655004691df0",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawie – rozumie się przez to ustawę z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rozporządzeniu o rejestracji pojazdów – rozumie się przez to rozporządzenie Ministra Infrastruktury z dnia 31 sierpnia 2022 r. w sprawie rejestracji i oznaczania pojazdów, wymagań dla tablic rejestracyjnych oraz wzorów innych dokumentów związanych z rejestracją pojazdów (Dz. U. poz. 1847);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rozporządzeniu o legalizacji tablic rejestracyjnych – rozumie się przez to rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dnia 13 kwietnia 2012 r. w sprawie trybu legalizacji tablic rejestracyjnych oraz warunków technicznych i wzorów znaku legalizacyjnego (Dz. U. z 2021 r. poz. 100 oraz z 2022 r. poz. 129);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rozporządzeniu o czasowym wycofaniu pojazdów – rozumie się przez to rozporządzenie Ministra Infrastruktury z dnia 23 grudnia 2004 r. w sprawie czasowego wycofania pojazdów z ruchu (Dz. U. poz. 2856, z 2005 r. poz. 1266, z 2010 r. poz. 524 oraz z 2022 r. poz. 123 i 1767);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rozporządzeniu o wzorze karty zapytania o dane SIS – rozumie się przez to rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 lutego 2017 r. w sprawie wzorów kart wpisu i wzorów kart zapytania o dane w Systemie Informacyjnym Schengen oraz sposobu ich wypełniania (Dz. U. poz. 366);"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "organie rejestrującym – rozumie się przez to odpowiednio starostę, prezydenta miasta na prawach powiatu albo wojewodę mazowieckiego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "pojeździe – rozumie się przez to pojazdy, o których mowa w art. 71 ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "właścicielu pojazdu – rozumie się przez to odpowiednio właściciela pojazdu i podmiot, o którym mowa w art. 73 ust. 2 i 5 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "bazie danych – rozumie się przez to posiadaną przez organ rejestrujący bazę danych i informacji, z wykorzystaniem których organ rejestrujący obsługuje zadania związane z dopuszczeniem pojazdu do ruchu, i jest jej administratorem, w szczególności obejmujących wydawane decyzje administracyjne i zaświadczenia, prowadzoną kartę informacyjną pojazdu, wykaz dokumentów komunikacyjnych i oznaczenia pojazdów oraz wykaz tablic rejestracyjnych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dokument określony przepisami prawa celnego potwierdzający spełnienie formalności celnych lub"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "adnotację na dowodzie własności pojazdu lub zespołu pojazdów, określającą datę i numer dokumentu, o którym mowa w lit. a, oraz nazwę organu, który dokonał odprawy celnej, w przypadku przedsiębiorców prowadzących działalność gospodarczą w zakresie obrotu pojazdami;"
+                }
+              ],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "dowodzie odprawy celnej przywozowej – rozumie się przez to:"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "państwie członkowskim – rozumie się przez to państwo, o którym mowa w art. 2 pkt 63 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "systemie teleinformatycznym rejestracji – rozumie się przez to system teleinformatyczny obsługujący zadania organu rejestrującego związane z dopuszczeniem pojazdu do ruchu, za pomocą którego organ rejestrujący wprowadza dane do centralnej ewidencji pojazdów oraz składa zamówienia, o których mowa w przepisach wydanych na podstawie art. 76 ust. 1 pkt 1 lit. b ustawy;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "danych SIS – rozumie się przez to dane, o których mowa w art. 20 ust. 1–3 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1862 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie współpracy policyjnej i współpracy wymiarów sprawiedliwości w sprawach karnych, zmiany i uchylenia decyzji Rady 2007/533/WSiSW oraz uchylenia rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1986/2006 i decyzji Komisji 2010/261/UE (Dz. Urz. UE L 312 z 07.12.2018, str. 56, z późn. zm. );"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "centralnym organie technicznym Krajowego Systemu Informatycznego (KSI) – rozumie się przez to Komendanta Głównego Policji;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "karcie zapytania o pojazd – rozumie się przez to wypełnioną kartę zapytania o dane SIS, której wzór graficzny jest określony w załączniku nr 16 do rozporządzenia o wzorze karty zapytania o dane SIS, a wzór strukturalny elektronicznej karty zapytania o dane SIS w załączniku nr 18 do tego rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "karcie zapytania o dowód rejestracyjny – rozumie się przez to wypełnioną kartę zapytania o dane SIS, której wzór graficzny jest określony w załączniku nr 15 do rozporządzenia o wzorze karty zapytania o dane SIS, a wzór strukturalny elektronicznej karty zapytania o dane SIS w załączniku nr 17 do tego rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "władzy wojskowej – rozumie się przez to władzę, o której mowa w art. 73 ust. 2a ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "2c9165e6f29deb3cd5b1726c60bc4c533a9958225e6499b66ce8ce14ef299e5f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Organ rejestrujący, z zastrzeżeniem § 17, prowadzi rejestrację i wyrejestrowanie pojazdów oraz wykonuje inne czynności związane z dopuszczeniem pojazdu do ruchu za pomocą systemu teleinformatycznego rejestracji i za pośrednictwem systemu teleinformatycznego obsługującego centralną ewidencję pojazdów, według instrukcji w sprawie rejestracji, czasowej rejestracji i wyrejestrowania pojazdów stanowiącej załącznik nr 1 do rozporządzenia, zwanej dalej „instrukcją”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku czasowej rejestracji pojazdu z urzędu, o której mowa w art. 74 ust. 2 pkt 1 ustawy, organ rejestrujący postępuje według instrukcji w sprawie czynności związanych z czasową rejestracją pojazdu z urzędu, stanowiącej załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku złożenia przez właściciela pojazdu wniosku o rejestrację, czasową rejestrację lub wyrejestrowanie pojazdu drogą elektroniczną, zgodnie z warunkami i wzorami określonymi w rozporządzeniu o rejestracji pojazdów, organ rejestrujący po pozytywnym zweryfikowaniu tego wniosku wykonuje czynności zgodnie z procedurami określonymi w załączniku nr 3 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku złożenia wniosku o rejestrację na formularzu, o którym mowa w art. 73c ust. 3 ustawy, zgodnie z warunkami określonymi w rozporządzeniu o rejestracji pojazdów, organ rejestrujący po pozytywnym zweryfikowaniu tego wniosku odpowiednio wykonuje czynności zgodnie z procedurami określonymi w instrukcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Do wniosków składanych drogą elektroniczną i dokumentów dołączanych do tych wniosków przepisy rozporządzenia stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d96fefe3a90c5428308ce3057ea8c4b97fba35a5f07b0fa6e77930cea79b3d61",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgłoszony do rejestracji pojazd nie został skradziony, przywłaszczony lub utracony w inny sposób, wysyłając kartę zapytania o pojazd;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "została zgłoszona utrata dowodu rejestracyjnego, wysyłając kartę zapytania o dowód rejestracyjny."
+            }
+          ],
+          "text": "Organ rejestrujący, rejestrując pojazd oraz wydając wtórnik dowodu rejestracyjnego, może sprawdzić odpowiednio, czy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sprawdzenia, o którym mowa w ust. 1, organ rejestrujący dokonuje kierując zapytanie o dane SIS do centralnego organu technicznego KSI.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Organ rejestrujący może kierować zapytania określone w ust. 1 za pomocą systemu teleinformatycznego rejestracji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "df910fec4aa8c0382b12568a8776ef2e46d5f1b20ad757bb83fc122c9f954fe2",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "bazy punktów kontaktowych przedstawicieli producentów pojazdów na terytorium Rzeczypospolitej Polskiej, o której mowa w art. 73d ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wzorów wymaganych podpisów, o których mowa w art. 73d ust. 4 pkt 2 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": "Organ rejestrujący, prowadząc postępowanie w sprawie rejestracji pojazdów, może korzystać z udostępnionych przez Dyrektora Transportowego Dozoru Technicznego w systemie teleinformatycznym rejestracji:"
+    },
+    {
+      "content_hash": "4b5bb1ec12a9b76721387839c9b13f9afe05a4b87239b10cb567d0d655677108",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": "Ustala się wzór zawiadomienia o wszczęciu postępowania w sprawie wyrejestrowania pojazdu z urzędu na podstawie art. 79 ust. 3a ustawy, który określa załącznik nr 4 do rozporządzenia."
+    },
+    {
+      "content_hash": "4e839ef5da0d1c88ab7cc5320708661507eee4555c433d97e2a6a2c3cc3f091d",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": "Organ rejestrujący zamieszcza w bazie danych dane i informacje związane z dopuszczeniem pojazdu do ruchu na podstawie dokumentów wymaganych do rejestracji pojazdu."
+    },
+    {
+      "content_hash": "16f217675c1dfba4d8d5429aaf5547dfc9dd1405e3e1decd6fb20d438757a861",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane określone w art. 80ba ust. 1 pkt 1 ustawy organ rejestrujący wprowadza do centralnej ewidencji pojazdów zgodnie z art. 80ba ust. 3 i art. 80bb ust. 2 ustawy, za pomocą systemu teleinformatycznego rejestracji i za pośrednictwem systemu teleinformatycznego obsługującego centralną ewidencję pojazdów, oraz zgodnie z wymaganiami określonymi w przepisach wydanych na podstawie art. 80bb ust. 4 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wprowadzając dane do centralnej ewidencji pojazdów, organ rejestrujący używa danych pojazdu zgodnie z wartościami udostępnionego temu organowi katalogu marek i typów pojazdów homologowanych oraz dopuszczonych do ruchu na terytorium Rzeczypospolitej Polskiej, o którym mowa w art. 80bh ust. 1 ustawy, za pośrednictwem systemu teleinformatycznego obsługującego centralną ewidencję pojazdów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c96500e4f01982e48cbbd1232c192841677492dfda9fb5542f507dcdfbe8de35",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Organ rejestrujący zamawia spersonalizowany dowód rejestracyjny u wytwórcy blankietów, o którym mowa w przepisach wydanych na podstawie art. 76 ust. 1 pkt 1 lit. b ustawy, za pomocą systemu teleinformatycznego rejestracji, przez teletransmisję danych pobranych z centralnej ewidencji pojazdów i niezbędnych do wystawienia dowodu rejestracyjnego zgodnie z § 16 ust. 5 instrukcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Organ rejestrujący pobiera dane z centralnej ewidencji pojazdów za pośrednictwem systemu teleinformatycznego obsługującego centralną ewidencję pojazdów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Teletransmisja danych, o której mowa w ust. 1, jest poprzedzona pobraniem i weryfikacją danych o pojeździe zamieszczonych w centralnej ewidencji pojazdów oraz wyjaśnieniem i usunięciem niezgodności tych danych, a także uzyskaniem komunikatu, o którym mowa w art. 80bb ust. 3 pkt 1 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ae6783d0b185ebff36fc75ee2a2c26224f216ddfe7c6e47f0df6c109316ee877",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po każdym zakończonym dniu pracy organ rejestrujący sporządza raport dzienny, który podlega archiwizacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Raport dzienny, o którym mowa w ust. 1, sporządza się w postaci elektronicznej generowanej przez system teleinformatyczny, z możliwością wydruku. Raport zawiera wszystkie zamieszczone i zmienione w danym dniu zapisy w bazie danych, z oznaczeniem identyfikatora osoby dokonującej zamieszczenia lub zmiany danych i informacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5059a41a890ecd03afd17025f0d9615b4323c9afea5ff997aabcd7bc33c5f53e",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ustala się wzór karty informacyjnej pojazdu stanowiący załącznik nr 5 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kartę informacyjną pojazdu sporządza organ rejestrujący w czasie rejestracji pojazdu. Karta informacyjna pojazdu zawiera dane i informacje zamieszczone w bazie danych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8c4683ef74436b297dd8119807c5bace6b260f3fd454d3af735928aeb79e7692",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ustala się klasyfikację pojazdów zawierającą określenia rodzajów, podrodzajów i przeznaczeń pojazdów, zwaną dalej „klasyfikacją”, stanowiącą załącznik nr 6 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Klasyfikacja jest dokumentem źródłowym do ustalenia rodzaju, podrodzaju i przeznaczenia pojazdu w przypadku, gdy nie jest to możliwe na podstawie przedstawionych do rejestracji pojazdu dokumentów lub gdy zastosowano w nich inną klasyfikację lub inne nazewnictwo.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "54a6b244df118e5292f5c86b46e764789ddcb37886db47da38f86a0c83711f1b",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty przedstawione do rejestracji lub wyrejestrowania, których zgodnie z rozporządzeniem nie zwraca się właścicielowi pojazdu, oraz odpowiednio kserokopie dokumentów organ rejestrujący zatrzymuje i tworzy indywidualne teczki, zwane dalej „aktami pojazdu”, które przechowuje się według numerów rejestracyjnych pojazdów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dla dokumentów, o których mowa w ust. 1, organ rejestrujący może prowadzić archiwizację elektroniczną zgodnie z przepisami wydanymi na podstawie art. 5 ust. 2b ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164) – w takim przypadku w aktach pojazdu gromadzi się tylko dokumenty, które nie są zwracane właścicielowi pojazdu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dla dokumentów dołączonych do wniosków o rejestrację, czasową rejestrację lub wyrejestrowanie pojazdu, składanych drogą elektroniczną, organ rejestrujący prowadzi archiwizację elektroniczną, o której mowa w ust. 2 – w takim przypadku w aktach pojazdu gromadzi się tylko dokumenty, które nie są zwracane właścicielowi pojazdu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dla dokumentów dołączonych do wniosku o rejestrację pojazdu złożonego na formularzu, o którym mowa w art. 73c ust. 3 ustawy, organ rejestrujący prowadzi archiwizację elektroniczną, o której mowa w ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Kserokopie dokumentów, których obowiązek wykonania wynika z przepisów rozporządzenia, wykonuje i uwierzytelnia organ rejestrujący. Uwierzytelnienie kserokopii polega na dokonaniu na niej adnotacji o treści: „Stwierdzam zgodność z oryginałem”, którą należy potwierdzić datą, podpisem oraz pieczątką organu rejestrującego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Organ rejestrujący unieważnia dokument, jeżeli jest to wymagane przepisami rozporządzenia, przez odcięcie prawego górnego rogu, o powierzchni co najmniej 1 cm , wszystkich stron dokumentu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Akta pojazdu przechowuje się przez okres 5 lat od dnia wyrejestrowania pojazdu lub zmiany właściwości miejscowej organu rejestrującego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0664989c1fbeb87f1fabfccbd61f78c48506190a79b2929888d04580c3fbd154",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Organ rejestrujący prowadzi wykaz dokumentów komunikacyjnych i oznaczeń pojazdów, którego wzór i sposób prowadzenia określa załącznik nr 7 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W wykazie dokumentów komunikacyjnych i oznaczeń pojazdów zamieszcza się dane i informacje o posiadanych i wydawanych dowodach rejestracyjnych, pozwoleniach czasowych oraz znakach legalizacyjnych niezwłocznie po otrzymaniu tych dokumentów lub ich wydaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wykazy dokumentów komunikacyjnych i oznaczeń pojazdów, dowody otrzymania tych dokumentów, blankiety dokumentów, oznaczenia pojazdów oraz pieczątki służące do wystawiania tych dokumentów należy zabezpieczyć przed kradzieżą, utratą oraz dostępem osób nieuprawnionych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dokumenty i oznaczenia związane z rejestracją pojazdów oraz wykonywaniem przez organ rejestrujący czynności dopuszczających pojazdy do ruchu powinny być przechowywane w odpowiednio zabezpieczonych pomieszczeniach, wyposażonych w sprzęt przeciwpożarowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Informację o utracie blankietów dokumentów i oznaczeń pojazdu będących w zasobach organu rejestrującego organ rejestrujący przekazuje niezwłocznie Policji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6b51881434be469d1feaeb37878a91feb42618026e219700f6a596487f6903fc",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Organ rejestrujący prowadzi wykaz tablic rejestracyjnych, którego wzór i sposób prowadzenia określa załącznik nr 8 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Organ rejestrujący prowadzi odrębnie wykaz nowych tablic rejestracyjnych przyjętych i wydanych, zawierający dane i informacje o posiadanych i wydawanych przez organ tablicach rejestracyjnych, oraz wykaz tablic rejestracyjnych zwróconych, zawierający dane i informacje o tablicach rejestracyjnych przekazanych organowi w wyniku ich wymiany albo zwrotu oraz wyrejestrowania albo przerejestrowania pojazdu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane i informacje, o których mowa w ust. 2, zamieszcza się w wykazie tablic rejestracyjnych niezwłocznie po przyjęciu, wydaniu tablic rejestracyjnych oraz po przekazaniu tablic rejestracyjnych w wyniku ich wymiany albo zwrotu oraz wyrejestrowania albo przerejestrowania pojazdu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dane i informacje o tablicach rejestracyjnych tymczasowych zwróconych organowi rejestrującemu zgodnie z art. 74 ust. 5 ustawy zamieszcza się w odpowiednim wykazie tablic rejestracyjnych, w zależności od tego, czy spełniają warunki techniczne umożliwiające ich ponowne wydanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Tablice rejestracyjne przekazane organowi rejestrującemu w wyniku ich wymiany albo zwrotu oraz wyrejestrowania albo przerejestrowania pojazdu, z zastrzeżeniem ust. 7, wycofuje się z użytku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Organ rejestrujący sporządza protokół przekazania przedsiębiorcy, o którym mowa w art. 75a ust. 2 ustawy, tablic rejestracyjnych wycofanych z użytku. Protokół ten jest podstawą wykreślenia ich z wykazu tablic rejestracyjnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Zwrócone organowi rejestrującemu tablice rejestracyjne tymczasowe, które spełniają wymagania techniczne określone w załączniku nr 12 do rozporządzenia o rejestracji pojazdów, mogą zostać ponownie wydane.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Rejestrując pojazd, o którym mowa w art. 73 ust. 4 ustawy, organ rejestrujący może wydać tablice (tablicę) rejestracyjne, wykorzystując numer rejestracyjny nadany dla innego pojazdu, wcześniej zarejestrowanego, a następnie wyrejestrowanego przez ten organ.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Przepisy § 13 ust. 3–5 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "df00f370b85e0d550a2b31d1f284347af23cbdc22ca7825032f49c54a0dbaa4f",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": "Wykazy, o których mowa w § 13 i § 14, organ rejestrujący prowadzi w systemie teleinformatycznym rejestracji."
+    },
+    {
+      "content_hash": "4544b3bc4e425ccbeb00de3925a8b814bbf121207bd1d3e1844c14c5329b736a",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": "Wytyczne do umieszczania w adnotacjach dowodu rejestracyjnego informacji o spełnieniu przez samochód osobowy, samochód ciężarowy, samochód specjalny, ciągnik samochodowy lub autobus określonego poziomu emisji spalin Euro określa załącznik nr 9 do rozporządzenia."
+    },
+    {
+      "content_hash": "3b3e7fad06d094730baeb064f383a5b719f533c4e1f6ac79072a8044b7c44fef",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku awarii systemu teleinformatycznego rejestracji uniemożliwiającej wykonywanie czynności związanych z dopuszczeniem pojazdu do ruchu organ rejestrujący prowadzi te czynności, wypełniając czytelnie pozwolenie czasowe oraz kartę informacyjną pojazdu z zachowaniem przepisów rozporządzenia. Zgromadzone w czasie wykonywania tych czynności dokumenty należy dołączyć do akt pojazdu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku awarii, o której mowa w ust. 1, organ rejestrujący zamawia spersonalizowane dowody rejestracyjne u wytwórcy dowodów rejestracyjnych, po usunięciu tej awarii.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku awarii systemu teleinformatycznego rejestracji informacje konieczne do prowadzenia wykazów, o których mowa w § 13 i § 14, organ rejestrujący gromadzi w postaci papierowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dane o wydanym pozwoleniu czasowym, o którym mowa w ust. 1, organ rejestrujący wprowadza do centralnej ewidencji pojazdów niezwłocznie po usunięciu awarii systemu teleinformatycznego rejestracji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Rejestracja, czasowa rejestracja, wyrejestrowanie pojazdów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "80541c44c88481eec2da2ad9e5e88b8be1d3242906cd1403d7fe2b8b743cf589",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "§ 8 ust. 3 – poprzedzające teletransmisję danych, o której mowa w § 8 ust. 1 – polegają na pobraniu danych o pojeździe zamieszczonych w centralnej ewidencji pojazdów, weryfikacji danych o pojeździe zamieszczonych w centralnej ewidencji pojazdów i w bazie danych, sprawdzeniu przedstawionych dokumentów oraz uzyskaniu komunikatu, o którym mowa w art. 80bb ust. 3 pkt 1 ustawy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "§ 1: – ust. 1 pkt 7 – polegają na pobraniu danych zamieszczonych w centralnej ewidencji pojazdów, weryfikacji danych o pojeździe zamieszczonych w centralnej ewidencji pojazdów i w bazie danych, sprawdzeniu przedstawionych do rejestracji dokumentów i wprowadzeniu do centralnej ewidencji pojazdów danych o właścicielu pojazdu i o pojeździe, – ust. 11 pkt 2 – polegają na wprowadzeniu do centralnej ewidencji pojazdów danych o właścicielu pojazdu i o pojeździe, jeżeli nie zostały w niej zamieszczone, albo weryfikacji i wprowadzeniu do centralnej ewidencji pojazdów danych o właścicielu pojazdu i o pojeździe, w stosunku do którego przeprowadzono badanie techniczne,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "§ 6 ust. 1 pkt 8 – poprzedzające teletransmisję danych pobranych z centralnej ewidencji pojazdów niezbędnych do wystawienia dowodu rejestracyjnego – polegają na weryfikacji tych danych, sprawdzeniu przedstawionych dokumentów oraz uzyskaniu potwierdzenia zgodnie z załącznikiem nr 10 do rozporządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "§ 9 pkt 6 – poprzedzające teletransmisję danych pobranych z centralnej ewidencji pojazdów niezbędnych do wystawienia dowodu rejestracyjnego – polegają na weryfikacji tych danych, sprawdzeniu przedstawionych dokumentów oraz uzyskaniu potwierdzenia zgodnie z załącznikiem nr 10 do rozporządzenia."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "załączniku nr 1 do rozporządzenia w:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przepisy epizodyczne"
+      ],
+      "text": "W okresie od dnia 4 września 2022 r. do dnia poprzedzającego dzień wdrożenia rozwiązań technicznych umożliwiających wyjaśnianie niezgodności na zasadach określonych w art. 80bd ustawy, określony w komunikacie, o którym mowa w art. 10c ust. 2 ustawy z dnia 24 lipca 2015 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz. U. poz. 1273, z późn. zm. ), czynności organu rejestrującego, o których mowa w:"
+    },
+    {
+      "content_hash": "927f15cc96de3592692f5e933a57867dd3c40d913ecb93dba6faead327869835",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przepisy epizodyczne"
+      ],
+      "text": "W okresie od dnia 4 września 2022 r. do dnia poprzedzającego dzień wdrożenia rozwiązań technicznych umożliwiających wyjaśnianie niezgodności na zasadach określonych w art. 80bd ustawy, określony w komunikacie, o którym mowa w art. 10c ust. 2 ustawy z dnia 24 lipca 2015 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw, w przypadku czasowej rejestracji pojazdu z urzędu, o której mowa w art. 74 ust. 2 pkt 1 ustawy, organ rejestrujący postępuje według instrukcji w sprawie czynności związanych z czasową rejestracją pojazdu z urzędu, stanowiącej załącznik nr 10 do rozporządzenia."
+    },
+    {
+      "content_hash": "5308a1660f8ff1a603753427c4ac3704bd42b863ba6b437538111b73fb2b9e62",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Wpisy w dowodach rejestracyjnych dokonane na podstawie przepisów dotychczasowych zachowują swoją ważność."
+    },
+    {
+      "content_hash": "55449ede842c3e595cd88291a296c6379bd8ad9342fcd87f6a47f4e6148b1f93",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Kartę pojazdu albo jej wtórnik zwrócone staroście zgodnie z art. 12 ust. 4 pkt 2 ustawy z dnia 14 sierpnia 2020 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz. U. poz. 1517) organ rejestrujący dołącza do akt pojazdu."
+    },
+    {
+      "content_hash": "1674652f42f0c9e799c3c974bd4acccce0a46ff3c8f6e8faea174b0607b7901b",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Do czynności w sprawach związanych z dopuszczeniem pojazdu do ruchu prowadzonych przez organy rejestrujące, rozpoczętych i niezakończonych przed dniem wejścia w życie przedmiotowego rozporządzenia, stosuje się przepisy dotychczasowe, z wyłączeniem przepisów dotyczących przedkładania i wydawania karty pojazdu albo jej wtórnika oraz wydawania nalepki kontrolnej albo jej wtórnika."
+    },
+    {
+      "content_hash": "37b99898eb3af87cc99ef83acfc40e0830f7885e0bd79bc3c352db626f2ba621",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 4 września 2022 r., z wyjątkiem § 16 ust. 5 pkt 30 lit. zh i zi załącznika nr 1 do rozporządzenia, które wchodzą w życie z dniem 1 stycznia 2023 r. Minister Infrastruktury: wz. A. Bittel INSTRUKCJA W SPRAWIE REJESTRACJI, CZASOWEJ REJESTRACJI I WYREJESTROWANIA POJAZDÓW"
+    }
+  ],
+  "content_hash": "51264d0467b2729e57a02355bbd9135a0450a842446e728e3a2dcaff8ad1ff38",
   "eli": "DU/2022/1849",
   "metadata": {
     "act_type": "Rozporządzenie",

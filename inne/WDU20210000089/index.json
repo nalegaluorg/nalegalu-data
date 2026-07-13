@@ -1,7 +1,181 @@
 {
   "address": "WDU20210000089",
-  "articles": [],
-  "content_hash": "9ef961b6131cf5ee542ae60c8b92074b8dcafa3c216a10d1ff27d48470e12e96",
+  "articles": [
+    {
+      "content_hash": "f4b3dcd5b0aa2d9c871947a1fae8b6c0a9c9269be2b7d7240b5f9573fd4873b1",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Określa się wzór wniosku o udzielenie statkowi podróżującemu pomiędzy określonymi portami lub miejscami statkowi eksploatowanemu wyłącznie pomiędzy określonymi portami lub miejscami zwolnienia, o którym mowa w prawidle A-4 załącznika do Międzynarodowej konwencji o kontroli i postępowaniu ze statkowymi wodami balastowymi i osadami, 2004, sporządzonej w Londynie dnia 13 lutego 2004 r. (Dz. U. z 2020 r. poz. 1800 i 1801), stanowiący załącznik rozporządzenia."
+    },
+    {
+      "content_hash": "5dc6e5d4228fe0ecb548a2fd3ea9ac3133a493f220d8a8527a28537d94bb223e",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Data instalacji (jeśli dotyczy): ………………………………………………….. (Date installed (if applicable))"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Nazwa producenta (jeśli dotyczy): ……………………………………………... (Name of the manufacturer (if applicable)) Podstawowa metoda postępowania z wodami balastowymi na statku: (The principal ballast water management method(s) employed on the ships is/are)"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Zgodnie z prawidłem D-1: ……………………………………………………… (In accordance with Regulation D-1)"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Zgodnie z prawidłem D-2: ……………………………………………………… (In accordance with Regulation D-2)"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Zgodnie z prawidłem D-4: ……………………………………………………… (In accordance with Regulation D-4)"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Inna: ………………..…………………………………………………………... (Other)"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Informacja o terminie, na jaki jest wymagane zwolnienie: (Period for which an application is sought; from month and year to month and year) ……………………………………………………………………………………………….. ( od MM-RRRR do MM-RRRR )",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Informacja o przyczynie wnioskowania o zwolnienie: (Why an exemption under regulation A-4 is sought) .................................................................................................................................................. ……………………………………………………………………………………………….. ………………………………………………………………………………………………..",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Informacja o trasie objętej zwolnieniem: (Route of application) Nazwa portu/portów, w których będą pobierane wody balastowe: (Donor port(s) for ballast water intake) ………………………………………………………………………………………………. ………………………………………………………………………………………………. Nazwa portu/portów, gdzie będą zrzucane wody balastowe: (Recipient port/ports for ballast water discharge) ………………………………………………………………………………………………. ……………………………………………………………………………………………….. ……………………………………………………………………………………………….",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Przewidywany czas oraz daty rozpoczęcia i zakończenia rejsów: (Dates and times of departure and arrival) .................................................................................................................................................. ………………………………………………………………………………………………..",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Informacja o wszystkich portach, które statek planuje odwiedzić w okresie zwolnienia, poza portami objętymi zwolnieniem: (Any voyages the ship plans to take to ports other than the specified ports during the duration of the exemption) .................................................................................................................................................. ………………………………………………………………………………………………..",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "W przypadku jednorazowej podróży: (If single voyage) data oraz godzina rozpoczęcia i zakończenia podróży: (date and time of departure and arrival) ………………………………………………………………………………………………..",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "częstotliwość rejsów oraz daty i godziny rozpoczęcia i zakończenia rejsów: (voyage frequency, regularity, and estimated time and dates for departures and arrivals) ……………………………………………………………………………………......"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przewidywane ilości wód balastowych, które będą zrzucane w okresie zwolnienia (m ): (estimated amount of ballast water discharged during the exemption period, (in cubic meters)) ……………………………………………………………………………………….."
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przewidywana łączna liczba podróży: (estimated total number of voyages) ……………………………………………………………………………………….."
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przewidywana łączna ilość wód balastowych, która zostanie zrzucona w ciągu okresu trwania zwolnienia (m ): (the amount of ballast water discharged under the duration of the exemption) ……………………………………………………………………………………….. Załączniki do wniosku: (Annexes to the application)"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kopia planu postępowania z wodami balastowymi; (Copy of a Ballast Water Management Plan)"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kopia książki zapisów balastowych; (Ballast Water Record Book)"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacje z internetowego narzędzia wspomagania decyzji, o którym mowa w art. 20d ust. 9 ustawy z dnia 16 marca 1995 r. o zapobieganiu zanieczyszczaniu morza przez statki (Dz. U. z 2020 r. poz. 1955), o poziomie ryzyka introdukcji szkodliwych organizmów wodnych lub patogenów w związku z usunięciem w polskich obszarach morskich wód balastowych ze statku, którego dotyczy zwolnienie, lub dane niezbędne do oceny poziomu ryzyka za pomocą internetowego narzędzia wspomagania decyzji w przypadku ich braku w internetowym narzędziu. (Information on the risk level from the HELCOM/OSPAR decision support tool developed under the “Joint HELCOM/OSPAR Guidelines on the granting of exemptions under the International Convention for the Control and Management of Ships’ Ballast Water and Sediments, Regulation A-4”. If no data for a risk assessment under the common OSPAR/HELCOM framework is available from official or other sources, the applicant should collect the data according to the sampling protocol.)"
+            }
+          ],
+          "text": "W przypadku wielokrotnych podróży: (If multiple voyages)",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "Oświadczenie wnioskodawcy: (Statement of the Applicant) Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia. (I am aware of criminal liability for providing a false statement.) Miejsce: …………………………… Data: ………………………………… (Place) (Date) Podpis upoważnionej osoby: …………………………………………………………………. (Signature of the authorized person) Pouczenie: (Instruction) Wniosek składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Powyższa klauzula zastępuje pouczenie organu o odpowiedzialności karnej za złożenie fałszywego oświadczenia, zgodnie z art. 20d ust. 4 ustawy z dnia 16 marca 1995 r. o zapobieganiu zanieczyszczaniu morza przez statki. (The application is made under penalty of criminal liability for making false statements. This clause replaces the instruction of the Authority on criminal liability for making a false statement, in accordance with the Art. 20d par. 4 of the Act of 16 March 1995 on the prevention of pollution from ships.)",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Infrastruktury: A. Adamczyk do rozporządzenia Ministra Infrastruktury z dnia 29 grudnia 2020 r. (poz. ……….) Wzór Wzór Wniosek o udzielenie statkowi podróżującemu pomiędzy określonymi portami lub miejscami lub statkowi eksploatowanemu wyłącznie pomiędzy określonymi portami lub miejscami zwolnienia, o którym mowa w prawidle A-4 załącznika do Międzynarodowej konwencji o kontroli i postępowaniu ze statkowymi wodami balastowymi i osadami, 2004, sporządzonej w Londynie dnia 13 lutego 2004 r. Application for exemption to a ship on a voyage(s) between specified ports or to a ship that operates exclusively between specified locations, under regulation A-4 International Convention for the Control and Management of Shipsʼ Ballast Water and Sediments, 2004 1. Organ administracji morskiej, do którego jest kierowany wniosek: (Maritime Authority of the Port State) Dyrektor Urzędu Morskiego w: …………………………………………………...…...…… (Director of Maritime Office in) 2. Podstawowe dane o statku i armatorze: (Ship’s particulars) Nazwa statku: ……………………………………………………………………...………... (Name of ship) Numer identyfikacyjny statku (IMO): ………………………………………………………. (IMO number) Znak wywoławczy statku: ……………………………………………………………..…… (Call sign) Nazwa portu macierzystego statku: …………………………………………………………. (Port of registry) Pojemność brutto GT: ……………………………………………………...……………….. (Gross tonnage) Nazwa armatora: …………………………………………………………………………….. (Name of the shipowner) 3. Informacje o stosowanej metodzie postępowania z wodami balastowymi, w tym informacje o systemie obróbki wód balastowych, jeżeli został zainstalowany: (Ballast water management option usually undertaken by ship, including ballast water treatment technology, if installed) Pojemność balastowa (m ): ………………………...….......................................................... (Ballast water capacity (in cubic meters)) Stosowana(-ne) metoda(-dy) postępowania z wodami balastowymi na statku: (Details of ballast water management method(s) usually undertaken by ship) ……………………………………………………………………………………………….."
+    }
+  ],
+  "content_hash": "957a679189888b1754026e1a89fcf37479b9a108fb5104d56c6efc91f35cb035",
   "eli": "DU/2021/89",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,1810 @@
 {
   "address": "WDU20190001619",
-  "articles": [],
-  "content_hash": "d0f9267c53c498b4dca741efeea232cd5fd20d3f49c8bb5ac63fd90f8dddb740",
+  "articles": [
+    {
+      "content_hash": "6683d4f173420c9af32ad0e318ab63bf2b0af344e4024659b93af2891a8ca1cb",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymagania w zakresie wykonania i charakterystyk metrologicznych instalacji pomiarowych do ciągłego i dynamicznego pomiaru ilości cieczy innych niż woda;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych do ciągłego i dynamicznego pomiaru ilości cieczy innych niż woda;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wymagania w zakresie warunków właściwego stosowania instalacji pomiarowych do ciągłego i dynamicznego pomiaru ilości cieczy innych niż woda."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "4eedb9c11057c8f92e9afb776be4b261210ba42dded491f2f511cdd6562a37c7",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na podstawie decyzji zatwierdzenia typu wydanych przed dniem 7 stycznia 2007 r. lub legalizacji pierwotnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w wyniku dokonania oceny zgodności."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Przepisy rozporządzenia stosuje się do instalacji pomiarowych wprowadzonych do obrotu lub użytkowania:"
+    },
+    {
+      "content_hash": "571e532222ee21e73646fdb3c2025d7b9f6f85134b813e8b3461fd61f5c55cf3",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "W zależności od zastosowania określenia „objętość”, „L”, „dm ” użyte w niniejszym rozporządzeniu oznaczają „masa”, „kg”."
+    },
+    {
+      "content_hash": "a77d5b8d35d8ed2fd160a113f6cc27934ba37f1d040d7f5bfaf25ac0d243f937",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "licznik – przyrząd przeznaczony do ciągłego pomiaru, zapamiętywania i przedstawiania ilości cieczy, w warunkach pomiaru, przepływającej przez przetwornik pomiarowy w zamkniętym, całkowicie wypełnionym rurociągu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczydło – część licznika otrzymującą sygnały wyjściowe z przetworników pomiarowych bądź z przetworników pomiarowych i współpracujących przyrządów pomiarowych, przedstawiającą wyniki pomiaru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "instalacja pomiarowa – przyrząd pomiarowy składający się z licznika oraz urządzeń do zapewnienia poprawnego pomiaru lub przeznaczonych do ułatwienia operacji pomiarowych, przeznaczony do ciągłego i dynamicznego pomiaru ilości (objętości lub masy) cieczy innych niż woda;"
+            },
+            {
+              "children": [],
+              "key": "3a",
+              "kind": "punkt",
+              "label": "3a)",
+              "text": "układ samoobsługowy – układ umożliwiający samodzielne używanie instalacji pomiarowej w celu nabywania cieczy na własny użytek;"
+            },
+            {
+              "children": [],
+              "key": "3b",
+              "kind": "punkt",
+              "label": "3b)",
+              "text": "urządzenie samoobsługowe – urządzenie, które jest częścią układu samoobsługowego i które pozwala jednej lub kilku instalacjom pomiarowym działać w tym układzie;"
+            },
+            {
+              "children": [],
+              "key": "3c",
+              "kind": "punkt",
+              "label": "3c)",
+              "text": "sprzedaż konsumencka – umowę sprzedaży zawartą przez kupującego będącego konsumentem, przy której podstawą do ustalenia ceny jest wynik pomiaru dokonanego instalacją pomiarową;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dawka minimalna (V ) – najmniejszą ilość cieczy, której pomiar jest metrologicznie akceptowany dla instalacji pomiarowej;"
+            },
+            {
+              "children": [],
+              "key": "4a",
+              "kind": "punkt",
+              "label": "4a)",
+              "text": "odchylenie dawki minimalnej – bezwzględną wartość błędu granicznego dopuszczalnego określoną dla dawki minimalnej instalacji pomiarowej;"
+            },
+            {
+              "children": [],
+              "key": "4b",
+              "kind": "punkt",
+              "label": "4b)",
+              "text": "odchylenie należności minimalnej – należność odpowiadającą wartości odchylenia dawki minimalnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zakres strumienia objętości – zakres pomiędzy minimalnym strumieniem objętości (Q ) i maksymalnym strumieniem objętości (Q );"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "maksymalny strumień objętości (Q ) – wartość strumienia maksymalnego podaną na tabliczce znamionowej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rzeczywisty maksymalny strumień objętości (Q ) – wartość maksymalnego strumienia objętości uzyskanego w instalacji;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "znamionowe warunki użytkowania – warunki użytkowania przyrządu, w których charakterystyki metrologiczne przyrządu są zawarte w błędach granicznych dopuszczalnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "5aa7a66db44b05a15c7c9547edf67f8063c2ab83b0cb192edcc9e78fd271fac4",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nadany znak zatwierdzenia typu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "znak producenta;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer seryjny i rok produkcji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "klasa dokładności instalacji pomiarowej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dawka minimalna;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "minimalny strumień objętości lub masy cieczy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "maksymalny strumień objętości lub masy cieczy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "minimalne i maksymalne ciśnienie robocze;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "rodzaj cieczy lub graniczne wartości lepkości kinetycznej i dynamicznej, jeżeli nie wynikają one z rodzaju cieczy;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "zakres temperatury mierzonej cieczy, jeżeli możliwe jest mierzenie cieczy o temperaturze niższej niż –10 C lub wyższej niż +50 C."
+            }
+          ],
+          "text": "Na instalacji pomiarowej, o której mowa w § 2 pkt 1, powinny być naniesione w sposób trwały następujące oznaczenia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dla kilku liczników pracujących w jednej instalacji pomiarowej przy wykorzystaniu wspólnych części, oznaczenia wymagane dla wspólnych części instalacji pomiarowej mogą być umieszczone na jednej tabliczce znamionowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Oznaczenia wymagane dla każdej części instalacji pomiarowej, która może być transportowana w stanie rozłożonym, mogą być umieszczone na wspólnej tabliczce znamionowej instalacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie wykonania i charakterystyk metrologicznych instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e73712c91d10b6ca89b8b0ac9d145b1ace852eae177682965b78952c0d96a6a9",
+      "key": "5a",
+      "label": "§ 5a.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wartość bezwzględna różnicy pomiędzy zaprogramowaną wartością objętości a wartością objętości wskazaną po zakończeniu pomiaru w znamionowych warunkach użytkowania nie może być większa od wartości odchylenia dawki lub należności minimalnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wartość bezwzględna różnicy pomiędzy należnością określoną na wydruku a należnością obliczoną na podstawie ceny jednostkowej i wskazanej objętości cieczy nie może być większa od połowy wartości odchylenia należności minimalnej w przypadku liczydła o ruchu ciągłym elementu wskazującego lub połowy wartości działki elementarnej liczydła należności w przypadku liczydła o ruchu przerywanym elementu wskazującego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wartość bezwzględna różnicy pomiędzy należnością wskazaną przez urządzenie wskazujące należność i należnością obliczoną na podstawie ceny jednostkowej i wskazanej objętości cieczy nie może być większa od połowy wartości odchylenia należności minimalnej w przypadku liczydła o ruchu ciągłym elementu wskazującego lub połowy wartości działki elementarnej liczydła należności w przypadku liczydła o ruchu przerywanym elementu wskazującego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie wykonania i charakterystyk metrologicznych instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "97804f210794403ceacc42a37f003565099330238a199605eb6c0ce4428a6a97",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Względne błędy graniczne dopuszczalne wskazań liczników i instalacji pomiarowych w zależności od klasy dokładności określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Błędy graniczne dopuszczalne instalacji pomiarowej w zależności od jej klasy dokładności określone w załączniku nr 1 do rozporządzenia stosuje się również do wskazań przeliczonych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Błędy graniczne dopuszczalne wskazań przeliczonych spowodowane przez przelicznik wynoszą ± (A – B), gdzie A i B są wartościami określonymi w wierszach A i B tabeli określonej w załączniku nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dla części przelicznika, które mogą być sprawdzane oddzielnie, błędy wskazań współpracujących przyrządów pomiarowych określa załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie wykonania i charakterystyk metrologicznych instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "16a2162e8a6a8c078cd1b321ba78bc0833e91de5c91e68b8f6abf1de4a25245c",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wartości względnych błędów granicznych dopuszczalnych dla wskazań objętości cieczy równych wartości dawki minimalnej równej lub większej niż 2 dm są dwukrotnie większe od wartości, o których mowa w § 6 ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dla dawki minimalnej wynoszącej co najmniej 2 dm wartość odchylenia dawki minimalnej określona jest wzorem: V = 0,02 · V · C gdzie: V – wartość odchylenia dawki minimalnej w dm , V – wartość dawki minimalnej w dm , C – klasa dokładności instalacji pomiarowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie wykonania i charakterystyk metrologicznych instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "db6798456dd96373488b795130cf4f52c255ce247b18bddd619efce7a07b4587",
+      "key": "7a",
+      "label": "§ 7a.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie wykonania i charakterystyk metrologicznych instalacji pomiarowych"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "36a12f0c22951d689d9f77ac43e52c047af1f8d1589fe99002c643aeb6195fd2",
+      "key": "7b",
+      "label": "§ 7b.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie wykonania i charakterystyk metrologicznych instalacji pomiarowych"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "aff35dd731362ff3a910fb24d7888ba310f660cd7ab28172acce74935be3e985",
+      "key": "7c",
+      "label": "§ 7c.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wymagania w zakresie wykonania i charakterystyk metrologicznych instalacji pomiarowych"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "4ae8b521093fe512d30c8a5d23499fd30fee50be34be552f847b08d19f082c24",
+      "key": "7d",
+      "label": "§ 7d.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2a Wymagania w zakresie warunków właściwego stosowania instalacji pomiarowych"
+      ],
+      "text": "Instalacje pomiarowe, o których mowa w § 2 pkt 1, powinny być stosowane zgodnie z przeznaczeniem i warunkami wynikającymi z oznaczeń zamieszczonych na danej instalacji pomiarowej, a jeżeli z tych oznaczeń nie wynikają warunki właściwego stosowania, zgodnie z warunkami określonymi w decyzji zatwierdzenia typu lub warunkami określonymi przez producenta instalacji pomiarowej."
+    },
+    {
+      "content_hash": "b5a5fd86fb878311b1d56c9419c1892518fca6add23d1f2ca570b02fd6c6b839",
+      "key": "7e",
+      "label": "§ 7e.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2a Wymagania w zakresie warunków właściwego stosowania instalacji pomiarowych"
+      ],
+      "text": "Instalacje pomiarowe, o których mowa w § 2 pkt 2, powinny być stosowane zgodnie z przeznaczeniem i warunkami znamionowymi użytkowania określonymi przez producenta."
+    },
+    {
+      "content_hash": "0b9cc2dda690ba649e4f3a57429426368e2f4aa2936953111fd80e1bdf47fb8c",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "istnienie wymaganych oznaczeń;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wartości względnych błędów wskazań instalacji pomiarowej w znamionowych warunkach użytkowania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "poprawność działania urządzeń kasujących, jeżeli są stosowane;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "poprawność działania programatora, jeżeli jest stosowany;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "poprawność działania drukarki, jeżeli jest stosowana;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "poprawność działania liczydła należności, jeżeli jest stosowane."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowych, o których mowa w § 2 pkt 1, należy sprawdzić:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podczas legalizacji ponownej, poza zakresem określonym w ust. 1, należy dokonać oględzin instalacji pomiarowej w celu stwierdzenia, czy instalacja pomiarowa nie jest uszkodzona.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Sprawdzenie wartości względnych błędów wskazań instalacji pomiarowej w znamionowych warunkach użytkowania dokonywane jest na zasadach określonych w § 9.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e21c6bdc9a323bffd29f5b312628b3fbc16ec66c880eca4de53e0e89e9b5e99e",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanego przy maksymalnych obrotach pompy w instalacji pomiarowej i przy całkowicie otwartych wszystkich zaworach instalacji pomiarowej – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uzyskanego przy minimalnych obrotach pompy w instalacji pomiarowej i przy całkowicie otwartych wszystkich zaworach instalacji pomiarowej – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od 0,25 Q do 0,35 Q uzyskanego za pomocą zaworu regulacyjnego, przy całkowicie otwartych pozostałych zaworach instalacji pomiarowej i minimalnych obrotach pompy w instalacji pomiarowej – jeden pomiar."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do gazu ciekłego propan-butan, montowanej na cysternie samochodowej, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanego przy maksymalnych obrotach pompy w instalacji pomiarowej i przy całkowicie otwartych wszystkich zaworach instalacji pomiarowej – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od Q do 1,1 Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od 0,4 (Q + Q ) do 0,6 (Q + Q ) – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do gazu ciekłego propan-butan, służącej do napełniania cystern, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od Q do 1,1 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od 0,4 Q do 0,6 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "od 0,7 Q do Q – jeden pomiar."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do cieczy kriogenicznych należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3a",
+          "label": "3a.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawartego w przedziale od 0,9 Q do Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Q , dla objętości cieczy równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do przyjmowania mleka należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3b",
+          "label": "3b.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od 0,9 Q do Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od Q do Q , dla objętości cieczy równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do wydawania mleka należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od 0,9 Q do Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od 0,5 Q do 0,7 Q – jeden pomiar."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do cieczy, z wyłączeniem gazu ciekłego propan-butan i cieczy kriogenicznych, montowanej w rurociągu, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanego przy całkowicie otwartych wszystkich zaworach zamontowanych w sprawdzanej instalacji pomiarowej – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od 0,5 Q do 0,7 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od Q do Q , dla objętości równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do cieczy, z wyłączeniem gazu ciekłego propan-butan i cieczy kriogenicznych, służącej do napełniania cystern, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanego przy całkowicie otwartych wszystkich zaworach zamontowanych w sprawdzanej instalacji pomiarowej i przy maksymalnych obrotach pompy zamontowanej w tej instalacji – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od 0,5 Q do 0,7 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od Q do Q , dla objętości równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do cieczy, z wyłączeniem gazu ciekłego propan-butan i cieczy kriogenicznych, służącej do tankowania samolotów, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanego przy całkowicie otwartych wszystkich zaworach zamontowanych w sprawdzanej instalacji pomiarowej i przy maksymalnych obrotach pompy zamontowanej w tej instalacji – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od 0,5 Q do 0,7 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od Q do Q , dla objętości równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do cieczy, z wyłączeniem gazu ciekłego propan-butan i cieczy kriogenicznych, montowanej na cysternie samochodowej, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawartego w przedziale od 0,9 Q do Q – pięć pomiarów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Q , dla objętości cieczy równej wartości dawki minimalnej – pięć pomiarów."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej służącej do przyjmowania cieczy innych niż woda, niewymienionych w ust. 1–7, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od 0,9 Q do Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od 0,5 Q do 0,7 Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "od Q do Q , dla objętości cieczy równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej służącej do wydawania cieczy innych niż woda, niewymienionych w ust. 1–7, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanym przy całkowicie otwartych wszystkich zaworach zamontowanych w sprawdzanym odmierzaczu – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od 0,5 Q do 0,7 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od Q do Q , dla objętości równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej odmierzacza paliw ciekłych innych niż gazy ciekłe, zainstalowanego w miejscu użytkowania, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od 0,9 Q do Q – pięć pomiarów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od Q do 1,1 Q – pięć pomiarów."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej odmierzacza gazu ciekłego propan-butan, zainstalowanego w miejscu użytkowania, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b0f40ffd0a6b2618ade1a62992598277a73a1babebf968db46895a136b48ff5b",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kasowanie wskazań wszystkich urządzeń wskazujących następuje jednocześnie;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "jest mniejsze niż połowa odchylenia należności minimalnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nie przekracza jednej piątej wartości działki elementarnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nie przekracza 1 grosza;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wskazanie urządzenia wskazującego należność o ruchu ciągłym po skasowaniu:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wskazanie urządzenia wskazującego należność o ruchu przerywanym po skasowaniu jest równe zero."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej, o której mowa w § 2 pkt 1, w zakresie sprawdzenia poprawności działania urządzenia kasującego wchodzącego w skład urządzenia wskazującego należność i urządzenia wskazującego objętość, należy sprawdzić, czy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określić różnicę pomiędzy zaprogramowaną wartością objętości a wartością objętości wskazaną po zakończeniu pomiaru;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "deklaracji kwoty należności zatrzymuje przepływ cieczy nie później niż w chwili wskazania przez programator deklarowanej kwoty należności,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przyjęcia przedpłaty zatrzymuje przepływ cieczy nie wcześniej niż w chwili wskazania przez programator przedpłaty."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawdzić, czy programator należności w przypadku:"
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej, o której mowa w § 2 pkt 1, w zakresie sprawdzenia poprawności działania programatora należy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w drukarce, w której wydruk zmierzonej objętości lub masy cieczy jest określany jako różnica pomiędzy dwiema wydrukowanymi wartościami, z których jedna może być zerem, wyjęcie wydruku zmierzonej objętości cieczy jest możliwe dopiero po wykonaniu pomiaru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "drukarka jest wyposażona w urządzenie kasujące sprzężone z urządzeniami wskazującymi, z wyjątkiem drukarki, o której mowa w pkt 1;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "objętością cieczy określoną na wydruku a objętością cieczy wskazaną nie przekracza wartości działki elementarnej urządzenia wskazującego objętość,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "należnością określoną na wydruku a należnością wskazaną przez liczydło z urządzeniem wskazującym należność nie przekracza wartości działki elementarnej tego urządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "należnością określoną na wydruku a należnością obliczoną na podstawie ceny jednostkowej i wskazanej objętości cieczy, na podstawie jednego pomiaru, nie przekracza wymaganej wartości."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "różnica między:"
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej, o której mowa w § 2 pkt 1, w zakresie sprawdzenia poprawności działania drukarki należy sprawdzić, czy:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "510327ff7ded66fd86abeb0da9fbfebe5e07dde9ff8b3351cb7bce53f9e3cc73",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "70995997739b7ea9d3168d27ec3e2d056ba2d6f18a2ceadecb73b080e1b05347",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": "Podczas legalizacji ponownej odmierzacza paliw ciekłych innych niż gazy ciekłe lub odmierzacza gazu ciekłego propan-butan, będących instalacjami pomiarowymi, o których mowa w § 2 pkt 1, należy określić różnicę pomiędzy należnością wskazaną przez urządzenie wskazujące należność i należnością obliczoną na podstawie ceny jednostkowej i wskazanej objętości cieczy, na podstawie jednego pomiaru."
+    },
+    {
+      "content_hash": "3c80a5f54df862adef0abd3034e7433a4f195471abb4f932286282a4a30872eb",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podczas legalizacji ponownej odmierzacza paliw ciekłych innych niż gazy ciekłe lub odmierzacza gazu ciekłego propan-butan, będących instalacjami pomiarowymi, o których mowa w § 2 pkt 1, należy porównać wskazanie odmierzacza z wydrukiem urządzenia wtórnego, jeżeli urządzenie takie jest podłączone do odmierzacza.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wskazania odmierzaczy, o których mowa w ust. 1, nie powinny przekraczać więcej niż ± 0,5 działki elementarnej mechanicznych urządzeń wskazujących należność lub objętość albo powinny być równe dla elektronicznych urządzeń wskazujących należność lub objętość.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "87ce74aca4dad884c86f3d2e58c83f0f4f289b89e22772c4ef49ea5faf2c0b62",
+      "key": "13a",
+      "label": "§ 13a.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": "W przypadku instalacji pomiarowej, o której mowa w § 2 pkt 1, z wyłączeniem instalacji pomiarowej, której typ został zatwierdzony na podstawie ustawy z dnia 11 maja 2001 r. – Prawo o miarach, nie wykonuje się czynności określonych w § 10 ust. 1 pkt 2 lit. b i c, ust. 2 pkt 2 lit. b i ust. 3 pkt 3 lit. a."
+    },
+    {
+      "content_hash": "b1dd16bce06d50409c28e8497d435e858ccac2d2d4ed663b0af840fc8e8bdb6d",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokonać oględzin instalacji pomiarowej w celu stwierdzenia, czy instalacja pomiarowa nie jest uszkodzona;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "istnienie wymaganych oznaczeń,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wartości względnych błędów wskazań instalacji pomiarowej w znamionowych warunkach użytkowania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "poprawność działania urządzeń kasujących, jeżeli są stosowane,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "poprawność działania programatora, jeżeli jest stosowany,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "poprawność działania drukarki, jeżeli jest stosowana,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "poprawność działania liczydła należności, jeżeli jest stosowane,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "wartości względnych błędów wskazań współpracujących przyrządów pomiarowych, jeżeli są stosowane."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawdzić:"
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowych, o których mowa w § 2 pkt 2, należy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sprawdzenie wartości względnych błędów wskazań w znamionowych warunkach użytkowania dokonywane jest na zasadach określonych w § 15.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "40771e0c043d607cf280569a38b7edafbbad7c3a3764f9f4a2efbe0edd365080",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od 0,9 Q do Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od 0,5 Q do 0,7 Q – jeden pomiar."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej montowanej w rurociągu należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanego przy całkowicie otwartych wszystkich zaworach zamontowanych w sprawdzanym odmierzaczu – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od 0,5 Q do 0,7 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od Q do Q , dla objętości równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej odmierzacza paliw ciekłych lub odmierzacza biopaliw ciekłych należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od 0,9 Q do Q – pięć pomiarów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od Q do 1,1 Q – pięć pomiarów."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej odmierzacza gazu ciekłego propan-butan, w tym gazu skroplonego (LPG), należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartej w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanego przy całkowicie otwartych wszystkich zaworach zamontowanych w sprawdzanej instalacji pomiarowej i przy maksymalnych obrotach pompy zamontowanej w tej instalacji – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od 0,5 Q do 0,7 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od Q do Q , dla objętości równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do cieczy o lepkości nie większej niż 20 mPa·s, z wyłączeniem gazu ciekłego propan-butan, w tym gazu skroplonego (LPG), montowanej na cysternie samochodowej, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanego przy całkowicie otwartych wszystkich zaworach zamontowanych w sprawdzanej instalacji pomiarowej i maksymalnych obrotach pompy zamontowanej w tej instalacji – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od 0,5 Q do 0,7 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od Q do Q , dla objętości równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do tankowania samolotów należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przy wartości strumienia objętości Q uzyskanego przy maksymalnych obrotach pompy w instalacji pomiarowej i przy całkowicie otwartych wszystkich zaworach instalacji pomiarowej – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przy wartości strumienia objętości uzyskanego przy minimalnych obrotach pompy w instalacji pomiarowej i przy całkowicie otwartych wszystkich zaworach instalacji pomiarowej – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przy wartości strumienia objętości zawartego w przedziale od 0,25 Q do 0,35 Q uzyskanego za pomocą zaworu regulacyjnego, przy całkowicie otwartych pozostałych zaworach instalacji pomiarowej i minimalnych obrotach pompy w instalacji pomiarowej – jeden pomiar."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do gazu ciekłego propan-butan, w tym gazu skroplonego (LPG), montowanej na cysternie samochodowej, należy określić wartości względnych błędów wskazań:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanym przy całkowicie otwartych wszystkich zaworach zamontowanych w sprawdzanej instalacji pomiarowej – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od 0,5 Q do 0,7 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od Q do Q , dla objętości równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do cieczy z wyłączeniem gazu ciekłego propan-butan, w tym gazu skroplonego (LPG), służącej do napełniania albo opróżniania statków, cystern kolejowych albo samochodowych, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawartego w przedziale od 0,9 Q do Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Q , dla objętości cieczy równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do przyjmowania mleka należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od 0,9 Q do Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od Q do Q , dla objętości cieczy równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do wydawania mleka należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Q uzyskanego przy maksymalnych obrotach pompy w instalacji pomiarowej i przy całkowicie otwartych wszystkich zaworach instalacji pomiarowej – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartego w przedziale od Q do 1,1 Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zawartego w przedziale od 0,4 (Q + Q ) do 0,6 (Q + Q ) – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do gazu ciekłego propan-butan, w tym gazu skroplonego (LPG), służącej do napełniania cysterny kolejowej albo samochodowej, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od Q do 1,1 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od 0,4 Q do 0,6 Q – jeden pomiar;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "od 0,7 Q do Q – jeden pomiar."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do cieczy kriogenicznych należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od 0,9 Q do Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od 0,5 Q do 0,7 Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "od Q do Q , dla objętości cieczy równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej do cieczy, których temperatura jest wyższa niż 50 C, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawartego w przedziale od 0,9 Q do Q – pięć pomiarów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Q , dla objętości cieczy równej wartości dawki minimalnej – pięć pomiarów."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowych służących do przyjmowania cieczy innych niż woda, niewymienionych w ust. 1–12, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "od 0,9 Q do Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od 0,5 Q do 0,7 Q – trzy pomiary;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "od Q do Q , dla objętości cieczy równej wartości dawki minimalnej – trzy pomiary."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowych służących do wydawania cieczy innych niż woda, niewymienionych w ust. 1–12, należy określić wartości względnych błędów wskazań przy wartości strumienia objętości zawartego w przedziale:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "924f1832e36f9f42caadcb7582e188aa876fbeea2975d97a5fb1ede87c5f4cc9",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskazania urządzeń wchodzących w skład instalacji pomiarowej są prawidłowe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku układu samoobsługowego działki elementarne głównego urządzenia wskazującego instalacji pomiarowej i urządzenia samoobsługowego są takie same, a wyniki pomiaru wskazane przez te urządzenia nie różnią się między sobą;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "instalacja pomiarowa przeznaczona do stosowania przy sprzedaży konsumenckiej jest wyposażona w urządzenie do kasowania wskazań;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "kasowanie wskazań wszystkich urządzeń wskazujących następuje jednocześnie;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "deklaracji kwoty należności zatrzymuje przepływ cieczy nie później niż w chwili wskazania przez programator deklarowanej kwoty należności,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przyjęcia przedpłaty zatrzymuje przepływ cieczy nie wcześniej niż w chwili wskazania przez programator przedpłaty;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "programator należności w przypadku:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "objętością cieczy określoną na wydruku a objętością cieczy wskazaną nie przekracza wartości działki elementarnej urządzenia wskazującego objętość,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "należnością określoną na wydruku a należnością wskazaną przez liczydło nie przekracza wartości działki elementarnej urządzenia wskazującego należność,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "należnością określoną na wydruku a należnością obliczoną na podstawie ceny jednostkowej i wskazanej objętości cieczy nie jest większa od odchylenia należności minimalnej, z zastrzeżeniem że dopuszczalna jest różnica w wysokości 1 grosza."
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "różnica między:"
+            }
+          ],
+          "text": "Podczas legalizacji ponownej instalacji pomiarowej, o której mowa w § 2 pkt 2, należy sprawdzić, czy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskazania odmierzacza nie można skasować podczas pomiaru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rozpoczęcie nowego pomiaru jest wstrzymane do czasu skasowania ostatniego wskazania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "różnica między należnością wskazaną przez liczydło a należnością obliczoną na podstawie ceny jednostkowej i wskazanej objętości nie jest większa niż odchylenie należności minimalnej."
+            }
+          ],
+          "text": "Podczas legalizacji ponownej odmierzacza paliw ciekłych, odmierzacza biopaliw ciekłych lub odmierzacza gazu ciekłego propan-butan, w tym gazu skroplonego (LPG), o których mowa w § 2 pkt 2, należy sprawdzić, czy:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a777a90bb204cf8af6d9513708f924a25c740b9767a8c137963a3b49e71d0180",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli instalacja pomiarowa w rurociągu jest wyposażona w elementy umożliwiające jej podłączenie do wzorca objętości, podczas legalizacji ponownej sprawdzenia dokonuje się za pomocą podłączonego do instalacji pomiarowej wzorca objętości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "powinien być sprawdzony licznik zastosowany w instalacji pomiarowej przez sprawdzenie, poza miejscem zainstalowania, czujnika przepływu połączonego z właściwym liczydłem i wszystkimi elementami, które mogą zakłócać pomiar, połączonymi z nim mechanicznie; sprawdzenia dokonuje się z zastosowaniem cieczy mającej taką samą charakterystykę jak ciecz w instalacji pomiarowej w miejscu zainstalowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po sprawdzeniu licznika należy sprawdzić prawidłowość funkcjonowania i montażu instalacji pomiarowej w miejscu zainstalowania."
+            }
+          ],
+          "text": "Jeżeli instalacja pomiarowa w rurociągu nie jest wyposażona w elementy umożliwiające jej podłączenie do wzorca objętości, podczas legalizacji ponownej:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "42020820a996c21b092785391c771f3d5c97a143731789214f339d42636b2b0c",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": "Badania i sprawdzenia wykonywane podczas legalizacji ponownej instalacji pomiarowych są przeprowadzane w miejscu ich zainstalowania lub miejscu ich użytkowania, z zastrzeżeniem § 17 ust. 2."
+    },
+    {
+      "content_hash": "760284476560ee9e0b22cb0d9887c839f819b209c36e0a4eb2a83be5d21ba8fd",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "f7abe9b1fe30aa8992551c17786567b1dacd819db4946a91533254e6b7bf86c8",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "b6c68fdbfc6b0057c082125da4df5831742ab40bbf5fb1ff64b1d463dbfce24f",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "e3c6ca92812b52460b5eabc286540a368a657fbf8f48d913f91143203c39d7c3",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Szczegółowy zakres badań i sprawdzeń wykonywanych podczas legalizacji ponownej instalacji pomiarowych"
+      ],
+      "text": "(uchylony)."
+    },
+    {
+      "content_hash": "2856a41c6989e38550477fb4f47157460f99c99a4009aad47bc0e06fe29e5687",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . WZGLĘDNE BŁĘDY GRANICZNE DOPUSZCZALNE WSKAZAŃ LICZNIKÓW I INSTALACJI POMIAROWYCH W ZALEŻNOŚCI OD KLASY DOKŁADNOŚCI Klasa dokładności Błąd graniczny dopuszczalny 0,3 0,5 1,0 1,5 2,5 (A) Instalacje pomiarowe 0,3% 0,5% 1,0% 1,5% 2,5% (B) Liczniki 0,2% 0,3% 0,6% 1,0% 1,5% BŁĘDY WSKAZAŃ WSPÓŁPRACUJĄCYCH PRZYRZĄDÓW POMIAROWYCH W PRZYPADKU ODDZIELNEGO SPRAWDZANIA CZĘŚCI PRZELICZNIKA Klasa dokładności instalacji pomiarowej Błąd graniczny dopuszczalny 0,3 0,5 1,0 1,5 2,5 Temperatura ± 0,3ºC ± 0,5ºC ± 1,0ºC mniejsze niż 1 MPa: ± 50 kPa Ciśnienie od 1 MPa do 4 MPa: ± 5% większe niż 4 MPa: ± 200 kPa Gęstość ± 1 kg/m³ ± 2 kg/m³ ± 5 kg/m³"
+    }
+  ],
+  "content_hash": "8d3c526fcd9ae6ffeb0998988a38d98f93837235cc4f6b62da5b7a6ec5d080f9",
   "eli": "DU/2019/1619",
   "metadata": {
     "act_type": "Obwieszczenie",

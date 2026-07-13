@@ -1,7 +1,3330 @@
 {
   "address": "WDU20210001753",
-  "articles": [],
-  "content_hash": "502dc8d835ccb6934efd7514759067f1c40799c722631419986643a8b3f7bb60",
+  "articles": [
+    {
+      "content_hash": "42cc767f67a9ae72629bf790148adcc8e3154c40dd9003918d7e0df7bce85437",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy rejestrujące z elektronicznym zapisem kopii, oraz sposób oznaczania pamięci fiskalnej takich kas numerami unikatowymi, warunki ich przydzielania oraz dokumenty, które powinny być dołączone do takiej kasy przy wprowadzaniu jej do obrotu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rodzaje danych zawartych we wniosku producenta kas rejestrujących z elektronicznym zapisem kopii o wydanie potwierdzenia, o którym mowa w art. 145a ust. 6 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, zwanej dalej „ustawą”, oraz rodzaje dokumentów, w tym oświadczeń, i urządzeń, w tym kas rejestrujących z elektronicznym zapisem kopii wzorcowych do badań, niezbędnych do wydania potwierdzenia, w tym dołączanych do wniosku o wydanie potwierdzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "okres, na który jest wydawane potwierdzenie, o którym mowa w art. 145a ust. 6 ustawy, zwane dalej „potwierdzeniem”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres badań kasy rejestrującej z elektronicznym zapisem kopii oraz rodzaje danych zawartych w sprawozdaniu z badań tej kasy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "2accd003d49a8574f6570c7bc92e9d58b49929fbf47380a77a54f7bc30407963",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokumencie fiskalnym – rozumie się przez to dokument wystawiany przy użyciu kasy, zawierający w szczególności logo fiskalne i numer unikatowy, obejmujący paragon fiskalny, paragon fiskalny anulowany, fakturę, fakturę anulowaną, raport fiskalny dobowy, raport fiskalny okresowy, w tym miesięczny, i raport fiskalny rozliczeniowy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokumencie niefiskalnym – rozumie się przez to dokument wystawiany przy użyciu kasy, inny niż dokument fiskalny, zawierający w szczególności oznaczenie „NIEFISKALNY” i niezawierający logo fiskalnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "drukarce kasy – rozumie się przez to urządzenie drukujące wszystkie dokumenty dopuszczone programem pracy kasy do druku przez kasę;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "fiskalizacji – rozumie się przez to jednokrotną i niepowtarzalną czynność inicjującą pracę modułu fiskalnego kasy z pamięcią fiskalną kasy, zakończoną wystawieniem raportu fiskalnego dobowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kasie – rozumie się przez to kasę rejestrującą z elektronicznym zapisem kopii, konstrukcyjnie dostosowaną do sporządzania kopii dokumentów fiskalnych i niefiskalnych w postaci zapisu na informatycznych nośnikach danych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "logo fiskalnym – rozumie się przez to symbol graficzny, którego wzór określa załącznik nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "module fiskalnym – rozumie się przez to urządzenie ewidencjonujące sprzedaż, w tym obliczające wysokość podatku, oraz sterujące w jednoznaczny sposób wydrukiem dokumentów wystawianych przy użyciu kasy oraz wyświetlaczem kasy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "numerze kontrolnym – rozumie się przez to skrót kryptograficzny wytwarzany przy użyciu niesymetrycznego algorytmu kryptograficznego zgodnego z normą PN-ISO/IEC 10118-3:1999 lub podpis niekwalifikowany wytwarzany przez kasę o długości klucza co najmniej 160 bitów, umieszczany na wystawianych przy użyciu kasy dokumentach fiskalnych, potwierdzający, że dokument został wystawiony przy użyciu danej kasy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "numerze unikatowym – rozumie się przez to indywidualny i niepowtarzalny numer nadawany pamięci fiskalnej kasy, identyfikujący jednoznacznie każdą kasę z zawartą w niej pamięcią fiskalną;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "pamięci fiskalnej – rozumie się przez to urządzenie trwale zawarte w kasie, zawierające elektroniczny nośnik danych, umożliwiające jednokrotny i niezmienialny zapis danych pod bezpośrednią kontrolą programu pracy kasy, które są nieusuwalne bez zniszczenia urządzenia, oraz umożliwiające wielokrotny odczyt tych danych;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "pamięci operacyjnej – rozumie się przez to pamięć wielokrotnego zapisu zawartą w module fiskalnym, pracującą pod kontrolą programu pracy kasy, w której są zapisywane dane w postaci cyfrowej pochodzące z ewidencji sprzedaży wykonywanych przez kasę, do czasu usunięcia tych danych po wystawieniu raportu fiskalnego dobowego lub poprzez procedurę awaryjnego zerowania pamięci operacyjnej niedostępną dla użytkownika kasy;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "pamięci podręcznej – rozumie się przez to pamięć wielokrotnego zapisu zawartą w module fiskalnym, pracującą pod kontrolą programu pracy kasy, w której są zapisywane dane w postaci cyfrowej zawierające elektroniczne kopie dokumentów wystawianych przy użyciu kasy, do czasu usunięcia tych danych po wystawieniu raportu fiskalnego dobowego i zapisu tych danych na informatycznych nośnikach danych;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "paragonie fiskalnym – rozumie się przez to dokument fiskalny wystawiany przy użyciu kasy dla nabywcy, podczas sprzedaży, potwierdzający dokonanie sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "paragonie fiskalnym anulowanym – rozumie się przez to dokument fiskalny wystawiany przy użyciu kasy podczas sprzedaży, potwierdzający niedokonanie rozpoczętej sprzedaży, z oznaczeniem „PARAGON FISKALNY” bez podanej łącznej wartości sprzedaży i bez numeru kolejnego paragonu fiskalnego, zakończony oznaczeniem „ANULOWANY”, datą, godziną i minutą wydruku, numerem kasy, oznaczeniem kasjera oraz numerem unikatowym;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "podatku – rozumie się przez to podatek od towarów i usług;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "podatniku – rozumie się przez to podatnika podatku;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "osobę prawną, jednostkę organizacyjną niemającą osobowości prawnej oraz osobę fizyczną mającą siedzibę lub miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej, która w zakresie prowadzonej działalności gospodarczej wytworzyła dany typ kasy i wprowadza ją do obrotu, lub"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podmiot dokonujący wewnątrzwspólnotowego nabycia lub importu kas w celu wprowadzenia ich do obrotu;"
+                }
+              ],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "producencie – rozumie się przez to:"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "programie aplikacyjnym – rozumie się przez to program współpracujący z programem pracy kasy, odpowiedzialny za prawidłowe zaprogramowanie funkcji kasy oraz zabezpieczający przed wprowadzeniem do kas funkcji, rozwiązań technicznych i programowych niedopuszczonych programem pracy kasy;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "programie archiwizującym – rozumie się przez to zewnętrzny program umożliwiający w systemach ogólnie dostępnych odczyt, przedstawienie i sprawdzenie danych zapisanych na informatycznych nośnikach danych;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "programie do odczytu pamięci fiskalnej – rozumie się przez to zewnętrzny program współpracujący z programem pracy kasy umożliwiający w systemach ogólnie dostępnych odczyt, wyświetlenie i wydruk danych zapisanych w pamięci fiskalnej kasy oraz zapisanie na informatycznym nośniku danych raportów fiskalnych okresowych za wyznaczony okres;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "programie pracy kasy – rozumie się przez to program zainstalowany w module fiskalnym, odpowiedzialny za realizację funkcji kasy, zapewniający prawidłowy, jednokrotny i niezmienialny zapis wartości sprzedaży i wysokości podatku w pamięci fiskalnej oraz zapewniający wydruk dokumentów fiskalnych i niefiskalnych, a także zapis kopii dokumentów na informatycznych nośnikach danych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "daną dobę – raport fiskalny dobowy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wybrany okres – raport fiskalny okresowy, w tym miesięczny,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "cały okres pracy kasy – raport fiskalny rozliczeniowy;"
+                }
+              ],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "raporcie fiskalnym – rozumie się przez to dokument fiskalny zawierający dane sumaryczne o wartości sprzedaży i wysokości podatku należnego w ujęciu według poszczególnych stawek podatku oraz wartości sprzedaży zwolnionej od podatku odpowiednio za:"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "stawce podstawowej podatku – rozumie się przez to stawkę podatku, o której mowa w art. 41 ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "sumie kontrolnej – rozumie się przez to unikalny ciąg znaków wyznaczony przy użyciu algorytmu zgodnego z normą PN-ISO/IEC 10118-3:1999, z zawartości programu pracy kasy;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "trybie fiskalnym – rozumie się przez to tryb pracy kasy obejmujący nieprzerwany okres od czasu dokonania fiskalizacji do czasu wystawienia raportu fiskalnego rozliczeniowego;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "trybie tylko do odczytu – rozumie się przez to tryb, w którym jest możliwy odczyt danych z pamięci fiskalnej zapisanych w okresie poprzedzającym przejście kasy w tryb tylko do odczytu oraz jest niemożliwy zapis kolejnych danych w pamięci fiskalnej, a także jest niemożliwa zmiana tego trybu na inny;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "wprowadzaniu do obrotu – rozumie się przez to wprowadzanie do obrotu na terytorium Rzeczypospolitej Polskiej;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "wystawianiu dokumentu przy użyciu kasy – rozumie się przez to utworzenie przez kasę dokumentu, jego wydruk oraz zapis w pamięci fiskalnej lub na informatycznym nośniku danych, o ile przepisy rozporządzenia nie stanowią inaczej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "3259d1cfae98c7898669626a71012f3b6b013ded209a48086b43114847df7871",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Kasa jest urządzeniem samodzielnym lub może stanowić część systemu kasowego."
+    },
+    {
+      "content_hash": "0149a7c489cb2272230aef6f45849e62ade1ffacc3fb84c226903944dbcdc3d3",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kasy elektroniczne – kasy z programem aplikacyjnym, posiadające własną bazę danych o towarach i usługach, zwaną dalej „bazą towarową”, z możliwością jej zmiany wyłącznie poprzez zdefiniowaną funkcję niezmiennego programu aplikacyjnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "drukarki fiskalne – kasy bez programu aplikacyjnego, sterowane przez interfejs komunikacyjny zewnętrznym programem aplikacyjnym, które zamiast bazy towarowej zawierają algorytm weryfikujący zmiany przypisania stawek podatku oraz zwolnienia od podatku do nazw towarów lub usług;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kasy komputerowe – kasy zbudowane na bazie komputera ze standardowym systemem operacyjnym z możliwością współpracy z komputerowym programem aplikacyjnym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "terminale kasowe – kasy bez programu aplikacyjnego, sterowane komputerowym programem aplikacyjnym uruchomionym na komputerze poza stanowiskiem sprzedaży i stanowiące wraz z nim zamknięty system kasowy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kasy o zastosowaniu specjalnym – kasy, których konstrukcja i program pracy kasy uwzględniają szczególne zastosowanie tych kas i odpowiadają dodatkowym kryteriom i warunkom technicznym określonym w rozporządzeniu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Kasy, ze względu na konstrukcję lub przeznaczenie, dzieli się na następujące rodzaje:"
+    },
+    {
+      "content_hash": "534e6efbeb81e63d8bab508b21c1e8adde02dd4c3f30982ae04bb11904570bc0",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "modułu fiskalnego i pamięci fiskalnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "drukarki kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dwóch wyświetlaczy przeznaczonych do odczytu danych o wartości sprzedaży z podatkiem (brutto), z których jeden zapewnia nabywcy łatwy odczyt wyświetlanej wartości sprzedaży,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "zegara czasu rzeczywistego;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jest zbudowana co najmniej z następujących elementów:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "posiada pamięć fiskalną wbudowaną w miejscu niedostępnym dla użytkownika kasy, umieszczoną w gnieździe związanym nierozłącznie z obudową, zalanym twardą nieprzezroczystą masą oraz zabezpieczoną w sposób powodujący jego zniszczenie w momencie jego naruszenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "posiada program pracy kasy identyfikowalny przez wersję programu i sumę kontrolną, które są wyznaczane, weryfikowane, drukowane oraz wyświetlane na wyświetlaczu kasy na żądanie użytkownika; wyznaczona suma kontrolna jest porównywana z sumą kontrolną zapisaną w pamięci fiskalnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zawiera zabezpieczenia uniemożliwiające usunięcie zapisów zawartych w ewidencjach kasy i pamięci fiskalnej, w szczególności z powodu braku zasilania;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zapewnia zapis w pamięci fiskalnej co najmniej 1830 raportów fiskalnych dobowych, 200 awaryjnych zerowań pamięci operacyjnej kasy i 30 zmian stawek podatku;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zapewnia sterowanie lokalne zintegrowane z kasą, umożliwiające co najmniej wydruk raportów fiskalnych dobowych i okresowych bez konieczności korzystania z dodatkowych urządzeń;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "posiada sygnalizację zapisu każdego z 30 ostatnich możliwych do wystawienia raportów fiskalnych dobowych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "posiada zasilanie sieciowo-bateryjne, sieciowo-akumulatorowe, bateryjne lub akumulatorowe, które zapewniają wydruk co najmniej 200 paragonów fiskalnych, każdy o zawartości co najmniej 30 wierszy druku, i raportu fiskalnego dobowego w czasie 48 godzin od momentu zaniku zasilania sieciowego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zawiera rozwiązania konstrukcyjne i w zakresie oprogramowania uniemożliwiające nieuprawnioną ingerencję w dane przetwarzane i zapisywane przez kasę, a także zabezpieczające przed utratą lub zmianą tych danych w przypadku wystąpienia sytuacji awaryjnych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "nie może zawierać rozwiązań konstrukcyjnych, technicznych i wykonywać funkcji, które mogą prowadzić do nieprawidłowej ewidencji sprzedaży, w tym nieprawidłowego obliczania wysokości podatku;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "obudowa modułu fiskalnego bez programu aplikacyjnego (drukarki fiskalnej) jest zabezpieczona osobną plombą zakładaną przez producenta; przepis ust. 8 stosuje się odpowiednio."
+            }
+          ],
+          "text": "Kasa odpowiada następującym kryteriom:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Program pracy kasy jest umieszczony we wbudowanej w kasę pamięci umieszczonej w module fiskalnym, zapewniającej niezmienialność danych na poziomie nie mniejszym od liczby zapisów dokonanych w pamięci typu OTP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wyświetlacz umożliwia wyświetlenie znaków w liczbie nie mniejszej niż liczba znaków łącznej wartości sprzedaży brutto.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Kryterium, o którym mowa w ust. 1 pkt 1 lit. c, nie dotyczy kas, o których mowa w § 4 pkt 2–5, w których funkcję wyświetlacza dla użytkownika może spełniać monitor komputera.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Kasa umieszczana w urządzeniach do automatycznej sprzedaży towarów i usług posiada co najmniej jeden wyświetlacz, który ma zapewniać nabywcy odczyt wyświetlanych danych o wartości sprzedaży, z zastrzeżeniem § 15 ust. 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Zmiana wskazań zegara czasu rzeczywistego przez użytkownika może być dokonana jedynie po wystawieniu raportu fiskalnego dobowego, a przed rozpoczęciem prowadzenia kolejnych sprzedaży, i nie może być większa niż o 2 godziny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Kasa uniemożliwia wystawienie raportu fiskalnego dobowego i okresowego oznaczonego datą i czasem wcześniejszymi niż data i czas wystawienia ostatniego raportu fiskalnego dobowego zapisanego w pamięci fiskalnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Dostęp do wnętrza kasy jest zabezpieczony plombą producenta umieszczoną na obudowie kasy w sposób powodujący, że plomba jest nieusuwalna albo ulega zniszczeniu przy usuwaniu. Sposób umieszczenia plomby oraz zamknięcia obudowy kasy uniemożliwia dostęp do elementów wewnętrznych kasy bez usunięcia plomby.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "W przypadku umieszczenia na obudowie kasy plomby przez uprawnionego serwisanta plomba ta jest oznaczona cechą identyfikującą tego serwisanta, nadaną przez producenta.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bf9d8af15f363c46508bd5b3b38e4e822782efc7721f2f870c708ca38ba0741e",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawiera w pamięci fiskalnej niezmienialny numer unikatowy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę i czas rozpoczęcia oraz zakończenia pracy w trybie fiskalnym,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer identyfikacji podatkowej (NIP) podatnika,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oznaczenia literowe od „A” do „G” służące użytkownikowi kasy do przypisania stawki podatku oraz zwolnienia od podatku do nazw towarów i usług, przy czym literze „A” jest przypisana stawka podstawowa podatku, a literom od „B” do „G” są przypisane pozostałe stawki podatku oraz zwolnienie od podatku,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "wartość sprzedaży bez podatku (netto) według poszczególnych stawek podatku, wartość sprzedaży zwolnionej od podatku, wysokości podatku według poszczególnych stawek podatku, łączną wysokość podatku i łączną wartość sprzedaży brutto,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numery, daty oraz godziny i minuty każdego z wystawianych raportów fiskalnych dobowych, a także liczbę paragonów fiskalnych objętych raportem oraz liczbę pozycji w raporcie,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "numer, datę oraz godzinę i minutę awaryjnych zerowań pamięci operacyjnej oraz informację o rozpoczęciu ewidencji sprzedaży przed zerowaniem i sposobie jego wykonywania,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "sumę kontrolną programu pracy kasy wraz z oznaczeniem jego wersji,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "liczbę i łączną wartość paragonów fiskalnych anulowanych;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapisuje w pamięci fiskalnej co najmniej następujące dane:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewnia wyświetlenie wartości sprzedaży brutto na wyświetlaczu przeznaczonym do odczytu przez nabywcę;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zapewnia, dla każdej sprzedaży, równocześnie wydruk oryginałów i zapisy kopii paragonów fiskalnych na informatycznym nośniku danych, z zastrzeżeniem § 15 ust. 2, wydruk raportów fiskalnych oraz może wystawiać faktury;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zapisuje w pamięci fiskalnej dane, które są zgodne z danymi zapisanymi w raportach fiskalnych dobowych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wszystkie dane zapisywane w pamięci fiskalnej są zapisane w postaci zanegowanej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": "Kasa odpowiada następującym warunkom technicznym:"
+    },
+    {
+      "content_hash": "f961f0feb96a8f60c492d1cba7a2e261a4dd6cc418e9644375afc83563296020",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": "W drukarkach fiskalnych, o których mowa w § 4 pkt 2, komunikacja bezprzewodowa między programem aplikacyjnym a kasą jest dostępna jedynie poprzez elementy konstrukcyjne i programowe zamknięte w obudowie kasy i jest dozwolona jedynie za pośrednictwem szyfrowanego kanału komunikacyjnego z wykorzystaniem mechanizmów wzajemnej autoryzacji."
+    },
+    {
+      "content_hash": "1bc6bad596feebe69a673a92bb42a0bf65538ea8c8924d623d000f09b229922a",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": "Opisy w dokumentach wystawianych przy użyciu kasy i napisy na wyświetlaczach kasy są wykonywane w języku polskim."
+    },
+    {
+      "content_hash": "ec56fc7af81680a7815bf601d2b6818e145ce18c762746dca6bf12a1e6cfc521",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zawiera w swej konstrukcji układ umożliwiający zapis elektronicznych kopii dokumentów na informatycznym nośniku danych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "posiada drukarkę z jednym traktem papieru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w przypadku drukowania faktur kasa drukuje fakturę w dwóch egzemplarzach;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zapisuje w pamięci podręcznej kopie wszystkich dokumentów, z zastrzeżeniem pkt 6;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "w przypadku niemożliwości zapisu danych na informatycznym nośniku danych kasa po wystawieniu raportu fiskalnego dobowego i niepodjęciu przesłania zawartości pamięci podręcznej na informatyczne nośniki danych – w przypadku dalszego prowadzenia zapisu sprzedaży – sygnalizuje ten stan na wyświetlaczu użytkownika lub przy użyciu specjalnej diody w sposób ciągły;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "raporty fiskalne okresowe, w tym miesięczne, oraz raporty fiskalne rozliczeniowe nie są zapisywane w pamięci podręcznej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zapisywanie kopii dokumentów w pamięci podręcznej odbywa się w momencie zakończenia wydruku poszczególnych wierszy oryginału dokumentu fiskalnego lub niefiskalnego przed przystąpieniem do następnej czynności kasowej;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "pamięć podręczna zapewnia również w sytuacjach awaryjnych kasy zachowanie jej niezmienionej zawartości, a dane w niej zawarte podlegają kontroli poprawności poprzez wyznaczanie i sprawdzenie sum kontrolnych;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "usuwanie zawartości pamięci podręcznej następuje wyłącznie po poprawnym wystawieniu raportu fiskalnego dobowego i zapisie danych na informatycznym nośniku danych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "program pracy kasy zapewnia rezerwę pamięci podręcznej umożliwiającą wystawienie raportu fiskalnego dobowego;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "informatyczne nośniki danych nie mogą być przyłączane do kasy, tak aby były objęte zabezpieczeniem plombą, i nie są uznawane za części składowe kasy."
+            }
+          ],
+          "text": "Kasa dodatkowo odpowiada następującym kryteriom i warunkom technicznym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokument fiskalny, z wyjątkiem raportu fiskalnego okresowego, w tym miesięcznego, oraz rozliczeniowego, drukowany przez kasę zawiera numer kontrolny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Raport fiskalny dobowy zawiera również pozycje, w których sumuje się narastająco z raportu na raport wartości dotyczące łącznych wysokości podatku i wartości sprzedaży brutto, oddzielnie dla każdej waluty, i w całości jest on zapisywany w pamięci fiskalnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Producent w książce kasy określa szczegółowe parametry techniczne informatycznych nośników danych współpracujących z kasą.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ddf30cd0f231d56589bc7e2fea3c2e6f8eeee0101534b979e37fdecdf1ea6403",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "umożliwiającą użytkownikowi kasy dokonywanie zmiany nazwy waluty, w której jest zapisywana sprzedaż, lub jej skrótu oraz zaprogramowania tej zmiany z wyprzedzeniem poprzez określenie daty, godziny i minuty zmiany;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapisania daty, godziny i minuty rozpoczęcia prowadzenia sprzedaży w zmienionej walucie w pamięci fiskalnej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przeliczenia łącznej wartości sprzedaży brutto na inne waluty, przy czym wynik przeliczenia wraz z podaniem kursu i rozliczeniem należności jest przedstawiony na paragonie fiskalnym po logo fiskalnym z oznaczeniem zastosowanych walut, a przeliczenie odbywa się z dokładnością nie mniejszą niż 6 znaków po przecinku i wynik przeliczenia jest zaokrąglony do 2 znaków po przecinku;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sporządzania raportu opisów stałych stosowanych we wszystkich dokumentach drukowanych przez kasę, w którym należy również umieścić nazwę wersji programu pracy kasy i oznaczenie pamięci z programem pracy kasy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "umieszczania na wszystkich wydrukach, z wyjątkiem raportu fiskalnego okresowego, w tym miesięcznego, oraz raportu fiskalnego rozliczeniowego, kolejnego numeru wydruku, który jest numerem niefiskalnym i który nie może być zerowany i ustawiany w trakcie pracy kasy, oraz daty i czasu zakończenia wydruku;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zapewnienia sporządzania pełnych wydruków dokumentów i uniemożliwiania powtarzania druku, z wyjątkiem możliwości powtórzenia jednej linii druku podczas drukowania w sytuacjach awaryjnych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sporządzania raportów z wykonywanych wszystkich czynności związanych z programowaniem kasy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "sporządzania raportu z przypisania nazw towarów i usług do stawek podatku oraz zwolnienia od podatku;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zwiększania po każdej sprzedaży zakończonej wydrukiem paragonu fiskalnego zawartości rejestrów sprzedaży (totalizerów) o wartości sprzedaży w odpowiednich stawkach podatku oraz wartości sprzedaży zwolnionej od podatku;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "przechowywania danych o sprzedaży dobowej według poszczególnych stawek podatku oraz o sprzedaży zwolnionej od podatku, a także wykonywania wszystkich obliczeń, w tym wysokości podatku według wszystkich stawek podatku, związanych z dokumentami fiskalnymi;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "liczenia wartości sprzedaży i wysokości podatku na paragonach fiskalnych i w raportach fiskalnych dobowych (suma danych z paragonów za daną dobę) według zasady cen brutto (sumowanie danych brutto z paragonów według poszczególnych stawek podatku i sprzedaży zwolnionej od podatku);"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wystawienia raportu fiskalnego dobowego (bez wymuszania programowego tej funkcji), polegającego na zapisie rejestrów sprzedaży dobowej w pamięci fiskalnej, wyzerowaniu rejestrów oraz sporządzeniu na podstawie przesłanych do pamięci fiskalnej wartości sprzedaży dobowej i wystawieniu raportu fiskalnego dobowego jako jednej i niepodzielnej operacji;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "wystawienia raportu fiskalnego okresowego polegającego na odczycie danych z pamięci fiskalnej za dany okres i umieszczania ich na wydruku raportu fiskalnego okresowego zgodnym co do zawartości z raportami fiskalnymi dobowymi wystawionymi w okresie objętym tym raportem; ustalanie wartości danych w raporcie fiskalnym okresowym następuje przez sumowanie poszczególnych pozycji raportów fiskalnych dobowych; raport fiskalny okresowy nie wymaga sporządzenia kopii;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "umożliwiającą usunięcie blokady działania kasy związanej z błędami pamięci operacyjnej kasy jedynie przez funkcję programu dostępną po zdjęciu plomb i otwarciu obudowy kasy lub automatycznie przez wewnętrzny program diagnostyki błędów; zerowanie jest zapisywane w pamięci fiskalnej komunikatem o treści: „ZEROWANIE RAM” oraz zawiera dane określone w § 6 pkt 2 lit. f;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "umożliwiającą przejście pamięci fiskalnej w tryb tylko do odczytu w przypadkach jej zapełnienia, tryb ten ma zapewnić wystawianie raportów fiskalnych okresowych i raportu fiskalnego rozliczeniowego; w przypadku uszkodzenia pamięci fiskalnej lub wystąpienia w niej błędu weryfikacji – kasa ulega blokadzie;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "umożliwiającą zbiorcze zapisywanie w raporcie fiskalnym dobowym łącznej wartości wydrukowanych paragonów fiskalnych anulowanych oraz ich liczbę;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "weryfikacji wprowadzonych nazw towarów lub usług do bazy towarowej według zasady, że przez nazwę towaru lub usługi rozumie się ciąg znaków alfanumerycznych języka polskiego ze znakami kropki, przecinka i kresek ukośnych ograniczony do znaków dużych; ten sam towar lub usługa mogą wystąpić w bazie tylko raz;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "zapisu według stałego formatu cen jednostkowych i wartości sprzedaży (dwa miejsca po przecinku);"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wystąpienia w pamięci operacyjnej lub pamięci fiskalnej błędu weryfikacji danych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zapełnienia rejestrów pamięci fiskalnej lub pamięci operacyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "odłączenia pamięci fiskalnej od modułu fiskalnego w dowolnym momencie pracy kasy lub dołączenia innej pamięci fiskalnej pomimo wykonania zerowania pamięci operacyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "braku papieru do drukowania paragonów fiskalnych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "odłączenia drukarki kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "odłączenia wyświetlacza przeznaczonego dla nabywcy do odczytu danych o sprzedaży w kasach wyposażonych w to urządzenie;"
+                }
+              ],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "blokowania zapisu sprzedaży w przypadku stwierdzenia:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ewidencjonowanie zwrotu towarów lub usług,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dokonywanie sprzedaży lub korekt wartościowych i liczbowych paragonu fiskalnego powodujących w ich wyniku ujemną wartość sprzedaży dla dowolnej stawki podatku i sprzedaży zwolnionej od podatku,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dokonywanie korekt oraz anulowanie paragonu fiskalnego po jego zatwierdzeniu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "dokonywanie sprzedaży towarów lub usług, które nie są przypisane do określonych w kasie stawek podatku aktywnych lub do towarów i usług zwolnionych od podatku,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wykonywanie po dokonaniu sprzedaży, a przed wystawieniem raportu fiskalnego dobowego zmiany daty i czasu oraz stawek podatku,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wprowadzenie daty wcześniejszej niż ostatnia zapisana w pamięci fiskalnej oraz dokonywanie po dokonaniu sprzedaży, a przed wystawieniem raportu fiskalnego dobowego zmiany daty,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "zerowanie rejestrów dobowej sprzedaży przy użyciu innych procedur niż zdefiniowane w programie pracy kasy i związane z wystawieniem raportu fiskalnego dobowego lub zerowaniem pamięci operacyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "wystawianie dokumentów fiskalnych przed fiskalizacją,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "umieszczenie w pamięci operacyjnej programów nieuwzględnionych w schemacie blokowym działania kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "wystawianie dokumentów niezdefiniowanych w programie pracy kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "wystawianie w trybie fiskalnym paragonów i raportów fiskalnych lub dokumentów niefiskalnych o charakterze szkoleniowym,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "wystawianie paragonów fiskalnych przy błędnych stanach pamięci fiskalnej, operacyjnej lub modułu fiskalnego,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "zerowanie liczników raportów fiskalnych dobowych, zerowań pamięci operacyjnej oraz zmianę stawek podatku,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "wpisywanie numeru unikatowego wymienianej pamięci fiskalnej z klawiatury przez serwisanta w trakcie fiskalizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "usuwanie bazy towarowej lub pamięci algorytmu weryfikującego przypisanie stawek podatku oraz zwolnienia od podatku do nazw towarów lub usług przez użytkownika."
+                }
+              ],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "uniemożliwiającą następujące działania kasy:"
+            }
+          ],
+          "text": "Program pracy kasy posiada funkcję:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wymaganiu, o którym mowa w ust. 1 pkt 7, podlegają również zmiany w bazie towarowej obejmujące zmianę nazw towarów i usług i ich przypisania do stawek podatku, zwolnienia od podatku oraz dodawanie i usuwanie towarów i usług funkcją programowania z klawiatury. Zmiany te mogą być wykonywane wyłącznie przed dokonaniem pierwszej sprzedaży po uprzednim wystawieniu raportu fiskalnego dobowego, z wyłączeniem dodawania nowych towarów i usług. Raport z tych czynności zawiera dane przed zmianą i po dokonanej zmianie – dodawane i usuwane towary i usługi, nazwę towaru lub usługi i ich przypisanie do stawki podatku lub sprzedaży zwolnionej od podatku przed zmianą i po dokonanej zmianie. Wykonana liczba zmian jest ujęta w następnym raporcie fiskalnym dobowym i zaznaczona opisem w raporcie fiskalnym okresowym zawierającym ten raport.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kasa zapewnia, aby wartości wykazywane na paragonie fiskalnym i w raporcie fiskalnym dobowym były zaokrąglane do pełnych groszy, przy czym końcówki poniżej 0,5 grosza były pomijane, a końcówki 0,5 grosza i wyższe były zaokrąglane do 1 grosza.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do oznaczania skrótów nazw walut stosuje się oznaczenia skrótów nazw walut stosowane przez Narodowy Bank Polski.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5969ecaaa5b235d88eae77420136898c843d24dedb95bba87f28e23299f21287",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko lub nazwę podatnika, adres punktu sprzedaży, a dla sprzedaży prowadzonej w miejscach niestałych – adres siedziby lub miejsca zamieszkania podatnika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer identyfikacji podatkowej (NIP) podatnika;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer kolejny wydruku;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę oraz godzinę i minutę sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "oznaczenie „PARAGON FISKALNY”;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "nazwę towaru lub usługi pozwalającą na jednoznaczną ich identyfikację i ewentualnie opis towaru lub usługi stanowiący rozwinięcie tej nazwy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "cenę jednostkową towaru lub usługi;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "ilość i wartość sumaryczną sprzedaży danego towaru lub usługi z oznaczeniem literowym przypisanej stawki podatku;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wartość opustów, obniżek lub narzutów, o ile występują;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "wartość sprzedaży brutto i wysokość podatku według poszczególnych stawek podatku po uwzględnieniu opustów, obniżek lub narzutów;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "wartość sprzedaży zwolnionej od podatku z oznaczeniem literowym;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "łączną wysokość podatku;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "łączną wartość sprzedaży brutto;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "oznaczenie waluty, w której jest zapisywana sprzedaż, przynajmniej przy łącznej wartości sprzedaży brutto;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "kolejny numer paragonu fiskalnego;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "numer kasy i oznaczenie kasjera – przy więcej niż jednym stanowisku kasowym;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "numer identyfikacji podatkowej (NIP) nabywcy – na żądanie nabywcy;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "logo fiskalne i numer unikatowy."
+            }
+          ],
+          "text": "Kasa umożliwia wydruk paragonu fiskalnego zawierającego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kasa umożliwia wydruk danych zawartych na paragonie fiskalnym w kolejności określonej w ust. 1, z wyjątkiem danych o dacie oraz godzinie i minucie sprzedaży, a logo fiskalne i numer unikatowy są umieszczone centralnie w ostatniej linii paragonu fiskalnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wysokość znaków alfanumerycznych na paragonie fiskalnym nie może być mniejsza niż 2,50 mm, liczba znaków w linii nie może być mniejsza niż 17, a liczba znaków przeznaczonych na nazwę towaru lub usługi nie może być mniejsza niż 12.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Łączna wartość sprzedaży brutto na paragonach fiskalnych, o której mowa w ust. 1 pkt 13, jest wyróżniona czcionką wytłuszczoną o wysokości stanowiącej co najmniej 150% wysokości innych znaków, z tym że dla kas z drukarkami igłowymi dopuszczalne jest również zastosowanie czcionki wytłuszczonej o szerokości wynoszącej co najmniej 150% szerokości innych znaków.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Szerokość taśmy paragonowej nie może być mniejsza niż 28 mm.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Paragon fiskalny jest czytelny i zawiera wszystkie dane, o których mowa w ust. 1, pozwalające nabywcy na sprawdzenie prawidłowości dokonanej sprzedaży.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "19423b8ab519b5b2021199371e7bea882b45bea14ab6c15391f1e5a2cc5a0ccf",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko lub nazwę podatnika, adres punktu sprzedaży, a dla sprzedaży prowadzonej w miejscach niestałych – adres siedziby lub miejsca zamieszkania podatnika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer identyfikacji podatkowej (NIP) podatnika;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer kolejny wydruku;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę i czas wystawienia raportu fiskalnego dobowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "oznaczenie umieszczone centralnie „RAPORT FISKALNY DOBOWY”;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "oznaczenie daty i czasu rozpoczęcia i zakończenia sprzedaży objętej raportem fiskalnym dobowym;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kolejny numer raportu fiskalnego dobowego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "oznaczenia literowe od „A” do „G” wraz z przypisanymi stawkami podatku oraz zwolnieniem od podatku, przy czym literze „A” jest przypisana stawka podstawowa podatku, a literom od „B” do „G” są przypisane pozostałe stawki podatku oraz zwolnienie od podatku;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "osobno dla paragonów fiskalnych i faktur wartości sprzedaży netto według poszczególnych stawek podatku, wartości sprzedaży zwolnionej od podatku i wysokości podatku według poszczególnych stawek podatku;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "łączną wysokość podatku;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "łączną wartość sprzedaży brutto;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "liczbę awaryjnych zerowań pamięci operacyjnej wykonanych od czasu wystawienia ostatniego raportu fiskalnego dobowego oraz kolejne numery wykonanych awaryjnych zerowań pamięci operacyjnej, daty i czas ich wykonania oraz przy każdym z zerowań oznaczenie literą „Z” – zerowanie zewnętrzne lub literą „W” – zerowanie wewnętrzne oraz symbolem „*” w przypadku zapisu sprzedaży pomiędzy wystawieniem poprzedniego raportu fiskalnego dobowego lub wykonaniem awaryjnego zerowania pamięci operacyjnej a wykonaniem opisywanego zerowania;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "oznaczenie „WYKONANO ZMIANY W BAZIE TOWAROWEJ” oraz łączną liczbę zmian w bazie towarowej obejmujących dodanie towaru lub usługi, usunięcie towaru lub usługi oraz zmianę nazwy towaru lub usługi i przypisania do towaru lub usługi stawki podatku lub zwolnienia od podatku;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "łączną liczbę paragonów fiskalnych anulowanych;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "wartość paragonów fiskalnych anulowanych;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "łączną liczbę paragonów fiskalnych;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "łączną liczbę faktur;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "łączną liczbę pozycji sumowaną od pkt 5 do pkt 17;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "oznaczenie „WALUTA EWIDENCYJNA” i symbol waluty ewidencyjnej;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "sumy narastająco z raportu na raport wysokości podatku według stawek podatku z uwzględnieniem zerowania tych kwot i naliczania ponownie po zmianie waluty ewidencyjnej oraz łączną, narastającą wartość sprzedaży brutto;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "w przypadku kas z funkcją rozliczania recept refundowanych – oznaczenie „ILOŚĆ WYCEN” oraz liczbę wycen wykonanych od ostatniego raportu fiskalnego dobowego;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "w przypadku kas z funkcją rozliczania recept refundowanych – oznaczenie „OPŁATA” oraz łączną wartość brutto zapisanej sprzedaży pomniejszoną o zniżki i refundacje;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "numer kasy, w przypadku gdy jest więcej niż jedno stanowisko kasowe;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "oznaczenie kasjera;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "umieszczony centralnie numer kontrolny wyznaczony na podstawie zawartości tekstowej raportu fiskalnego dobowego;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "umieszczone centralnie logo fiskalne i numer unikatowy;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "umieszczony centralnie skrót kryptograficzny, o którym mowa w § 20 pkt 3."
+            }
+          ],
+          "text": "Kasa umożliwia wydruk raportu fiskalnego dobowego zawierającego co najmniej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kasa umożliwia wydruk danych zawartych w raporcie fiskalnym dobowym w kolejności określonej w ust. 1, z wyjątkiem danych, o których mowa w ust. 1 pkt 4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "daabe1884cab89d202cc89046bf7209ac0071adecebb7f6e1af3dc28524bf363",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na fakturze musi być umieszczony numer kontrolny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokonanie wydruku faktury jest zapisywane w pamięci fiskalnej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": "Kasa posiadająca funkcję drukowania faktur musi spełniać dodatkowo następujące warunki:"
+    },
+    {
+      "content_hash": "d8822e8fd6b0e6878f91e05215125877d1c38211de4d29b638120d567aea14f0",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": "Numer kontrolny na dokumencie fiskalnym musi być umieszczony trwale centralnie w linii bezpośrednio poprzedzającej logo fiskalne."
+    },
+    {
+      "content_hash": "d0e52bcf391702f2d08ad69e7cb2a518ef3a3fe30ac8ca925173af843864d6ec",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku gdy ze szczególnymi formami sprzedaży, sprzedaży określonych towarów, świadczeniem określonych usług lub potrzebą współpracy kasy z innymi urządzeniami niezbędnymi do stosowania w danej dziedzinie sprzedaży jest związana konieczność wprowadzenia szczególnych dostosowań o charakterze konstrukcyjnym, funkcjonalnym lub programowym, kasa o zastosowaniu specjalnym odpowiada kryteriom i warunkom technicznym równoważnym dla tej dziedziny zastosowań z określonymi w § 5, § 6, § 9, § 10, § 11 i § 16, a potwierdzenie potwierdza ich spełnienie dla określonego rodzaju zastosowań.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W kasach umieszczanych w urządzeniach do automatycznej sprzedaży towarów i usług nie ma obowiązku wydruku paragonu fiskalnego i paragonu fiskalnego anulowanego, pod warunkiem zapisu na informatycznym nośniku danych paragonu fiskalnego i paragonu fiskalnego anulowanego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kasy umieszczane w urządzeniach do automatycznej sprzedaży towarów i usług mogą nie wyświetlać danych o wartości sprzedaży, pod warunkiem że dane te są zawarte na towarze lub wskazuje je urządzenie do automatycznej sprzedaży towarów i usług.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Kasy rozliczające więcej niż jedną transakcję równocześnie, w szczególności kasy stosowane w restauracjach, zamykają wszystkie rozpoczęte w ciągu danej doby transakcje przed wystawieniem raportu fiskalnego dobowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Kasy przeznaczone do prowadzenia ewidencji sprzedaży przy świadczeniu usług w zakresie transportu pasażerskiego mogą posiadać jeden wyświetlacz dla użytkownika i nabywcy oraz posiadają funkcję rejestracji i naliczania dopłat do przewozów w podziale na poszczególne kategorie ulg ustawowych, a także funkcję sporządzania dobowych i miesięcznych raportów dopłat do biletów ulgowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Kasy, o których mowa w ust. 5, zasilane z instalacji pojazdu samochodowego spełniają wymagania, o których mowa w § 17 ust. 2 pkt 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "495ecc60aacbec1ac34ff2b35b9f1f55a1da938c31bea13e4ab39dd746a586e1",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko lub nazwę podatnika, adres punktu sprzedaży, a dla sprzedaży prowadzonej w miejscach niestałych – adres siedziby lub miejsca zamieszkania podatnika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer identyfikacji podatkowej (NIP) podatnika;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer kolejny wydruku;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę oraz godzinę i minutę sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "oznaczenie „PARAGON FISKALNY”;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "oznaczenie „BILET” lub „OPŁATA DODATKOWA”;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rodzaj biletu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "tytuł ulgi w przypadku biletu ulgowego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "numer kursu;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "nazwę przystanku początkowego i końcowego lub zakres ważności, lub okres ważności biletu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "cenę jednostkową usługi;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wartość ulgi w przypadku biletu ulgowego;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "liczbę i wartość sumaryczną sprzedaży danej usługi z oznaczeniem literowym przypisanej stawki podatku;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "wartość opustów, obniżek lub narzutów, o ile występują;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "wartość sprzedaży brutto i wysokość podatku według poszczególnych stawek podatku z oznaczeniem literowym, po uwzględnieniu opustów, obniżek lub narzutów;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "wartość sprzedaży zwolnionej od podatku z oznaczeniem literowym;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "łączną wysokość podatku;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "łączną wartość sprzedaży brutto;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "oznaczenie waluty, w której jest zapisywana sprzedaż, przynajmniej przy łącznej wartości sprzedaży brutto;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "kolejny numer paragonu fiskalnego;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "imię i nazwisko posiadacza biletu w przypadku biletów okresowych imiennych;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "umieszczone centralnie logo fiskalne i numer unikatowy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": "Kasa, o której mowa w § 15 ust. 5, umożliwia wydruk paragonu fiskalnego zawierającego co najmniej:"
+    },
+    {
+      "content_hash": "6411126fe4d862c6d635a7b49a9f4d6122ee3625c97b9314381ae07aed4dbcac",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jest połączona z taksometrem w sposób nierozłączny lub przez system złącza zabezpieczonego przed ingerencją użytkownika kasy lub osób trzecich, zapewniający przesyłanie danych rejestrowanych przez taksometr do kasy, a odłączenie lub uszkodzenie kasy uniemożliwiające jej działanie powoduje blokadę działania taksometru najpóźniej po wykonaniu operacji kończących kurs;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "posiada zabezpieczenie dostępu do wnętrza kasy uwzględniające określone odrębnymi przepisami wymagania w zakresie nakładania cech zabezpieczających taksometrów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w przypadku kas wyposażonych we wspólną z taksometrem płytę główną – posiada rozwiązania konstrukcyjne umożliwiające wykonanie fiskalizacji bez naruszenia cech zabezpieczających taksometru."
+            }
+          ],
+          "text": "Kasa współpracująca z taksometrem przeznaczona do prowadzenia ewidencji sprzedaży przy świadczeniu usług przewozu osób oraz ich bagażu podręcznego taksówkami, poza kryteriami określonymi w § 5, odpowiada także następującym kryteriom:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "funkcje wyświetlaczy wartości usługi zaewidencjonowanej przez kasę, o których mowa w § 5 ust. 1 pkt 1 lit. c, może pełnić wyświetlacz zespołu opłat lub zespołu dopłat taksometru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "funkcję zasilania, o którym mowa w § 5 ust. 1 pkt 8, pełni zasilanie z instalacji pojazdu samochodowego oraz wewnętrzne zasilanie akumulatorowo-bateryjne, które zapewnia wydrukowanie co najmniej 20 paragonów fiskalnych, każdy o zawartości 20 wierszy druku, w okresie 8 godzin od zaniku zasilania z instalacji pojazdu samochodowego."
+            }
+          ],
+          "text": "W przypadku kasy, o której mowa w ust. 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Producent umieszcza w książce kasy, o której mowa w ust. 1, zapis o typie taksometru współpracującego z daną kasą.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "66263a8cf30a7a85fabf75a8db8aa45a6a7001c848590d7bf3b656de582a99f3",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "posiada funkcję umożliwiającą anulowanie paragonu fiskalnego dla rozliczenia kursu, który rozpoczął się postojem nie dłuższym niż 20 minut i zakończył przejechaniem odcinka drogi nie dłuższego niż 500 m albo tylko samym postojem, nie dłuższym niż 20 minut;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku kasy posiadającej funkcję stosowania opustu procentowego (rabat) lub funkcję stosowania cen umownych indywidualnie negocjowanych wykorzystanie tych funkcji łącznie z określeniem wysokości opustu procentowego (rabat) lub ceny jest możliwe wyłącznie w okresie dostępności funkcji umożliwiającej anulowanie paragonu fiskalnego, w trakcie realizowanego kursu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "podczas korzystania z funkcji stosowania opustu procentowego (rabat) w trakcie realizacji kursu na wyświetlaczu kasy lub zespole opłat lub dopłat taksometru jest dodatkowo wyświetlany wyraz „rabat”, natomiast należność uwzględniająca zastosowany opust procentowy (rabat) jest pokazana na wyświetlaczu najpóźniej po przejściu taksometru w położenie „KASA”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w przypadku przerwania kursu z powodu zaniku zasilania taksometru lub przerwania pomiaru przez taksometr w czasie powyżej 10 sekund – kasa dokonuje wydruku paragonu fiskalnego za wykonaną do tego zdarzenia usługę;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "posiada funkcję przekazania do taksometru, po wydrukowaniu paragonu fiskalnego, informacji pozwalającej na przestawienie taksometru w stan umożliwiający realizację następnego kursu."
+            }
+          ],
+          "text": "Kasa współpracująca z taksometrem przeznaczona do prowadzenia ewidencji sprzedaży przy świadczeniu usług przewozu osób oraz ich bagażu podręcznego taksówkami odpowiada również następującym warunkom technicznym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zaprogramowanie działania kasy umożliwiające korzystanie z funkcji stosowania opustu procentowego (rabat) i funkcji stosowania cen umownych indywidualnie negocjowanych następuje na wniosek użytkownika kasy w punkcie serwisu kas i jest połączone z dokonaniem odpowiedniego wpisu w książce kasy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "eb5145eada7c97d68c2a1dd5ef8250e81e2672056d892a99a01a60e5b7ae2787",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko lub nazwę podatnika oraz adres zamieszkania lub siedziby podatnika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer identyfikacji podatkowej (NIP) podatnika;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer kolejny wydruku;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numer rejestracyjny i numer boczny taksówki;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "datę wykonania usługi, z określeniem w godzinach i minutach czasu rozpoczęcia i zakończenia kursu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "oznaczenie „PARAGON FISKALNY”;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "długość przejechanej drogi w czasie kursu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "jednostkowe opłaty taryfowe wykorzystywane do wyceny kursu łącznie z opłatą za impuls;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "liczbę impulsów i wartość usługi odnoszące się do poszczególnych taryf;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "wartość poszczególnych innych opłat taryfowych;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "wartość opustów, obniżek lub narzutów, o ile występują;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wartość sprzedaży brutto i wysokości podatku według poszczególnych stawek podatku z oznaczeniem literowym po uwzględnieniu opustów, obniżek lub narzutów;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "wartość sprzedaży zwolnionej od podatku z oznaczeniem literowym;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "łączną wysokość podatku;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "łączną wartość sprzedaży brutto;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "oznaczenie waluty, w której jest zapisywana sprzedaż, przynajmniej przy łącznej wartości sprzedaży brutto;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "kolejny numer paragonu fiskalnego;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "numer identyfikacji podatkowej (NIP) nabywcy – na żądanie nabywcy;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "umieszczone centralnie logo fiskalne i numer unikatowy."
+            }
+          ],
+          "text": "Kasa, o której mowa w § 18, umożliwia wydruk paragonu fiskalnego zawierającego co najmniej:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku taksometrów, które były poddane ocenie zgodności przed wprowadzeniem do obrotu lub użytkowania zgodnie z odrębnymi przepisami, układ i rodzaj danych uwidocznionych na paragonie fiskalnym, o których mowa w ust. 1 pkt 8–10, może być odpowiednio zmieniony w zależności od rozwiązań zastosowanych przy przekazie przez dany typ taksometru informacji o parametrach taryfy lub taryf oraz długości przebytej drogi lub innych jednostek naturalnych zastosowanych do pomiaru usługi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "cenę uzgodnioną do zapłaty i wysokość podatku podlegające zapisowi w pamięci fiskalnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "imię i nazwisko lub nazwę albo nazwę skróconą nabywcy usługi oraz jego adres;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "miejsce rozpoczęcia i zakończenia kursu, z tym że w przypadku gdy kurs skończył się w miejscu jego rozpoczęcia, należy podać nazwę głównych miejscowości objętych trasą kursu."
+            }
+          ],
+          "text": "W przypadku kasy wyposażonej również w funkcję związaną ze stosowaniem cen umownych indywidualnie negocjowanych paragon fiskalny oprócz danych wymienionych w ust. 1, związanych z wyceną kursu według wskazań taksometru, zawiera także:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5b621a062f6b06cc529756b5ce9ad433f1d703b3be0ee8873aa9594e3a4a4d6c",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przesyłanie danych pomiędzy kasą a umieszczonym poza obudową kasy systemem wykonywania kopii na informatycznych nośnikach danych następuje w postaci zaszyfrowanej i z autoryzacją danych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "poprawność działania systemu elektronicznego zapisu kopii na informatycznych nośnikach danych nadzoruje w sposób bezpośredni program, który umożliwia poprawne przesyłanie danych do systemu elektronicznego zapisu kopii i usuwanie danych zawartych w pamięci podręcznej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "po wystawieniu raportu fiskalnego dobowego oraz zapisaniu go w pamięci fiskalnej i pamięci podręcznej program wyznacza funkcję skrótu kryptograficznego realizowaną niesymetrycznym algorytmem zgodnym z normą PN-ISO/IEC 10118-3:1999, z całości zapisów tekstowych zawartych w pamięci podręcznej łącznie z raportem fiskalnym dobowym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "skrót, o którym mowa w pkt 3, jest zapisywany w rekordzie ostatniego raportu fiskalnego dobowego w pamięci fiskalnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "bezpośrednio po wystawieniu raportu fiskalnego dobowego program wywołuje przesłanie wszystkich danych z pamięci podręcznej na informatyczny nośnik danych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "w rekordach raportu fiskalnego dobowego zapisywanych w pamięci fiskalnej należy umieszczać dodatkowe informacje, o których mowa w pkt 12 i 17; pozytywny wynik porównywania wyznaczonego skrótu zapisanego w rejestrze raportu fiskalnego dobowego z odpowiednimi danymi określonymi na informatycznych nośnikach danych umożliwia usunięcie zawartości pamięci podręcznej, przy czym skrót ten opatrzony specjalnym kluczem zostaje przesłany do dopisania na informatycznym nośniku danych w rejestrze odpowiedniego raportu fiskalnego dobowego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "dane zapisywane w pamięci fiskalnej przez program są dostępne do odczytu tylko przez ten program;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "dane zawarte w rekordach, o których mowa w pkt 6, są użyte przez program do porównania z danymi dosłanymi do kasy przez zewnętrzne programy współpracujące, o których mowa w pkt 19 lit. b;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "każdy informatyczny nośnik danych jest zaopatrzony w zapisaną programem etykietę, która zawiera co najmniej bieżący numer nośnika, zakres czasowy zawartych w nim dokumentów oraz numer unikatowy kasy, której kopie dokumentów są na nim zapisane;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "na jednym informatycznym nośniku danych mogą być zapisane kopie dokumentów z jednej kasy;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "jeżeli jest to możliwe do przeprowadzenia, wystawienie pierwszego raportu fiskalnego dobowego związanego z fiskalizacją rozpoczyna zapisy na informatycznym nośniku danych;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "proces dopisywania kolejnych kopii dokumentów na informatycznych nośnikach danych wymaga każdorazowo sprawdzenia jego oryginalnej zawartości danych od początku zainicjowania informatycznego nośnika danych każdorazowo poprzez porównanie z odpowiednimi danymi zawartymi w pamięci fiskalnej; czynność ta jest wykonana przed dopisaniem następnych danych, a wynik ponownie wykonanego sprawdzenia całego informatycznego nośnika danych jest dopisany w ewidencji raportu fiskalnego dobowego zawartego w pamięci fiskalnej;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "z zapisanych danych na informatycznym nośniku danych związanych z ostatnim przesłaniem z kasy należy wyznaczyć funkcję skrótu realizowaną tym samym algorytmem, który został zaimplementowany w kasie; skrót ten należy odesłać do kasy dla porównania przez program w kasie z odpowiednimi zapisami w kasie i po tych operacjach przesłać go z powrotem ze specjalnym kluczem celem zapisania na informatycznym nośniku danych;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "przed dopisaniem kopii dokumentów od ostatniego raportu fiskalnego dobowego na informatyczny nośnik danych program dokonuje oszacowania wolnego miejsca na zapis danych zaistniałych od ostatniego raportu fiskalnego dobowego; jeżeli miejsca jest wystarczająco dużo, można przystąpić do dokonania zapisu, jeżeli nie, informatyczny nośnik danych jest zamknięty całkowicie;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "etykieta całkowicie zamkniętego informatycznego nośnika danych jest zapisywana w pamięci fiskalnej w rekordzie ostatnio zapisanego raportu fiskalnego dobowego i z tym raportem jest drukowana w odpowiednich raportach fiskalnych okresowych;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "całkowite zamykanie informatycznego nośnika danych z zapisanymi kopiami dokumentów jest realizowane przez program, który również zapewnia przedstawianie historii zapisanych dokumentów z danej kasy, z tym że historia ta jest przedstawiana przez zapisywanie danych z poprzednich zamkniętych informatycznych nośników danych, takich jak: numer unikatowy, zakres numerów raportów fiskalnych dobowych i okresy, w których zostały one zaewidencjonowane, wartość sprzedaży w tych okresach oraz etykiety informatycznych nośników danych, na których dane te się znajdowały, aby móc na podstawie tej informacji ustalić, w którym informatycznym nośniku danych są określone dane;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "dla całkowicie zamkniętego informatycznego nośnika danych archiwizującego kopie dokumentów należy wyznaczyć funkcję skrótu niesymetrycznym algorytmem kryptograficznym zgodnym z normą PN-ISO/IEC 10118-3:1999, z zapisu obejmującego wszystkie raporty fiskalne dobowe; skrót ten zostaje dopisany do rekordu ostatniego raportu fiskalnego dobowego zawartego w pamięci fiskalnej i odesłany z powrotem ze specjalnym kluczem z kasy celem zapisania w archiwizowanej kopii;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "niezależnie od wymagań wymienionych w pkt 1–17 algorytmy związane z zapisaniem kopii dokumentów na informatycznych nośnikach danych rozwiązują w sposób jednoznaczny kwestie dotyczące zabezpieczeń przed utratą danych w ramach wszystkich sytuacji konfliktowych i awaryjnych, jakie mogą się pojawić w związku z działaniem programu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "odczytywanie kopii dokumentów i ich drukowanie w systemach, w których są zapisywane, lub z użyciem programu archiwizującego; niezależnie od tego jest również zapewniona możliwość wykonania wydruku przez kasę lub dowolną kasę tego samego typu, z której pochodziły zapisywane kopie, z wyjątkiem przypadków, o których mowa w § 21,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykonywanie czynności sprawdzających zapisanych kopii dokumentów na informatycznych nośnikach danych, w szczególności związanych z zastosowanymi zabezpieczeniami, z udziałem kasy, z której były prowadzone zapisy, lub dowolnej kasy tego samego typu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "realizację funkcji sortujących umożliwiających co najmniej na podstawie określonych zapisów kopii dokumentów, w tym raportów fiskalnych dobowych, wystawianie raportów fiskalnych okresowych za okres żądany przez kontrolującego, wyszukiwanie sprzedaży według zadanych parametrów, takich jak: data, występowanie sprzedaży w zadanym zakresie dat, wyszukiwanie wskazanych stawek podatku przy sprzedażach, wyszukiwanie określonych nazw towarów; program ten również zapewnia wykrywanie zmian już uprzednio zapisanych kopii dokumentów oraz wskazywanie etykiet informatycznych nośników danych, które w historii zapisywania kopii dokumentów zawierają żądane dane; w programie nie są dostępne dla użytkownika kasy żadne procedury edytowania tekstu."
+                }
+              ],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "specjalna część programu również zapewnia na całkowicie zamkniętym informatycznym nośniku danych:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": "Program pracy kasy odpowiada następującym warunkom technicznym:"
+    },
+    {
+      "content_hash": "34be250cc53c16e784ec03e92d86354cffe5469d7e321381e129cb6d3043f314",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "producent będzie wprowadzał do obrotu kasy wraz z oprogramowaniem zainstalowanym na urządzeniach zewnętrznych służących do zapisu kopii dokumentów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w książce kasy producent określi rodzaje urządzeń, które przy wykorzystaniu oprogramowania wymienionego w pkt 1 mogą współpracować z kasą przy zapisie kopii dokumentów, lub określi szczegółowe parametry techniczne, które spełniają te urządzenia oraz informatyczne nośniki danych, na których będą zapisywane kopie dokumentów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Szczegółowe kryteria i warunki techniczne, którym muszą odpowiadać kasy"
+      ],
+      "text": "Program pracy kasy może nie zawierać niektórych elementów odpowiedzialnych za elektroniczny zapis kopii, związanych z realizacją warunków technicznych określonych w § 20 pkt 11–19, jeżeli:"
+    },
+    {
+      "content_hash": "447bb0cc799a87e846e2c7e2ff4f9c32573591a6a17d09f5c1c8dae2e4295e42",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pamięć fiskalna oznaczana jest numerem unikatowym wprowadzonym do niej wyłącznie podczas procesu produkcyjnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Numer unikatowy składa się z trzyliterowego prefiksu oraz ciągu 10 cyfr, z których pierwsze dwie oznaczają rok kalendarzowy, w którym przydzielane są numery unikatowe, dwie kolejne oznaczają kolejny numer wydanego dla danego typu kasy potwierdzenia, a po nich następuje sześć kolejnych cyfr od 0 do 9.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Numery unikatowe są przydzielane wyłącznie dla kas posiadających ważne potwierdzenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określenie typu kasy, którego wniosek dotyczy, oraz określenie celu wykorzystania wnioskowanych numerów unikatowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer i datę potwierdzenia o spełnieniu przez kasę funkcji, kryteriów i warunków technicznych, którym muszą odpowiadać kasy, wydanego dla kasy objętej wnioskiem;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "określenie liczby numerów unikatowych, które są przydzielane;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wskazanie ostatnio nadanego prefiksu dla danego typu kasy, w przypadku kolejnego wniosku o przydzielenie numerów unikatowych dla tego typu kasy."
+            }
+          ],
+          "text": "Przydzielenie numerów unikatowych dla danego typu kasy następuje na podstawie wniosku producenta, zawierającego:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób oznaczania pamięci fiskalnej kas numerami unikatowymi i warunki ich przydzielania oraz dokumenty, które powinny być dołączone do kasy przy wprowadzaniu jej do obrotu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e3b7e9875eee973c2d617b29a08a3e2786d9e6332357c5f879095669ffa3bda3",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "instrukcję obsługi kasy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "książkę kasy, której wzór określa załącznik nr 2 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kartę kasy, której wzór określa załącznik nr 3 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "deklarację, o której mowa w art. 111 ust. 6g pkt 2 ustawy, której wzór określa załącznik nr 4 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "program do odczytu pamięci fiskalnej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "program archiwizujący."
+            }
+          ],
+          "text": "Do każdej kasy wprowadzanej do obrotu producent dołącza:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Instrukcja obsługi kasy zawiera co najmniej informacje dotyczące obsługi kasy, procedur jej programowania, opis kodów błędów obsługiwanych przez kasę, w szczególności opis kodów błędów oznaczających niemożność odczytu pamięci fiskalnej, warunków znamionowych użytkowania, warunków przechowywania oraz określenia typu materiałów używanych do sporządzania wydruków i sposobu przechowywania wydruków dla zapewnienia ich czytelności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Sposób oznaczania pamięci fiskalnej kas numerami unikatowymi i warunki ich przydzielania oraz dokumenty, które powinny być dołączone do kasy przy wprowadzaniu jej do obrotu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "843663d20ca651de744cee552b17b544980d4475b6a234e9ede3f87a95b94b8c",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko lub nazwę wnioskodawcy oraz adres jego miejsca zamieszkania lub siedziby;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę i adres producenta zagranicznego kasy oraz odpis z rejestru lub ewidencji prowadzonych w państwie, w którym znajduje się jego siedziba, uzyskany nie wcześniej niż 3 miesiące przed dniem złożenia wniosku i upoważnienie producenta zagranicznego kasy dla producenta do wprowadzania jej do obrotu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "adres do korespondencji, jeżeli jest inny niż adres, o którym mowa w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dane identyfikujące kasę, w tym nazwę, typ i model kasy, o ile są stosowane;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "podpis osoby lub osób reprezentujących wnioskodawcę."
+            }
+          ],
+          "text": "W celu otrzymania potwierdzenia producent składa wniosek zawierający:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku kas współpracujących z taksometrami przeznaczonych do prowadzenia ewidencji sprzedaży przy świadczeniu usług przewozu osób oraz ich bagażu podręcznego taksówkami, wraz z wnioskiem, o którym mowa w ust. 1, składany jest wniosek o wykonanie przez Główny Urząd Miar ekspertyzy w zakresie możliwości współpracy taksometru z kasą, której dotyczy wniosek.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wniosek o wydanie potwierdzenia o spełnieniu przez kasy funkcji, kryteriów i warunków technicznych, którym odpowiadają kasy, oraz okres, na który jest wydawane potwierdzenie"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c9590a9750a39b515359710be2bfffd368c8e976f9eecfc6b51f97ca859cf417",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "co najmniej dwa egzemplarze kasy, przy czym jeden stanowiący kasę wzorcową pozostaje w Głównym Urzędzie Miar do czasu upływu ważności potwierdzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pamięć fiskalną zabezpieczoną w sposób, o którym mowa w § 5 ust. 1 pkt 2;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "jedną zawierającą 32 wolne rekordy przeznaczone do zapisu raportów fiskalnych dobowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "jedną zawierającą zapisy dotyczące 195 zerowań pamięci operacyjnej, o numerze unikatowym takim samym jak pamięci fiskalne, o których mowa w lit. e,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "jedną zawierającą zapisy dotyczące 25 zmian stawek podatku, o numerze unikatowym takim samym jak pamięci fiskalne, o których mowa w lit. e,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "trzy czyste, w tym dwie z takimi samymi numerami unikatowymi i jedną z innym numerem unikatowym,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "cztery o takim samym testowym numerze unikatowym i trzy o innym testowym numerze unikatowym zawierające 10 takich samych raportów fiskalnych dobowych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "sparowane z pamięciami fiskalnymi, o których mowa w lit. a–e, nośniki kopii elektronicznych;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dodatkowe pamięci fiskalne, w tym:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "program do odczytu pamięci fiskalnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "program umożliwiający programowanie bazy towarowej z komputera zewnętrznego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "opis konstrukcji, schematy ideowe i montażowe kasy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "schemat blokowy budowy kasy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "mapę pamięci fiskalnej;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "program pracy kasy w wersji źródłowej;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "program archiwizujący na nośniku danych tego samego typu, na którym będzie udostępniony podatnikowi, wraz z dokumentami potwierdzającymi jego autoryzację;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "wykaz elementów elektronicznych kasy wraz z opisem ich przeznaczenia, w tym podzespołów realizujących funkcje pamięci operacyjnej, pamięci podręcznej, pamięci fiskalnej, zegara czasu rzeczywistego oraz zastosowanych w budowie kasy mikrokontrolerów;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "zdjęcie kasy w formacie A4;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "opcje konstrukcyjne kasy;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "instrukcje obsługi i programowania;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "instrukcję serwisową;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "protokoły komunikacyjne wszystkich interfejsów zewnętrznych kasy i interfejsów wewnętrznych pomiędzy modułem fiskalnym a pamięcią fiskalną, wyświetlaczami, drukarkami, klawiaturą i systemem zapisywania kopii elektronicznych, a także schematy przewodów połączeniowych;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "wykaz wszystkich części składowych kasy lub systemu kasowego oraz schemat systemu;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "szczegółowy opis sposobu zabezpieczeń pamięci programu pracy kasy i pamięci fiskalnej, wraz z niezbędnymi algorytmami, schematami i kodami oprogramowania dodatkowego w formie umożliwiającej weryfikację wymagań dotyczących niezmienności danych w tych pamięciach;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "wykaz urządzeń dodatkowych, z którymi kasa może współdziałać;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "wypełnioną kartę kasy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "typie taksometru współpracującego z kasą,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "rodzajach urządzeń, które przy wykorzystaniu oprogramowania, o którym mowa w § 21 pkt 1, mogą współpracować z kasą przy zapisie kopii, lub szczegółowych parametrach technicznych, które mają spełniać te urządzenia oraz informatyczne nośniki danych, na których będą zapisywane kopie dokumentów fiskalnych;"
+                }
+              ],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "wzór książki kasy przeznaczonej dla danego typu kasy, w której zamieszcza się stałe zapisy o:"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "wykaz wszystkich sytuacji awaryjnych kasy i sposoby ich usuwania: automatycznie, przez serwisanta kas, przez użytkownika kasy i nieusuwalne, oraz sposoby zabezpieczenia podzespołów kasy przed dostępem osób nieuprawnionych;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "oświadczenie wnioskodawcy, że każda kasa wprowadzana do obrotu będzie identyczna technicznie, funkcjonalnie i programowo z kasą wzorcową poddaną badaniom, która otrzymała potwierdzenie i spełnia wymogi określone rozporządzeniem, oraz oświadczenie o rodzaju pamięci zastosowanych do pamięci fiskalnej kasy oraz zapisu programu pracy kasy;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "wzory wszystkich dokumentów drukowanych przez kasę z opisem sposobu wywołania ich drukowania;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "opis technologii zapisywania numeru unikatowego i umieszczenia pamięci fiskalnej w gnieździe podczas produkcji kasy oraz technologię wymiany modułu fiskalnego i pamięci fiskalnej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wykaz taksometrów współpracujących z kasą,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "oświadczenie wnioskodawcy o poprawnej współpracy kasy z taksometrem w warunkach znamionowych użytkowania taksometrów, w tym również deklarowanych przez producenta, dla każdego taksometru wymienionego w wykazie, o którym mowa w lit. a,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "kopię decyzji zatwierdzenia typu taksometru lub kopię certyfikatu badania typu UE albo certyfikatu projektu UE dla każdego taksometru wymienionego w wykazie, o którym mowa w lit. a;"
+                }
+              ],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "w przypadku kas współpracujących z taksometrami przeznaczonych do prowadzenia ewidencji sprzedaży przy świadczeniu usług przewozu osób oraz ich bagażu podręcznego taksówkami:"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "schemat blokowy programu pracy kasy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "fiskalizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zapisu i odczytu danych w pamięci fiskalnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zapisywania kopii danych na informatycznych nośnikach danych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "przesyłania danych przez zewnętrzne protokoły komunikacyjne kasy (parser instrukcji),"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wykrywania, sygnalizacji i obsługi dopełniania się wewnętrznych pamięci kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "przesyłania danych do sterowników wyświetlaczy i drukarki kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "definicji opisów umieszczanych na wydrukach,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "procedury obsługi błędów, w szczególności związanych z weryfikacją poprawności danych w pamięci fiskalnej, pamięci podręcznej i pamięci operacyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "zabezpieczeń programowych modułów pamięci fiskalnej oraz pamięci programu pracy kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "innych elementów niezbędnych do oceny spełnienia warunków, które mają spełniać kasy;"
+                }
+              ],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "algorytmy i udokumentowane kody źródłowe programów pracy kasy odpowiedzialne za realizację funkcji i bezpieczeństwo danych zapisywanych w kasie w zakresie:"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "sumy kontrolne programów kasy;"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "informację o wystawieniu dla kasy deklaracji zgodności lub oznakowaniu CE, określonych w odrębnych przepisach."
+            }
+          ],
+          "text": "Do wniosku dołącza się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do wniosku dołącza się opisy działania wszystkich urządzeń dołączonych do kasy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wniosek o wydanie potwierdzenia o spełnieniu przez kasy funkcji, kryteriów i warunków technicznych, którym odpowiadają kasy, oraz okres, na który jest wydawane potwierdzenie"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "dac0b41ff551fdcacfc2e0b17a43b9089859ac547a3c8fccecf7b68498208af4",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu wykonania badań kasy producent udostępnia wszystkie urządzenia przeznaczone do współpracy z kasą.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku kas współpracujących z taksometrem przeznaczonych do prowadzenia ewidencji sprzedaży przy świadczeniu usług przewozu osób oraz ich bagażu podręcznego taksówkami do wniosku dołącza się lub dostarcza na badania kasy egzemplarz taksometru współpracującego z kasą oraz urządzenie umożliwiające symulację pracy taksometru.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wniosek o wydanie potwierdzenia o spełnieniu przez kasy funkcji, kryteriów i warunków technicznych, którym odpowiadają kasy, oraz okres, na który jest wydawane potwierdzenie"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "dfe720f922bcdc23e577ad648d48545e39c0743553a5c951ef11140f50a6e6e7",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wniosek o wydanie potwierdzenia o spełnieniu przez kasy funkcji, kryteriów i warunków technicznych, którym odpowiadają kasy, oraz okres, na który jest wydawane potwierdzenie"
+      ],
+      "text": "Wniosek oraz dołączone do niego dokumenty są sporządzane w języku polskim albo są dołączane ich tłumaczenia na język polski, sporządzone przez tłumacza przysięgłego."
+    },
+    {
+      "content_hash": "28894626e5ea7c090787e74b7eefba4ccd979cdd9e2665619aef05a20f2c49c6",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wniosek o wydanie potwierdzenia o spełnieniu przez kasy funkcji, kryteriów i warunków technicznych, którym odpowiadają kasy, oraz okres, na który jest wydawane potwierdzenie"
+      ],
+      "text": "Potwierdzenie wydaje się na okres, o którym mowa w art. 145a ust. 7 pkt 1 ustawy."
+    },
+    {
+      "content_hash": "5982eea8ebb239296947d00ab2f75bbf5981506099dd7a9a965979c0ab67ee01",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wniosek o wydanie potwierdzenia o spełnieniu przez kasy funkcji, kryteriów i warunków technicznych, którym odpowiadają kasy, oraz okres, na który jest wydawane potwierdzenie"
+      ],
+      "text": "Po uzyskaniu potwierdzenia wszelkie zmiany funkcjonalne, konstrukcyjne oraz programowe w kasie, przed ich wprowadzeniem, wymagają każdorazowo ponownego złożenia wniosku wraz z wymaganymi dokumentami i urządzeniami, uzyskania pozytywnego wyniku z wszystkich przeprowadzonych badań kasy oraz uzyskania potwierdzenia."
+    },
+    {
+      "content_hash": "ffa940fc191e8353ffeb8098f40f7bfd8483e53da5da12c009745cf8441a25ea",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zgodności wniosku, o którym mowa w § 24 ust. 1, z egzemplarzem kasy wzorcowej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "budowy kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "sposobu zabezpieczeń kasy przed dostępem i możliwością ingerencji w jej konstrukcję,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "kompletności konstrukcji kasy, montażu wymaganych podzespołów i elementów konstrukcji;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "konstrukcji kasy, w tym:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przesyłania danych między kasą a komputerem współpracującym z kasą,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zapisu danych w pamięci podręcznej i pamięci fiskalnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "realizacji funkcji kryptograficznych mających na celu zapewnienie integralności danych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "bezpieczeństwa danych zapisywanych w pamięci podręcznej, pamięci fiskalnej i na informatycznych nośnikach danych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "poprawności działania kasy w przypadku wystąpienia typowych sytuacji awaryjnych, w tym: – zaniku połączeń między głównymi podzespołami kasy, w tym pomiędzy modułem fiskalnym i pamięcią fiskalną, – uszkodzenia jednego z podzespołów kasy, w tym układu zasilania, drukarki lub wyświetlacza, – uszkodzenia pamięci na informatycznym nośniku danych, – nieprawidłowej pracy zegara czasu rzeczywistego, – innych sytuacji awaryjnych związanych z przechowywaniem danych w pamięciach kasy, w tym szczególnie podczas zaników zasilania;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "bezpieczeństwa danych i oprogramowania, w tym:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "poprawności działania funkcji obsługi sprzedaży i raportowania kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "poprawności naliczania należnego podatku,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "formatu i zawartości dokumentów fiskalnych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "poprawności działania systemu zapisywania elektronicznych kopii dokumentów;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "funkcji kasy, w celu sprawdzenia:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "implementacji algorytmów oprogramowania kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "implementacji protokołów komunikacyjnych modułu fiskalnego i kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "struktury modułów oprogramowania, zgodności działania algorytmów z dokumentacją kasy,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "analizy ścieżek przetwarzania danych fiskalnych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "poprawności implementacji funkcji związanych z realizacją zadań fiskalnych."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "oprogramowania kasy, w celu sprawdzenia:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Zakres badań kasy oraz rodzaje danych zawartych w sprawozdaniu z badań kasy"
+      ],
+      "text": "Spełnianie funkcji oraz kryteriów i warunków technicznych przez kasy stwierdza się na podstawie wyników badań, których zakres obejmuje sprawdzenie:"
+    },
+    {
+      "content_hash": "b57dad8413a93652cdca6a1ae1776608122ed4ea1977614c4b62206204f559f3",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "producenta oraz, jeśli ma to zastosowanie, ich upoważnionego przedstawiciela,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "typ kasy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane identyfikujące:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyniki badań;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stwierdzenie, czy kasa spełnia funkcje oraz kryteria i warunki techniczne, a w przypadku ich niespełniania – wykaz niezgodności wraz z ich opisem;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę i czas trwania badań;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "poświadczenie imienne wykonawcy badań."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Zakres badań kasy oraz rodzaje danych zawartych w sprawozdaniu z badań kasy"
+      ],
+      "text": "Sprawozdanie z badań kasy zawiera:"
+    },
+    {
+      "content_hash": "0eabc06d77d69bb2a033501c3294fd4ac873a3f46874bbefc7d27f9c559acd9a",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Potwierdzenia wydane przed dniem wejścia w życie niniejszego rozporządzenia zachowują moc do dnia określonego w tym potwierdzeniu, nie dłużej niż przez okres, o którym mowa w art. 145a ust. 7 pkt 1 ustawy, chyba że potwierdzenie zostanie cofnięte.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kasy wyposażone w funkcję stałą wydruku na paragonie fiskalnym, przy danych dotyczących wartości, oznaczenia waluty w złotych, w tym przy zastosowaniu skrótów „zł” lub „PLN”, mogą być stosowane nie dłużej niż do dnia, do którego zgodnie z odrębnymi przepisami złoty będzie uznawany za prawny środek płatniczy na obszarze Rzeczypospolitej Polskiej, przy którego zastosowaniu jest prowadzona ewidencja.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Przepisy przejściowe i końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "cfff0c7dd8ba65717a82de1faea4e7221a5e1495e7982973cd596d3f91ad3b8b",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "decyzji ministra właściwego do spraw finansów publicznych wydanej na podstawie przepisów obowiązujących przed dniem wejścia w życie rozporządzenia Ministra Finansów z dnia 28 listopada 2008 r. w sprawie kryteriów i warunków technicznych, którym muszą odpowiadać kasy rejestrujące oraz warunków ich stosowania (Dz. U. poz. 1338, z 2010 r. poz. 1694 oraz z 2011 r. poz. 818),"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "potwierdzeniu, o którym mowa w art. 111 ust. 6b ustawy, wydanym po dniu wejścia w życie ustawy z dnia 18 marca 2011 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy – Prawo o miarach (Dz. U. poz. 332), na podstawie przepisów, o których mowa w pkt 1 – została nabyta przez użytkownika w okresie obowiązywania tej decyzji lub potwierdzenia, może być nadal stosowana do prowadzenia ewidencji sprzedaży, pod warunkiem że zapewnia prawidłowość rozliczeń podatku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Przepisy przejściowe i końcowe"
+      ],
+      "text": "W przypadku gdy kasa spełniająca wymagania w zakresie warunków i kryteriów technicznych stwierdzone w:"
+    },
+    {
+      "content_hash": "57562635f666c04e6fcae0725612203af78cf624cce788948cefefad59f441a0",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Numer unikatowy dla użytkowanych kas, które uzyskały potwierdzenie o spełnieniu kryteriów i warunków technicznych przed 2000 r., składa się z dwuliterowego prefiksu oraz ciągu 8 cyfr.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Numery unikatowe dla użytkowanych kas, które uzyskały potwierdzenie o spełnieniu kryteriów i warunków technicznych po 1999 r., wydane przez ministra właściwego do spraw finansów publicznych składają się z trzyliterowego prefiksu oraz ciągu 8 cyfr.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Numery unikatowe dla kas posiadających potwierdzenie, o którym mowa w art. 111 ust. 6b ustawy, wydane na podstawie rozporządzenia Ministra Gospodarki z dnia 27 sierpnia 2013 r. w sprawie kryteriów i warunków technicznych, którym muszą odpowiadać kasy rejestrujące (Dz. U. poz. 1076) składają się z trzyliterowego prefiksu oraz ciągu 10 cyfr.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Przepisy przejściowe i końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5dd69f75e2377107bd16ba0c4d437eadb152584b4d4d0edf2fab6d8f54d14a7a",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Do postępowań w sprawach potwierdzeń, wszczętych i niezakończonych przed dniem wejścia w życie niniejszego rozporządzenia, stosuje się przepisy dotychczasowe."
+    },
+    {
+      "content_hash": "8dcf6f7112e261008a475ea4365694eca07906c9e83f34e319924231ca06b4a1",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Książki kasy dołączone do kas wprowadzonych do obrotu przed dniem wejścia w życie niniejszego rozporządzenia mogą być nadal stosowane."
+    },
+    {
+      "content_hash": "fbd36b27acb91e14cc992f0a5d8c6fec0bece23a510fe289902b71a364ae68b9",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Rozwoju, Pracy i Technologii: wz. M. Morawiecki Załączniki do rozporządzenia Ministra Rozwoju, Pracy i Technologii z dnia12 września 2021 r. (poz. …) Załącznik nr 1 WZÓR WZÓR LOGO FISKALNE LOGO FISKALNE Umieszczone na rysunku wzoru wartości liczbowe są bezwymiarowe względem zaznaczonej wysokości H znaków występujących na paragonie fiskalnym w numerze unikatowym kasy."
+    }
+  ],
+  "content_hash": "9d0ddee1dbdeaa0919edf3bf16a361840f9de6a88627669bd6519e3f567847aa",
   "eli": "DU/2021/1753",
   "metadata": {
     "act_type": "Rozporządzenie",

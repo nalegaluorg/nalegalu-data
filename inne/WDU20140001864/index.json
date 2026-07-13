@@ -1,7 +1,801 @@
 {
   "address": "WDU20140001864",
-  "articles": [],
-  "content_hash": "951bb2f39122fe85080d1cdeaca64b7ae8b1fcc423f4af9e358cd6ba2bdec0b5",
+  "articles": [
+    {
+      "content_hash": "accec970fc87268e0d4727cee09540985efc88de14e3120527b7205cf1b66beb",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wysokość lub sposób obliczania oprocentowania środków przyjętych w depozyt lub zarządzanie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szczegółowe warunki rozwiązywania depozytów lub zwrotu środków przekazanych w zarządzanie przed terminem, na jaki został utworzony depozyt lub środki zostały przekazane w zarządzanie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób składania i wzory dyspozycji przekazania środków w depozyt lub zarządzanie Ministrowi Finansów i ich zwrotu oraz dyspozycji rozwiązania depozytu lub zwrotu środków przekazanych w zarządzanie przed terminem, na jaki został utworzony depozyt lub środki zostały przekazane w zarządzanie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa szczegółowe warunki przekazywania i przyjmowania wolnych środków agencji wykonawczych, instytucji gospodarki budżetowej, państwowych funduszy celowych, o których mowa w art. 9 pkt 7 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, państwowych instytucji kultury, Narodowego Funduszu Zdrowia, samodzielnych publicznych zakładów opieki zdrowotnej, dla których podmiotem tworzącym jest minister, centralny organ administracji rządowej, wojewoda lub uczelnia medyczna, Polskiej Akademii Nauk i tworzonych przez nią jednostek organizacyjnych, państwowych osób prawnych, o których mowa w art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, oraz wojewódzkich funduszy ochrony środowiska i gospodarki wodnej, w depozyt lub zarządzanie przez Ministra Finansów, w szczególności terminy przekazywania środków i terminy ich zwrotu, a także:"
+    },
+    {
+      "content_hash": "74cb24828d2594d276ad6f41aa7a020d216f1de513d082647fca4db5ca2480fe",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawie – rozumie się przez to ustawę z dnia 27 sierpnia 2009 r. o finansach publicznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jednostce – rozumie się przez to agencje wykonawcze, instytucje gospodarki budżetowej, państwowe instytucje kultury, Narodowy Fundusz Zdrowia, samodzielne publiczne zakłady opieki zdrowotnej, dla których podmiotem tworzącym jest minister, centralny organ administracji rządowej, wojewoda lub uczelnia medyczna, Polską Akademię Nauk i tworzone przez nią jednostki organizacyjne, państwowe osoby prawne, o których mowa w art. 9 pkt 14 ustawy, oraz wojewódzkie fundusze ochrony środowiska i gospodarki wodnej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dysponencie – rozumie się przez to dysponentów państwowych funduszy celowych, o których mowa w art. 9 pkt 7 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "BGK – rozumie się przez to Bank Gospodarstwa Krajowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dniu roboczym – rozumie się przez to dzień od poniedziałku do piątku, który jest dniem pracy w urzędzie obsługującym Ministra Finansów, BGK, Krajowym Depozycie Papierów Wartościowych S.A. oraz Narodowym Banku Polskim;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "depozycie overnight – rozumie się przez to depozyt na rachunku Ministra Finansów w BGK, otwierany każdego dnia roboczego na podstawie stałego zlecenia jednostki dla BGK i zwracany następnego dnia roboczego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "zarządzaniu overnight – rozumie się przez to zarządzanie wolnymi środkami przekazywanymi na rachunek Ministra Finansów w BGK każdego dnia roboczego na podstawie stałego zlecenia dysponenta dla BGK i zwracanymi następnego dnia roboczego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "depozycie terminowym – rozumie się przez to depozyt na rachunku Ministra Finansów w BGK inny niż depozyt overnight;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zarządzaniu terminowym – rozumie się przez to zarządzanie wolnymi środkami przekazanymi na rachunek Ministra Finansów w BGK inne niż zarządzanie overnight;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "mnożniku – rozumie się przez to mnożnik, o którym mowa w art. 78e ust. 1 pkt 2 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "5230b39f1d1c31f757b994921900422e9bcc49d7c2402950cc8dfc2f1a64e013",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": "Jednostka dokonuje lokat wolnych środków w formie depozytu terminowego lub depozytu overnight."
+    },
+    {
+      "content_hash": "137b000b0bcd9296ac41f718f4ad0703bb9d2a72cb2e37a7fe6261cbf2b2530e",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu utworzenia depozytu terminowego jednostka składa do BGK dyspozycję utworzenia depozytu terminowego, której wzór stanowi załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dyspozycję utworzenia depozytu terminowego składa się w dni robocze do godz. 14 .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dyspozycję utworzenia depozytu terminowego jednostka składa nie później niż na dwa dni robocze przed wskazanym w tej dyspozycji dniem utworzenia depozytu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c6bd44d34d53a5d8693ec2a0af118265eec061f6388e75c074c7eab8925bfcf3",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyspozycje utworzenia depozytu terminowego są przyjmowane w kolejności ich składania przez jednostkę i realizowane do wyczerpania przekazanych środków.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na podstawie której miałby zostać utworzony depozyt terminowy w kwocie większej niż kwota środków przekazanych na rachunek Ministra Finansów w dniu realizacji dyspozycji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "na podstawie której miałby zostać utworzony depozyt terminowy na okres dłuższy niż jeden rok;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "złożonych po terminie, o którym mowa w § 4 ust. 2 i 3."
+            }
+          ],
+          "text": "Minister Finansów nie realizuje dyspozycji utworzenia depozytu terminowego:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W celu realizacji dyspozycji utworzenia depozytu terminowego jednostka ma obowiązek zapewnić wolne środki na swoim rachunku w BGK do godz. 10 w dniu utworzenia depozytu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Minister Finansów tworzy depozyt terminowy w kwocie wynikającej z dyspozycji utworzenia depozytu terminowego, pod warunkiem przekazania przez jednostkę na jego rachunek w BGK środków w tej kwocie do godz. 10 w dniu realizacji dyspozycji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7d05d67c885b26b9b724ad59b8da18a359caeb1138de85b7e95fd96b3778bcf8",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku wolnych środków, które nie zostały przekazane w depozyt terminowy i nie zostały wydatkowane w danym dniu do godz. 15 , jednostka przekazuje BGK stałe zlecenie przekazywania każdego dnia roboczego z rachunku jednostki w BGK takich środków w depozyt overnight.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przekazanie wolnych środków w depozyt overnight nie wymaga złożenia dyspozycji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bf9eb011ee2280586919b403ff122e71910be58f93b2c58b9fc0f815448bcde1",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Odsetki od utworzonego depozytu terminowego oblicza się, przyjmując, że rok liczy 365 dni, oraz uwzględniając rzeczywistą liczbę dni kalendarzowych utrzymywania depozytu, łącznie z dniem przekazania środków na rachunek Ministra Finansów, a z wyłączeniem dnia zwrotu środków na rachunek jednostki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla depozytów terminowych na okres od 1 dnia do 3 dni – według stopy depozytowej Narodowego Banku Polskiego obowiązującej na dwa dni robocze przed dniem utworzenia depozytu terminowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla depozytów terminowych na okres dłuższy niż 3 dni i nie dłuższy niż 6 dni – według stawki wynikającej z wzoru: M × R – R r = R + × (n – 3) 4 gdzie przez poszczególne symbole rozumie się: r – wysokość oprocentowania depozytu terminowego w skali rocznej, R – stopę depozytową Narodowego Banku Polskiego obowiązującą na dwa dni robocze przed dniem utworzenia depozytu terminowego, R – stawkę WIBID dla 1 tygodnia, opublikowaną na dwa dni robocze przed dniem utworzenia depozytu terminowego, n – okres depozytu wyrażony w dniach, M – mnożnik;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w przypadku gdy stawka WIBID jest publikowana dla danego okresu depozytu – według stawki równej iloczynowi publikowanej stawki WIBID dla danego okresu, opublikowanej na dwa dni robocze przed dniem utworzenia depozytu terminowego, i mnożnika,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w przypadku gdy stawka WIBID nie jest publikowana dla danego okresu depozytu – według stawki wynikającej z wzoru: R – R r = M × [R + × (n – k)] w – k gdzie przez poszczególne symbole rozumie się: r – wysokość oprocentowania depozytu terminowego w skali rocznej, R – stawkę WIBID dla publikowanego najdłuższego okresu krótszego od okresu depozytu, opublikowaną na dwa dni robocze przed dniem utworzenia depozytu terminowego, R – stawkę WIBID dla publikowanego najkrótszego okresu dłuższego od okresu depozytu, opublikowaną na dwa dni robocze przed dniem utworzenia depozytu terminowego, n – okres depozytu wyrażony w dniach, k – okres stawki WIBID dla publikowanego najdłuższego okresu krótszego od okresu depozytu, opublikowanej na dwa dni robocze przed dniem utworzenia depozytu terminowego, przy założeniu, że miesiąc ma 30 dni, w – okres stawki WIBID dla publikowanego najkrótszego okresu dłuższego od okresu depozytu, opublikowanej na dwa dni robocze przed dniem utworzenia depozytu terminowego, przy założeniu, że miesiąc ma 30 dni, M – mnożnik."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dla depozytów terminowych na okres od 7 dni:"
+            }
+          ],
+          "text": "Odsetki od depozytu terminowego naliczane są za każdy dzień:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5c16f7ce743251894a061a77585b20445dc2477ed829103bd38af7b7f5ec8600",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": "Depozyty overnight oprocentowane są według stopy depozytowej Narodowego Banku Polskiego obowiązującej w dniu utworzenia depozytu overnight."
+    },
+    {
+      "content_hash": "a9e1e088b09c30f2002c349cced383e7fe90d9d32166906ae123319f626eadb1",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": "Odsetki od depozytu terminowego i depozytu overnight nie podlegają kapitalizacji."
+    },
+    {
+      "content_hash": "5b86f2a4aa0b5df584817e8512369d09cacffc1c42d982dba998ff175bfe44c9",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister Finansów zwraca środki z tytułu depozytu terminowego wraz z odsetkami do godz. 9 w dniu zwrotu środków z depozytu określonym w dyspozycji utworzenia depozytu terminowego, na rachunek jednostki w BGK, z którego te środki zostały przekazane w depozyt.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy dzień zwrotu środków z depozytu nie jest dniem roboczym, środki są zwracane przez Ministra Finansów w pierwszym dniu roboczym następującym po tym dniu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0f9d57c06416e2850c530d0abfe22b2f1fe19f8d583c54f119f34452dc1b3d84",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": "Minister Finansów zwraca środki z tytułu depozytu overnight wraz z odsetkami do godz. 9 następnego dnia roboczego, na rachunek jednostki w BGK, z którego te środki zostały przekazane w depozyt."
+    },
+    {
+      "content_hash": "2b0a9ed7504c05c77b260c8c5cee183f2de7493fcc9f9f234b99a0e3deb90291",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jednostka może, przed dniem zwrotu środków z depozytu określonym w dyspozycji utworzenia depozytu terminowego, złożyć do BGK, do godz. 14 w danym dniu roboczym, dyspozycję wcześniejszego rozwiązania depozytu terminowego w całej kwocie nominalnej, której wzór stanowi załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku złożenia przez jednostkę dyspozycji wcześniejszego rozwiązania depozytu terminowego Minister Finansów zwraca środki z tytułu depozytu terminowego do godz. 9 drugiego dnia roboczego od dnia złożenia tej dyspozycji, na rachunek jednostki w BGK, z którego te środki zostały przekazane w depozyt.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Minister Finansów nie realizuje dyspozycji wcześniejszego rozwiązania depozytu terminowego złożonych po terminie, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Lokaty w formie depozytu u Ministra Finansów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b920bbb81885d00824e0ffa8360755917dad07afa77aee826141f61c51e964c3",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Zarządzanie przez Ministra Finansów wolnymi środkami państwowych funduszy celowych"
+      ],
+      "text": "Dysponent przekazuje Ministrowi Finansów wolne środki w zarządzanie terminowe lub zarządzanie overnight."
+    },
+    {
+      "content_hash": "e760389dd86e72c669a677d0a3d91aca37638e524cc5e1ef5f1c2eeb4e1c9017",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu przekazania wolnych środków w zarządzanie terminowe dysponent składa do BGK dyspozycję przekazania środków w zarządzanie terminowe, której wzór stanowi załącznik nr 3 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dyspozycję przekazania wolnych środków w zarządzanie terminowe składa się w dni robocze do godz. 14 .",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dyspozycję przekazania wolnych środków w zarządzanie terminowe dysponent składa nie później niż na dwa dni robocze przed wskazanym w tej dyspozycji dniem przekazania środków w zarządzanie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Zarządzanie przez Ministra Finansów wolnymi środkami państwowych funduszy celowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0eb34bb3f6dfcf7a5f5c09c11a53373fc7c18bd7b87c22dfda3d8f872a4fadf7",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dyspozycje przekazania środków w zarządzanie terminowe są przyjmowane w kolejności ich składania przez dysponenta i realizowane do wyczerpania przekazanych środków.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na podstawie której miałyby zostać przyjęte w zarządzanie terminowe wolne środki w kwocie większej niż kwota środków przekazanych na rachunek Ministra Finansów w dniu realizacji dyspozycji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "na podstawie której wolne środki miałyby zostać przyjęte w zarządzanie terminowe na okres dłuższy niż jeden rok;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "złożonych po terminie, o którym mowa w § 14 ust. 2 i 3."
+            }
+          ],
+          "text": "Minister Finansów nie realizuje dyspozycji przekazania środków w zarządzanie terminowe:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W celu realizacji dyspozycji przekazania środków w zarządzanie terminowe dysponent ma obowiązek zapewnić wolne środki na rachunku państwowego funduszu celowego w BGK do godz. 10 w dniu przekazania środków w zarządzanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Minister Finansów przyjmuje środki przekazane w zarządzanie terminowe w kwocie wynikającej z dyspozycji przekazania środków w zarządzanie terminowe, pod warunkiem przekazania przez dysponenta na jego rachunek w BGK środków w tej kwocie do godz. 10 w dniu realizacji dyspozycji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Zarządzanie przez Ministra Finansów wolnymi środkami państwowych funduszy celowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7c3e04421a4a3996d26b353b1cdf01ee13e9a5113376daaf5c00a95807f1b483",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku wolnych środków, które nie zostały przekazane w zarządzanie terminowe i nie zostały wydatkowane w danym dniu do godz. 15 , dysponent przekazuje BGK stałe zlecenie przekazywania każdego dnia roboczego z rachunku państwowego funduszu celowego w BGK takich środków w zarządzanie overnight.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przekazanie wolnych środków w zarządzanie overnight nie wymaga złożenia dyspozycji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Zarządzanie przez Ministra Finansów wolnymi środkami państwowych funduszy celowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "01ff1c56981eba695be9bf376df7410f0a061020fa433990b40758ed84975a3b",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wolne środki przekazane Ministrowi Finansów w zarządzanie terminowe są oprocentowane na zasadach, o których mowa w § 7.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wolne środki przekazane Ministrowi Finansów w zarządzanie overnight są oprocentowane na zasadach, o których mowa § 8.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Odsetki od środków przekazanych w zarządzanie terminowe i zarządzanie overnight nie podlegają kapitalizacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Zarządzanie przez Ministra Finansów wolnymi środkami państwowych funduszy celowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "38830d3e305148fc0c976ba98995b4b0ef820115d97b4ddd828828098d945061",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister Finansów zwraca środki przekazane w zarządzanie terminowe wraz z odsetkami do godz. 9 w dniu zwrotu środków przekazanych w zarządzanie określonym w dyspozycji przekazania środków w zarządzanie terminowe, na rachunek państwowego funduszu celowego w BGK, z którego te środki zostały przekazane w zarządzanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy dzień zwrotu środków przekazanych w zarządzanie nie jest dniem roboczym, środki są zwracane przez Ministra Finansów w pierwszym dniu roboczym następującym po tym dniu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Zarządzanie przez Ministra Finansów wolnymi środkami państwowych funduszy celowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d9e39a3db5f8a14c14ccb32624aba1148d04762a09aae7b8d0627859d1dd7e9d",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Zarządzanie przez Ministra Finansów wolnymi środkami państwowych funduszy celowych"
+      ],
+      "text": "Minister Finansów zwraca środki przekazane w zarządzanie overnight wraz z odsetkami do godz. 9 następnego dnia roboczego, na rachunek państwowego funduszu celowego w BGK, z którego te środki zostały przekazane w zarządzanie."
+    },
+    {
+      "content_hash": "761b0f8827586caed33e907a43bca993b92dae629249d24ed4009b1d08de20f6",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dysponent może, przed dniem zwrotu środków przekazanych w zarządzanie określonym w dyspozycji przekazania środków w zarządzanie terminowe, złożyć do BGK, do godz. 14 w danym dniu roboczym, dyspozycję wcześniejszego zwrotu środków przekazanych w zarządzanie terminowe w całej kwocie nominalnej, której wzór stanowi załącznik nr 4 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku złożenia przez dysponenta dyspozycji wcześniejszego zwrotu środków przekazanych w zarządzanie terminowe Minister Finansów zwraca środki przekazane w zarządzanie terminowe do godz. 9 drugiego dnia roboczego od dnia złożenia tej dyspozycji, na rachunek państwowego funduszu celowego w BGK, z którego te środki zostały przekazane w zarządzanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Minister Finansów nie realizuje dyspozycji wcześniejszego zwrotu środków przekazanych w zarządzanie terminowe złożonych po terminie, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Zarządzanie przez Ministra Finansów wolnymi środkami państwowych funduszy celowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "18c5d1953ba32acbab7e0d8237d1e83b4c59745d758f804149d3008186a51244",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jednostki oraz dysponenci składają, za pomocą systemu bankowości elektronicznej BGK, dyspozycje w postaci elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku awarii środków komunikacji elektronicznej jednostki oraz dysponenci składają pisemne dyspozycje za pomocą faksu na numer wskazany na stronach internetowych urzędu obsługującego Ministra Finansów oraz BGK, a ponadto oryginał dyspozycji przekazują do BGK.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli dyspozycje przekazywane są w sposób, o którym mowa w ust. 2, jednostki oraz dysponenci mogą wystąpić do BGK o niezwłoczne potwierdzenie otrzymania dyspozycji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Formy dyspozycji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c27fd8cd48ac7812b415696bd9b982aceeb19d1afbbf5c17583f7964e363e850",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do czasu przeniesienia obsługi bankowej do BGK przez instytucje gospodarki budżetowej, państwowe instytucje kultury, samodzielne publiczne zakłady opieki zdrowotnej, dla których podmiotem tworzącym jest minister, centralny organ administracji rządowej, wojewoda lub uczelnia medyczna, Polską Akademię Nauk i tworzone przez nią jednostki organizacyjne oraz wojewódzkie fundusze ochrony środowiska i gospodarki wodnej przekazywanie wolnych środków Ministrowi Finansów w depozyt terminowy oraz ich zwrot może następować wyłącznie za pośrednictwem rachunku pomocniczego otwartego przez te jednostki w BGK.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rachunek pomocniczy, o którym mowa w ust. 1, może służyć wyłącznie do przekazywania Ministrowi Finansów wolnych środków w depozyt terminowy oraz ich zwrotu przez Ministra Finansów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Przepis przejściowy i końcowy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6894f648bf9402fc36ad19dbbb1de254d5fd27aa671579e6ea0868dbd6187c08",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kwota depozytu: ............................................ (słownie*: ...............................................................................................);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dzień utworzenia depozytu: ..............................................................................................................................................;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dzień zwrotu środków z depozytu: ................................................................................................................................... . .......................................................................... Potwierdzenie przyjęcia dyspozycji. ..................................................................... WZÓR ................................................. ........................................., dnia ............................ Minister Finansów Dyspozycja wcześniejszego rozwiązania depozytu terminowego Na podstawie § 12 ust. 1 rozporządzenia Ministra Finansów z dnia 11 grudnia 2014 r. w sprawie wolnych środków niektórych jednostek sektora finansów publicznych przyjmowanych przez Ministra Finansów w depozyt lub zarządzanie wnoszę o zwrot środków z depozytu terminowego nr .........................................................................................................., utworzonego z rachunku nr* ..........................................................................................................:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w kwocie..................................... (słownie*: ..................................................................................................................);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w dniu*: ........................................................................................................................................................................... ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "z dniem zwrotu środków z depozytu określonym na*: .................................................................................................... . .......................................................................... Potwierdzenie przyjęcia dyspozycji. ..................................................................... WZÓR ................................................. ........................................., dnia ............................ Minister Finansów Dyspozycja przekazania środków w zarządzanie terminowe nr .......... Na podstawie § 14 ust. 1 rozporządzenia Ministra Finansów z dnia 11 grudnia 2014 r. w sprawie wolnych środków niektórych jednostek sektora finansów publicznych przyjmowanych przez Ministra Finansów w depozyt lub zarządzanie zlecam przekazanie wolnych środków w zarządzanie terminowe z rachunku nr* ................................................................................. .......................... na następujących warunkach:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kwota środków przekazanych w zarządzanie: .................................. (słownie*: ............................................................);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dzień przekazania środków w zarządzanie: ......................................................................................................................;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dzień zwrotu środków przekazanych w zarządzanie: ...................................................................................................... . .......................................................................... Potwierdzenie przyjęcia dyspozycji. ..................................................................... WZÓR ................................................. ........................................., dnia ............................ Minister Finansów Dyspozycja wcześniejszego zwrotu środków przekazanych w zarządzanie terminowe Na podstawie § 20 ust. 1 rozporządzenia Ministra Finansów z dnia 11 grudnia 2014 r. w sprawie wolnych środków niektórych jednostek sektora finansów publicznych przyjmowanych przez Ministra Finansów w depozyt lub zarządzanie wnoszę o zwrot środków przekazanych w zarządzanie terminowe na podstawie dyspozycji nr ............................................................ ............................................, z rachunku nr * .............................................................................................................................:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w kwocie: ....................................... (słownie*: ..............................................................................................................);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w dniu*: .............................................................................................................................................................................;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "z dniem zwrotu środków przekazanych w zarządzanie określonym na*: ........................................................................ . .......................................................................... Potwierdzenie przyjęcia dyspozycji. ....................................................................."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Przepis przejściowy i końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2015 r. Minister Finansów: wz. J. Cichoń WZÓR ................................................. ........................................., dnia ............................ Minister Finansów Dyspozycja utworzenia depozytu terminowego nr .......... Na podstawie § 4 ust. 1 rozporządzenia Ministra Finansów z dnia 11 grudnia 2014 r. w sprawie wolnych środków niektórych jednostek sektora finansów publicznych przyjmowanych przez Ministra Finansów w depozyt lub zarządzanie zlecam utworzenie depozytu terminowego z rachunku nr* ................................................................................................................. na następujących warunkach:"
+    }
+  ],
+  "content_hash": "f4acc29b290e5e5d7e36cf5ed9fe178eb9dfd0c6d37cd7ebe457a3b869160d6f",
   "eli": "DU/2014/1864",
   "metadata": {
     "act_type": "Rozporządzenie",

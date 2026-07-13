@@ -1,7 +1,133 @@
 {
   "address": "WDU20210001831",
-  "articles": [],
-  "content_hash": "8c03ee8751df8b813f1a84961538f542897b41a0fec076ce1b07b3e5bd192deb",
+  "articles": [
+    {
+      "amendments": [
+        {
+          "formula": "a) w ust. 1: – w pkt 1 wyrazy „obsługuje kody o długości od 4 do 8 cyfr,” zastępuje się wyrazami „obsługuje kody o długości minimalnej 4 cyfr,”, – pkt 9 otrzymuje brzmienie",
+          "parent_marker": "a)",
+          "quote_style": "polish",
+          "raw_text": "„9) spełnia zalecenia Organizacji Międzynarodowego Lotnictwa Cywilnego, zwanej dalej „ICAO”, określone w dokumencie – Doc 9303 Machine Readable Travel Documents część 10, 11 i 12 (wersja siódma z 2015 r.);”, – pkt 10 otrzymuje brzmienie: „10) zawiera aplikację zgodną z wymaganiami ICAO umożliwiającą automatyczną odprawę przy przekraczaniu granic państw.”,",
+          "seen_articles": [],
+          "target_articles": []
+        },
+        {
+          "formula": "b) ust. 2 otrzymuje brzmienie",
+          "parent_marker": "b)",
+          "quote_style": "polish",
+          "raw_text": "„2. W warstwie elektronicznej dowodu osobistego są wydzielone, niezależnie zarządzane, logiczne części zawierające dane, o których mowa w art. 12a ust. 1 ustawy.”;",
+          "seen_articles": [],
+          "target_articles": []
+        },
+        {
+          "formula": "2) § 3 otrzymuje brzmienie",
+          "parent_marker": "2)",
+          "quote_style": "polish",
+          "raw_text": "„§ 3. Nawiązanie połączenia między warstwą elektroniczną dowodu osobistego a urządzeniem lub systemem teleinformatycznym za pośrednictwem czytnika kart wymaga podania numeru dostępowego zamieszczonego na blankiecie dowodu osobistego, zwanego dalej „numerem CAN”.”;",
+          "seen_articles": [],
+          "target_articles": []
+        },
+        {
+          "formula": "a) pkt VIII otrzymuje brzmienie",
+          "parent_marker": "a)",
+          "quote_style": "polish",
+          "raw_text": "„VIII.\nPlatforma operacyjna warstwy elektronicznej dowodu osobistego spełnia wymagania funkcjonalne i wymagania bezpieczeństwa określone w profilu zabezpieczeń, zawarte w dokumencie „Java Card Protection Profile – Open Configuration, Version 3.0, May 2012” (ANSSI-PP-2010/03-M01) lub nowszym, z zastrzeżeniem pkt I. 2.”,",
+          "seen_articles": [],
+          "target_articles": []
+        },
+        {
+          "formula": "b) pkt IX. 2 otrzymuje brzmienie",
+          "parent_marker": "b)",
+          "quote_style": "polish",
+          "raw_text": "„2. Aplet w części realizującej funkcję dokumentu uznawanego zgodnie z odrębnymi przepisami za dokument podróży spełnia wymagania bezpieczeństwa określone w profilu zabezpieczeń BSI-CC-PP-0068-V2-2011, Common Criteria Protection Profile, Machine Readable Travel Document with „ICAO Application”, Extended Access Control with PACE (EAC PP); BSI-CC-PP-0056-V2-2012.”.",
+          "seen_articles": [],
+          "target_articles": []
+        }
+      ],
+      "content_hash": "625e7bba7e5bb4afa6c97e1581ec3a57a24e59cc455063ad0c0ad440d684576c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w ust. 1: – w pkt 1 wyrazy „obsługuje kody o długości od 4 do 8 cyfr,” zastępuje się wyrazami „obsługuje kody o długości minimalnej 4 cyfr,”, – pkt 9 otrzymuje brzmienie: „9) spełnia zalecenia Organizacji Międzynarodowego Lotnictwa Cywilnego, zwanej dalej „ICAO”, określone w dokumencie – Doc 9303 Machine Readable Travel Documents część 10, 11 i 12 (wersja siódma z 2015 r.);”, – pkt 10 otrzymuje brzmienie: „10) zawiera aplikację zgodną z wymaganiami ICAO umożliwiającą automatyczną odprawę przy przekraczaniu granic państw.”,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ust. 2 otrzymuje brzmienie: „2. W warstwie elektronicznej dowodu osobistego są wydzielone, niezależnie zarządzane, logiczne części zawierające dane, o których mowa w art. 12a ust. 1 ustawy.”;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w § 2:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "§ 3 otrzymuje brzmienie: „§ 3. Nawiązanie połączenia między warstwą elektroniczną dowodu osobistego a urządzeniem lub systemem teleinformatycznym za pośrednictwem czytnika kart wymaga podania numeru dostępowego zamieszczonego na blankiecie dowodu osobistego, zwanego dalej „numerem CAN”.”;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w § 15 wyrazy „opiekuna prawnego” zastępuje się wyrazem „opiekuna”;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pkt VIII otrzymuje brzmienie: „VIII. Platforma operacyjna warstwy elektronicznej dowodu osobistego spełnia wymagania funkcjonalne i wymagania bezpieczeństwa określone w profilu zabezpieczeń, zawarte w dokumencie „Java Card Protection Profile – Open Configuration, Version 3.0, May 2012” (ANSSI-PP-2010/03-M01) lub nowszym, z zastrzeżeniem pkt I. 2.”,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pkt IX. 2 otrzymuje brzmienie: „2. Aplet w części realizującej funkcję dokumentu uznawanego zgodnie z odrębnymi przepisami za dokument podróży spełnia wymagania bezpieczeństwa określone w profilu zabezpieczeń BSI-CC-PP-0068-V2-2011, Common Criteria Protection Profile, Machine Readable Travel Document with „ICAO Application”, Extended Access Control with PACE (EAC PP); BSI-CC-PP-0056-V2-2012.”."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w załączniku nr 1 do rozporządzenia:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rozporządzeniu Ministra Spraw Wewnętrznych i Administracji z dnia 26 lutego 2019 r. w sprawie warstwy elektronicznej dowodu osobistego (Dz. U. poz. 400) wprowadza się następujące zmiany:"
+    },
+    {
+      "content_hash": "275ded3bc8e1dc46a67f8440a900b2c4e88ca36fcba3eb898408506530d2d13d",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem określonym w komunikacie wydanym na podstawie art. 3a ustawy z dnia 14 kwietnia 2021 r. o zmianie ustawy o dowodach osobistych oraz niektórych innych ustaw (Dz. U. poz. 1000 i 1393). Minister Spraw Wewnętrznych i Administracji: wz. P. Szefernaker"
+    }
+  ],
+  "content_hash": "515c755930353bd00a4d27cd38fb50d3705f2d5f5a9c4cdf94fcda14bccb5f69",
   "eli": "DU/2021/1831",
   "metadata": {
     "act_type": "Rozporządzenie",

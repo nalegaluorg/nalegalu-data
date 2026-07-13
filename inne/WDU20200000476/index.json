@@ -1,7 +1,218 @@
 {
   "address": "WDU20200000476",
-  "articles": [],
-  "content_hash": "b172a74a050ab4b14864d3711746f14ccaf65ffa01aedfd10a6747a63a5c72f5",
+  "articles": [
+    {
+      "content_hash": "601c446e167e4c89037e9d92977fc1129f1534ba65b3370b40129573c7b9a032",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób tworzenia, utrwalania, przekazywania, przechowywania i zabezpieczania, w tym przy zastosowaniu podpisu elektronicznego, dokumentów związanych z czynnościami bankowymi, sporządzanych na informatycznych nośnikach danych."
+    },
+    {
+      "content_hash": "067b4d3b101f6119d48fe4bea0a2dcfcb020a0d2d4f1435c6b5d5ef2ab9055de",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podpisie elektronicznym – należy przez to rozumieć kwalifikowany podpis elektroniczny albo inny podpis elektroniczny zgodny z umową stron, a w przypadku dokumentów wewnętrznych banku, zgodny z jego przepisami wewnętrznymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "integralności – należy przez to rozumieć właściwość polegającą na tym, że zawartość dokumentu nie uległa zmianie od chwili jego utworzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pieczęci elektronicznej – należy przez to rozumieć kwalifikowaną pieczęć elektroniczną albo inną pieczęć elektroniczną zgodną z umową stron, a w przypadku dokumentów wewnętrznych banku, zgodną z jego przepisami wewnętrznymi."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "3206ca739868a92295347c8e0de0ae62cc7da3013241abe14516a1fb77e7a40d",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Utworzenie i utrwalenie następuje przez zapisanie w dokumencie elektronicznym danych związanych z jedną lub wieloma czynnościami bankowymi oraz jego opatrzenie podpisem elektronicznym lub pieczęcią elektroniczną."
+    },
+    {
+      "content_hash": "f2e2498fc01a3760bf6f6413b1494cb13ef90ce0713b9f06a1fb1cad6937a829",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dokument w formie dokumentu elektronicznego może być przekazany na informatycznym nośniku danych albo za pomocą środków komunikacji elektronicznej, w sposób zapewniający integralność przekazywanych danych."
+    },
+    {
+      "content_hash": "2a6982349d75ed921a0f4fe266d44b5374dc6bbdd7ac2e2cb15a508186db0e2b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokument przechowuje się w sposób zapewniający jego integralność przez cały okres przechowywania, gwarantujący możliwość odczytywania zawartych w nim danych oraz możliwość weryfikacji podpisu elektronicznego lub pieczęci elektronicznej, którymi ten dokument został opatrzony.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokument może być przechowywany w formie rozproszonej i zdecentralizowanej bazy danych. Bank prowadzi bazę danych w sposób zapewniający bezpieczeństwo i integralność zawartych w niej dokumentów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli okres trwałości zapisu na informatycznym nośniku danych, określony przez producenta tego nośnika, jest krótszy od wymaganego okresu przechowywania dokumentu, utrwalony na tym nośniku dokument przenosi się na inny informatyczny nośnik danych przed upływem określonego przez producenta okresu trwałości zapisu. Informatyczny nośnik danych, z którego przeniesiono dokument, podlega modyfikacji w celu uniemożliwienia odtworzenia dokumentu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dokumenty przechowuje się w co najmniej dwóch kopiach, każda na innym informatycznym nośniku danych. Informatyczne nośniki danych, na których zostały sporządzone kopie dokumentu, są przechowywane w oddalonych od siebie lokalizacjach, w sposób zapewniający bezpieczeństwo dokumentów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dokumenty mogą być kopiowane na inny informatyczny nośnik danych pod nadzorem osób, które zostały uprawnione zgodnie z przepisami wewnętrznymi banku, z zachowaniem zasad bezpieczeństwa obrotu oraz ochrony interesów banków i ich klientów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Każdy informatyczny nośnik danych użyty do przechowywania dokumentów powinien zawierać oznaczenie umożliwiające identyfikację tego nośnika (identyfikator).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Po upływie wymaganego okresu przechowywania dokument usuwa się z informatycznego nośnika danych w sposób nieodwracalny. W przypadku upływu wymaganego okresu przechowywania wszystkich dokumentów utrwalonych na informatycznym nośniku danych nośnik ten podlega modyfikacji w celu uniemożliwienia odtworzenia tych dokumentów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b8026635ebc410a4ae22a81f12e08415fc010d80a503637c8e805ac3a82a43fd",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jest zapewniona jego dostępność wyłącznie dla osób uprawnionych oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jest chroniony przed przypadkowym lub nieuprawnionym zniszczeniem, oraz"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "są zastosowane metody i środki ochrony dokumentu, których skuteczność w czasie ich zastosowania jest powszechnie uznawana."
+            }
+          ],
+          "text": "Dokument jest zabezpieczony, jeżeli w sposób ciągły:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "systematycznego dokonywania analizy zagrożeń;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opracowania i stosowania procedur ochrony informacji i systemów ich przetwarzania, w tym procedur dostępu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stosowania środków bezpieczeństwa adekwatnych do zagrożeń;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "bieżącego kontrolowania funkcjonowania wszystkich organizacyjnych i techniczno-informatycznych sposobów ochrony informacji, a także okresowego dokonywania oceny skuteczności tych sposobów."
+            }
+          ],
+          "text": "Zabezpieczenie dokumentów wymaga w szczególności:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7e64cfd4d0dbc07e4488b0c17a1814f3ea5c910739355d9cc533f898e2db149f",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Rady Ministrów z dnia 26 października 2004 r. w sprawie sposobu tworzenia, utrwalania, przekazywania, przechowywania i zabezpieczania dokumentów związanych z czynnościami bankowymi, sporządzanych na elektronicznych nośnikach informacji (Dz. U. poz. 2364)."
+    },
+    {
+      "content_hash": "3576e7dc71e739310750390bc93af1ad9a42394c038922d7794cccc95467059f",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia."
+    }
+  ],
+  "content_hash": "121aa126f123bb2dc5377d6edfd06f28a7ba628f46637a48bb7d09f76d8e4042",
   "eli": "DU/2020/476",
   "metadata": {
     "act_type": "Rozporządzenie",
