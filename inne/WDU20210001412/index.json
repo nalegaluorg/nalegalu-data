@@ -1,7 +1,414 @@
 {
   "address": "WDU20210001412",
-  "articles": [],
-  "content_hash": "b4cd3a873a72c70c4099488211faec04f901244d08299b3b3bc977c837b94497",
+  "articles": [
+    {
+      "content_hash": "03486aaba1200aada000629c95389cf71b544e51ee5631efac18e2f359341c3a",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zakres informacji gromadzonych w bazie danych obiektów topograficznych, zwanej dalej „bazą BDOT10k”, oraz bazie danych obiektów ogólnogeograficznych, zwanej dalej „bazą BDOO”, o których mowa w art. 4 ust. 1a pkt 8 i 9 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "organizację, tryb i standardy techniczne tworzenia baz, o których mowa w pkt 1, oraz ich aktualizacji i udostępniania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "organizację, tryb i standardy techniczne tworzenia standardowych opracowań kartograficznych, o których mowa w art. 4 ust. 1e pkt 3 i 4 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "5ee064683217e54da5ebb59fdec8e1b9f3f6e75186e10121562dd12886e25ee0",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "lokalizację przestrzenną obiektów topograficznych w obowiązującym państwowym systemie odniesień przestrzennych, o którym mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "charakterystykę obiektów topograficznych przez określenie ich wybranych atrybutów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 zakres informacji gromadzonych w bazie BdoT10k oraz w bazie Bdoo"
+      ],
+      "text": "W bazie BDOT10k oraz w bazie BDOO gromadzi się informacje obejmujące:"
+    },
+    {
+      "content_hash": "0b91fb7cfb884bb545952978da48f26f3ba8097e52bd81a3ba3881fe3f3817b9",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sieć wodna;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sieć komunikacyjna;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sieć uzbrojenia terenu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pokrycie terenu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "budynki, budowle i urządzenia; Minister Rozwoju, Pracy i Technologii kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju, Pracy i Technologii (Dz. U. poz. 1718)."
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "kompleksy użytkowania terenu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "jednostki podziału terytorialnego;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "tereny chronione;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "obiekty inne;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "rzeźba terenu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 zakres informacji gromadzonych w bazie BdoT10k oraz w bazie Bdoo"
+      ],
+      "text": "W bazie BDOT10k informacje gromadzi się w podziale na następujące kategorie obiektów:"
+    },
+    {
+      "content_hash": "5787f05b3d8467be7e61ef0d8d63f526c309a86b43b7ef858c998e1dbb3c42e4",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 zakres informacji gromadzonych w bazie BdoT10k oraz w bazie Bdoo"
+      ],
+      "text": "W bazie BDOO gromadzi się zgeneralizowane informacje z bazy BDOT10k o szczegółowości zapewniającej tworzenie standardowych opracowań kartograficznych w skalach 1:250 000 i mniejszych."
+    },
+    {
+      "content_hash": "43517b62f8ce43821c4a3a80907e27bcebb30635c5c4087ecd98b9967d040b3b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zakres informacji gromadzonych w bazie BDOT10k oraz w bazie BDOO określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Specyfikację pojęciowego modelu bazy BDOT10k oraz bazy BDOO określa załącznik nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 zakres informacji gromadzonych w bazie BdoT10k oraz w bazie Bdoo"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "23203d7856799cb8ebc941401a6a9c7646616f2bde69b9f90f54b6aa0d501441",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "danych zawartych w bazach danych, o których mowa w art. 4 ust. 1a pkt 2–6 oraz 11 i 12 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "danych zawartych w rejestrach prowadzonych przez organy administracji publicznej lub inne podmioty, upoważnione z mocy prawa do wykonywania zadań publicznych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "innych materiałów źródłowych istotnych dla zakresu informacyjnego bazy BDOT10k;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacji pozyskanych w terenie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 organizacja, tryb i standardy techniczne tworzenia bazy BdoT10k oraz bazy Bdoo oraz ich aktualizacji"
+      ],
+      "text": "Bazę BDOT10k aktualizuje się w wyniku realizacji prac geodezyjnych lub działań własnych organów odpowiedzialnych za ich prowadzenie na podstawie:"
+    },
+    {
+      "content_hash": "721c62fb4f2d0ff26d8f8ad00049289b09c566bdebfce0abf5efeac63a45dfa1",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 organizacja, tryb i standardy techniczne tworzenia bazy BdoT10k oraz bazy Bdoo oraz ich aktualizacji"
+      ],
+      "text": "Standardy techniczne tworzenia bazy BDOT10k oraz jej aktualizacji określa załącznik nr 3 do rozporządzenia."
+    },
+    {
+      "content_hash": "f279560bb600dc13c45d6c7d0cadabf64592c70cddfdcf629851b44dfb254192",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 organizacja, tryb i standardy techniczne tworzenia bazy BdoT10k oraz bazy Bdoo oraz ich aktualizacji"
+      ],
+      "text": "Bazę BDOO aktualizuje się automatycznie na podstawie danych bazy BDOT10k."
+    },
+    {
+      "content_hash": "ccabd963629c90dc3811f1e203b961878a6b1900c92e46b4857b7b62382c2671",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 organizacja, tryb i standardy techniczne tworzenia bazy BdoT10k oraz bazy Bdoo oraz ich aktualizacji"
+      ],
+      "text": "Standardy techniczne tworzenia bazy BDOO oraz jej aktualizacji określa załącznik nr 4 do rozporządzenia."
+    },
+    {
+      "content_hash": "f9309c418005e19036ccbc6dd3b27663a3e0908775537f3fa1d1e573f83f646b",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Informacje zawarte w bazie BDOT10k oraz bazie BDOO udostępnia się w postaci elektronicznej za pomocą usług przeglądania i pobierania, o których mowa w art. 9 ust. 1 pkt 2 i 3 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej (Dz. U. z 2021 r. poz. 214), z uwzględnieniem przepisów wydanych na podstawie art. 40 ust. 8 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Schemat aplikacyjny GML dotyczący udostępniania danych z bazy BDOT10k oraz bazy BDOO, zgodny ze specyfikacją pojęciowego modelu bazy BDOT10k oraz bazy BDOO, określoną w załączniku nr 2 do rozporządzenia, Główny Geodeta Kraju publikuje w repozytorium interoperacyjności, o którym mowa w przepisach wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2021 r. poz. 670, 952 i 1005).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Udostępnianie bazy BdoT10k oraz bazy Bdoo"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d09e79af900ff89f78cb0c81a7e02eb43de5348a601ad430aa16419e8faa45f2",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 organizacja, tryb i standardy techniczne tworzenia map topograficznych i map ogólnogeograficznych"
+      ],
+      "text": "Mapy topograficzne i mapy ogólnogeograficzne tworzy się w postaci cyfrowej w obowiązującym państwowym systemie odniesień przestrzennych, o którym mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy."
+    },
+    {
+      "content_hash": "fcd6f732beafa2539844b70f70acc9e48fff87b44acfdc1f93d18f70c59831cd",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "danych bazy BDOT10k;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "danych bazy BDOO;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "innych danych istotnych dla przedstawienia treści mapy w odpowiedniej skali."
+            }
+          ],
+          "text": "Mapy, o których mowa w § 11, tworzy się w procesie generalizacji i redakcji kartograficznej odpowiednio na podstawie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Standardy techniczne tworzenia cyfrowych map topograficznych i map ogólnogeograficznych określa załącznik nr 5 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 organizacja, tryb i standardy techniczne tworzenia map topograficznych i map ogólnogeograficznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f491f6c2c4d549c35c3d2df72bd12aa0fda7288363ddc84d756d9ccae5ff917b",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 organizacja, tryb i standardy techniczne tworzenia map topograficznych i map ogólnogeograficznych"
+      ],
+      "text": "Mapy topograficzne i mapy ogólnogeograficzne opracowuje się w podziale na arkusze, zgodnie z przepisami wydanymi na podstawie art. 3 ust. 5 ustawy."
+    },
+    {
+      "content_hash": "2763977cf3079f3bb885ce8813a3995597ee382ced7f5b367080e2325598c6c6",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 przepisy dostosowujące, przejściowe i końcowe"
+      ],
+      "text": "Baza BDOT10k i baza BDOO utworzone i prowadzone na podstawie dotychczasowych przepisów stają się odpowiednio bazą BDOT10k i bazą BDOO w rozumieniu przepisów niniejszego rozporządzenia."
+    },
+    {
+      "content_hash": "516f5eb00e7f2ccdb6ab9f626e739e225e9d91aab38298eeb41e99efe231356e",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 przepisy dostosowujące, przejściowe i końcowe"
+      ],
+      "text": "Baza BDOT10k oraz baza BDOO utworzone i prowadzone przed dniem wejścia w życie niniejszego rozporządzenia zostaną dostosowane do przepisów niniejszego rozporządzenia nie później niż do dnia 31 grudnia 2023 r."
+    },
+    {
+      "content_hash": "641fd4eb04cb8c6acee4ff4d6f78dc7ac068c92f59ff71767ac56301d3b34337",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 przepisy dostosowujące, przejściowe i końcowe"
+      ],
+      "text": "Do prac związanych z aktualizacją bazy BDOT10k dopuszcza się stosowanie przepisów dotychczasowych, nie dłużej jednak niż do dnia dostosowania baz, o którym mowa w § 15."
+    },
+    {
+      "content_hash": "9f5852d96a556e18704e5d809e58e898a1d3497ee3ee6091561f0cb4d737a6a5",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 przepisy dostosowujące, przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Rozwoju, Pracy i Technologii: J. Gowin Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 17 listopada 2011 r. w sprawie bazy danych obiektów topograficznych oraz bazy danych obiektów ogólnogeograficznych, a także standardowych opracowań kartograficznych (Dz. U. poz. 1642 oraz z 2013 r. poz. 1031), które utraciło moc z dniem 31 lipca 2021 r. zgodnie z art. 19 ustawy z dnia 16 kwietnia 2020 r. o zmianie ustawy – Prawo geodezyjne i kartograficzne oraz niektórych innych ustaw (Dz. U. poz. 782)."
+    }
+  ],
+  "content_hash": "6dde680afcafdc91e09cc676d928b66376f56a14552fba478c704d1f34e499a0",
   "eli": "DU/2021/1412",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,316 @@
 {
   "address": "WDU20240000400",
-  "articles": [],
-  "content_hash": "1059d899327d4367e3349bd7997fd775fde40b23535d8721a4b02a86f8ad5eef",
+  "articles": [
+    {
+      "content_hash": "0d3027c274b3b7e3723cd2c8681c7b8f69e37d40592f31b4b3a6d59d319a8039",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób dokonywania oceny dotrzymywania wielkości dopuszczalnej emisji z instalacji określonych w pozwoleniu zintegrowanym dokonywanej na podstawie wyników ciągłych pomiarów, o których mowa w art. 204a ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "maksymalne wartości niepewności pomiarowej dla pojedynczego wyniku pomiaru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób uwzględniania niepewności pomiarowych podczas dokonywania oceny dotrzymywania wielkości dopuszczalnej emisji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób rozliczania przekroczeń wielkości dopuszczalnej emisji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "3c3424c1dd61fa98e61bc712ff132fd56cff9e2896262e7ba0385d903ae48a53",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "średniej długookresowej – rozumie się przez to średnią dobową lub dłuższą, dostosowaną do okresu uśredniania, w którym jest wyrażona wielkość dopuszczalnej emisji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "średniej krótkookresowej – rozumie się przez to średnią jednogodzinową lub krótszą, dostosowaną do okresu uśredniania, w którym jest wyrażona wielkość dopuszczalnej emisji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ciągłych pomiarów w okresie bez konserwacji lub awarii systemu do pomiarów ciągłych oraz z wyłączeniem okresów testów funkcjonalności QAL2, AST i QAL3 normy PN-EN 14181,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pomiarów przeprowadzonych z niepewnością pomiarową nie większą niż maksymalne wartości niepewności pomiarowej dla pojedynczego wyniku pomiaru określone w załączniku do rozporządzenia;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ważnej średniej krótkookresowej – rozumie się przez to średnią krótkookresową uzyskaną w wyniku:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zatwierdzonej średniej krótkookresowej – rozumie się przez to ważną średnią krótkookresową pomniejszoną o niepewność pomiarową."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "d170f457a18c9046b612f60ecf479045d09e2c8ae31c307a2e989421cba98cb9",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Maksymalne wartości niepewności pomiarowej dla pojedynczego wyniku pomiaru określa załącznik do rozporządzenia."
+    },
+    {
+      "content_hash": "821a0c588388f19000a1deecb7857cf8a9cf833d5f50855c5150c6a3ec5594a0",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ocena dotrzymywania wielkości dopuszczalnej emisji jest dokonywana na podstawie wyników ciągłych pomiarów wielkości emisji w oparciu o zatwierdzone średnie krótkookresowe lub średnie długookresowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Średnie długookresowe oblicza się na podstawie zatwierdzonych średnich krótkookresowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obliczoną z wykorzystaniem wartości odchylenia standardowego, wyznaczoną w procedurze spełniającej co najmniej wymagania QAL2 normy PN-EN 14181 albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stanowiącą określony w załączniku do rozporządzenia procent ważnej średniej krótkookresowej – w zależności od tego, która z tych wartości jest mniejsza."
+            }
+          ],
+          "text": "Zatwierdzoną średnią krótkookresową oblicza się, odejmując od ważnej średniej krótkookresowej niepewność pomiarową:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dla instalacji, dla których zastosowano odstępstwo, o którym mowa w art. 204 ust. 2 ustawy, wartość odejmowana zgodnie z ust. 3 od ważnej średniej krótkookresowej nie przekracza maksymalnej wartości niepewności pomiarowej dla pojedynczego wyniku pomiaru określonej w załączniku do rozporządzenia, obliczonej w stosunku do wielkości dopuszczalnej emisji, która miałaby zastosowanie do instalacji w przypadku nieudzielenia odstępstwa.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "43d710e329cd64cf93119abdd50be3d58a82efacaa8b45178736ef166bd5e67c",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Niepewność pomiarowa wyznaczana w procedurze spełniającej co najmniej wymagania QAL2 normy PN-EN 14181 odzwierciedla faktyczną niepewność rozszerzoną wyników ciągłych pomiarów uzyskiwanych za pośrednictwem danego systemu do pomiarów ciągłych zainstalowanego na konkretnym obiekcie w odniesieniu do mierzonej substancji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku systemów spełniających wymagania, o których mowa w ust. 1 oraz w § 4 ust. 3 i 4, a także w przypadku gdy ocena dotrzymywania wielkości dopuszczalnej emisji jest dokonywana w sposób, o którym mowa w § 4 ust. 1 i 2, niepewność pomiarową uwzględnia się przy ocenie dotrzymywania wielkości dopuszczalnej emisji z instalacji określonych w pozwoleniu zintegrowanym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5d09a411231454c661d49e389be31bda9b754d16c84c002f761da324377e8134",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ocena dotrzymywania wielkości dopuszczalnej emisji jest dokonywana w oparciu o zatwierdzone stężenie lub strumień masy gazów odlotowych obliczony na podstawie zatwierdzonego stężenia i sumy przepływów gazów odlotowych w danym czasie, zgodnie z jednostkami i okresami uśredniania, w których wyrażono wielkość dopuszczalnej emisji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "60 godzin w roku kalendarzowym, licząc od początku roku – w przypadku instalacji spalania odpadów oraz instalacji współspalania odpadów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "120 godzin w ciągu każdego okresu dwunastomiesięcznego – w przypadku instalacji innych niż wskazane w pkt 1."
+            }
+          ],
+          "text": "Przy dokonywaniu oceny dotrzymywania wielkości dopuszczalnej emisji danej substancji nie uwzględnia się okresów pracy z niesprawnymi urządzeniami ochronnymi ograniczającymi emisję tej substancji do powietrza, zwanych dalej „zakłóceniami”, które łącznie nie mogą przekroczyć:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku źródeł spalania paliw objętych przepisami wydanymi na podstawie art. 146 ust. 3 ustawy okresy pracy, o których mowa w ust. 2 pkt 2, mogą wynosić do 300 godzin, jeżeli jest to uzasadnione nadrzędną koniecznością utrzymania dostaw energii lub koniecznością zastąpienia źródła, w którym nastąpiło zakłócenie, przez inne źródło, którego użytkowanie spowodowałoby ogólny wzrost wielkości emisji substancji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "24 godzin od momentu wystąpienia tych zakłóceń – w przypadku instalacji spalania odpadów oraz instalacji współspalania odpadów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "48 godzin od momentu wystąpienia tych zakłóceń – w przypadku instalacji innych niż wskazane w pkt 1."
+            }
+          ],
+          "text": "Prowadzący instalację przekazuje informację o zakłóceniach wojewódzkiemu inspektorowi ochrony środowiska nie później niż w ciągu:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c955721ce9280020d8f5e37961d20a41a777203e36cf064978feb83b025202ce",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przekroczenia wielkości dopuszczalnej emisji są rozliczane dla każdego okresu uśredniania określonego w pozwoleniu zintegrowanym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sumarycznego przepływu gazów odlotowych wprowadzanych do powietrza w uśrednianym okresie oraz"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ważnego średniego stężenia gazów odlotowych w uśrednianym okresie."
+            }
+          ],
+          "text": "Wielkość przekroczenia jest obliczana w jednostkach masy danej substancji wprowadzonej do powietrza w jednostce czasu odpowiadającej okresowi uśredniania, z uwzględnieniem:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku stwierdzenia przekroczenia wielkości dopuszczalnej emisji w wyniku oceny dotrzymywania wielkości dopuszczalnej emisji wielkość przekroczenia jest obliczana jako różnica między tą wielkością a wynikiem pomiaru stanowiącym ważną średnią krótkookresową lub średnią długookresową niepomniejszoną o niepewność pomiarową.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "da9daecfe0625071670587307be9ea40f0f5cb018b3d8f8c7efbb57271510daf",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Klimatu i Środowiska: P. Henning-Kloska MAKSYMALNE WARTOŚCI NIEPEWNOŚCI POMIAROWEJ DLA POJEDYNCZEGO WYNIKU POMIARU Lp. Nazwa substancji Maksymalna wartość niepewności pomiarowej 1 Pył 1,5 mg/Nm – w przypadkach gdy wielkość dopuszczalnej emisji jest mniejsza niż 5 mg/Nm , 30 % – w pozostałych przypadkach 2 SO 20 % 3 NO (w przeliczeniu na NO ) 20 % 4 NH 40 % 5 Hg 40 % 6 HCl 0,8 mg/Nm – w przypadkach gdy wielkość dopuszczalnej emisji jest mniejsza niż 2 mg/Nm , 40 % – w pozostałych przypadkach 7 HF 0,8 mg/Nm – w przypadkach gdy wielkość dopuszczalnej emisji jest mniejsza niż 2 mg/Nm , 40 % – w pozostałych przypadkach 8 TOC 30 % 9 CO 2 mg/Nm – w przypadkach gdy wielkość dopuszczalnej emisji jest mniejsza niż 20 mg/Nm , 10 % – w pozostałych przypadkach 10 Substancje niewymienione w lp. 1–9"
+    }
+  ],
+  "content_hash": "a5dc0ae8f0bb9f14aec56624d18126ecd1c440d3a830948692e69d5c7341dddd",
   "eli": "DU/2024/400",
   "metadata": {
     "act_type": "Rozporządzenie",

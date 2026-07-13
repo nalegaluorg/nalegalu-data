@@ -1,7 +1,404 @@
 {
   "address": "WDU20130001690",
-  "articles": [],
-  "content_hash": "b66e0a88579e20e4ea373443a465485d6a70a245baaa1662a6d08247b59ef2b9",
+  "articles": [
+    {
+      "content_hash": "3663351813fd064c45c20c0ef7f3b8c099b14706d3d1da742fbf8872b7e18ed0",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa parametry funkcjonalne Systemu Wspomagania Dowodzenia Policji, sposób jego funkcjonowania w sytuacjach awaryjnych oraz sposób jego utrzymania."
+    },
+    {
+      "content_hash": "b412760423321f8f83bddc08fe82f247ea77a6caab71b1fe5f42c638d9183520",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawa o Policji – ustawę z dnia 6 kwietnia 1990 r. o Policji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ustawa o systemie powiadamiania ratunkowego – ustawę z dnia 22 listopada 2013 r. o systemie powiadamiania ratunkowego (Dz. U. poz. 1635);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ustawa – Prawo telekomunikacyjne – ustawę z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne (Dz. U. Nr 171, poz. 1800, z późn. zm. );"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "centra – centra powiadamiania ratunkowego, o których mowa w ustawie o systemie powiadamiania ratunkowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sieć teleinformatyczna na potrzeby obsługi numerów alarmowych – sieć teleinformatyczną na potrzeby obsługi numerów alarmowych, o której mowa w art. 2 pkt 5 ustawy o systemie powiadamiania ratunkowego."
+            }
+          ],
+          "text": "Użyte w rozporządzeniu skróty oznaczają:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Ilekroć w rozporządzeniu jest mowa o sytuacji awaryjnej, należy przez to rozumieć brak możliwości przyjęcia zgłoszenia alarmowego, o którym mowa w art. 2 pkt 1 ustawy o systemie powiadamiania ratunkowego, i obsługi zdarzeń za pośrednictwem Systemu Wspomagania Dowodzenia Policji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0fa2c1e9eb57efdbced86e695beac8e188910a6f101869fdb3f20f48e83d6ab4",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przyjmowanie zgłoszeń i obsługę zdarzeń w formie interwencji, akcji i operacji policyjnych oraz pościgów z użyciem blokad;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zarządzanie siłami i środkami Policji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "bieżącą wizualizację sytuacji operacyjnej i prowadzenie analiz przestrzennych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przesyłanie komunikatów i wymianę informacji między użytkownikami systemu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "dokonywanie sprawdzeń rzeczy i osób w bazach danych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dyslokowanie i odprawę patroli do służby;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "dokumentowanie podejmowanych działań i wydanych decyzji;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "generowanie analiz, raportów, zestawień i statystyk;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zapewnienie pełnej rozliczalności działań w systemie;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "zapewnienie stabilnej pracy systemu niezależnie od liczby jednocześnie pracujących użytkowników;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "zapewnienie bezpieczeństwa systemu;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "korzystanie z usług danych przestrzennych, udostępnionych za pośrednictwem systemu, o którym mowa w art. 40 ust. 3e ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2010 r. Nr 193, poz. 1287, z późn. zm. ), z Głównego Urzędu Geodezji i Kartografii;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "wymianę informacji z centrum za pośrednictwem interfejsu komunikacyjnego, o którym mowa w art. 13 ust. 2 ustawy o systemie powiadamiania ratunkowego;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "pozyskiwanie i prezentację danych dotyczących lokalizacji zakończenia sieci, z którego zostało wykonane połączenie do numeru alarmowego, oraz danych dotyczących abonenta, o których mowa w art. 78 ust. 2 ustawy – Prawo telekomunikacyjne, za pośrednictwem centralnego punktu systemu centrów powiadamiania ratunkowego, o którym mowa w art. 78 ust. 4 pkt 1 ustawy – Prawo telekomunikacyjne, lub przekazanych z centrum;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "współpracę z innymi systemami teleinformatycznymi za pośrednictwem interfejsów zrealizowanych w architekturze otwartej;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "pracę systemu w architekturze centralnej w dwóch ośrodkach, podstawowym i zapasowym Centrum Przetwarzania Danych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "System Wspomagania Dowodzenia Policji, zwany dalej „SWD Policji”, posiada funkcjonalności umożliwiające:"
+    },
+    {
+      "content_hash": "6f7acb43cd6e2808de0dbfe6ca79d2da6bd2e1c12db9ac6bf528873beeff5571",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zachowanie ciągłości jego funkcjonowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uwierzytelnianie i autoryzację użytkowników;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pełną rozliczalność działań w systemie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "utrzymanie bezpieczeństwa przetwarzanych danych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "SWD Policji zapewnia realizację funkcjonalności, o których mowa w § 3, przez mechanizmy zapewniające:"
+    },
+    {
+      "content_hash": "65421d3467ce26a379f845cc3e71bc150d55d0a75e59522df1249eda92b4b2f1",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "SWD Policji komunikuje się z systemami, o których mowa w art. 13 ust. 1 ustawy o systemie powiadamiania ratunkowego, art. 78 ust. 4 pkt 1 ustawy – Prawo telekomunikacyjne oraz art. 40 ust. 3e ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, przez sieć teleinformatyczną na potrzeby obsługi numerów alarmowych."
+    },
+    {
+      "content_hash": "6b569d606460648c11046011748fbc3d64b445ca2847433ea266944c8a13e7ae",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "SWD Policji funkcjonuje w sposób umożliwiający zapewnienie przyjmowania i obsługi zgłoszeń alarmowych, z wykorzystaniem podstawowego i zapasowego Centrum Przetwarzania Danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przyjmowanie zgłoszeń alarmowych w sytuacji awaryjnej centrum powiadamiania ratunkowego następuje w drodze połączeń telefonicznych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Obsługa zgłoszeń alarmowych odbywa się z wykorzystaniem połączeń telefonicznych lub urządzeń radiowych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "46df14d5e6c4a4920dd5fe2f07ea24c3f292962915ac6b0c08738511127728d1",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Utrzymanie SWD Policji zapewnia zachowanie ciągłości działania systemu i realizację funkcjonalności, o których mowa w § 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "monitorowaniu sieci transmisji danych, pracy aplikacji, baz danych oraz systemu operacyjnego w podstawowym i zapasowym Centrum Przetwarzania Danych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "monitorowaniu dostępności usług transmisji danych i głosu w sieci teleinformatycznej na potrzeby obsługi numerów alarmowych we wszystkich jednostkach organizacyjnych Policji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przekazywaniu informacji o niedostępności usług sieci, o których mowa w pkt 2, do operatora sieci teleinformatycznej na potrzeby obsługi numerów alarmowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zapewnieniu dostępności systemu dla użytkowników w trybie całodobowym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykonywaniu kopii bezpieczeństwa;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "utrzymaniu sieci transmisji danych, w której pracuje SWD Policji;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wdrażaniu poprawek rozszerzających funkcjonalność i poprawiających bezpieczeństwo systemu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "dokonywaniu okresowych przeglądów i konserwacji."
+            }
+          ],
+          "text": "Utrzymanie SWD Policji polega w szczególności na:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustalenia powodów nieprawidłowości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "usunięcia przyczyn nieprawidłowości;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przywrócenia systemu do pełnej funkcjonalności."
+            }
+          ],
+          "text": "W przypadku wykrycia nieprawidłowości, w tym nieprawidłowych wartości dotyczących przyjętych norm pracy systemu, utrzymanie SWD Policji wymaga podjęcia następujących działań:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0d2c7e58906ac84db844a300c9de815060ed0e50899c8d459ba65b7671a81cfe",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2014 r. Minister Spraw Wewnętrznych: wz. P. Stachańczyk"
+    }
+  ],
+  "content_hash": "e40f47b60c336ed6e579ae2c7b7eb9df01929cab76cffcec3fe2491481dca9e2",
   "eli": "DU/2013/1690",
   "metadata": {
     "act_type": "Rozporządzenie",

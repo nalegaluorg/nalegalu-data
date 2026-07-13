@@ -1,7 +1,377 @@
 {
   "address": "WDU20140001486",
-  "articles": [],
-  "content_hash": "c966f24846b397edfa001bb0967e443251ec48f3c2a81ca8a5de9a6f1bd97405",
+  "articles": [
+    {
+      "content_hash": "b66785636d0d0a4360ad1171ab3a038465dc2355b6307b07b30d982919fedd4c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób prowadzenia Rejestru gmin, na których obszarze używane są nazwy w języku mniejszości, szczegółowy zakres informacji umieszczanych w tym Rejestrze oraz wzory wniosków rady gminy o wpisanie gminy do Rejestru gmin i o ustalenie dodatkowej nazwy miejscowości lub obiektu fizjograficznego w języku mniejszości narodowej lub etnicznej albo w języku regionalnym."
+    },
+    {
+      "content_hash": "da65fc05f4e81cac49ee4ddf331847fa334846b30a7d0004ccfcde662fd76930",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rejestr gmin prowadzony jest w formie elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Rejestru gmin, na obszarze których używane są dodatkowe nazwy ulic;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Rejestru gmin, na obszarze których używane są dodatkowe nazwy miejscowości i obiektów fizjograficznych."
+            }
+          ],
+          "text": "Rejestr gmin składa się z:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Każdej gminie wpisywanej do Rejestru gmin przypisuje się kolejny numer w Rejestrze, rozpoczynający się od symbolu odpowiednio: „NU/nn” dla gmin wpisywanych do Rejestru, o którym mowa w ust. 2 pkt 1, oraz „NM/nn” dla gmin wpisywanych do Rejestru, o którym mowa w ust. 2 pkt 2, gdzie „nn” oznacza kolejny numer pozycji w danym Rejestrze.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer pozycji, pod jaką wpisywana jest gmina;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę województwa, na którego obszarze znajduje się gmina;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwę powiatu, na którego obszarze znajduje się gmina;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwę gminy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ogólną liczbę mieszkańców gminy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "ustaloną na podstawie wyników ostatniego spisu powszechnego liczbę mieszkańców gminy należących do mniejszości narodowej lub etnicznej, w języku której są proponowane dodatkowe nazwy, albo liczbę mieszkańców gminy posługujących się językiem regionalnym;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "datę podjęcia oraz numer uchwały rady gminy w sprawie nadania dodatkowych nazw ulic;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "datę podjęcia oraz numer uchwały rady gminy w sprawie złożenia wniosku o wpisanie gminy do Rejestru gmin, na obszarze których używane są dodatkowe nazwy;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "datę wpisania gminy do Rejestru gmin."
+            }
+          ],
+          "text": "W Rejestrze, o którym mowa w ust. 2 pkt 1, informacje są wprowadzane odrębnie dla każdej gminy i obejmują:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W Rejestrze, o którym mowa w ust. 2 pkt 2, informacje są wprowadzane odrębnie dla każdej dodatkowej nazwy miejscowości lub obiektu fizjograficznego. Każdej dodatkowej nazwie przypisuje się numer składający się z numeru gminy, o którym mowa w ust. 3, oraz numeru pozycji, wynikającej z kolejności ustalania dodatkowych nazw w danej gminie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer przypisany dodatkowej nazwie miejscowości lub obiektu fizjograficznego;"
+            },
+            {
+              "children": [],
+              "key": "1a",
+              "kind": "punkt",
+              "label": "1a)",
+              "text": "identyfikator Państwowego Rejestru Nazw Geograficznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę województwa, na którego obszarze znajduje się gmina;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwę powiatu, na którego obszarze znajduje się gmina;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwę gminy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "datę podjęcia oraz numer uchwały rady gminy w sprawie złożenia wniosku o wpisanie gminy do Rejestru gmin, na obszarze których używane są dodatkowe nazwy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "oznaczenie rodzaju nazwy (nazwa miejscowości, nazwa obiektu fizjograficznego);"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "ogólną liczbę mieszkańców gminy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "ustaloną na podstawie wyników ostatniego spisu powszechnego liczbę mieszkańców gminy należących do mniejszości narodowej lub etnicznej, w języku której są proponowane dodatkowe nazwy, albo liczbę mieszkańców gminy posługujących się językiem regionalnym;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "w przypadku miejscowości zamieszkanej – liczbę mieszkańców tej miejscowości biorących udział w konsultacjach oraz liczbę mieszkańców miejscowości biorących udział w konsultacjach, którzy opowiedzieli się za wprowadzeniem dodatkowej nazwy miejscowości;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "urzędową nazwę miejscowości lub obiektu fizjograficznego;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "dodatkową nazwę miejscowości lub obiektu fizjograficznego, zapisaną w języku mniejszości;"
+            },
+            {
+              "children": [],
+              "key": "11a",
+              "kind": "punkt",
+              "label": "11a)",
+              "text": "język, w którym została ustalona dodatkowa nazwa;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zarządów województw, na których terenie znajduje się obiekt fizjograficzny, dla którego ustalana jest dodatkowa nazwa w języku mniejszości lub w języku regionalnym,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wojewody,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "Komisji Nazw Miejscowości i Obiektów Fizjograficznych;"
+                }
+              ],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "adnotacje dotyczące opinii:"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "datę wpisu dodatkowej nazwy miejscowości lub obiektu fizjograficznego do Rejestru gmin;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "datę wykreślenia dodatkowej nazwy miejscowości lub obiektu fizjograficznego z Rejestru gmin."
+            }
+          ],
+          "text": "Zakres informacji wprowadzanych do Rejestru, o którym mowa w ust. 2 pkt 2, obejmuje:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d3a3c5cb5696315900215c62400961d1aa95e0ffe346fa793864620778f4d1a8",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wzór wniosku rady gminy o wpisanie gminy do Rejestru gmin określa załącznik nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "c72d94477cdc181fd0e2e2da156c540c02e71cd46843ee2db181ca93bea70130",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wzór wniosku rady gminy o ustalenie dodatkowej nazwy miejscowości lub obiektu fizjograficznego w języku mniejszości narodowej lub etnicznej albo w języku regionalnym określa załącznik nr 2 do rozporządzenia."
+    },
+    {
+      "content_hash": "8d618a15121ecad2eac0e181e4633c102b02d95d6a30d11f4245ac7a4f3272d6",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uchwała rady gminy w sprawie złożenia wniosku o wpisanie gminy do Rejestru gmin, na obszarze których używane są nazwy w języku mniejszości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uchwała rady gminy w sprawie ustalenia dodatkowej nazwy ulicy ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "szczegółowy kosztorys wymiany tablic informacyjnych, o której mowa w art. 15 ust. 2 ustawy z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym (Dz. U. Nr 17, poz. 141, z późn. zm.);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacja wojewody o ważności uchwał rady gminy, wymienionych w pkt 1 i 2;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wniosek o ustalenie dodatkowej nazwy miejscowości lub obiektu fizjograficznego . .............................................................................................. WZÓR wniOseK o ustalenie dodatkowej nazwy miejscowości lub obiektu fizjograficznego Gmina ............................................................................................................................................ powiat ............................................................................................................................................ Województwo ............................................................................................................................................ oznaczenie rodzaju dodatkowej nazwy: nazwa miejscowości nazwa obiektu fizjograficznego   Urzędowa nazwa miejscowości lub obiektu fizjograficznego proponowana dodatkowa nazwa miejscowości lub obiektu fizjograficznego* załączniki:"
+            },
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uchwała rady gminy w sprawie ustalenia dodatkowej nazwy miejscowości lub obiektu fizjograficznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku obiektu fizjograficznego – opinie zarządów województw, na których terenie obiekt się znajduje;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "omówienie wyników konsultacji przeprowadzonych w trybie art. 5a ust. 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2013 r. poz. 594, z późn. zm.);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacja o kosztach finansowych wprowadzenia proponowanej zmiany. .............................................................................................."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . WZÓR wniOseK o wpisanie gminy do Rejestru gmin, na obszarze których używane są dodatkowe nazwy miejscowości lub obiektów fizjograficznych albo ulic A. dane ogólne Gmina ............................................................................................................................ powiat ............................................................................................................................ Województwo ............................................................................................................................ rodzaj dodatkowej nazwy : nazwa ulicy nazwa miejscowości nazwa obiektu fizjograficznego    ogólna liczba mieszkańców gminy Liczba mieszkańców gminy należących do mniejszości, w języku której mają być używane dodatkowe nazwy ........................................................................................... ........................................................................................... W przypadku miejscowości zamieszkanej: Liczba mieszkańców miejscowości Liczba mieszkańców miejscowości biorących udział biorących udział w konsultacjach w konsultacjach, którzy opowiedzieli się za ustaleniem dodatkowej nazwy miejscowości ........................................................................................... ........................................................................................... B. dane dotyczące dodatkowych nazw miejscowości lub obiektów fizjograficznych, o ustalenie których występuje rada gminy Nazwy miejscowości Urzędowa nazwa miejscowości Proponowana dodatkowa nazwa 1. ....................................................................................... 1. ....................................................................................... 2. ....................................................................................... 2. ....................................................................................... Nazwy obiektów fizjograficznych Urzędowa nazwa Proponowana dodatkowa nazwa 1. ....................................................................................... 1. ....................................................................................... 2. ....................................................................................... 2. ....................................................................................... Język, w którym ma być używana dodatkowa nazwa c. dane dotyczące uchwały rady gminy: ........................................................................................... data, numer i tytuł uchwały rady gminy ........................................................................................... załączniki:"
+    }
+  ],
+  "content_hash": "64ad04e7446d0f2e3c157acf008ab4d7a7ae5ad69b1d1b1b21890ae49fb1a650",
   "eli": "DU/2014/1486",
   "metadata": {
     "act_type": "Obwieszczenie",

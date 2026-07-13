@@ -1,7 +1,555 @@
 {
   "address": "WDU20260000411",
-  "articles": [],
-  "content_hash": "2df33cdc632a623de1a850b9babacf1cd1456b244139d13edba16c051329ddd6",
+  "articles": [
+    {
+      "content_hash": "768f5d71bbc2f1ba3431dcc8a748fabaca529de1939c30337e5f2743d54b4436",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób funkcjonowania Centralnej Informacji Ksiąg Wieczystych oraz jej strukturę organizacyjną;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tryb składania wniosków i rodzaje dokumentów wydawanych przez Centralną Informację Ksiąg Wieczystych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wzory wniosków składanych do Centralnej Informacji Ksiąg Wieczystych, w tym zakres danych we wniosku składanym za pośrednictwem systemu teleinformatycznego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "tryb postępowania z wnioskami i sposób pobierania od nich opłaty;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "tryb przeglądania księgi wieczystej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "cechy dokumentów elektronicznych oraz wydruków tych dokumentów, mających moc dokumentów wydawanych przez sąd, oraz sposób i tryb ich weryfikacji z danymi zawartymi w centralnej bazie danych ksiąg wieczystych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "warunki techniczne i organizacyjne wykonania decyzji, o której mowa w art. 36 ust. 13 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "tryb, sposób i kryteria wyszukiwania ksiąg wieczystych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "d32db4ebcd7949300e9f6a76d34fb32f96986d8c0c12500c33746e7306bc0ff5",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Centralna Informacja Ksiąg Wieczystych, zwana dalej „Centralną Informacją”, jest komórką organizacyjną Ministerstwa Sprawiedliwości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Centralna Informacja składa się z centrali, zwanej dalej „centralą Centralnej Informacji”, oraz ekspozytur przy wydziałach sądów rejonowych prowadzących księgi wieczyste, zwanych dalej „ekspozyturami Centralnej Informacji”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "303270ab64057e14f3a3400696bb050d4a8c1722109b96eff428c333e1d8d2e7",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Centralna Informacja realizuje swoje zadania za pośrednictwem utworzonego i utrzymywanego przez Ministra Sprawiedliwości systemu teleinformatycznego umożliwiającego dostęp do centralnej bazy danych ksiąg wieczystych, zwanej dalej „cbdkw”."
+    },
+    {
+      "content_hash": "0f962fce2b1394307517e34c1c7b215edae05e9a7dfc6b05d1b2c67f52012294",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odpis zwykły księgi wieczystej, przedstawiający ostatni stan wpisów w księdze wieczystej oraz wzmianki o wnioskach, skargach na orzeczenia referendarzy sądowych, apelacjach, skargach kasacyjnych i wszczęciu postępowań z urzędu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odpis zupełny księgi wieczystej, przedstawiający ostatni stan wpisów w księdze wieczystej i wpisy wykreślone oraz wzmianki o wnioskach, skargach na orzeczenia referendarzy sądowych, apelacjach, skargach kasacyjnych i wszczęciu postępowań z urzędu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wyciąg z księgi wieczystej, przedstawiający ostatni stan wpisów we wskazanych działach w księdze wieczystej oraz wzmianek o wnioskach, skargach na orzeczenia referendarzy sądowych, apelacjach, skargach kasacyjnych i wszczęciu postępowań z urzędu; wskazanie, z jakich działów wyciąg został sporządzony, jest zawarte w dokumencie wraz z informacją, że treść pozostałych działów nie jest objęta wyciągiem i może mieć wpływ na rozumienie treści działów objętych wyciągiem;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zaświadczenie o zamknięciu księgi wieczystej zawierające informację, że księga wieczysta o wskazanym przez wnioskodawcę numerze jest zamknięta."
+            }
+          ],
+          "text": "Centralna Informacja wydaje na wniosek następujące rodzaje dokumentów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Odpis zwykły księgi wieczystej oraz wyciąg z księgi wieczystej nie zawierają danych o założeniu księgi wieczystej oraz o podstawie zmiany księgi wieczystej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku przeniesienia treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie teleinformatycznym odpis zupełny księgi wieczystej przedstawia wpisy wykreślone oraz wzmianki o wnioskach, skargach na orzeczenia referendarzy sądowych, apelacjach, skargach kasacyjnych i wszczęciu postępowań z urzędu, ujawnione od chwili przeniesienia treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie teleinformatycznym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "156223d1b164b576d30402df52bd3659f9827de8247444cfb55fdd82070b7010",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w centrali Centralnej Informacji albo ekspozyturze Centralnej Informacji – bezpośrednio albo korespondencyjnie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w centrali Centralnej Informacji – za pośrednictwem systemu teleinformatycznego, o którym mowa w § 3."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wniosek o wydanie jednego z dokumentów, o których mowa w § 4 ust. 1, składa się:"
+    },
+    {
+      "content_hash": "613f620d64c1d9f7d7f852698b2bd2d838b446a5221fdb69b3abb20e02e61995",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w § 5 pkt 1, wniosek o wydanie jednego z dokumentów, o których mowa w § 4 ust. 1, składa się na urzędowym formularzu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Urzędowe formularze wniosków udostępnia się nieodpłatnie w centrali Centralnej Informacji i ekspozyturach Centralnej Informacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Urzędowe formularze wniosków udostępnia się nieodpłatnie na stronie internetowej Ministerstwa Sprawiedliwości oraz w Biuletynie Informacji Publicznej Ministerstwa Sprawiedliwości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 3, urzędowe formularze wniosków udostępnia się w formie umożliwiającej ich wypełnienie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "da6f03107666719b8992a6f476c8d54197790b99ceee14b56cdb7eb6d5f2d8dd",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Składany za pośrednictwem systemu teleinformatycznego, o którym mowa w § 3, wniosek o wydanie jednego z dokumentów, o których mowa w § 4 ust. 1, wnosi się wraz z opłatą.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Składany za pośrednictwem systemu teleinformatycznego, o którym mowa w § 3, wniosek o wydanie jednego z dokumentów, o których mowa w § 4 ust. 1, jest opłacany wyłącznie za pomocą mechanizmów gwarantujących nieodwracalne zainicjowanie procedury opłacenia wniosku i identyfikację wnoszącego opłatę, udostępnionych przez ten system.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "System teleinformatyczny, o którym mowa w § 3, uniemożliwia złożenie wniosku nieopłaconego lub opłaconego niezgodnie z żądaniem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Jeżeli wnioskodawca składa równocześnie więcej niż jeden wniosek, dopuszcza się jednoczesne uiszczenie sumy opłat od poszczególnych wniosków podlegających opłacie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e890cf56540459886ceeda23a47e4c5e71b67326914151df2eae328beebb3103",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wniosek o wyszukanie ksiąg wieczystych w cbdkw składa się wraz z opłatą za pośrednictwem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek o wyszukanie ksiąg wieczystych w cbdkw jest opłacany wyłącznie za pomocą mechanizmów gwarantujących nieodwracalne zainicjowanie procedury opłacenia wniosku i identyfikację wnoszącego opłatę, udostępnionych przez ten system.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "System teleinformatyczny uniemożliwia złożenie wniosku nieopłaconego lub opłaconego niezgodnie z żądaniem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Jeżeli wnioskodawca składa równocześnie więcej niż jeden wniosek, dopuszcza się jednoczesne uiszczenie sumy opłat od poszczególnych wniosków podlegających opłacie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ebfd7e4d0c1dd081b475fe17344e03e1c7cdf253dbb1247a3cc26b1ae9898da2",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wnioskodawca zwolniony z mocy ustawy od opłaty od wniosku o wydanie jednego z dokumentów, o których mowa w § 4 ust. 1, składa wniosek za pośrednictwem konta założonego w systemie teleinformatycznym, o którym mowa w § 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oznaczenie wnioskodawcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wskazanie konkretnego przepisu prawa, na podstawie którego wnioskodawca jest zwolniony od opłaty;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane identyfikacyjne osoby fizycznej lub osób fizycznych działającej lub działających z upoważnienia i na rzecz wnioskodawcy zwolnionego od opłaty z mocy ustawy, obejmujące imię, nazwisko oraz numer PESEL, jeżeli został nadany."
+            }
+          ],
+          "text": "Założenie konta, a jeżeli Centralna Informacja dysponuje warunkami technicznymi – założenie kont w systemie teleinformatycznym, o którym mowa w § 3, następuje na wniosek złożony w Centralnej Informacji, który zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Centralna Informacja informuje o założeniu konta lub kont w systemie teleinformatycznym, o którym mowa w § 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6e16178a64f5111c7628600a2c959d4703b53de0f5e376a89c15a826150ac4a7",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do wniosku złożonego bezpośrednio w centrali Centralnej Informacji dołącza się oryginalny dowód wniesienia opłaty na wskazany rachunek bankowy Ministerstwa Sprawiedliwości albo wydruk, o którym mowa w ust. 3. Do wniosku złożonego bezpośrednio w ekspozyturze Centralnej Informacji dołącza się oryginalny dowód wniesienia opłaty na wskazany rachunek bankowy sądu, przy którego wydziale ksiąg wieczystych jest prowadzona ekspozytura, albo w kasie tego sądu, albo wydruk, o którym mowa w ust. 3. Oryginalny dowód wniesienia opłaty, po potwierdzeniu na nim faktu wydania dokumentu, zwraca się wnioskodawcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do wniosku złożonego korespondencyjnie w centrali Centralnej Informacji dołącza się kopię dowodu wpłaty na wskazany rachunek bankowy Ministerstwa Sprawiedliwości albo wydruk, o którym mowa w ust. 3. Do wniosku złożonego korespondencyjnie w ekspozyturze Centralnej Informacji dołącza się kopię dowodu wniesienia opłaty na wskazany rachunek bankowy sądu, przy którego wydziale ksiąg wieczystych jest prowadzona ekspozytura, albo wydruk, o którym mowa w ust. 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku dołączenia do wniosku dowodu wniesienia opłaty w formie wydruku potwierdzającego dokonanie operacji bankowej, na wydruku zamieszcza się potwierdzoną własnoręcznym podpisem informację, że figurująca w nim kwota stanowi opłatę za składany wniosek.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dowodu wniesienia opłaty w formie kopii albo wydruku nie zwraca się wnioskodawcy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "39dd32158945e1f08ca4464a08f511199bfb2b8e5e6d8aeabe3fd88728cca1ea",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wniosek, o którym mowa w § 5, rejestruje się w ewidencji wniosków prowadzonej w centrali Centralnej Informacji albo ekspozyturach Centralnej Informacji, zamieszczając w niej dane o chwili wpływu wniosku, rodzaju wniosku oraz chwili i sposobie jego załatwienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek o wyszukanie ksiąg wieczystych w cbdkw rejestruje się w systemie teleinformatycznym, o którym mowa w § 3, zamieszczając informację o wnioskodawcy, chwili wpływu wniosku oraz okolicznościach, o których mowa w § 20 ust. 5.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b424a11291db026f11587a22c2274a1016b4028d8dc63d70410fde3bafeeee09",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wniosek niezłożony na urzędowym formularzu, nieprawidłowo wypełniony, nieopłacony, od którego uiszczono opłatę w wysokości niższej od należnej, lub złożony z naruszeniem § 10 ust. 1–3 pozostawia się bez nadania biegu, o czym zawiadamia się wnioskodawcę z podaniem przyczyny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli w terminie miesiąca od dnia doręczenia zawiadomienia braki, o których mowa w ust. 1, zostaną usunięte, wydaje się żądany dokument.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przepisy ust. 1 i 2 nie dotyczą wniosków złożonych za pośrednictwem systemu teleinformatycznego, o którym mowa w § 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "220c28a16a85b76e82dfd509eb6f3a1414850e1004025829ec6994b5b6598efa",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty wydawane przez Centralną Informację są opatrzone pieczęcią urzędową i podpisem upoważnionego pracownika, zawierają oznaczenie sygnatury, a także oznaczenie i liczbę stron oraz miejsce sporządzenia dokumentu, z wyłączeniem dokumentów, o których mowa w art. 36 ust. 4 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece, zwanej dalej „ustawą”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Niezależnie od treści złożonego wniosku Centralna Informacja wydaje dokument, który zawiera informację o dacie, godzinie, minucie i sekundzie, w której nastąpiło wydanie albo pobranie danych z cbdkw.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1d27de29facccbb4070728e97276064064a5b4751fed94488fd85d80a9883207",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Składany za pośrednictwem systemu teleinformatycznego, o którym mowa w § 3, wniosek o wydanie dokumentu, o którym mowa w § 4 ust. 1, może zawierać żądanie pobrania dokumentu elektronicznego pozwalającego na samodzielne sporządzenie wydruku zgodnie z art. 36 ust. 4 ustawy albo żądanie jego doręczenia na wskazany przez wnioskodawcę adres."
+    },
+    {
+      "content_hash": "46b6cb4c625d2b07c4456ff10bab44b35e436f2f6ed1d137ea58a6ce6cb58102",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokument, o którym mowa w § 4 ust. 1, wydawany jest bezpośrednio wnioskodawcy przez centralę Centralnej Informacji albo ekspozytury Centralnej Informacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli we wniosku o wydanie dokumentu, o którym mowa w § 4 ust. 1, zawarto żądanie doręczenia dokumentu, centrala Centralnej Informacji albo ekspozytura Centralnej Informacji przesyła dokument na wskazany we wniosku adres.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przepis ust. 2 stosuje się także w razie zaistnienia przeszkód uniemożliwiających wydanie bezpośrednio wnioskodawcy dokumentu przez centralę Centralnej Informacji albo ekspozyturę Centralnej Informacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "141c90d1e2cdc031ba69858b0e504b2d71d96ba14d7073c7ad9b558cd4ee900d",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli wniosek o wydanie dokumentu, o którym mowa w § 4 ust. 1, dotyczy księgi wieczystej, której treść nie została przeniesiona do struktury księgi wieczystej prowadzonej w systemie teleinformatycznym, Centralna Informacja przekazuje go wraz z oryginalnym dowodem wniesienia opłaty albo dowodem wniesienia opłaty w formie kopii albo wydruku w celu załatwienia właściwemu sądowi rejonowemu prowadzącemu księgi wieczyste.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "System teleinformatyczny, o którym mowa w § 3, uniemożliwia złożenie wniosku dotyczącego księgi wieczystej, której treść nie została przeniesiona do struktury księgi wieczystej prowadzonej w systemie teleinformatycznym. W takim przypadku wnioskodawca jest informowany o braku numeru księgi wieczystej w cbdkw.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d9b4b7a67ad878813075114b9652dfabaa18f4835e7ad614ac445c93b9e4f56f",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przeglądanie księgi wieczystej odbywa się na wniosek złożony w systemie teleinformatycznym, o którym mowa",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    }
+  ],
+  "content_hash": "edfbee6e27d07070508b0eb3afb8b1da5668357494ba89622942e02a406e2569",
   "eli": "DU/2026/411",
   "metadata": {
     "act_type": "Rozporządzenie",

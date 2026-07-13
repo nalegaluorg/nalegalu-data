@@ -1,7 +1,710 @@
 {
   "address": "WDU20220002415",
-  "articles": [],
-  "content_hash": "fb1c151184bd7b3e5d087e076027c03cb526b2fae17fc70bf1bad7b1e45077d9",
+  "articles": [
+    {
+      "content_hash": "7f153b337cb80c1c080e27ae857dea0776d6bd60793dc359092f19af6458343d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób weryfikacji informacji sektora publicznego, zwanych dalej „ISP”, oraz metadanych, o których mowa w art. 32 ust. 3 ustawy, pod względem spełnienia wymogów, o których mowa w art. 32 ust. 4 ustawy, oraz wymogów określonych w przepisach niniejszego rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób udostępniania ISP lub metadanych, o których mowa w art. 32 ust. 3 ustawy, w portalu danych, zwanym dalej „portalem”, mając na względzie posiadaną przez podmioty zobowiązane infrastrukturę teleinformatyczną umożliwiającą gromadzenie w niej ISP oraz ich udostępnianie, a także możliwości techniczne przechowywania tych informacji w portalu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób przetwarzania ISP i metadanych, o których mowa w art. 32 ust. 3 ustawy, udostępnianych w portalu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "standardy techniczne prowadzenia portalu, dane niezbędne do założenia konta użytkownika portalu, zasady tworzenia profilu dostawcy oraz zestaw elementów metadanych, o których mowa w art. 32 ust. 3 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "3ef2b96816a9780dcfce55484fe598a6b42ba7b3a1a47bb3720e8f221e6ec57d",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "administrator portalu – ministra właściwego do spraw informatyzacji, o którym mowa w art. 34 ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dostawcy – podmioty, o których mowa w art. 32 ust. 2 ustawy, które udostępniają ISP lub metadane, o których mowa w art. 32 ust. 3 ustawy, w portalu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "konto użytkownika portalu – informacje opisujące zarejestrowanego użytkownika portalu wraz z przypisanymi do tego użytkownika uprawnieniami w portalu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "plik – postać elektroniczną ISP o określonym formacie danych, o którym mowa w art. 32 ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "profil dostawcy – informacje opisujące dostawcę;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "ustawa – ustawę z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "użytkownik portalu – każdą osobę korzystającą z portalu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "007646e643795188f3c8bf53e08c8c4505bf8c6fc1609261b9962ac729b2f016",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Sposób przetwarzania i udostępniania informacji sektora publicznego i metadanych"
+      ],
+      "text": "ISP lub metadane w portalu są przetwarzane w sposób polegający na ich przechowywaniu, weryfikowaniu, aktualizowaniu, przekształcaniu ich struktury, udostępnianiu, pobieraniu, przeszukiwaniu, wykorzystywaniu, rozpowszechnianiu, usuwaniu lub innego rodzaju działaniach na ISP służących ich udostępnianiu."
+    },
+    {
+      "content_hash": "9def00efbdf17d061f8f855125d3c274256838801fba75142a909c8c314c9e7d",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pliku dodawanego z systemu teleinformatycznego dostawcy, który będzie przechowywany w portalu, lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adresu URL, w ramach którego udostępniono ISP, lub"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pliku lub adresu URL, lub metadanych na podstawie art. 32 ust. 3 pkt 2 ustawy, z zastosowaniem automatyzacji procesów."
+            }
+          ],
+          "text": "W portalu dostawca udostępnia ISP, w postaci:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli możliwości techniczne przechowywania ISP w portalu nie pozwalają na udostępnienie ISP w sposób wybrany przez dostawcę, wskazuje on inny sposób udostępniania tych informacji spośród określonych w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Sposób przetwarzania i udostępniania informacji sektora publicznego i metadanych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a452215229670df53226b9652c33d8ff7fe0cb9499d6a069d97695939e6444f6",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podaje się adres poczty elektronicznej, który staje się oznaczeniem konta użytkownika portalu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "określa się hasło."
+            }
+          ],
+          "text": "Przy zakładaniu konta użytkownika portalu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę dostawcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "imię i nazwisko użytkownika portalu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "służbowy numer telefonu oraz adres poczty elektronicznej użytkownika portalu."
+            }
+          ],
+          "text": "Konto użytkownika portalu, któremu nadano uprawnienia, o których mowa w ust. 4, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Administrator portalu tworzy profil dostawcy na podstawie wskazanego przez dostawcę konta użytkownika portalu oraz informacji, o których mowa w § 9 pkt 6, przekazanych przez dostawcę z wykorzystaniem środków komunikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Administrator portalu, tworząc profil dostawcy, nadaje wskazanemu przez dostawcę użytkownikowi portalu uprawnienia do udostępniania, aktualizowania i usuwania ISP oraz metadanych w imieniu dostawcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Do profilu dostawcy może być dodane więcej niż jedno konto użytkownika portalu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Na wniosek dostawcy przekazany z wykorzystaniem środków komunikacji elektronicznej administrator portalu dokonuje zmiany użytkownika portalu, o którym mowa w ust. 4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Tworzenie profilu dostawcy i założenie konta użytkownika portalu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5c43ebc129538e0994c0b442f9401a74bb6a574ee93104aa4470a4fc2560cccf",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tytułu ‒ nazwy zbioru ISP, która umożliwia jego identyfikację;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "słowa kluczowego – minimum jednego słowa lub wyrażenia zwięźle opisującego zbiór ISP;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opisu ‒ streszczenia lub krótkiego określenia zawartości zbioru ISP;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "częstotliwości aktualizacji ‒ informacji o częstotliwości aktualizacji zbioru ISP lub metadanych, o których mowa w art. 32 ust. 3 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kategorii – określenia tematu zbioru ISP;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "warunków – warunków ponownego wykorzystywania ISP, o których mowa w art. 14 i art. 15 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "źródła – adresu URL, w ramach którego udostępniono ISP;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "logotypu – oznaczenia wizualnego zbioru ISP;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "oznaczenia danych badawczych – przypisania ISP cech określonych w art. 2 pkt 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "oznaczenia danych dynamicznych – przypisania ISP cech określonych w art. 2 pkt 3 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "oznaczenia danych o wysokiej wartości – przypisania ISP cech określonych w art. 2 pkt 4 ustawy."
+            }
+          ],
+          "text": "Zestaw elementów metadanych, o których mowa w art. 32 ust. 3 ustawy, wprowadzany przez dostawcę, dla zbioru danych składa się z:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dostawca wprowadza elementy metadanych, o których mowa w ust. 1 pkt 6‒11, o ile dotyczą danego zbioru ISP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "identyfikator – utworzony według uniwersalnego wzoru ciąg znaków, który jest unikalny dla każdego zbioru ISP;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacja o dostawcy – informacja o podmiocie, który udostępnił w portalu ISP lub metadane;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "data udostępnienia – data opublikowania zbioru ISP w portalu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "data aktualizacji – data i godzina dodania przez dostawcę nowych ISP w zbiorze ISP."
+            }
+          ],
+          "text": "Oprogramowanie portalu automatycznie dodaje zestaw elementów metadanych, o których mowa w art. 32 ust. 3 ustawy, dla zbioru ISP, na który składa się:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Zestaw elementów metadanych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "1c067b4e7ce5150eac8c01f7d4e8d585a4e6ea34dda35ee1d3bb883e67df3ba4",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tytułu – nazwy ISP, która umożliwia ich identyfikację;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opisu ‒ streszczenia lub krótkiego określenia zawartości ISP;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "danych na dzień – informacji o dacie stanu obowiązywania ISP;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "znaków umownych – symboli, które posiadają swoje określone znaczenie i są stosowane najczęściej do opisu danych statystycznych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "lokalizacji danych – informacji o obszarze, którego ISP dotyczą na podstawie podziału terytorialnego kraju;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "języka danych – informacji o wersji językowej ISP."
+            }
+          ],
+          "text": "Zestaw elementów metadanych, o których mowa w art. 32 ust. 3 ustawy, wprowadzany przez dostawcę, opisujący ISP, składa się z:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dostawca wprowadza elementy metadanych, o których mowa w ust. 1 pkt 4 i 5, o ile dotyczą ISP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "identyfikator – utworzony według uniwersalnego wzoru ciąg znaków, który jest unikalny dla ISP;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "format – format pliku, w którym udostępniono ISP w portalu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "data udostępnienia ‒ data opublikowania ISP w portalu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "typ – klasyfikacja ISP ze względu na ich postać (plik, strona internetowa, interfejs programistyczny aplikacji);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "źródło ‒ adres URL, w ramach którego udostępniono ISP;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "poziom otwartości danych – klasyfikacja ISP na podstawie 5-stopniowej skali, która określa jakość danych."
+            }
+          ],
+          "text": "Oprogramowanie portalu automatycznie dodaje dla ISP zestaw elementów metadanych, o których mowa w art. 32 ust. 3 ustawy, na który składa się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oprogramowanie portalu dodaje element metadanych, o którym mowa w ust. 3 pkt 5, o ile ISP udostępniane są w sposób, o którym mowa w § 4 ust. 1 pkt 2 lub 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Zestaw elementów metadanych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9dca7c7aaf854a94206c821af4913196cf658aa78f71bdf9cd0eb6bb656569f5",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "częstotliwości importu – określenia częstotliwości pobierania metadanych, o których mowa w art. 32 ust. 3 pkt 2 ustawy, z innego powszechnie dostępnego systemu teleinformatycznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "źródła ‒ adresu URL, w ramach którego udostępniono ISP."
+            }
+          ],
+          "text": "W przypadku gdy ISP są udostępnianie w innym powszechnie dostępnym systemie teleinformatycznym, oprogramowanie portalu automatycznie dodaje zestaw elementów metadanych, o których mowa w art. 32 ust. 3 ustawy, dla zbioru ISP lub ISP składający się z:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oprogramowanie portalu dodaje inne niż określone w ust. 1 dostępne elementy metadanych, o których mowa odpowiednio w § 6 lub § 7, z innego powszechnie dostępnego systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Zestaw elementów metadanych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7a81123efdac8c36aae25b485f095ace12be83881c613fbbd47277f2cb984dea",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przeszukiwanie ISP według kryterium przedmiotowego lub podmiotowego lub elementów metadanych lub według indywidualnych zestawień ISP i historii wyszukiwań;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przeszukiwanie ISP według kryterium przedmiotowego lub podmiotowego lub elementów metadanych portalu za pośrednictwem interfejsu programistycznego aplikacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "pobieranie ISP lub metadanych portalu, z możliwością ich zbiorczego pobierania lub pobierania za pośrednictwem interfejsu programistycznego aplikacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "udostępnianie, aktualizowanie i usuwanie ISP lub metadanych przez dostawcę, z możliwością zastosowania automatyzacji procesów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "komunikację elektroniczną z administratorem portalu lub dostawcą, w tym zgłaszanie propozycji dodania nowych ISP, uwag do udostępnionych ISP lub przykładów wykorzystywania ISP;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dostęp do informacji o dostawcach, obejmującej ich nazwę, dane adresowe, numer identyfikacyjny REGON, numer telefonu, adres poczty elektronicznej oraz adres elektronicznej skrzynki podawczej udostępnionej na elektronicznej Platformie Usług Administracji Publicznej, o ile dostawca go posiada, lub adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2022 r. poz. 569 i 1002), o ile dostawca go posiada."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Standardy techniczne prowadzenia portalu oraz sposób weryfikacji informacji sektora publicznego i zestawu elementów metadanych"
+      ],
+      "text": "Portal zapewnia:"
+    },
+    {
+      "content_hash": "df8958d23c340992d1c021d9335dd91c42eae8a0bab0ca04989a9e9682eea6a1",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kompletność zestawu elementów metadanych, o których mowa w § 6 ust. 1 pkt 1–5 i 9–11 oraz w § 7 ust. 1 pkt 1–3 i 6;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "formaty danych, o których mowa w art. 32 ust. 4 pkt 1 ustawy, w jakich dostawca udostępnia ISP."
+            }
+          ],
+          "text": "Portal weryfikuje automatycznie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Portal monitoruje dostępność ISP pod wskazanym adresem URL.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Standardy techniczne prowadzenia portalu oraz sposób weryfikacji informacji sektora publicznego i zestawu elementów metadanych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a27c7485bcf87435c5289589b74f1a2408930e2d6a999fd1aaf0a0bc881ee6f9",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Portal jest dostępny całodobowo, z wyjątkiem przerw serwisowych wynikających z ewentualnych awarii lub potrzeby dokonywania zmian.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "O przerwach serwisowych w świadczeniu usług dostępu do portalu administrator portalu informuje w portalu, a w przypadku braku takiej możliwości ‒ na stronie internetowej www.gov.pl.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Standardy techniczne prowadzenia portalu oraz sposób weryfikacji informacji sektora publicznego i zestawu elementów metadanych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "da380ab68390fd2583f2a9b0a7726e66e564848788bc5896e3128e218c6954b3",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia."
+    }
+  ],
+  "content_hash": "c73d33ea515cd3ccbe3c8026fd641afd485c155e388a16c8dff7dee7d6f9a08c",
   "eli": "DU/2022/2415",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,494 @@
 {
   "address": "WDU20200000084",
-  "articles": [],
-  "content_hash": "b71964b6b8f9efa87b51fde7d18da62566f7d1de75d5311cba921957fd1f8594",
+  "articles": [
+    {
+      "content_hash": "ad650da314a3424eb5eb4642432f0044fa5fd712ea356d874f8747d47df2bc1f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot prowadzący Rejestr Operacji Naczyniowych, zwany dalej „rejestrem”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób prowadzenia rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "usługodawców i podmiot prowadzący rejestry publiczne oraz rejestry medyczne obowiązane do przekazywania danych do rejestru oraz sposób i termin przekazywania przez nich danych do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres i rodzaj danych przetwarzanych w rejestrze spośród danych określonych w art. 4 ust. 3 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzaje identyfikatorów przetwarzanych w rejestrze spośród identyfikatorów określonych w art. 17c ust. 2–5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "a25edeb36b20991092c0f87046f4380d405a35b1d44cc363106d229524b08e45",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmiotem prowadzącym rejestr jest Samodzielny Publiczny Szpital Kliniczny nr 2 PUM w Szczecinie."
+    },
+    {
+      "content_hash": "348ec723701ace668fe946529ec0a16ec4fb9c3db509b375bd08877ae9c6560b",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rejestr jest prowadzony z wykorzystaniem systemu teleinformatycznego."
+    },
+    {
+      "content_hash": "072977491864d43e673a82372ceeca7386ca8e942fc2f1f4c896575713a90867",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona) i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "płeć,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "obywatelstwo,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "wykształcenie,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer PESEL,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "datę urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "w przypadku osób, które nie mają nadanego numeru PESEL – serię i numer paszportu albo innego dokumentu stwierdzającego tożsamość, albo niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej dla celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 9.09.2015, str. 1, z późn. zm. ),"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "adres miejsca zamieszkania i adres do korespondencji,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "numer telefonu kontaktowego,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "datę zgonu,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "przyczynę zgonu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane osobowe dotyczące usługobiorcy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "jego stan zdrowia w chwili postawienia diagnozy: – status według wybranej i obowiązującej w rejestrze klasyfikacji choroby podstawowej, – czynniki prognostyczne, – indeks prognostyczny, – choroby współistniejące,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę, rodzaj i wynik wykonanych badań diagnostycznych oraz nazwy technologii medycznych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "rozpoznanie choroby: – datę rozpoznania choroby, – kod choroby według wybranej i obowiązującej w rejestrze klasyfikacji,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę i rodzaj leczenia, w tym leczenia interwencyjnego: – datę i rodzaj wdrożonej terapii, – nazwę produktu leczniczego, wyrobu medycznego, procedury medycznej lub schematu leczenia, – datę zakończenia leczenia, – przyczynę zakończenia leczenia,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "monitorowanie stanu zdrowia usługobiorcy: – datę ostatniego kontaktu, – aktualny stan zdrowia, – wyjściową przyczynę zgonu lub symbol wyjściowej przyczyny zgonu według wybranej i obowiązującej w rejestrze klasyfikacji, – informację o powikłaniach pooperacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "informacje o przeżywalności usługobiorcy,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "datę przyjęcia i dokonania wypisu od usługodawcy,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "tryb przyjęcia i wypisu od usługodawcy,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "nazwę i adres usługodawcy, od którego usługobiorca został przyjęty, lub nazwy komórki organizacyjnej, jeżeli przyjęcie miało miejsce u tego samego usługodawcy,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "liczbę dni hospitalizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "datę przyjęcia i datę wypisu z oddziału szpitalnego usługodawcy, w którym realizowano świadczenie opieki zdrowotnej,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "miejsce lub podmiot do którego usługobiorca został przekazany,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "czynniki ryzyka zachorowania,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "przedoperacyjne czynniki ryzyka, umożliwiające kalkulacje skali ryzyka według wybranej i obowiązującej w rejestrze klasyfikacji,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "wykaz produktów leczniczych, wyrobów medycznych stosowanych przed wykonaniem świadczenia opieki zdrowotnej,"
+                },
+                {
+                  "children": [],
+                  "key": "p",
+                  "kind": "litera",
+                  "label": "p)",
+                  "text": "produkty lecznicze, wyroby medyczne lub schematy działania stosowane w trakcie hospitalizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "q",
+                  "kind": "litera",
+                  "label": "q)",
+                  "text": "produkty lecznicze, wyroby medyczne lub schematy działania zlecone przy wypisie oraz określenie dalszych planów i zaleceń po wypisie obejmujących diagnostykę, leczenie i rehabilitację,"
+                },
+                {
+                  "children": [],
+                  "key": "r",
+                  "kind": "litera",
+                  "label": "r)",
+                  "text": "numer w księdze głównej przyjęć i wypisów, pod którym dokonano wpisu o przyjęciu usługobiorcy, któremu udzielono świadczenia, rok dokonania wpisu i numer księgi głównej,"
+                },
+                {
+                  "children": [],
+                  "key": "s",
+                  "kind": "litera",
+                  "label": "s)",
+                  "text": "informacje o efektach klinicznych i jakościowych,"
+                },
+                {
+                  "children": [],
+                  "key": "t",
+                  "kind": "litera",
+                  "label": "t)",
+                  "text": "informacje o zdarzeniach takich jak amputacje kończyn, zgon, udar mózgu u usługobiorców, którym wykonano świadczenie opieki zdrowotnej,"
+                },
+                {
+                  "children": [],
+                  "key": "u",
+                  "kind": "litera",
+                  "label": "u)",
+                  "text": "ocenę skuteczności terapii, zdarzeń niepożądanych i jakości życia w terminie 30 dni i 12 miesięcy od dnia przeprowadzenia zabiegu;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jednostkowe dane medyczne dotyczące usługobiorcy obejmujące:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "identyfikator usługodawcy, o którym mowa w art. 17c ust. 3 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator miejsca udzielania świadczeń opieki zdrowotnej, o którym mowa w art. 17c ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wprowadził dane do rejestru,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykonał dane świadczenie opieki zdrowotnej."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator pracownika medycznego, o którym mowa w art. 17c ust. 5 ustawy, który:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rejestrze przetwarza się dane i informacje obejmujące:"
+    },
+    {
+      "content_hash": "ec069a4f1301e1ddb2778c7be17ca0577fda667e2b30984de5a5bad613353975",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "operacje tętnic i żył w obrębie jamy brzusznej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "operacje hybrydowe w obrębie tętnic i żył obwodowych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "operacje na tętnicach kończyn dolnych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "pomostowanie tętnic obwodowych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "operacje pozaczaszkowych tętnic mózgowych i kończyn górnych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "sympatektomie,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "operacje wewnątrznaczyniowe w obrębie tętnic i żył obwodowych, w tym zaopatrzenie chorób aorty (w przypadku tętniaka, rozwarstwienia, wrzodu drążącego, pęknięcia, urazu),"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "operacje wytwarzania dostępu naczyniowego,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "inne niż określone w lit. a–g operacje na naczyniach, z wyjątkiem operacji na tętnicach wieńcowych i tętnicach wewnątrzczaszkowych,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "amputacje u usługobiorców z niedokrwieniem kończyn dolnych,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "przezskórnych implantacji stentów w poszerzaniu koarktacji aorty z uwzględnieniem balonowych angioplastyk – w zakresie, o którym mowa w § 4, za pośrednictwem dedykowanego systemu informatycznego, w terminie do 10. dnia miesiąca następującego po miesiącu, w którym usługodawca wykazał do rozliczenia dane świadczenie;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "usługodawcę wykonującego:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Narodowy Fundusz Zdrowia w zakresie, o którym mowa w § 4 pkt 1 lit. b, e–g, j oraz k, w pkt 2 lit. d oraz g oraz pkt 3 i 4, do systemu, o którym mowa w pkt 1, w terminie do 120 dni od dnia przekazania danych przez usługodawcę."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dane i identyfikatory, o których mowa w § 4, są przekazywane do rejestru przez:"
+    },
+    {
+      "content_hash": "c8081f43c4a94b6b94c6e3cd0563bce8d5c461229b527dc54bc9caa45cd11a76",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Tworzy się Rejestr Operacji Naczyniowych."
+    },
+    {
+      "content_hash": "d940f23e9de8a3af7e45472b350c223c8c3720173e8c38bf0562980efe2d1e0f",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "f95a6d5367242198beb3c4aed50cd0a9e7657b4ee4f6eba3dc5e4cdce453b5da",
   "eli": "DU/2020/84",
   "metadata": {
     "act_type": "Rozporządzenie",

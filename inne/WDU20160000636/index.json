@@ -1,7 +1,48 @@
 {
   "address": "WDU20160000636",
-  "articles": [],
-  "content_hash": "8bcd327614dd1fd7306bc1e94364857a8c21d644cce8699bab5c7f0b560299dd",
+  "articles": [
+    {
+      "content_hash": "25efdd20bb01a1b2cc77352343e12d212ea31e4df63faddf2fab6196407bf635",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa warunki i sposób przekazywania kopii danych pomiarowych Państwowej Morskiej Służbie Hydrograficznej, zwanej dalej „służbą hydrograficzną”."
+    },
+    {
+      "content_hash": "7d876c1ff6daf1977d9c7836686f94ce916ab4c93e8d97b017924fc808c99eaf",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmiot prowadzący na polskich obszarach morskich pomiary hydrograficzne przekazuje kopię danych pomiarowych obejmujących wyniki przeprowadzonych pomiarów hydrograficznych, w tym także pomiarów hydrograficznych wykonywanych w ramach pomiarów batymetrycznych, sonarowych, magnetometrycznych lub optycznego rozpoznania obiektów podwodnych, w terminie 30 dni od zakończenia tych pomiarów do wykonującego zadania służby hydrograficznej Biura Hydrograficznego Marynarki Wojennej, zwanego dalej „BHMW”."
+    },
+    {
+      "content_hash": "3ca0de6995488e4109bf1550de2fb2da9dcbbc1d43bfb6f8916415b1b77822c9",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmiot prowadzący na polskich obszarach morskich pomiary hydrograficzne przekazuje do BHMW kopię danych pomiarowych przy użyciu poczty elektronicznej na adres wskazany na stronie internetowej BHMW lub, zapisaną na informatycznym nośniku danych, za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. poz. 1529 oraz z 2015 r. poz. 1830)."
+    },
+    {
+      "content_hash": "2f7a29e55b913f6955917f3d823efb92df91223d41f48443fcef4f00b13b6953",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Szczegółowy sposób przekazywania do BHMW kopii danych pomiarowych jest określony w załączniku do rozporządzenia."
+    },
+    {
+      "content_hash": "b2a12a29f813c81b18dce2fc7b0187d4a545f6a0ca445ca195623d2d66d5629b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Gospodarki Morskiej i Żeglugi Śródlądowej: M. Gróbarczyk SZCZEGÓŁOWY SPOSÓB PRZEKAZYWANIA DO BIURA HYDROGRAFICZNEGO MARYNARKI WOJENNEJ KOPII DANYCH POMIAROWYCH I. Kopia danych pomiarowych jest przekazywana do Biura Hydrograficznego Marynarki Wojennej wraz ze wskazaniem następujących informacji: 1. Zleceniodawca prac pomiarowych – należy wskazać nazwę, adres siedziby, numer w Krajowym Rejestrze Sądowym, numer telefonu oraz adres poczty elektronicznej zleceniodawcy. 2. Wykonawca prac pomiarowych – należy wskazać nazwę, adres siedziby, numer w Krajowym Rejestrze Sądowym, numer telefonu oraz adres poczty elektronicznej wykonawcy, jak również imię i nazwisko oraz kwalifikacje zawodowe osoby odpowiedzialnej za wykonane pomiary hydrograficzne i ich opracowanie. 3. Cel oraz termin realizacji prac pomiarowych – należy krótko opisać cel zrealizowanych prac pomiarowych oraz daty ich rozpoczęcia i zakończenia (w formacie DD-MM-YYYY). 4. Parametry statku lub jednostki wykonującej prace pomiarowe – należy podać nazwę, długość, szerokość, średnie zanurzenie oraz numer IMO statku lub jednostki. 5. Opis techniczny prac pomiarowych i ich metodyka oraz wyposażenie pomiarowe – należy w sposób chronologiczny przedstawić przebieg prac pomiarowych, opisując kolejne etapy prac, liczbę punktów lub tras pomiarowych (profili pomiarowych) podstawowych oraz kontrolnych, przyjętą odległość pomiędzy profilami oraz źródło i sposób uzyskania lub rejestracji danych na temat poziomu wód podczas pomiarów. Dodatkowo należy wskazać system określania pozycji oraz sprzęt pomiarowy użyty do realizacji pomiarów, stosując w tym celu tabele zamieszczone na stronie internetowej Biura Hydrograficznego Marynarki Wojennej. 6. Oprogramowanie do zbierania i archiwizacji danych pomiarowych – należy podać nazwę producenta, numer licencji oraz nazwę właściciela oprogramowania. II. Kopia danych pomiarowych jest przekazywana do Biura Hydrograficznego Marynarki Wojennej w następującym formacie danych: 1. Wielkość pojedynczego przekazywanego pliku danych pomiarowych nie powinna przekraczać 2 GB. 2. W przypadku danych batymetrycznych wartości powinny być zapisane i przekazane w formacie tekstowym x y z, gdzie poszczególne symbole oznaczają: x – długość geograficzna wyrażona w stopniach z dokładnością do ośmiu miejsc po przecinku, y – szerokość geograficzna wyrażona w stopniach z dokładnością do ośmiu miejsc po przecinku, z – głębokość wyrażona w metrach z dokładnością do dwóch miejsc po przecinku. Wartości x y z powinny być oddzielone spacjami. (Przykład zapisania danych batymetrycznych w formacie tekstowym x y z: 018.12345678 52.12345678 15.10) 3. W przypadku danych sonarowych pliki powinny być zapisane i przekazane w oryginalnym formacie zapisu danych. 4. W przypadku danych magnetometrycznych wartości powinny być zapisane i przekazane w formacie tekstowym x y z, gdzie poszczególne symbole oznaczają: x – długość geograficzna wyrażona w stopniach z dokładnością do ośmiu miejsc po przecinku, y – szerokość geograficzna wyrażona w stopniach z dokładnością do ośmiu miejsc po przecinku, z – wielkość zmierzonego natężenia pola magnetycznego wyrażona z dokładnością nie mniejszą niż dokładność pomiaru użytego urządzenia. Wartości x y z powinny być oddzielone spacjami. 5. Dane pomiarowe z inspekcji podwodnej wykonywanej pojazdem podwodnym typu ROV lub wykonywanej przez nurka (zwiad nurkowy), przeprowadzonej w celu rozpoznania obiektów podwodnych powinny być zapisane i przekazane w formacie plików typu .jpg dla zdjęć i w formacie plików typu: .mp4, .3GP, .avi, .mov lub .vob dla filmów, po wcześniejszym uzgodnieniu z Biurem Hydrograficznym Marynarki Wojennej."
+    }
+  ],
+  "content_hash": "95db4846ed043760bcb9e00dcbec4776202e14f7462ab2e339a049b3335e017a",
   "eli": "DU/2016/636",
   "metadata": {
     "act_type": "Rozporządzenie",

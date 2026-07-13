@@ -1,7 +1,432 @@
 {
   "address": "WDU20230002774",
-  "articles": [],
-  "content_hash": "65bf0c2acd480785b63f52a24c3f3fd4e4c0709292847a54520a5daa150157a3",
+  "articles": [
+    {
+      "content_hash": "d1fee412608a06bd2666af8a76fe55b30e7d1edb7e12dbf163ce9adb8990b601",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "minimalne wymogi techniczne, których spełnienie jest niezbędne w celu prowadzenia elektronicznej wymiany informacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób udostępniania podmiotom uprawnionym informacji rejestrowanych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "format danych przekazywanych podmiotom uprawnionym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób i tryb przekazywania informacji o unikalnym identyfikatorze dostępu do Systemu Informacji Finansowej, zwanego dalej „SInF”, dacie nadania upoważnienia do dostępu do SInF oraz o utracie upoważnienia do dostępu do SInF."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "1e2be5fb2fdfe9415857d4e56da713c3eab2e72dda84be525e14a430e19179bb",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "API – należy przez to rozumieć oprogramowanie umożliwiające łączenie i wymianę danych w komunikacji pomiędzy systemami teleinformatycznymi;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "GUI – należy przez to rozumieć graficzny interfejs użytkownika aplikacji służącej komunikacji z SInF;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "organie właściwym – należy przez to rozumieć organ, o którym mowa w art. 5 ustawy z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "podmiocie uprawnionym – należy przez to rozumieć podmiot, o którym mowa w art. 19 ust. 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wymianie danych – należy przez to rozumieć elektroniczną wymianę informacji pomiędzy podmiotem uprawnionym a SInF;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zapytaniu – należy przez to rozumieć wprowadzenie do SInF przez podmiot uprawniony lub osobę upoważnioną do dostępu do SInF przez taki podmiot danych identyfikacyjnych osoby fizycznej, osoby prawnej, jednostki organizacyjnej nieposiadającej osobowości prawnej lub rachunku w celu uzyskania informacji rejestrowanych dotyczących takiej osoby fizycznej, osoby prawnej, jednostki organizacyjnej nieposiadającej osobowości prawnej lub takiego rachunku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "72d9f9ade3900d4b6f4b788065ee140759533f4c71449777d993d407e8729cf8",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot uprawniony prowadzi wymianę danych z użyciem protokołu HTTPS oraz bezpiecznego połączenia VPN.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podmioty uprawnione zapewniają używanie rozwiązań technicznych, które gwarantują ochronę przed nieuprawnionym dostępem do informacji rejestrowanych oraz przed ich nieuprawnionym ujawnianiem, a także zapewniają rejestrowanie wszelkich działań związanych z uzyskiwaniem informacji rejestrowanych przez te podmioty.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "75e0523139dc571b3cc71b4c988dc45e6bb9fd1329e1a1e2e4c4f80c76a565a0",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "GUI;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "API."
+            }
+          ],
+          "text": "Udostępnianie informacji rejestrowanych podmiotom uprawnionym odbywa się za pośrednictwem:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wystąpienie z zapytaniem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyświetlenie danych zawierających informacje rejestrowane;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapisanie danych zawierających informacje rejestrowane w postaci pliku w formacie XLSX."
+            }
+          ],
+          "text": "GUI umożliwia podmiotowi uprawnionemu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wystąpienie z zapytaniem;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pobranie danych zawierających informacje rejestrowane;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wymianę danych w formacie JSON."
+            }
+          ],
+          "text": "API umożliwia podmiotowi uprawnionemu:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4039f6f91467d297cd9ef29e63e5b55aaa804215b7afbddd3b00fa9ee36b2a26",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "niepowtarzalne oznaczenie uzyskanego przez podmiot uprawniony dostępu do SInF;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę i godzinę udostępnienia informacji rejestrowanych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "niepowtarzalny identyfikator wyników wyszukania."
+            }
+          ],
+          "text": "GUI umożliwia podmiotowi uprawnionemu dostęp do danych zawierających:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "GUI umożliwia pobranie danych, o których mowa w ust. 1, w postaci pliku w formacie XLSX.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e3d40cd0464797270c15115b4750ce06d923d333c560f6db144ccfdeef7cb86a",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numeru Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL) osoby fizycznej, której dotyczy zapytanie,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numeru identyfikacji podatkowej (NIP) osoby prawnej, jednostki organizacyjnej nieposiadającej osobowości prawnej lub osoby fizycznej prowadzącej działalność gospodarczą, której dotyczy zapytanie,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numeru rachunku;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wprowadzonego w zapytaniu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "danych adresowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "imienia osoby fizycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nazwiska osoby fizycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "daty urodzenia osoby fizycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numeru i serii dokumentu stwierdzającego tożsamość osoby fizycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "nazwy (firmy) podmiotu,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "numeru telefonu,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "adresu poczty elektronicznej."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapytania z wykorzystaniem co najmniej trzech danych osoby fizycznej, osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej, której dotyczy zapytanie, spośród odpowiednio:"
+            }
+          ],
+          "text": "Udostępnienie informacji rejestrowanej następuje na podstawie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Każdorazowe zapytanie obejmuje okres, za jaki informacje rejestrowane mają być udostępnione.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c10137503e8f1b842dc8342e735c9d452d2e8a03ee58ebfeb13602d2345ac5f1",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "unikalny identyfikator dostępu do SInF nadany użytkownikowi przez podmiot uprawniony;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informację o dacie nadania upoważnienia do dostępu do SInF osobie posługującej się unikalnym identyfikatorem dostępu do SInF."
+            }
+          ],
+          "text": "Zapytanie od osoby upoważnionej na podstawie art. 21 ust. 1 ustawy uzupełnia się o dane zawierające:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informację o utracie upoważnienia do dostępu do SInF przez osobę posługującą się unikalnym identyfikatorem dostępu do SInF podmiot uprawniony przekazuje do organu właściwego za pośrednictwem kanału łączności, o którym mowa w § 4 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "72d7ae4f91a3397a06b9923e1aab6c8cdbb7fc84d5d9741babc91832e44c803d",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Finansów: A. Kosztowniak"
+    }
+  ],
+  "content_hash": "4641717f36ac9fa7646abbb849a3ee84a0684185e8d31a6312b27be2e0a9bbfe",
   "eli": "DU/2023/2774",
   "metadata": {
     "act_type": "Rozporządzenie",

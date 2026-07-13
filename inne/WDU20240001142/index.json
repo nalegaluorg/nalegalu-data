@@ -1,7 +1,594 @@
 {
   "address": "WDU20240001142",
-  "articles": [],
-  "content_hash": "b70d9404182efda4b798f5102d0bc800b8a5ccf07295c379545f62cb7cbb1325",
+  "articles": [
+    {
+      "content_hash": "d7ef7d133af1d3c05f7409f94763a202f4981b3033cb0658107ea89655c8a31d",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób nadawania unikatowych identyfikatorów rachunkom płatniczym prowadzonym przez dostawców;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób nadawania numerów rozliczeniowych dostawcom prowadzącym rachunki płatnicze i uczestniczącym w systemach płatności, zwanych dalej „numerami rozliczeniowymi”;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "szczegółowy zakres oraz sposób przekazywania przez dostawców informacji do Narodowego Banku Polskiego, zwanego dalej „NBP”, w celu nadania numerów rozliczeniowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób nadawania dostawcom identyfikatora dostawcy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "szczegółowy zakres oraz sposób przekazywania przez dostawców informacji do NBP w celu nadania identyfikatora dostawcy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wzór wniosków o nadanie identyfikatora dostawcy oraz numeru rozliczeniowego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sposób publikacji wykazu identyfikatorów dostawców i numerów rozliczeniowych przez NBP."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "1a1ce34e75c7b92c61174c4abf3c2c13f154ed3931377f50c774603bbcc1fe64",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dostawca – dostawcę usług płatniczych, o którym mowa w art. 4 ust. 2 pkt 4–6, 8 i 9 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odwzorowanie cyfrowe – dokument w postaci elektronicznej powstały w wyniku przekształcenia dokumentu w postaci papierowej, w szczególności przez jego zeskanowanie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "EWIB 2.0 – system teleinformatyczny służący do nadawania identyfikatora dostawcy oraz numerów rozliczeniowych, udostępniany dostawcom przez NBP na stronie internetowej www.ewib.nbp.pl wraz z wymaganiami technicznymi dostępu do EWIB 2.0, sposobem uwierzytelniania użytkowników w tym systemie oraz instrukcjami wypełniania zgłoszeń i przesyłania odwzorowania cyfrowego za jego pośrednictwem;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Komisja – Komisję Nadzoru Finansowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zgłoszenie – zbiór danych przekazywanych przez dostawcę NBP w postaci elektronicznej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "071ab3c9fd27da335f16a847f4a69f041294fc9858b3a52aa330319e357a0811",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Unikatowy identyfikator jest nadawany rachunkom płatniczym przez dostawców prowadzących te rachunki w sposób określony w Polskiej Normie PN-F-01102 „Bankowość i pokrewne usługi finansowe – Numer Rachunku Bankowego (NRB) – Elementy i zasady tworzenia”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Numery rozliczeniowe oraz identyfikator dostawcy są nadawane po dokonaniu zgłoszenia w EWIB 2.0 przez dostawcę, a w przypadku dostawcy będącego spółdzielczą kasą oszczędnościowo-kredytową – także Krajową Spółdzielczą Kasę Oszczędnościowo-Kredytową.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane przekazane w zgłoszeniu mogą być uzupełniane i aktualizowane przez dostawcę, dostawcę zrzeszającego, Krajową Spółdzielczą Kasę Oszczędnościowo-Kredytową oraz NBP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zakres danych przekazywanych w zgłoszeniu w EWIB 2.0 określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "70d7550e5d28b2477049466a66b3dddc716abaa7f8641b27701bbab58bb42490",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Unikatowymi identyfikatorami rachunków płatniczych prowadzonych przez dostawców są Numer Rachunku Bankowego lub Międzynarodowy Numer Rachunku Bankowego, zawierające numer rozliczeniowy zamieszczony w wykazie publikowanym przez NBP."
+    },
+    {
+      "content_hash": "7324421cf23c3c4729e4620d4571a03b4dab6dddd4a690f1981d49357cb32d18",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku połączenia dostawców albo połączenia dostawcy z bankiem krajowym, oddziałem instytucji kredytowej lub oddziałem banku zagranicznego podmiot przejmujący może posługiwać się unikatowymi identyfikatorami rachunków płatniczych prowadzonych przez dostawcę przejmowanego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku nabycia zorganizowanej części przedsiębiorstwa dostawcy prowadzącego działalność w formie spółki przez innego dostawcę albo podziału spółki dostawcy na podstawie art. 529 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96), podmiot przejmujący może posługiwać się unikatowymi identyfikatorami rachunków płatniczych prowadzonych dotychczas przez dostawcę zbywającego lub dostawcę dzielonego po uzyskaniu akceptacji NBP.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "e0b6108996a00ac82f90ac664fdfabe08173c8815545439c4da7f936014d09e6",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "art. 174 ust. 1 pkt 1 i 2 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. z 2024 r. poz. 487), zwanej dalej „ustawą o BFG”, podmiot przejmujący może posługiwać się unikatowymi identyfikatorami rachunków płatniczych prowadzonych przez dostawcę w przymusowej restrukturyzacji,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "art. 174 ust. 4 oraz art. 188 ust. 2 ustawy o BFG, dostawca w przymusowej restrukturyzacji może posługiwać się unikatowymi identyfikatorami rachunków płatniczych prowadzonych przez tego dostawcę,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "art. 188 ust. 1 pkt 2 i 3 ustawy o BFG, instytucja pomostowa utworzona na podstawie art. 181 ust. 1 tej ustawy może posługiwać się unikatowymi identyfikatorami rachunków płatniczych prowadzonych przez dostawcę w przymusowej restrukturyzacji – po uzyskaniu akceptacji NBP."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku, o którym mowa w:"
+    },
+    {
+      "content_hash": "3cb896152028798e9ef5919b180250952b13306e3d0d1c44fb6f43ccbc34648b",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Numer rozliczeniowy składa się z ośmiu cyfr, z których ostatnia jest cyfrą kontrolną obliczaną według wzoru określonego w załączniku nr 2 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Numer rozliczeniowy jest nadawany na podstawie zgłoszenia w postaci wniosku w EWIB 2.0.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f0207995a1652877010f5d9a0e986c68404e90ae7d60f3d316e6149e1a21e9b6",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dostawców albo połączenia dostawcy z bankiem krajowym, oddziałem instytucji kredytowej lub oddziałem banku zagranicznego,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podmiotów z siedzibą poza terytorium Rzeczypospolitej Polskiej, prowadzących w Rzeczypospolitej Polskiej działalność w formie oddziału (łączenie transgraniczne) – każdy numer rozliczeniowy dostawcy przejmowanego staje się numerem rozliczeniowym dostawcy przejmującego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku połączenia:"
+    },
+    {
+      "content_hash": "3def1123dfb67c4686f74fdd1ff080b0467ecae7f2a52d884a1d2a204511d09c",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w § 5 ust. 2, numer rozliczeniowy dostawcy zbywającego lub dzielonego może być przejęty lub wspólnie wykorzystywany przez podmiot przejmujący po uzgodnieniu z NBP warunków i sposobu posługiwania się tym numerem i dokonaniu przez ten podmiot zgłoszenia w EWIB 2.0.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dokumentu stwierdzającego nabycie,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zezwolenia Komisji na nabycie, o ile jest ono wymagane na podstawie odrębnych przepisów,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oświadczenia o ustaleniach między podmiotem przejmującym a dostawcą zbywającym dotyczących wspólnego korzystania z numeru rozliczeniowego albo przejęcia numeru rozliczeniowego przez podmiot przejmujący,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "oświadczenia o ustaleniach między podmiotem przejmującym a podmiotem prowadzącym system płatności, którego podmiot przejmujący jest uczestnikiem, dotyczących wspólnego korzystania z numeru rozliczeniowego – w przypadku gdy podmiot przejmujący i dostawca zbywający przewidują wspólne korzystanie z numeru rozliczeniowego;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku nabycia zorganizowanej części przedsiębiorstwa innego dostawcy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zezwolenia Komisji na podział spółki dostawcy, o ile jest ono wymagane na podstawie odrębnych przepisów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "oświadczenia o ustaleniach między podmiotem przejmującym a dostawcą, którego spółka jest dzielona, dotyczących wspólnego korzystania z numeru rozliczeniowego albo przejęcia numeru rozliczeniowego przez podmiot przejmujący,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oświadczenia o ustaleniach między podmiotem przejmującym a podmiotem prowadzącym system płatności, którego podmiot przejmujący jest uczestnikiem, dotyczących wspólnego korzystania z numeru rozliczeniowego – w przypadku gdy podmiot przejmujący i dostawca zbywający przewidują wspólne korzystanie z numeru rozliczeniowego."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku podziału dostawcy:"
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1, podmiot przejmujący przekazuje odwzorowanie cyfrowe:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f650522286c3ac69292508c03921271a06aa10adde99a98a1764d8ba932ba476",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "art. 174 ust. 1 pkt 1 i 2 ustawy o BFG, podmiot przejmujący może posługiwać się każdym numerem rozliczeniowym dostawcy w przymusowej restrukturyzacji,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "art. 174 ust. 4 oraz art. 188 ust. 2 ustawy o BFG, dostawca w przymusowej restrukturyzacji może posługiwać się każdym numerem rozliczeniowym tego dostawcy,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "art. 188 ust. 1 pkt 2 i 3 ustawy o BFG, instytucja pomostowa utworzona na podstawie art. 181 ust. 1 tej ustawy może posługiwać się każdym numerem rozliczeniowym dostawcy w przymusowej restrukturyzacji – po uzgodnieniu z NBP warunków i sposobu posługiwania się tym numerem oraz dokonaniu zgłoszenia przejęcia numeru rozliczeniowego lub wspólnego korzystania z numeru rozliczeniowego w EWIB 2.0."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W przypadku, o którym mowa w:"
+    },
+    {
+      "content_hash": "d180154a0fcca91bf50577003efb16fa3b4c8df305dd5142c045a5e3b5f29639",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Identyfikator dostawcy składa się z pięciu cyfr.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Identyfikator dostawcy, o którym mowa w art. 4 ust. 2 pkt 4–6 i 9 ustawy, jest nadawany na podstawie zgłoszenia w postaci wniosku w EWIB 2.0.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wraz ze zgłoszeniem, o którym mowa w ust. 2, dostawca przekazuje NBP kopię zezwolenia Komisji na świadczenie usług płatniczych w charakterze dostawcy albo tłumaczenia na język polski zezwolenia właściwego organu nadzoru państwa macierzystego, dokonanego przez tłumacza przysięgłego lub właściwego konsula Rzeczypospolitej Polskiej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Identyfikator dostawcy, o którym mowa w art. 4 ust. 2 pkt 8 ustawy, jest nadawany na podstawie wniosku w postaci papierowej albo w postaci elektronicznej opatrzonej kwalifikowanym podpisem elektronicznym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "40c340cf5939ca31ffb473a4da942a3f28819928260ed76dce036de2353478fb",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dostawcy z innym dostawcą lub z bankiem krajowym, oddziałem instytucji kredytowej lub oddziałem banku zagranicznego,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podmiotów z siedzibą poza terytorium Rzeczypospolitej Polskiej, prowadzących w Rzeczypospolitej Polskiej działalność w formie oddziału (łączenie transgraniczne) – identyfikatorem podmiotu powstałego w wyniku tego połączenia jest identyfikator nadany podmiotowi przejmującemu, a identyfikator dostawcy przejmowanego zostaje usunięty z wykazu publikowanego przez NBP."
+            }
+          ],
+          "text": "W przypadku połączenia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 1 – podmiot przejmujący dokonuje zgłoszenia o połączeniu podmiotów w EWIB 2.0 oraz przekazuje odwzorowanie cyfrowe zezwolenia Komisji na połączenie, o ile jest ono wymagane na podstawie odrębnych przepisów;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "odpisu z właściwego rejestru o połączeniu podmiotów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "odpisu z właściwego rejestru o likwidacji przejmowanego podmiotu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "decyzji właściwego organu nadzoru dotyczącej połączenia podmiotów,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "tłumaczenia na język polski dokumentów, o których mowa w lit. a–c, dokonanego przez tłumacza przysięgłego lub właściwego konsula Rzeczypospolitej Polskiej."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 2 – podmiot przejmujący dokonuje zgłoszenia o połączeniu podmiotów w EWIB 2.0 oraz przekazuje odwzorowanie cyfrowe:"
+            }
+          ],
+          "text": "W przypadku, o którym mowa w ust. 1:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f2a88269b21dcebaa97d5e5029cfa2cfa4ed7d0820bc5da642224b54385dca8a",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numeru rozliczeniowego określa załącznik nr 3 do rozporządzenia;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pkt 4–6 i 9 ustawy, określa załącznik nr 4 do rozporządzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pkt 8 ustawy, określa załącznik nr 5 do rozporządzenia."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikatora dostawcy, o którym mowa w art. 4 ust. 2:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wzór wniosku o nadanie:"
+    },
+    {
+      "content_hash": "e15ef724a3703de4ecbfc0aa7a3e210d09ea1da71b4a041ed0d2e94c20d649ae",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "NBP publikuje na stronie internetowej www.ewib.nbp.pl wykaz identyfikatorów działających dostawców oraz aktywnych numerów rozliczeniowych."
+    },
+    {
+      "content_hash": "876034ecceb79ac1e10ac4de8b8e3b33a548a9a98a168896e8c53fa541a63aec",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Finansów: A. Domański ZAKRES DANYCH PRZEKAZYWANYCH W ZGŁOSZENIU DO EWIB 2.0 1. Adres korespondencyjny – dane adresowe dostawcy, inne niż dane zawarte w rejestrze sądowym lub rejestrze działalności gospodarczej służące do przesyłania korespondencji, wraz z dodatkową informacją dotyczącą lokalizacji dostawcy. 2. Adres pocztowy – dane adresowe dostawcy zgodne z adresem siedziby dostawcy, według danych zawartych w rejestrze sądowym lub rejestrze działalności gospodarczej. 3. E-mail – ogólnie dostępny adres e-mail wskazany jako adres do kontaktu z dostawcą. 4. Adres strony internetowej – kod w formacie URL umożliwiający dostęp do oficjalnej strony internetowej dostawcy. 5. BIC – Kod Identyfikujący Instytucję nadany przez Stowarzyszenie na rzecz Światowej Międzybankowej Telekomunikacji Finansowej (SWIFT), przypisany do numeru rozliczeniowego i stosowany przez dostawcę w rozliczeniach płatniczych. 6. BIC SEPA* – BIC przypisany do numeru rozliczeniowego stosowany przez dostawcę zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającym wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającym rozporządzenie (WE) nr 924/2009 (Dz. Urz. UE L 94 z 30.03.2012, str. 22, z późn. zm.). 7. BIC TARGET2* – BIC przypisany do numeru rozliczeniowego stosowany przez dostawcę w systemie TARGET2 (Transeuropejski Zautomatyzowany Błyskawiczny System Rozrachunku Brutto w Czasie Rzeczywistym). 8. BIC SORBNET2* – BIC przypisany do numeru rozliczeniowego stosowany przez dostawcę w systemie SORBNET2. 9. Data początkowa wspólnego korzystania z numeru rozliczeniowego (współdzielenia) – data rozpoczęcia okresu wspólnego korzystania przez podmioty z tego samego numeru rozliczeniowego w rozliczeniach międzybankowych. 10. Data końcowa współdzielenia – data zakończenia okresu wspólnego korzystania przez podmioty z tego samego numeru rozliczeniowego w rozliczeniach międzybankowych. 11. Data przejęcia – wskazany przez dostawcę dzień, z którym nastąpiło połączenie podmiotów, lub dzień przejęcia numeru rozliczeniowego (dzień, na który podmioty uzgodniły przejęcie numeru). 12. Data odwieszenia numeru rozliczeniowego – data rozpoczęcia korzystania z numeru rozliczeniowego w rozliczeniach międzybankowych po okresie czasowego zaniechania korzystania z danego numeru rozliczeniowego w tych rozliczeniach. 13. Data rejestracji w rejestrze – data pierwszego wpisu dostawcy w rejestrze sądowym lub rejestrze działalności gospodarczej. 14. Data rozpoczęcia działalności – data określona przez dostawcę, od której dostawca rozpoczyna relacje operacyjne z klientami. 15. Data zakończenia działalności – data określona przez dostawcę, od której dostawca kończy relacje operacyjne z klientami. 16. Data zakończenia korzystania z numeru rozliczeniowego – data wykreślenia numeru rozliczeniowego z wykazu i zakończenia jego wykorzystywania w rozliczeniach międzybankowych. 17. Data zawieszenia numeru rozliczeniowego – data rozpoczęcia okresu czasowego zaniechania korzystania z numeru rozliczeniowego w rozliczeniach międzybankowych. 18. Identyfikator dostawcy – identyfikator nadany przez NBP. 19. Identyfikator dostawcy zrzeszającego. 20. Kody BIN – Numer Identyfikujący Bank – sześciocyfrowe numery identyfikujące dostawcę jako wydawcę karty płatniczej w ramach schematu płatniczego (np. BIN VISA, BIN MasterCard). 21. Kraj – państwo, w którym dany dostawca prowadzi działalność, a w przypadku oddziału – państwo pochodzenia jednostki macierzystej. 22. Logo – graficzny znak dostawcy lub nazwy handlowej. 23. Miejscowość – miejscowość, w której dostawca ma siedzibę. 24. Nazwa dostawcy – nazwa (firma), pod którą dostawca prowadzi działalność, zgodna z wpisem w rejestrze sądowym lub rejestrze działalności gospodarczej; w przypadku gdy nazwa (firma) wpisana do rejestru sądowego lub rejestru działalności gospodarczej różni się od nazwy (firmy) wskazanej w zezwoleniu właściwego organu nadzoru (np. Komisji Nadzoru Finansowego) – nazwa (firma) dostawcy zgodna z tym zezwoleniem, z zachowaniem znaków pisarskich. 25. Nazwa handlowa – prawnie zastrzeżone określenie identyfikujące dostawcę, inne niż nazwa (firma) zamieszczona w rejestrze sądowym lub rejestrze działalności gospodarczej, w postaci np. skrótu nazwy (firmy) dostawcy, nazwy produktu lub usługi, używana przede wszystkim w celach marketingowych. 26. Nazwa jednostki organizacyjnej – nazwa jednostki organizacyjnej dostawcy właściwej dla jego siedziby, np. centrala. 27. Nazwa jednostki macierzystej – nazwa instytucji zagranicznej, w imieniu której działa oddział. 28. Nazwa numeru rozliczeniowego – nazwa numeru rozliczeniowego, inna niż nazwa jednostki organizacyjnej dostawcy korzystającej z tego numeru. 29. Numer ewidencyjny – numer techniczny nadany przez EWIB 2.0 jednostce organizacyjnej dostawcy w celu nadania numeru rozliczeniowego. 30. Numer GIIN – Globalny Numer Identyfikujący Pośrednika – numer identyfikacyjny raportującej polskiej instytucji finansowej, o której mowa w ustawie z dnia 9 października 2015 r. o wykonywaniu Umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA (Dz. U. z 2023 r. poz. 41, z późn. zm.), uzyskiwany w ramach rejestracji w Internal Revenue Service – urzędzie podatkowym w USA. 31. Numer LEI – Identyfikator Podmiotu Prawnego – międzynarodowy numer rejestracyjny identyfikujący podmioty będące stronami transakcji zawieranych na rynkach finansowych. 32. NIP – numer ewidencji podatkowej dostawcy. 33. Numer rozliczeniowy – numer służący do identyfikacji dostawcy w rozliczeniach międzybankowych. 34. Numery telefonów kierownictwa dostawcy – ogólnie dostępne numery telefonów kontaktowych do kierownictwa (np. zarządu) dostawcy. 35. Numer organu nadzorczego – numer dostawcy nadany przez właściwy organ nadzoru (np. Komisję Nadzoru Finansowego) lub informacja o podstawie prawnej działania dostawcy w przypadku, gdy dostawca nie podlega wpisowi do rejestru usług płatniczych. 36. Numer wpisu w rejestrze – numer nadany dostawcy w rejestrze sądowym lub rejestrze działalności gospodarczej. 37. Numery telefonów, faksów – ogólnie dostępne numery telefonów i faksów wskazane jako numery do kontaktu z dostawcą. 38. Symbol literowy – unikatowy symbol określony przez dostawcę, wykorzystywany na potrzeby identyfikacji dostawcy w EWIB 2.0, składający się z maksymalnie sześciu znaków (małe i wielkie litery). 39. Typ jednostki organizacyjnej – rodzaj jednostki organizacyjnej dostawcy realizującej zadania dostawcy związane z przeprowadzaniem rozliczeń pieniężnych (np. jednostka centralna dostawcy). 40. Zrzeszenie – informacja dotycząca funkcji dostawcy w zrzeszeniu („zrzeszony”, „zrzeszający” lub „nie dotyczy”). SPOSÓB WYLICZENIA CYFRY KONTROLNEJ NUMERU ROZLICZENIOWEGO 1. Cyfrą kontrolną jest wynik przekształcenia matematycznego poprzednich cyfr numeru metodą modulo 10, tj. metodą powiązania numeru jednostki organizacyjnej z systemem cyfr kontrolnych, polegającą na stosowaniu mnożników pozycyjnych (wag) w wielokrotnej kolejności 3, 9, 7, i 1 przy dzieleniu przez (modulo) 10 dla reszty 0, dokonanego według wzoru: 7 K = (10 – (∑ x y ) mod 10) mod 10 i = 1 2. Układ wag: Numer rozliczeniowy: Pozycja (i) 1 2 3 4 5 6 7 8 Cyfra (x) W W W W W J J K Waga (y) 3 9 7 1 3 9 7 1 gdzie: W – oznacza cyfrę symbolu wyróżniającego (wyróżnika), J – oznacza cyfrę oznaczenia porządkowego, K – oznacza cyfrę kontrolną. 3. Weryfikacja poprawności cyfry kontrolnej jest dokonywana według wzoru: 8 (∑ x y ) mod 10 = 0 i = 1 WZÓR WNIOSEK O NADANIE NUMERU ROZLICZENIOWEGO 1. Dane dostawcy Nazwa instytucji Symbol literowy Identyfikator dostawcy* Numer ewidencyjny* Nazwa jednostki organizacyjnej* Nazwa numeru rozliczeniowego* BIC BIC SEPA BIC SORBNET 2 BIC TARGET 2 2. Dane siedziby dostawcy Kraj* Województwo* Powiat* Miejscowość* Ulica* Numer budynku* Kod pocztowy* Poczta – miejscowość* WZÓR WNIOSEK O NADANIE IDENTYFIKATORA DOSTAWCY, O KTÓRYM MOWA W ART. 4 UST. 2 PKT 4–6 I 9 USTAWY 1. Dane dostawcy Nazwa* Symbol literowy Logo Numer instytucji zrzeszającej Numer wpisu w rejestrze* Numer LEI Nazwa jednostki macierzystej instytucji Adres strony internetowej Data rozpoczęcia działalności Nazwa handlowa Data rejestracji w rejestrze* Numer NIP* Numer organu nadzorczego* Numer GIIN Kraj pochodzenia Nr telefonu kierownictwa instytucji 2. Dane siedziby dostawcy Województwo* Powiat* Miejscowość* Ulica* Numer budynku* Kod pocztowy* Poczta – miejscowość* Nazwa jednostki organizacyjnej właściwej dla siedziby dostawcy* Numer telefonu Numer faksu WZÓR Narodowy Bank Polski WNIOSEK O NADANIE IDENTYFIKATORA DOSTAWCY, O KTÓRYM MOWA W ART. 4 UST. 2 PKT 8 USTAWY 1. Dane dostawcy Nazwa instytucji (dostawcy) Nazwa jednostki centralnej* Numer NIP* Województwo* Powiat* Miejscowość* Ulica* Numer budynku* Kod pocztowy* Poczta – miejscowość* Numer telefonu Numer faksu 2. Podstawa prawna działalności dostawcy .............................................................................. .............................................................................."
+    }
+  ],
+  "content_hash": "b1b50e512c50c10ff53a88b56ff49c6479ee46feab6d675351660b760e29b27a",
   "eli": "DU/2024/1142",
   "metadata": {
     "act_type": "Rozporządzenie",

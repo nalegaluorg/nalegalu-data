@@ -1,7 +1,143 @@
 {
   "address": "WDU20190000943",
-  "articles": [],
-  "content_hash": "7756b64a904937b200a98b44b13eb46b46924d5b944c31b366d8efe277a0ff58",
+  "articles": [
+    {
+      "content_hash": "f5bc1f121815b342a82c15a2644e6277096ba40d9afe975264a8309b474392a6",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jego minimalną funkcjonalność;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zakres komunikacji między elementami struktury systemu, w tym zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 2 pkt 2 lit. a ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2019 r. poz. 700, 730 i 848), zwanej dalej „ustawą o informatyzacji”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa opis systemu teleinformatycznego, w którym jest prowadzony Krajowy Rejestr Zezwoleń na Prowadzenie Aptek Ogólnodostępnych, Punktów Aptecznych, Aptek Szpitalnych i Zakładowych, zwany dalej „systemem”, zawierający:"
+    },
+    {
+      "content_hash": "ec8473d3fa6f55d5861bf8e831c15329a32055e66387b909ab46b1e51b49e096",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "gromadzenie danych dotyczących zezwoleń na prowadzenie aptek ogólnodostępnych, punktów aptecznych, aptek szpitalnych, zakładowych i działów farmacji szpitalnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "możliwość złożenia wniosku o wydanie lub zmianę zezwolenia na prowadzenie apteki ogólnodostępnej, punktu aptecznego, apteki szpitalnej, zakładowej lub działu farmacji szpitalnej w formie dokumentu elektronicznego na elektroniczną skrzynkę podawczą właściwego organu administracji publicznej, przy użyciu formularza elektronicznego umieszczonego na stronie internetowej stanowiącej interfejs użytkownika systemu, a także doręczania wnioskodawcy dokumentów elektronicznych wytworzonych przez wojewódzkiego inspektora farmaceutycznego, zwanego dalej „organem”, w rezultacie złożonego wniosku;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "tworzenie i modyfikowanie projektów decyzji administracyjnych dotyczących wydawania lub zmiany zezwoleń na prowadzenie aptek ogólnodostępnych, punktów aptecznych, aptek szpitalnych, zakładowych lub działów farmacji szpitalnej, a po zaakceptowaniu treści opatrywanie ich przez organ kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym, tworzenie i modyfikowanie projektów innych dokumentów, a po zaakceptowaniu treści opatrywanie ich przez organ kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym, oraz przechowywanie w systemie dokumentów w postaci elektronicznej przesłanych przez podmiot wnioskujący o wydanie zezwolenia, dla którego wydane zostało zezwolenie, a także dokumentów w postaci elektronicznej wydanych przez organ;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "automatyczne uzupełnianie danych w systemie, przez wykorzystanie danych zawartych w zezwoleniu na prowadzenie apteki ogólnodostępnej, punktu aptecznego, apteki szpitalnej, zakładowej lub działu farmacji szpitalnej, a także w powiązanym wniosku, jeżeli wydanie zezwolenia nastąpiło z wykorzystaniem możliwości, o której mowa w pkt 2, a w przypadku gdy wydanie zezwolenia nastąpiło poza systemem, umożliwienie ręcznego wprowadzenia danych do systemu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "powszechny dostęp do systemu w zakresie danych zawartych w zezwoleniu na prowadzenie apteki ogólnodostępnej, punktu aptecznego, apteki szpitalnej, zakładowej lub działu farmacji szpitalnej za pośrednictwem odrębnej strony internetowej umożliwiającej prezentację oraz wyszukiwanie danych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dostęp do historii zmian dotyczących wprowadzenia, usunięcia lub modyfikacji danych w systemie dla upoważnionych pracowników właściwych wojewódzkich inspektoratów farmaceutycznych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "generowanie statystyk i raportów dotyczących danych zawartych w systemie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "System zapewnia następującą minimalną funkcjonalność:"
+    },
+    {
+      "content_hash": "8ebfcbf6c0c862dbd2da2800626c84786979763a2d7caa0de2eb30a89b77f9ab",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "System zapewnia realizację usług, o których mowa w § 2, przez wymianę dokumentów elektronicznych z wykorzystaniem protokołów komunikacyjnych i szyfrujących zapewniających integralność danych, określonych w obowiązujących przepisach, normach, standardach lub rekomendacjach ustanowionych przez krajową jednostkę normalizacyjną lub jednostkę normalizacyjną Unii Europejskiej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących zawiera wszystkie struktury dokumentów elektronicznych, formaty danych oraz protokoły komunikacyjne i szyfrujące używane przez system i udostępnia się je razem z opisem systemu w Biuletynie Informacji Publicznej na stronie podmiotowej Głównego Inspektoratu Farmaceutycznego oraz w repozytorium interoperacyjności, o którym mowa w przepisach wydanych na podstawie art. 18 ustawy o informatyzacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dokumenty elektroniczne, o których mowa w ust. 1, podpisuje się kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "274ea24089331e21c686272a36b9465e182d7fa8dcb267ff42e6351bc77fc658",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym pod dniu ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "280f9e811d9989faf9ba472959930843be79da76adc110e8dfabfe9fe12fe93b",
   "eli": "DU/2019/943",
   "metadata": {
     "act_type": "Rozporządzenie",

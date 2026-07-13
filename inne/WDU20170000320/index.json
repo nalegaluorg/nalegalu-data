@@ -1,7 +1,502 @@
 {
   "address": "WDU20170000320",
-  "articles": [],
-  "content_hash": "f01d7925172c3df74f82b1aa65823ff9fb8a3ad8654abf92fee7bbc0b0c2b826",
+  "articles": [
+    {
+      "content_hash": "75adf37d96eced447f3c8a14ec5c7710b781b4c34ada47da0afe749eaf16d7e5",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób obliczania składek wnoszonych przez kasy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dobór wskaźników określających profil ryzyka kasy i sposób ich wykorzystania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "metody określenia profilu ryzyka kasy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zasady oraz tryb dokonywania korekt należnych składek;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zasady pobierania składek w formie ryczałtowej, w tym kryteria obejmowania kas ryczałtem wraz z określeniem kwot należnego ryczałtu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowe zasady wyznaczania składek na finansowanie przymusowej restrukturyzacji kas w oparciu o ryzyko:"
+    },
+    {
+      "content_hash": "25b81c35fb75e626297f240e5b5906c2e8569f282cf17d0b1a1438f9c27f5bf4",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "aktywach ogółem – należy przez to rozumieć sumę aktywów określaną zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2016 r. poz. 1047 i 2255 oraz z 2017 r. poz. 61 i 245);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "funduszach własnych – należy przez to rozumieć fundusze własne, o których mowa w art. 24 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2016 r. poz. 1910, 1948 i 1997 oraz z 2017 r. poz. 60, 85 i 245);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Funduszu – rozumie się przez to Bankowy Fundusz Gwarancyjny;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "łącznej kwocie składek – należy przez to rozumieć łączną kwotę składek na fundusz przymusowej restrukturyzacji kas określoną przez Radę Funduszu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pasywach – należy przez to rozumieć sumę pasywów określaną zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "składce – należy przez to rozumieć środki wnoszone przez kasy zgodnie z art. 295 ust. 3 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "środkach gwarantowanych – należy przez to rozumieć środki deponenta objęte ochroną gwarancyjną do wysokości, o której mowa w art. 24 ust. 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "ustawie – należy przez to rozumieć ustawę z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "ced5b90b2fed4da66990d1a0ac80490daa8baf20bf3534f8393e8e908e9579d4",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kasy, których wartość pasywów pomniejszona o kwotę funduszy własnych i środków gwarantowanych wynosi nie więcej niż równowartość w złotych 50 000 000 euro, oraz których aktywa ogółem wynoszą mniej niż równowartość w złotych 1 000 000 000 euro, wnoszą składkę w formie ryczałtu w wysokości równowartości w złotych 1000 euro.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kasy, których wartość pasywów pomniejszona o kwotę funduszy własnych i środków gwarantowanych wynosi powyżej równowartości w złotych 50 000 000 euro i nie więcej niż 100 000 000 euro, oraz których aktywa ogółem wynoszą mniej niż równowartość w złotych 1 000 000 000 euro, wnoszą składkę w formie ryczałtu w wysokości równowartości w złotych 2000 euro.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Kasy, których wartość pasywów pomniejszona o kwotę funduszy własnych i środków gwarantowanych wynosi powyżej równowartości w złotych 100 000 000 euro i nie więcej niż 150 000 000 euro, oraz których aktywa ogółem wynoszą mniej niż równowartość w złotych 1 000 000 000 euro, wnoszą składkę w formie ryczałtu w wysokości równowartości w złotych 7000 euro.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Kasy, których wartość pasywów pomniejszona o kwotę funduszy własnych i środków gwarantowanych wynosi powyżej równowartości w złotych 150 000 000 euro i nie więcej niż 200 000 000 euro, oraz których aktywa ogółem wynoszą mniej niż równowartość w złotych 1 000 000 000 euro, wnoszą składkę w formie ryczałtu w wysokości równowartości w złotych 15 000 euro.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Kasy, których wartość pasywów pomniejszona o kwotę funduszy własnych i środków gwarantowanych wynosi powyżej równowartości w złotych 200 000 000 euro i nie więcej niż 250 000 000 euro, oraz których aktywa ogółem wynoszą mniej niż równowartość w złotych 1 000 000 000 euro, wnoszą składkę w formie ryczałtu w wysokości równowartości w złotych 26 000 euro.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Kasy, których wartość pasywów pomniejszona o kwotę funduszy własnych i środków gwarantowanych wynosi powyżej równowartości w złotych 250 000 000 euro i nie więcej niż 300 000 000 euro, oraz których aktywa ogółem wynoszą mniej niż równowartość w złotych 1 000 000 000 euro, wnoszą składkę w formie ryczałtu w wysokości równowartości w złotych 50 000 euro.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Jeżeli kwota składki w formie ryczałtu jest wyższa niż kwota obliczona jako iloczyn łącznej kwoty składek oraz udziału wartości pasywów kasy pomniejszonej o kwotę jej funduszy własnych i środków gwarantowanych w sumie wartości pasywów wszystkich kas pomniejszonej o sumę kwot ich funduszy własnych i środków gwarantowanych, kasa wnosi składkę w wysokości obliczonej jako ten iloczyn.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w odniesieniu do wartości pasywów pomniejszonej o kwotę funduszy własnych i środków gwarantowanych oraz w odniesieniu do aktywów ogółem – kurs średni z dnia będącego ostatnim dniem roku objętego sprawozdaniem finansowym, o którym mowa w § 9 ust. 1, ogłaszany przez Narodowy Bank Polski;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w odniesieniu do kwot składek w formie ryczałtu – kurs średni z dnia 31 grudnia roku poprzedzającego rok kalendarzowy, za który są wnoszone składki, ogłaszany przez Narodowy Bank Polski."
+            }
+          ],
+          "text": "Do obliczania równowartości euro w złotych przyjmuje się:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3bbaf98cf70fdaf4f6b23f82c320877cf2e67e3220677643b412730065501ff9",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przepisów § 5–8 nie stosuje się do kas, o których mowa w § 3 ust. 1–7."
+    },
+    {
+      "content_hash": "9183979bd62079b27d353e112620f60fb5ad63d0df64621eed10d30716cbad76",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskaźnik dźwigni;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "współczynnik wypłacalności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wskaźnik rezerwy płynnej do limitu 10% funduszu oszczędnościowo-pożyczkowego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wskaźnik kredytów ogółem do depozytów ogółem;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wskaźnik jakości kredytów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wskaźnik 20-krotności wymogów kapitałowych do aktywów ogółem;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wskaźnik stopy zwrotu z aktywów."
+            }
+          ],
+          "text": "Fundusz w zakresie oceny profilu ryzyka kasy stosuje następujące wskaźniki ryzyka:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sposób obliczania wartości wskaźników ryzyka, o których mowa w ust. 1, określa pkt 1 załącznika do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "057d3a99040dd73855df0bed6dd15b0a084f08c047922196c0d80bdd4193743a",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Suma wag przypisanych wszystkim wskaźnikom ryzyka, o których mowa w § 5 ust. 1, jest równa 100%.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wskaźnik dźwigni – 15%;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "współczynnik wypłacalności – 15%;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wskaźnik rezerwy płynnej do limitu 10% funduszu oszczędnościowo-pożyczkowego – 15%;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wskaźnik kredytów ogółem do depozytów ogółem – 15%;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wskaźnik jakości kredytów – 20%;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wskaźnik 20-krotności wymogów kapitałowych do aktywów ogółem – 10%;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wskaźnik stopy zwrotu z aktywów – 10%."
+            }
+          ],
+          "text": "W odniesieniu do wskaźników ryzyka Fundusz stosuje następujące wagi:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "78a92d729d556fb1c8953b7fca41425e676ef3184b4d8d7ba7eede98ca3668a8",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Fundusz określa mnożnik dodatkowej korekty ryzyka dla kasy (całkowita waga ryzyka) przez połączenie wskaźników ryzyka, o których mowa w § 5, zgodnie z pkt 2–4 załącznika do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zakres całkowitej wagi ryzyka jest jednakowy dla wszystkich kas, przy czym jej dolna granica wynosi 75%, a górna – 150%.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "897485bff6bd4190c15606784aace89148061e96cffd7534f8a08cc12c2dd9cf",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Fundusz oblicza wysokość składki wnoszonej przez kasę zgodnie z pkt 5 załącznika do rozporządzenia."
+    },
+    {
+      "content_hash": "29afb3014b0ad5f83503575cb26f31abd70aa77e53c153e5d925c77f5979c313",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Fundusz ustala wartość pasywów, funduszy własnych, środków gwarantowanych i aktywów ogółem oraz określa wartości wskaźników ryzyka na podstawie danych pochodzących z ostatniego rocznego zatwierdzonego sprawozdania finansowego kasy, które było dostępne w dniu 31 grudnia roku poprzedzającego rok kalendarzowy, za który są wnoszone składki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Za dane, o których mowa w ust. 1, przyjmuje się dane przekazane zgodnie z przepisami wydanymi na podstawie art. 62c ust. 4 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych, które były dostępne w dniu 31 grudnia roku poprzedzającego rok kalendarzowy, za który są wnoszone składki.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "04eeb977f6375376d51a4802c00d80874d052c872d6c419d8ae0d71c3528ace4",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Fundusz przypisuje indywidualne punktowe oceny ryzyka (IRS) wszystkim wskaźnikom ryzyka kasy. Dla każdego wskaźnika ryzyka indywidualne punktowe oceny ryzyka mieszczą się w przedziale między 0 a 100, gdzie 0 oznacza najniższe ryzyko, a 100 – najwyższe ryzyko."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Fundusz przypisuje indywidualne punktowe oceny ryzyka przy użyciu metody skali ruchomej. W metodzie skali ruchomej w odniesieniu do kasy „i” jest obliczana indywidualna punktowa ocena ryzyka IRS dla każdego wskaźnika ryzyka A . Każdy wskaźnik ryzyka ma zdefiniowaną górną i dolną granicę a i b . Jeżeli wyższa wartość wskaźnika ryzyka wskazuje na kasę o wyższym ryzyku i wskaźnik ryzyka przyjmuje wartość powyżej górnej granicy, IRS przyjmuje wartość równą"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "100",
+          "label": "100.",
+          "points": [],
+          "text": "Jeżeli wartość wskaźnika ryzyka znajduje się poniżej dolnej granicy, IRS przyjmuje wartość 0. Jeżeli wartość wskaźnika ryzyka znajduje się pomiędzy zdefiniowanymi granicami, IRS przyjmie wartość z przedziału (0, 100). W przypadku każdego wskaźnika ryzyka A jego wartość będzie odpowiadała punktacji wyjściowej (IRS ): 100 ż  >    0 ż  <   =   − gdzie j = 1…n,   − × 100, ż  ≤  ≤   n – liczba stosowanych wskaźników ryzyka. Jeżeli niższa wartość wskaźnika ryzyka wskazuje na kasę o wyższym ryzyku, a wskaźnik ryzyka znajduje się poniżej dolnej granicy, IRS przyjmuje wartość równą 100. Jeżeli wartość wskaźnika ryzyka kształtuje się powyżej górnej granicy, IRS przyjmuje wartość 0. Jeżeli wartość wskaźnika ryzyka znajduje się pomiędzy zdefiniowanymi granicami, IRS przyjmuje wartość z przedziału (0, 100). W przypadku każdego wskaźnika ryzyka A jego wartość będzie odpowiadała punktacji wyjściowej (IRS ): 0 ż  >    100 ż  <   =   − gdzie j = 1…n,   − × 100, ż  ≤  ≤   n – liczba stosowanych wskaźników ryzyka.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Obliczenie całkowitej oceny punktowej ryzyka (ARS) dla kasy Ocena ARS jest ważoną sumą wszystkich punktowych ocen ryzyka kasy obliczaną według wzoru:  =  × gdzie IW = : waga j-tej oceny, . ∑  = 100%",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przypisanie kasie całkowitej wagi ryzyka (ARW) Fundusz przypisuje kasom ich całkowite wagi ryzyka (ARW) na podstawie ich całkowitych ocen punktowych ryzyka (ARS) przy użyciu metody skali ruchomej. W metodzie skali ruchomej ARS jest przeliczana na całkowitą wagę ryzyka (ARW ) w oparciu o wzór funkcji liniowej. ARW związana z ARS ma charakter liniowy, z górną i dolną granicą 150% i 75%. Przeliczenie ARS na ARW metodą funkcji liniowej jest dokonywane według wzoru:  = 75%+150%−75%× /100",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Składki na fundusz przymusowej restrukturyzacji kas wnoszone przez poszczególne kasy są obliczane według wzoru: C = CR × ARW × B gdzie: C – składka kasy „i”, CR – stawka (taka sama dla wszystkich kas), ARW – całkowita waga ryzyka dla kasy „i”, B – wysokość podstawy wyznaczania składki w kasie „i” wyznaczana jako wartość pasywów zgromadzonych w kasie „i” pomniejszona o kwotę funduszy własnych zgromadzonych w kasie „i” oraz o kwotę środków gwarantowanych zgromadzonych w kasie „i”."
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Stawka (CR) jest określana przez Fundusz jako iloraz, którego licznik jest równy łącznej kwocie składek (CL) pomniejszonej o sumę składek obliczonych zgodnie z § 3 rozporządzenia, a mianownik jest równy sumie podstaw wyznaczania składek w kasach wnoszących składki uzależnione od ryzyka: gdzie: −∑   = ∑  L – kwota składki należnej od kasy „i” obliczona zgodnie z § 3 rozporządzenia (L = 0 w przypadku kas wnoszących składki uzależnione od ryzyka), Br – wysokość podstawy wyznaczania składki w kasie „i” wnoszącej składkę uzależnioną od ryzyka (Br = 0 w przypadku kas wnoszących składki obliczone zgodnie z § 3 rozporządzenia)."
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Jeżeli łączna suma składek uzależnionych od ryzyka obliczonych zgodnie z ppkt 1 i 2 jest wyższa lub niższa od łącznej kwoty składek pomniejszonej o sumę składek obliczonych zgodnie z § 3 rozporządzenia, stosuje się współczynnik korekty (µ). Współczynnik korekty wyznaczany jest jako iloraz, którego licznik jest równy łącznej kwocie składek pomniejszonej o sumę składek obliczonych zgodnie z § 3 rozporządzenia, a mianownik jest równy łącznej sumie składek od kas wnoszących składki uzależnione od ryzyka obliczonych zgodnie z ppkt 1 i 2. Składki na fundusz przymusowej restrukturyzacji kas (C* ) wnoszone przez poszczególne kasy po uwzględnieniu współczynnika korekty są obliczane według wzoru: C* = C × µ"
+            }
+          ],
+          "text": "Obliczanie składek uzależnionych od ryzyka",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Rozwoju i Finansów: wz. W. Janczyk … % % % % % % M W W W m % m % W m W W % W W W % % % % % % W W W m m m m m W W W W m W W 2. Przypisanie indywidualnych punktowych ocen ryzyka (IRS) wszystkim wskaźnikom ryzyka kasy"
+    }
+  ],
+  "content_hash": "86ae6617e019093a6f8447c165154441bd6d173d8a0a0196e4aa295ee687e0ab",
   "eli": "DU/2017/320",
   "metadata": {
     "act_type": "Rozporządzenie",

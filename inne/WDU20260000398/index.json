@@ -1,7 +1,556 @@
 {
   "address": "WDU20260000398",
-  "articles": [],
-  "content_hash": "2669186cb7cc7208ae255bd1c024c65b5ac03d8768a05a7eb512849737427be4",
+  "articles": [
+    {
+      "content_hash": "e1edc5264f5be5f7ccf91c65b37fcb7d7ef5413695d4fd40c978c80732510df1",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowy zakres danych, o których mowa w art. 25 ust. 4 ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej, zwanej dalej „ustawą”, wprowadzanych do systemu Krajowej Sieci Kardiologicznej, zwanego dalej „systemem KSK”, przez ośrodki kardiologiczne oraz terminy wprowadzania tych danych."
+    },
+    {
+      "content_hash": "0c74a7fe61d8d0ee7d56614aa355d039a5a4d601e0aaa782ba5908bf4424dd56",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Szczegółowy zakres danych, o których mowa w art. 25 ust. 4 ustawy, wprowadzanych do systemu KSK przez ośrodki kardiologiczne jest określony w załączniku do rozporządzenia."
+    },
+    {
+      "content_hash": "711dcc35050b11ba041964cd38071104d24d10649841c1019aec4afb8e78670a",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane określone w załączniku do rozporządzenia dotyczące danego ośrodka kardiologicznego są wprowadzane przez te ośrodki do systemu KSK w terminie 30 dni od dnia ogłoszenia w Biuletynie Informacji Publicznej na stronie podmiotowej Narodowego Funduszu Zdrowia wykazu ośrodków kardiologicznych, o którym mowa w art. 13 ust. 3 ustawy, obejmującego dany ośrodek kardiologiczny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane za poprzedni rok kalendarzowy, o których mowa w części 8 pkt 2 i 3 załącznika do rozporządzenia, są wprowadzane do systemu KSK w terminie do dnia 15 lutego roku następującego po roku, którego dotyczą te dane.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy dane wprowadzone do systemu KSK uległy zmianie po upływie terminów, o których mowa w ust. 1 i 2, ośrodki kardiologiczne aktualizują te dane w systemie KSK w terminie 14 dni od dnia zaistnienia tych zmian.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "52740f048b9281b553b474772a97960209361ec63188c4d41bc1235fe47409ca",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa świadczeniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres siedziby (miasto, gmina, kod pocztowy, ulica, nr domu lub nr lokalu);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kod świadczeniodawcy (numer identyfikacyjny nadawany świadczeniodawcy przez Narodowy Fundusz Zdrowia);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwa zakładu leczniczego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "adres zakładu leczniczego oraz miejsca udzielania świadczeń (miasto, gmina, kod pocztowy, ulica, nr domu lub nr lokalu);"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer NIP lub numer REGON;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "numer księgi rejestrowej podmiotu wykonującego działalność leczniczą."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "resortowy kod identyfikacyjny komórki organizacyjnej, o którym mowa w art. 105 ust. 4a ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156), potwierdzony wpisem w rejestrze podmiotów wykonujących działalność leczniczą – część VIII kodu resortowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwa komórki organizacyjnej, w której jest wykonywana działalność lecznicza w ramach danego poziomu zabezpieczenia opieki kardiologicznej KSK;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwa rodzaju personelu medycznego, wraz z określeniem specjalizacji oraz statusu (specjalista lub osoba w trakcie specjalizacji), zatrudnionego do realizacji świadczeń gwarantowanych w komórkach organizacyjnych, w których jest wykonywana działalność lecznicza w ramach danego poziomu zabezpieczenia opieki kardiologicznej KSK;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "liczba personelu medycznego w podziale na kategorie danej specjalizacji, o której mowa w pkt 3, oraz wymiar zatrudnienia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zakres posiadanego doświadczenia klinicznego personelu medycznego w wykonywaniu określonych świadczeń opieki zdrowotnej wraz ze wskazaniem liczby miesięcy tego doświadczenia w zakresach odpowiadających szczegółowym kryteriom dla Centrów Doskonałości Kardiologicznej, określonym w przepisach wydanych na podstawie art. 16 ust. 3 ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej, zwanej dalej „ustawą”, obejmujący realizację świadczeń opieki zdrowotnej w poprzednim roku kalendarzowym;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "informacje o organizacji udzielania świadczeń opieki zdrowotnej zgodnie ze szczegółowymi kryteriami określonymi w przepisach wydanych na podstawie art. 16 ust. 2 ustawy dla danego poziomu zabezpieczenia opieki kardiologicznej KSK oraz szczegółowymi kryteriami określonymi w przepisach wydanych na podstawie art. 16 ust. 3 ustawy dla danego rodzaju Centrum Doskonałości Kardiologicznej."
+            }
+          ],
+          "text": "Dane dotyczące struktury organizacyjnej ośrodka kardiologicznego i organizacji udzielania świadczeń – z uwzględnieniem komórek organizacyjnych, w których jest wykonywana działalność lecznicza w ramach danego poziomu zabezpieczenia opieki kardiologicznej Krajowej Sieci Kardiologicznej, zwanej dalej „KSK”:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa świadczeniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres siedziby (miasto, gmina, kod pocztowy, ulica, nr domu lub nr lokalu);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwa zakładu leczniczego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "adres zakładu leczniczego i miejsca udzielania świadczeń;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer NIP lub numer REGON;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer księgi rejestrowej podmiotu wykonującego działalność leczniczą;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kod świadczeniodawcy."
+            }
+          ],
+          "text": "Dane dotyczące posiadania pracowni hemodynamiki w strukturze organizacyjnej oraz w lokalizacji w rozumieniu art. 2 pkt 8 ustawy, zwanej dalej „lokalizacją”, zakładu leczniczego świadczeniodawcy lub dotyczące zapewnienia koordynowanego dostępu w rozumieniu art. 2 pkt 5 ustawy, zwanego dalej „koordynowanym dostępem”, do takiej pracowni w lokalizacji zakładu leczniczego (dotyczy ośrodków kardiologicznych drugiego i trzeciego poziomu zabezpieczenia opieki kardiologicznej KSK):",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa świadczeniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres siedziby (miasto, gmina, kod pocztowy, ulica, nr domu lub nr lokalu);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwa zakładu leczniczego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "adres zakładu leczniczego oraz miejsca udzielania świadczeń;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer NIP lub numer REGON;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer księgi rejestrowej podmiotu wykonującego działalność leczniczą;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kod świadczeniodawcy."
+            }
+          ],
+          "text": "Dane dotyczące posiadania pracowni radiologii zabiegowej w strukturze organizacyjnej oraz w lokalizacji zakładu leczniczego świadczeniodawcy lub zapewnienia koordynowanego dostępu do takiej pracowni w lokalizacji zakładu leczniczego (dotyczy ośrodków kardiologicznych drugiego i trzeciego poziomu zabezpieczenia opieki kardiologicznej KSK):",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa świadczeniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres siedziby (miasto, gmina, kod pocztowy, ulica, nr domu lub nr lokalu);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwa zakładu leczniczego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "adres zakładu leczniczego i miejsca udzielania świadczeń;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer NIP lub numer REGON;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer księgi rejestrowej podmiotu wykonującego działalność leczniczą;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kod świadczeniodawcy."
+            }
+          ],
+          "text": "Dane dotyczące posiadania pracowni elektrofizjologii w strukturze organizacyjnej oraz w lokalizacji zakładu leczniczego świadczeniodawcy lub zapewnienia koordynowanego dostępu do takiej pracowni w lokalizacji zakładu leczniczego (dotyczy ośrodków kardiologicznych trzeciego poziomu zabezpieczenia opieki kardiologicznej KSK):",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa świadczeniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres siedziby (miasto, gmina, kod pocztowy, ulica, nr domu lub nr lokalu);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwa zakładu leczniczego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "adres zakładu leczniczego oraz miejsca udzielania świadczeń;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer NIP lub numer REGON;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer księgi rejestrowej podmiotu wykonującego działalność leczniczą;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kod świadczeniodawcy."
+            }
+          ],
+          "text": "Dane dotyczące posiadania zakładu dziennego albo ośrodka lub oddziału dziennego rehabilitacji kardiologicznej w strukturze organizacyjnej świadczeniodawcy lub zapewnienia do nich koordynowanego dostępu (dotyczy ośrodków kardiologicznych drugiego i trzeciego poziomu zabezpieczenia opieki kardiologicznej KSK):",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa świadczeniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adres siedziby (miasto, gmina, kod pocztowy, ulica, nr domu lub nr lokalu);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwa zakładu leczniczego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "adres zakładu leczniczego i miejsca udzielania świadczeń;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer NIP lub numer REGON;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer księgi rejestrowej podmiotu wykonującego działalność leczniczą;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "kod świadczeniodawcy."
+            }
+          ],
+          "text": "Dane dotyczące posiadania oddziału rehabilitacji kardiologicznej w strukturze organizacyjnej świadczeniodawcy lub zapewnienia koordynowanego dostępu do takiego oddziału (dotyczy ośrodków kardiologicznych drugiego i trzeciego poziomu zabezpieczenia opieki kardiologicznej KSK):",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kod i nazwa procedury medycznej, zgodnie z Międzynarodową Klasyfikacją Procedur Medycznych ICD-9, realizowanej w ramach umowy zawartej z Narodowym Funduszem Zdrowia o udzielanie świadczeń opieki zdrowotnej w ramach danego poziomu zabezpieczenia opieki kardiologicznej KSK;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczba wykonywanych procedur medycznych w poprzednim roku kalendarzowym określonych w pkt 1 – do wprowadzania danych są obowiązane tylko ośrodki kardiologiczne zakwalifikowane jako Centra Doskonałości Kardiologicznej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczba świadczeniobiorców (określana przez unikalny numer PESEL), którym zostały udzielone świadczenia opieki zdrowotnej w poprzednim roku kalendarzowym, o których mowa w pkt 1 – do wprowadzania danych są obowiązane tylko ośrodki kardiologiczne zakwalifikowane jako Centra Doskonałości Kardiologicznej."
+            }
+          ],
+          "text": "Dane dotyczące rodzaju wykonywanych procedur medycznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwa akredytacji lub certyfikatu albo świadectwa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "data uzyskania (dzień – miesiąc – rok);"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "okres, na który uzyskano akredytację lub certyfikat albo świadectwo (liczba miesięcy);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwa niezależnej akredytowanej jednostki."
+            }
+          ],
+          "text": "Dane dotyczące posiadania akredytacji lub innego certyfikatu albo świadectwa potwierdzającego jakość opieki kardiologicznej lub procedur medycznych związanych z leczeniem kardiologicznym, wydanych przez niezależną jednostkę akredytowaną:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacja, czy wyznaczono koordynatora opieki kardiologicznej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacja o liczbie koordynatorów opieki kardiologicznej w podmiocie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer certyfikatu koordynatora opieki kardiologicznej potwierdzającego udział w odpowiednim szkoleniu (jeżeli posiada);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "punkt kontaktowy do koordynacji (adres e-mail oraz numer telefonu)."
+            }
+          ],
+          "text": "Dane dotyczące koordynacji opieki kardiologicznej (dotyczy ośrodków kardiologicznych drugiego i trzeciego poziomu zabezpieczenia opieki kardiologicznej KSK):",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Zdrowia: wz. K. Kęcka ZAKRES DANYCH WPROWADZANYCH DO SYSTEMU KRAJOWEJ SIECI KARDIOLOGICZNEJ PRZEZ OŚRODKI KARDIOLOGICZNE 1. Dane adresowe oraz rejestrowe ośrodka kardiologicznego:"
+    }
+  ],
+  "content_hash": "33cbd8ca9f33fba6f0f4b8fce092ad4640ab346389243e7d127a0b9b391d8bed",
   "eli": "DU/2026/398",
   "metadata": {
     "act_type": "Rozporządzenie",

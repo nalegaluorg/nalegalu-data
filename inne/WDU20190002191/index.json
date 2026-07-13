@@ -1,7 +1,496 @@
 {
   "address": "WDU20190002191",
-  "articles": [],
-  "content_hash": "1a2874794943af927986d3df80982c46f5f9f3c826a20f97369aa57800aaada7",
+  "articles": [
+    {
+      "content_hash": "643bc54b332dd796991d99d7737fe6c3e677ffeb56f7094735fe1f2f876ce334",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot prowadzący Krajowy Rejestr Przeznaczyniowych Ekstrakcji Elektrod, zwany dalej „rejestrem”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób prowadzenia rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "usługodawców i podmiot prowadzący rejestry publiczne oraz rejestry medyczne obowiązane do przekazywania danych do rejestru oraz sposób i termin przekazywania przez nich danych do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres i rodzaj danych przetwarzanych w rejestrze spośród danych określonych w art. 4 ust. 3 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzaje identyfikatorów przetwarzanych w rejestrze spośród identyfikatorów określonych w art. 17c ust. 2–5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "09eca1ed7b2bc16a951633d5e137acbe767658afa67330f5f4d65c03243adbdd",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmiotem prowadzącym rejestr jest Instytut Kardiologii im. Prymasa Tysiąclecia Stefana Kardynała Wyszyńskiego w Warszawie."
+    },
+    {
+      "content_hash": "6faf9951bfc1deb58cdea9a1e1bcc26c0966c7d9028231dd2fced53aa958dd78",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rejestr jest prowadzony z wykorzystaniem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Administratorem systemu w rozumieniu art. 2 pkt 2 ustawy jest Narodowy Fundusz Zdrowia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "3ff2ecda5563b5b6e185fbfc7eef93845a994ef33511e482ae39882a86c3986d",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona) i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "płeć,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer PESEL, a w przypadku osób, które nie mają nadanego numeru PESEL – serię i numer paszportu albo innego dokumentu stwierdzającego tożsamość, albo niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej dla celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz."
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "adres miejsca zamieszkania lub adres do korespondencji,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "kod gminy krajowego rejestru urzędowego podziału terytorialnego kraju TERYT,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "numer telefonu kontaktowego,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "datę i przyczynę zgonu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane osobowe dotyczące usługobiorcy: UE L 235 z 09.09.2015, str. 1, z późn. zm. ),"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "jego stan zdrowia w chwili postawienia diagnozy: – status według wybranej i obowiązującej w rejestrze klasyfikacji choroby podstawowej, – wskazanie do zabiegu, – choroby współistniejące,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę, rodzaj i wynik wykonanych badań diagnostycznych oraz nazwy technologii medycznych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "rozpoznanie choroby – główne i współistniejące: – datę rozpoznania choroby, – kod choroby według wybranej i obowiązującej w rejestrze klasyfikacji,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę i rodzaj leczenia: – datę, rodzaj i tryb wdrożonej terapii, – nazwę procedury medycznej i zastosowanych produktów leczniczych lub wyrobów medycznych, – moc pochłoniętej dawki promieniowania w trakcie zabiegu, – czas trwania zabiegu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "monitorowanie stanu zdrowia usługobiorcy: – informację o powikłaniach pooperacyjnych i ich rodzaju, – informacje o zdarzeniach niepożądanych i powikłaniach, – datę ostatniego kontaktu, – przyczynę zgonu według wybranej i obowiązującej w rejestrze klasyfikacji,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "datę przyjęcia i dokonania wypisu od usługodawcy,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "tryb przyjęcia i wypisu od usługodawcy,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "miejsce lub podmiot, z którego usługobiorca został przyjęty,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "liczbę dni hospitalizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "datę przyjęcia i datę wypisu z jednostki organizacyjnej usługodawcy, w której realizowano świadczenie opieki zdrowotnej,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "miejsce lub podmiot, do którego usługobiorca został przekazany,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "czynniki ryzyka zachorowania,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "przedoperacyjne czynniki ryzyka,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "produkty lecznicze zlecone przy wypisie oraz określenie dalszych planów i zaleceń po wypisie obejmujących diagnostykę, leczenie i rehabilitację,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "numer w księdze głównej przyjęć i wypisów, pod którym dokonano wpisu o przyjęciu usługobiorcy, któremu udzielono świadczenia opieki zdrowotnej, rok dokonania wpisu i numer księgi głównej,"
+                },
+                {
+                  "children": [],
+                  "key": "p",
+                  "kind": "litera",
+                  "label": "p)",
+                  "text": "informacje o efektach klinicznych i jakościowych zabiegu,"
+                },
+                {
+                  "children": [],
+                  "key": "q",
+                  "kind": "litera",
+                  "label": "q)",
+                  "text": "informację, czy wykonane świadczenie opieki zdrowotnej było świadczeniem ratującym życie,"
+                },
+                {
+                  "children": [],
+                  "key": "r",
+                  "kind": "litera",
+                  "label": "r)",
+                  "text": "liczbę dni od wypisu chorego z ośrodka leczenia ostrej fazy choroby do przyjęcia na oddział rehabilitacji,"
+                },
+                {
+                  "children": [],
+                  "key": "s",
+                  "kind": "litera",
+                  "label": "s)",
+                  "text": "ocenę w skali New York Heart Association (NYHA),"
+                },
+                {
+                  "children": [],
+                  "key": "t",
+                  "kind": "litera",
+                  "label": "t)",
+                  "text": "tryb wykonania zabiegu,"
+                },
+                {
+                  "children": [],
+                  "key": "u",
+                  "kind": "litera",
+                  "label": "u)",
+                  "text": "uzasadnienie medyczne udzielenia świadczenia opieki zdrowotnej – główne i współistniejące,"
+                },
+                {
+                  "children": [],
+                  "key": "v",
+                  "kind": "litera",
+                  "label": "v)",
+                  "text": "dane dotyczące procedur medycznych wykonanych w ramach świadczenia opieki zdrowotnej: – kod procedury medycznej, – liczbę powtórzeń wykonanej procedury medycznej, – datę wykonania procedury medycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "w",
+                  "kind": "litera",
+                  "label": "w)",
+                  "text": "dane rejestrowane w związku z wyjazdem zespołu ratownictwa medycznego: – kod przyczyny wyjazdu, – sposób zakończenia medycznych czynności ratunkowych przez zespół ratownictwa medycznego, – datę zakończenia medycznych czynności ratunkowych przez zespół ratownictwa medycznego;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jednostkowe dane medyczne dotyczące usługobiorcy obejmujące:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "identyfikator usługodawcy, o którym mowa w art. 17c ust. 3 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator miejsca udzielania świadczeń opieki zdrowotnej, o którym mowa w art. 17c ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wprowadził dane do rejestru,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykonał dane świadczenie opieki zdrowotnej;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator pracownika medycznego, o którym mowa w art. 17c ust. 5 ustawy, który:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "unikalny identyfikator usługodawcy nadany przez Narodowy Fundusz Zdrowia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rejestrze przetwarza się dane i identyfikatory obejmujące:"
+    },
+    {
+      "content_hash": "c600e0af138829775fb29759732cd74b6251bf0e5d8144d70169edda677dc2a5",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "usługodawcę wykonującego przeznaczyniowe ekstrakcje elektrod, w tym wykazywane w połączeniu z inną procedurą, w zakresie, o którym mowa w § 4 pkt 1 lit. a–e, g oraz h, pkt 2 lit. a–p oraz s i pkt 3–5, za pośrednictwem dedykowanego systemu informatycznego, po upływie 6 miesięcy od dnia wykonania świadczenia, w terminie do 10. dnia miesiąca następującego po miesiącu, w którym usługodawca wykazał takie świadczenie do rozliczenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Narodowy Fundusz Zdrowia w zakresie, o którym mowa w § 4 pkt 1 lit. b–d, f oraz h, pkt 2 lit. c tiret drugie, lit. d (w przypadku posiadania odpowiednich informacji), f, g oraz q–w i pkt 3, 4 i 6, do systemu, o którym mowa w pkt 1, w terminie 120 dni od dnia przekazania danych przez usługodawcę."
+            }
+          ],
+          "text": "Dane i identyfikatory, o których mowa w § 4, są przekazywane do rejestru przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "niektórych chorób zakaźnych i pasożytniczych o kodach ICD-10: A15–A19, A40, A41, B15–B19, B35–B49, B95–B99;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nowotworów o kodach ICD-10: C00–D48;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zaburzeń wydzielania wewnętrznego, stanu odżywienia i przemiany metabolicznej o kodach ICD-10: E00–E90;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "chorób układu krążenia o kodach ICD-10: I00–I99;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "chorób układu moczowo-płciowego o kodach ICD-10: N00–N99;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wad rozwojowych wrodzonych, zniekształcenia i aberracji chromosomowych o kodach ICD-10: Q20–Q34;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "czynników wpływających na stan zdrowia o kodach ICD-10: Z40–Z54, Z72.0–Z72.2, Z93–Z96."
+            }
+          ],
+          "text": "Narodowy Fundusz Zdrowia przekazuje dane i identyfikatory wskazane w ust. 1 pkt 2, dotyczące usługobiorców, którym udzielono świadczenia, o którym mowa w ust. 1 pkt 1, za okres 3 lat poprzedzających datę wpisu usługobiorcy do rejestru, w odniesieniu do:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a80f4458b150a1bd6a4faa801372205ea5671724a35f0ad204a88ce829156b95",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Tworzy się Krajowy Rejestr Przeznaczyniowych Ekstrakcji Elektrod."
+    },
+    {
+      "content_hash": "c6e5f320c7e6adda6b99d4294d0d1aac9be894cf2811853d04f885711115b74d",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmiot prowadzący rejestr, nie później niż po upływie 6 miesięcy od dnia wejścia w życie rozporządzenia, poinformuje usługodawców o terminie, w którym dane i identyfikatory, o których mowa w § 4, przekazuje się po raz pierwszy."
+    },
+    {
+      "content_hash": "dbbca5a7aa39fb3629f70f1c62e8120a455bdb03ec149faee2f6637cca3702aa",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "63ad27918a7f418b6ba2632abbefc8d704db33f0b4e4a60dffb1e63c246a8741",
   "eli": "DU/2019/2191",
   "metadata": {
     "act_type": "Rozporządzenie",

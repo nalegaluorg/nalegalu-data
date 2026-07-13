@@ -1,7 +1,222 @@
 {
   "address": "WDU20180000721",
-  "articles": [],
-  "content_hash": "763658467d44cdbbcf7ab3b787ee5d4ffb6441233a7e670ae212b7abe37c93f8",
+  "articles": [
+    {
+      "content_hash": "57eae4cb9818f2f40921747d98394a3a00cff39e73a8a2b9d158db15ffa407f8",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa minimalną funkcjonalność systemu teleinformatycznego utworzonego i prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny, zapewniającego możliwość funkcjonowania Centralnej Ewidencji Organizatorów Turystyki i Przedsiębiorców Ułatwiających Nabywanie Powiązanych Usług Turystycznych, zwanej dalej „Ewidencją”."
+    },
+    {
+      "content_hash": "a7eae1aee1733d78480aed005d1b99d495525ebd76171ec23776dad9a2d2dc71",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o użytkowniku, należy przez to rozumieć marszałka województwa, ministra właściwego do spraw turystyki, Ubezpieczeniowy Fundusz Gwarancyjny, a także pracowników urzędów zapewniających ich obsługę."
+    },
+    {
+      "content_hash": "5897e88a07dc97ed73dfb92cfc6a443af0638c8521d5866e18fe922635512c89",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "firma lub nazwa przedsiębiorcy turystycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "siedziba przedsiębiorcy turystycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "adres przedsiębiorcy turystycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "województwo,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "forma prawna prowadzonej działalności,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "numer ewidencyjny,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "numer identyfikacji podatkowej (NIP),"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "numer wpisu do rejestru organizatorów turystyki i przedsiębiorców ułatwiających nabywanie powiązanych usług turystycznych;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przeglądanie danych zgromadzonych w Ewidencji oraz ich wyszukiwanie według następujących kryteriów:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "możliwość generowania predefiniowanych statystyk w zakresie dotyczącym danych zgromadzonych w Ewidencji oraz raportów w zakresie dotyczącym katalogów prowadzonych w ramach Ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wydruk aktualnych informacji o przedsiębiorcach turystycznych wpisanych do Ewidencji zawierający adres strony internetowej, na której są zamieszczane te informacje, oraz identyfikator pozwalający na potwierdzenie faktu sporządzenia tego wydruku w systemie teleinformatycznym obsługującym Ewidencję oraz prawdziwości danych zawartych w tym wydruku w czasie jego sporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "System teleinformatyczny, o którym mowa w § 1, zapewnia następującą minimalną funkcjonalność:"
+    },
+    {
+      "content_hash": "7898b95e914cc06e9b13ef1fbf723f3454af9c963dd5a6b7b81caacb91a379db",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "możliwość wprowadzania danych w formie ksiąg ewidencyjnych oraz edycji danych zawartych w Ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wewnętrzną spójność między wszystkimi katalogami i księgami ewidencyjnymi prowadzonymi w ramach Ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "możliwość monitorowania dostępu do danych oraz zmian wprowadzanych do Ewidencji w odniesieniu do ksiąg ewidencyjnych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "możliwość generowania raportów i statystyk, za pomocą wbudowanego narzędzia do ich generowania, w pełnym zakresie dotyczącym danych zgromadzonych w Ewidencji, w tym również danych usuniętych z Ewidencji zgodnie z przepisami wydanymi na podstawie art. 29 ust. 5 ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "mechanizmy uwierzytelniania użytkowników i autoryzacji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zaimplementowanie środowiska szkoleniowo-testowego na potrzeby szkoleń i testów użytkowników;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "ewidencjonowanie wszystkich danych wprowadzanych do Ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "mechanizm monitoringu umożliwiający rejestrację prób logowań do systemu teleinformatycznego oraz zdefiniowanie zestawu śledzonych czynności wykonywanych przez użytkowników;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zapewnienie na każdym etapie mechanizmów zachowania nienaruszalności wpisów w Ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "możliwość zgłaszania usterek i błędów dotyczących funkcjonowania systemu Ewidencji co najmniej na wskazany adres e-mail oraz ich usuwania lub korygowania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "System teleinformatyczny zapewnia marszałkom województw następującą minimalną funkcjonalność:"
+    },
+    {
+      "content_hash": "25261642d66bb174da379e29791b3e86e8cc4db92f05cfb69174a505e7d28a99",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "System teleinformatyczny zapewnia ministrowi właściwemu do spraw turystyki oraz Ubezpieczeniowemu Funduszowi Gwarancyjnemu minimalną funkcjonalność, o której mowa w § 4 pkt 2–10."
+    },
+    {
+      "content_hash": "c5296205d66e341c127976e73444f35a1ea2b3ced835540e4a32f13c2e489570",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 lipca 2018 r. Minister Sportu i Turystyki: W. Bańka"
+    }
+  ],
+  "content_hash": "f8cd54cb8d77de759dce6102159fd0409367b421c9800a3fd23cba781be3e9ce",
   "eli": "DU/2018/721",
   "metadata": {
     "act_type": "Rozporządzenie",

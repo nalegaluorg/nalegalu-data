@@ -1,7 +1,252 @@
 {
   "address": "WDU20200001512",
-  "articles": [],
-  "content_hash": "9e0d420251b5ff28683e4940a953d730033c96f864e4387bdd3692b533a09df1",
+  "articles": [
+    {
+      "content_hash": "8cc9a1daf5c292a8b320557c264e7d4aff39af4cda2f3134ad546d76e15bbf0f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dokumentacja obrotu detalicznego produktami leczniczymi weterynaryjnymi, zwana dalej „dokumentacją”, jest prowadzona osobno dla każdego produktu leczniczego weterynaryjnego."
+    },
+    {
+      "content_hash": "51b621c2bea7f752e50bb1907f6ec126581c9a89664e0d5862bb495d4cbabcb5",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wprowadzanie danych do dokumentacji jest dokonywane w formie pisemnej, w sposób czytelny, a kolejne wpisy są dokonywane w porządku chronologicznym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Skreślenia i poprawki w dokumentacji lekarz weterynarii, który ich dokonał, potwierdza podpisem oraz wpisuje datę wprowadzenia skreślenia i poprawki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dokumentacja może być prowadzona w formie elektronicznej, jeżeli jednocześnie sporządza się i przechowuje wydruki tej dokumentacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "umożliwiać zmianę danych w taki sposób, aby było możliwe zidentyfikowanie czasu jej dokonania i danych osobowych lekarza weterynarii dokonującego poprawek i skreśleń oraz odtworzenie danych sprzed dokonania zmiany;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "posiadać zabezpieczenia uniemożliwiające usunięcie poprzednio wprowadzonych danych."
+            }
+          ],
+          "text": "Oprogramowanie, przy pomocy którego jest prowadzona dokumentacja w formie elektronicznej, powinno:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b81c4783c4dabc9b1bd8ce28bb9eb06a8a2a8115e6f0f0c68ee6dcd61289f80c",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę i adres zakładu leczniczego dla zwierząt;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę produktu leczniczego weterynaryjnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwę podmiotu odpowiedzialnego;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "postaci farmaceutycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "rodzaju opakowania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "okresu karencji,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "kategorii dostępności i stosowania – produktu leczniczego weterynaryjnego;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dane dotyczące:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "informację dotyczącą wystawienia recepty na dany produkt leczniczy weterynaryjny i miejsca jej realizacji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę zakupu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nazwę i adres dostawcy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "liczbę opakowań bezpośrednich,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "określenie zawartości opakowania bezpośredniego – ilość,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer serii,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "okres ważności;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dane dotyczące przyjęcia produktu leczniczego weterynaryjnego, w tym:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę zużycia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "określenie ilości zużytego produktu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer pozycji w dokumentacji lekarsko-weterynaryjnej."
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "dane dotyczące zużycia produktu leczniczego weterynaryjnego, w tym:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dokumentacja zawiera:"
+    },
+    {
+      "content_hash": "968137df000cd3b077bec06f0018bf85b4a93bf7bfc58e60a5e8f95ceca8a2c2",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Określa się wzór dokumentacji obrotu detalicznego produktami leczniczymi weterynaryjnymi stanowiący załącznik do rozporządzenia."
+    },
+    {
+      "content_hash": "2b3ef04b648af584ccc4089e851bedfbfe289b024e1dae70a9d7b673eeb75bab",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 6 sierpnia 2004 r. w sprawie wzoru dokumentacji obrotu detalicznego produktami leczniczymi weterynaryjnymi (Dz. U. poz. 1893)."
+    },
+    {
+      "content_hash": "1b5ed4f48cbc2d1e71fd19e21a82b8692a3dcf1d159798fbba7649074162d039",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . WZÓR DOKUMENTACJA OBROTU DETALICZNEGO PRODUKTAMI LECZNICZYMI WETERYNARYJNYMI Nazwa produktu leczniczego weterynaryjnego Nr karty/rok Nazwa podmiotu odpowiedzialnego Postać farmaceutyczna produktu leczniczego weterynaryjnego Rodzaj opakowania produktu leczniczego weterynaryjnego Nazwa i adres zakładu leczniczego dla zwierząt Okres karencji produktu leczniczego weterynaryjnego Kategoria stosowania produktu leczniczego weterynaryjnego Kategoria dostępności produktu leczniczego weterynaryjnego Czy wystawiono receptę Miejsce realizacji recepty Przyjęcie produktu leczniczego weterynaryjnego Zużycie produktu leczniczego weterynaryjnego nazwa liczba zawartość numer pozycji lp. data i adres opakowań opakowania nr okres data ilość w dokumentacji zakupu dostawcy bezpośrednich bezpośredniego – serii ważności zużycia lekarskoilość -weterynaryjnej"
+    }
+  ],
+  "content_hash": "8666f809aaff6d1ae0be4e860b21506723d6649927734f63f9111428a6668385",
   "eli": "DU/2020/1512",
   "metadata": {
     "act_type": "Obwieszczenie",

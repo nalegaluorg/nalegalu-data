@@ -1,7 +1,259 @@
 {
   "address": "WDU20200000954",
-  "articles": [],
-  "content_hash": "a93793da4ee4f0658fa940f198710134b05458ae38dbb97e0e5fbb71bfc5cac0",
+  "articles": [
+    {
+      "content_hash": "6577ac1403eb994abc7a7304f01f8af97a00708a9a118a95f170c0a2b2397056",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "minimalne wymagania funkcjonalne dla aplikacji mobilnej oraz aplikacji mobilnej działającej przy udziale systemu teleinformatycznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób zabezpieczenia danych gromadzonych przez aplikację mobilną oraz system teleinformatyczny."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "165aa55a9d81a58cac667295b931e1703caf9615494e685bb5f2470c5ecd8713",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wyliczanie orientacyjnej długości trasy przewozu przy użyciu systemu nawigacji satelitarnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "następujące parametry charakteryzujące realizowany przewóz: – planowany czas rozpoczęcia i zakończenia przewozu, – przyznane klientowi ulgi i rabaty, – strefy taryfowe i informacje o cenach i stawkach taryfowych maksymalnych – w przypadku przewozu taksówką;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przedsiębiorcy wykonującemu transport drogowy w zakresie przewozu osób na podstawie licencji – funkcjonalność obliczania opłaty za przewóz osób samochodem osobowym, w tym taksówką, z wyjątkiem przewozu okazjonalnego, o którym mowa w art. 18 ust. 4b pkt 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym, w oparciu o:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dostępu do informacji, o których mowa w pkt 1,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dokonania opłaty za przewóz."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "klientowi – funkcjonalność:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Aplikacja mobilna oraz aplikacja mobilna działająca przy udziale systemu teleinformatycznego, zwana dalej „aplikacją”, zapewniają:"
+    },
+    {
+      "content_hash": "fbdb81798090950c5e26195bdf0d5d1dffa5963e46b42f3afc30304ba409205b",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uprawnieniach przedsiębiorcy wykonującego transport drogowy w zakresie przewozu osób na podstawie licencji i uprawnieniach kierowcy do realizacji przewozu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numerze rejestracyjnym i numerze bocznym taksówki albo numerze rejestracyjnym pojazdu, w przypadku pojazdów innych niż taksówki;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przebytej w przewozie drogi,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "czasie rozpoczęcia i zakończenia przewozu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oznaczenia „CENA UMOWNA”,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "wartości ceny umownej za przewóz."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "realizowanym przewozie w zakresie:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Aplikacja zapewnia funkcjonalność umożliwiającą rejestrację informacji o:"
+    },
+    {
+      "content_hash": "dc280411f52cb3cad1e12b84cca45903de89ebd6e9ffc380ca42cf13cb2f4a49",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "klientowi – informacji, o których mowa w § 3;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podmiotowi uprawnionemu do kontroli wykonywania transportu drogowego – informacji, o których mowa w § 3 pkt 1 i 2."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Aplikacja zapewnia możliwość udostępniania w postaci elektronicznej:"
+    },
+    {
+      "content_hash": "2954d298710361ee1579d923a8129025900d1c5dedebd25ae4237ab02f4126d3",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Aplikacja zapewnia funkcjonalność umożliwiającą współdziałanie z kasą rejestrującą mającą postać oprogramowania o zastosowaniu specjalnym, o której mowa w przepisach wydanych na podstawie art. 111b ust. 3 pkt 2 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2020 r. poz. 106 i 568)."
+    },
+    {
+      "content_hash": "51e8df8d020432c2c1b4adca75a4a1fafc46bbba74176d9b630c36261406954d",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przez ewidencjonowany dostęp do tych danych i opisujących ich metadanych udzielany osobom, zgodnie z uprawnieniami przydzielonymi odpowiednio do zakresu udziału w realizacji przewozu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przez zapewnienie integralności przetwarzanych danych i metadanych, polegającą na zabezpieczeniu przed wprowadzaniem zmian, z wyjątkiem zmian wprowadzanych w ramach ustalonych i udokumentowanych procedur;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przez zapewnienie rozliczalności działań dokonywanych na danych i metadanych, pozwalającej na przypisanie każdego działania na danych i metadanych do konkretnej osoby posiadającej uprawnienia przydzielone odpowiednio do zakresu udziału w realizacji przewozu, lub procesu oraz umiejscowienie tego działania w czasie;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przez uniemożliwienie utraty lub dokonywania nieuprawnionej zmiany tych danych lub metadanych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dane gromadzone przez aplikację oraz system teleinformatyczny są zabezpieczane:"
+    },
+    {
+      "content_hash": "14901f8f617689031622785703d87a59cb92a0349282fdd58ddff4fd9d676c57",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 czerwca 2020 r. Minister Cyfryzacji: M. Zagórski"
+    }
+  ],
+  "content_hash": "40c72189d6336760360da0bd84c40aca4dd423d60c38c70746e3a96e433fc4a0",
   "eli": "DU/2020/954",
   "metadata": {
     "act_type": "Rozporządzenie",

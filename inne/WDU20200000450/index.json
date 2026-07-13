@@ -1,7 +1,139 @@
 {
   "address": "WDU20200000450",
-  "articles": [],
-  "content_hash": "c54f3d1e6a6fffa06182b137ccf43c96db25883561b7626eada2a3de5ea085c0",
+  "articles": [
+    {
+      "content_hash": "7505f93c6d291954c488907f193a1da645402282ff2464be4016692814f4b2d3",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowe wymagania dotyczące identyfikacji spółdzielczej kasy oszczędnościowo-kredytowej w systemie teleinformatycznym, sposób posługiwania się podpisem elektronicznym na potrzeby autoryzacji treści przesyłanych w tym systemie oraz wymagania w zakresie doręczania korespondencji za jego pośrednictwem."
+    },
+    {
+      "content_hash": "1745acbb44a69a47b719accfe5e73ad4fc30343082874a905268e43a122edbf3",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "koncie – rozumie się przez to zbiór danych określających użytkownika wraz z zasobami systemu teleinformatycznego przyporządkowanymi do tego użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odbiorze pisma – rozumie się przez to pobranie doręczanego pisma poprzedzone uwierzytelnieniem;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "piśmie – rozumie się przez to dane z systemu teleinformatycznego obejmujące treść związaną z prowadzeniem egzekucji z wierzytelności z rachunku w spółdzielczej kasie oszczędnościowo-kredytowej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "systemie teleinformatycznym – rozumie się przez to system teleinformatyczny obsługujący zajęcie wierzytelności z rachunku w spółdzielczej kasie oszczędnościowo-kredytowej, o którym mowa w art. 112c ust. 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2019 r. poz. 2357 oraz z 2020 r. poz. 284, 288 i 321);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "użytkowniku – rozumie się przez to spółdzielczą kasę oszczędnościowo-kredytową, która ma założone konto w systemie teleinformatycznym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "3dec30b04bc3027ec72d823552c0a374be5f493e45435ac0372ed5a86fc50d00",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Spółdzielcza kasa oszczędnościowo-kredytowa jako użytkownik podlega identyfikacji w systemie teleinformatycznym przy użyciu wykorzystywanego w ramach systemu teleinformatycznego środka identyfikacji elektronicznej opartego o certyfikat podpisu cyfrowego."
+    },
+    {
+      "content_hash": "8c135259a629a78eeb83e0ae8b61549e0f000e2dda97f3e238d2375d0b33f6a7",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W celu autoryzacji treści pisma składa się kwalifikowany podpis elektroniczny."
+    },
+    {
+      "content_hash": "969372530ccae9936a4323d0a4ed1ef0b526bb8544561d0e714eaf3e88da34a7",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W celu ochrony poufności informacji zawartych w pismach transmisja danych jest szyfrowana za pomocą protokołu TLS."
+    },
+    {
+      "content_hash": "99fd30baa41cb27f4aef7cae862630445ab9e6df96dfd7aacb11cd9673de7f63",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W celu doręczania pism za pośrednictwem systemu teleinformatycznego pisma są umieszczane w systemie teleinformatycznym w sposób umożliwiający użytkownikom ich odbiór za pośrednictwem konta."
+    },
+    {
+      "content_hash": "1f7f98f275af2a50ca91d6608e0a2455cdb2e1c352b81b225de6d9783d554576",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przy użyciu interfejsu użytkownika tego systemu teleinformatycznego lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w drodze wymiany danych między systemem teleinformatycznym a systemem informatycznym użytkownika, realizowanej z wykorzystaniem rozwiązań opartych na modelu usługowym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Doręczanie pism odbywa się:"
+    },
+    {
+      "content_hash": "08f9ef4bd90e7849c61e9fd1a3f3839680a4f5045f6bf5ebb72983762a01dd07",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 30 października 2020 r. Minister Finansów: T. Kościński"
+    }
+  ],
+  "content_hash": "9d0c1835255374d0bf4cf78141ed3037d5b7f1d6cd5f65dad60059c121783891",
   "eli": "DU/2020/450",
   "metadata": {
     "act_type": "Rozporządzenie",

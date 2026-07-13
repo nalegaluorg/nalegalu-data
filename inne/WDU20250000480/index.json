@@ -1,7 +1,76 @@
 {
   "address": "WDU20250000480",
-  "articles": [],
-  "content_hash": "53aba88e0f2e13b872a7a4747893e655d5723857214468efcd7e238941af7058",
+  "articles": [
+    {
+      "content_hash": "994e03f80fde1e7ddf5a26b2199e04bf26ef6aa0725fd6e076c3123df16d8275",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa wzór wykazu nieruchomości przekazywanego Krajowemu Zasobowi Nieruchomości przez właściwe organy oraz spółki Skarbu Państwa, zwanego dalej ,,wykazem”, sposób jego prowadzenia i przekazywania."
+    },
+    {
+      "content_hash": "01bfe6e4abef36e1260ea1407e76330ed938d88b310a27ec71788a3186271336",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wzór wykazu określa załącznik nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "f3e7c738253d01cda794e44d93836e8c4e8038a219be9869395e7cc43ecf6371",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wykaz prowadzi się dla działek ewidencyjnych, budynków i lokali.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wykaz przekazuje się w postaci elektronicznej, w formacie XML, za pomocą urządzeń teletransmisji danych lub na informatycznych nośnikach danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku braku możliwości przekazania wykazu w postaci elektronicznej dopuszcza się przekazanie wykazu w postaci papierowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Informację o lokalizacji przestrzennej działek ewidencyjnych, budynków i lokali położonych na obszarach, dla których sporządzono mapy w formie wektorowej, przekazuje się w formacie GML, stosując typy i atrybuty obiektów przestrzennych określone w załączniku nr 2 do rozporządzenia. Informację o lokalizacji przestrzennej działek ewidencyjnych, budynków i lokali, położonych na obszarach, dla których nie sporządzono map w formie wektorowej, przekazuje się w formacie GML, jeżeli jest to możliwe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Informację o lokalizacji przestrzennej działek ewidencyjnych, budynków i lokali określa się w układzie współrzędnych płaskich prostokątnych oznaczonym symbolem PL-2000.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "79c2fca347fe4025d716cac928712dc2712185cfafeea72c05ba084b1f6402ad",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia . TYPY TYPY I I ATRYBUTY ATRYBUTY OBIEKTÓW OBIEKTÓW PRZESTRZENNYCH PRZESTRZENNYCH STOSOWANYCH STOSOWANYCH PRZY PRZY PRZEKAZYWANIU PRZEKAZYWANIU INFORMACJI INFORMACJI O O LOKALIZACJI LOKALIZACJI PRZESTRZENNEJ PRZESTRZENNEJ DZIAŁEK DZIAŁEK EWIDENCYJNYCH, EWIDENCYJNYCH, BUDYNKÓW BUDYNKÓW I LOKALI I LOKALI Tabela 1. Typ i atrybut obiektu przestrzennego: „KZN_DzialkaEwidencyjna” Nazwa typu (nazwa pełna) Opis Uwagi Abstrakcyjny typ bazowy KZN_DzialkaEwidencyjna obiektu przestrzennego, Typ abstrakcyjny (Działka ewidencyjna) który reprezentuje granicę działki ewidencyjnej Atrybuty typu przestrzennego „KZN_DzialkaEwidencyjna” Nazwa atrybutu (nazwa Definicja Dziedzina Wymagane pełna) Identyfikator działki ewidencyjnej nadany idDzialki (identyfikator zgodnie z zasadami CharacterString Tak działki ewidencyjnej) obowiązującymi w ewidencji gruntów i budynków geometria Poligon z enklawami GM_Surface Tak (geometria) Tabela 2. Typ i atrybut obiektu przestrzennego: „KZN_Budynek” Nazwa typu (nazwa pełna) Opis Uwagi Abstrakcyjny typ bazowy obiektu przestrzennego, KZN_Budynek (Budynek) Typ abstrakcyjny który reprezentuje kontur budynku Atrybuty typu przestrzennego „KZN_Budynek” Nazwa atrybutu (nazwa Definicja Dziedzina Wymagane pełna) Identyfikator budynku nadany zgodnie z zasadami idBudynku (identyfikator obowiązującymi CharacterString Tak budynku) w ewidencji gruntów i budynków geometria Zbiór poligonów GM_MultiSurface Tak (geometria) z enklawami Ze zmianą wprowadzoną przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 4. Tabela 3. Typ i atrybut obiektu przestrzennego: „KZN_LokalSamodzielny” Nazwa typu (nazwa pełna) Opis Uwagi Abstrakcyjny typ bazowy KZN_LokalSamodzielny obiektu przestrzennego, Typ abstrakcyjny (Lokal) który reprezentuje położenie lokalu Atrybuty typu przestrzennego „KZN_LokalSamodzielny” Nazwa atrybutu (nazwa Definicja Dziedzina Wymagane pełna) Identyfikator lokalu nadany zgodnie idLokalu (identyfikator z zasadami CharacterString Tak lokalu) obowiązującymi w ewidencji gruntów i budynków Punkt położony w konturze lokalu geometria (geometria) reprezentujący jego GM_Point Tak przybliżony środek geometryczny Przez użyte w załączniku określenia „działka ewidencyjna” i „budynek” należy rozumieć odpowiednio „działkę ewidencyjną” i „budynek” w rozumieniu przepisów rozporządzenia Ministra Rozwoju, Pracy i Technologii z dnia 27 lipca 2021 r. w sprawie ewidencji gruntów i budynków (Dz. U. z 2024 r. poz. 219, z późn. zm.). Przez użyte w załączniku określenie „lokal” należy rozumieć „samodzielny lokal mieszkalny, a także lokal o innym przeznaczeniu” w rozumieniu przepisów ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048, z późn. zm.)."
+    }
+  ],
+  "content_hash": "aaea4e6e95e4ff847754bf0a429c8c3608a369adc3cb8e1394b321078b166b66",
   "eli": "DU/2025/480",
   "metadata": {
     "act_type": "Obwieszczenie",

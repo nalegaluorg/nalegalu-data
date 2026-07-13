@@ -1,7 +1,367 @@
 {
   "address": "WDU20180001196",
-  "articles": [],
-  "content_hash": "eea1f597b3a93e82ce81d1d7906a99623a3db6fe520497c4d4f09ff0d139faf8",
+  "articles": [
+    {
+      "content_hash": "1fadcbc8b06cc74d91f8e1b7e58d0db2301fca9d5886fababcea48f7cf94c407",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot prowadzący Polski Rejestr Wrodzonych Wad Rozwojowych, zwany dalej „rejestrem”, oraz sposób jego prowadzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "usługodawców obowiązanych do przekazywania danych do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób i termin przekazywania danych przez usługodawców, o których mowa w pkt 2, do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres i rodzaj danych przetwarzanych w rejestrze spośród danych określonych w art. 4 ust. 3 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzaje identyfikatorów przetwarzanych w rejestrze spośród identyfikatorów określonych w art. 17c ust. 2–5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "eb4e33400f9ce30bd79f9bc084ded2952d51dd749e0766105ecff3e14d298788",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotem prowadzącym rejestr utworzony rozporządzeniem Ministra Zdrowia z dnia 5 grudnia 2014 r. w sprawie Polskiego Rejestru Wrodzonych Wad Rozwojowych (Dz. U. poz. 1823) jest Uniwersytet Medyczny im. Karola Marcinkowskiego w Poznaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rejestr jest prowadzony z wykorzystaniem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "24c71130d1b374ec334664a8710fc7951fc682c3965f5a25af3309a5f5079e2e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przekazywanie danych do rejestru obowiązuje oddziały wojewódzkie Narodowego Funduszu Zdrowia i usługodawców udzielających świadczeń zdrowotnych w zakresie neonatologii, położnictwa, genetyki klinicznej, chirurgii dziecięcej, ortopedii, pediatrii, kardiologii dziecięcej, okulistyki, neurologii dziecięcej, otolaryngologii dziecięcej, intensywnej terapii dziecięcej, podstawowej opieki zdrowotnej, patomorfologii, chorób płuc, endokrynologii i diabetologii dziecięcej, psychiatrii dzieci i młodzieży.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Usługodawcy, o których mowa w ust. 1, przekazują do rejestru dane, o których mowa w § 5 pkt 1, pkt 2 lit. a–i i pkt 3–6.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Oddziały wojewódzkie Narodowego Funduszu Zdrowia przekazują do rejestru dane, o których mowa w § 5 pkt 1 lit. a–c, e–f, i, pkt 2 lit. i–l i pkt 3, w każdym przypadku pobytu w oddziale szpitalnym dziecka do ukończenia 18. roku życia z rozpoznaniem wrodzonej wady rozwojowej według ICD10 (Q00.0–Q99.9) lub ORPHANET.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8694129a264891c69180f09a83681dd0c90c97b8a55728355955ac008a3f2b99",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmioty, o których mowa w § 3 ust. 1, przekazują dane do rejestru nie rzadziej niż raz w miesiącu, nie później niż do 15. dnia miesiąca następującego po rozpoznaniu wrodzonej wady rozwojowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oddziały wojewódzkie Narodowego Funduszu Zdrowia przekazują dane do rejestru raz na kwartał, nie później niż do 30. dnia miesiąca następującego po miesiącu kończącym kwartał.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane są przekazywane do rejestru w postaci elektronicznej albo w postaci papierowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2f2c96ae7d55d003fcf9c2c0f3b491d0088ccbbcaae7bdad4f17ceb3416fc528",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona) i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "płeć,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer PESEL, a w przypadku osób, które nie mają nadanego numeru PESEL, numer paszportu albo innego dokumentu stwierdzającego tożsamość,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer PESEL matki w przypadku noworodków, a jeżeli matka nie ma nadanego numeru PESEL, numer paszportu albo innego dokumentu stwierdzającego tożsamość,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "datę urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "adres miejsca zamieszkania,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "imię i nazwisko przedstawiciela ustawowego dziecka,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "adres poczty elektronicznej przedstawiciela ustawowego dziecka,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "w przypadku zgonu – datę i przyczynę zgonu podaną w formie opisu klinicznego;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane dotyczące dziecka:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "informację o ekspozycji na szkodliwe czynniki środowiskowe w miejscu zamieszkania i pracy rodziców dziecka,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dane urodzeniowe: – datę urodzenia dziecka, – płeć dziecka, – informację, czy dziecko było urodzone żywo czy martwo, – urodzeniową masę ciała dziecka, – okres trwania ciąży (w tygodniach), – kolejność ciąży i kolejność porodu, – informację, czy dziecko jest z ciąży pojedynczej, bliźniaczej, trojaczej lub innej, – miejsce urodzenia dziecka (miejscowość),"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dane o przebiegu ciąży, w szczególności choroby przebyte w trakcie ciąży oraz powikłania,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "informację o chorobach przewlekłych matki, przyjmowanych przez nią produktach leczniczych, zażywanych środkach odurzających, substancjach psychotropowych i środkach zastępczych, spożywanych wyrobach tytoniowych i alkoholu, przyjmowanym kwasie foliowym,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "informację o rodzaju wrodzonej wady rozwojowej,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wyniki przeprowadzonych badań medycznych matki i płodu w trakcie ciąży oraz dziecka po urodzeniu, w tym badań genetycznych, a w przypadku zgonu dziecka – badania anatomopatologicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "wywiad rodzinny, uwzględniający pokrewieństwo rodziców dziecka oraz przypadki występowania tej samej wrodzonej wady rozwojowej lub innych wrodzonych wad rozwojowych, lub chorób genetycznych u krewnych dziecka,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "informację o ewentualnym zastosowaniu procedury medycznie wspomaganej prokreacji,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "rozpoznanie – według ICD10 – wrodzonej wady rozwojowej Q00.0–Q99.9,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "rozpoznanie – według klasyfikacji ORPHANET – wrodzonej wady rozwojowej,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "data (okres) udzielenia (udzielania) świadczenia,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "data wypisu;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jednostkowe dane medyczne dotyczące usługobiorcy:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwa usługodawcy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator usługodawcy, o którym mowa w art. 17c ust. 3 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator miejsca udzielania świadczenia opieki zdrowotnej, o którym mowa w art. 17c ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "identyfikator pracownika medycznego wprowadzającego dane do rejestru, o którym mowa w art. 17c ust. 5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rejestrze przetwarza się dane i identyfikatory obejmujące:"
+    },
+    {
+      "content_hash": "72bfd4f84b2a246833c62f02d0dc4022faab8cb72411700d708cbb51d54e7a29",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane przekazane do Uniwersytetu Medycznego im. Karola Marcinkowskiego w Poznaniu w okresie od dnia 1 stycznia 2018 r. do dnia wejścia w życie niniejszego rozporządzenia zgodnie z wymaganiami określonymi w rozporządzeniu Ministra Zdrowia z dnia 29 sierpnia 2016 r. w sprawie Polskiego Rejestru Wrodzonych Wad Rozwojowych (Dz. U. poz. 1383) uważa się za przekazane w sposób zgodny z wymaganiami niniejszego rozporządzenia."
+    },
+    {
+      "content_hash": "2d1c6b03f4d637f4c3d145ff99677d8c8e93b436760ad53bbf3fb11540a04c49",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "b7ecdfca164b1f46aca67ec3e49784b3aa022b9cc02b1d82c87de9dc7b8041d3",
   "eli": "DU/2018/1196",
   "metadata": {
     "act_type": "Rozporządzenie",

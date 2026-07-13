@@ -1,7 +1,279 @@
 {
   "address": "WDU20190001458",
-  "articles": [],
-  "content_hash": "09ddaea4db18c97271fcbe94238244c5ad18766c1b1f6e0aaa3ad2e7e90779be",
+  "articles": [
+    {
+      "content_hash": "56991d5e5081b183a367e5784f185d3e2ec374b0ef9f52be63683164356127f9",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o ustawie, należy przez to rozumieć ustawę z dnia 19 sierpnia 2011 r. o usługach płatniczych."
+    },
+    {
+      "content_hash": "b8948b990a15998d4f56732856c9c38c85c084339e7055c2b95b1679ebb75556",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wartości wniosków o odszkodowanie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczby dostępnych rachunków płatniczych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzaju prowadzonej działalności;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "liczby użytkowników."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Minimalną sumę gwarancyjną ubezpieczenia, sumę gwarancji bankowej, sumę gwarancji ubezpieczeniowej lub wartość innego zabezpieczenia roszczeń użytkownika, o których mowa w art. 117a ust. 3 ustawy, zwaną dalej „minimalną sumą”, oblicza się w skali roku jako sumę następujących wskaźników:"
+    },
+    {
+      "content_hash": "43b8e4d7336fa925100c6b6a809062bbe33349ce0e193be387ff332cf740a86a",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyrażoną w euro łączną wartość roszczeń wynikającą ze wszystkich wniosków o odszkodowanie z tytułu nieuprawnionego dostępu do informacji o rachunku płatniczym lub nieuprawnionego użycia takich informacji, zwanych dalej „wnioskami o odszkodowanie”, złożonych w okresie ostatnich 12 miesięcy dostawcy świadczącemu wyłącznie usługę dostępu do informacji o rachunku, zwanemu dalej „dostawcą”, przez użytkowników lub dostawców usług płatniczych prowadzących rachunek płatniczy dla płatnika; w przypadku gdy w tym okresie nie został złożony dostawcy żaden wniosek o odszkodowanie, wskaźnika wartości wniosków o odszkodowanie nie uwzględnia się przy obliczaniu minimalnej sumy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyrażoną w euro łączną wartość roszczeń wynikającą z wniosków o odszkodowanie przewidywanych przez wnioskodawcę zamierzającego prowadzić działalność jako dostawca, zwanego dalej „wnioskodawcą”, lub przez dostawcę na potrzeby złożenia wniosku, o którym mowa w art. 117b ust. 3 ustawy – w przypadku gdy nie świadczyli usługi dostępu do informacji o rachunku w okresie ostatnich 12 miesięcy; w przypadku nieokreślenia przewidywanej wartości roszczeń wynikającej z wniosków o odszkodowanie lub jeżeli przewidywana ich wartość jest niższa niż 50 000 euro, przyjmuje się, że wartość wskaźnika wartości wniosków o odszkodowanie wynosi 50 000 euro."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wartość wskaźnika, o którym mowa w § 2 pkt 1, oblicza się jako:"
+    },
+    {
+      "content_hash": "28d03f2ff17375c7ef008f33d700e5ca38241fe2b020ddda87920fe27a95cb91",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "40% części R do 10 000 dostępnych rachunków włącznie,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "25% części R powyżej 10 000 do 100 000 dostępnych rachunków włącznie,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "10% części R powyżej 100 000 do 1 000 000 dostępnych rachunków włącznie,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "5% części R powyżej 1 000 000 do 10 000 000 dostępnych rachunków włącznie,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "0,025% części R powyżej 10 000 000 dostępnych rachunków – gdzie „R” oznacza liczbę rachunków płatniczych, w zakresie których dostawca świadczył usługę dostępu do informacji o rachunku w okresie ostatnich 12 miesięcy."
+            }
+          ],
+          "text": "Wartość wskaźnika, o którym mowa w § 2 pkt 2, oblicza się jako wyrażoną w euro sumę następujących elementów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku wnioskodawcy lub dostawcy, którzy nie świadczyli usługi dostępu do informacji o rachunku w okresie ostatnich 12 miesięcy, sumę, o której mowa w ust. 1, oblicza się w oparciu o liczbę dostępnych rachunków płatniczych przewidywaną przez wnioskodawcę lub przez dostawcę na potrzeby złożenia wniosku, o którym mowa w art. 117b ust. 3 ustawy; w przypadku nieokreślenia przewidywanej liczby dostępnych rachunków płatniczych lub gdy wartość wskaźnika liczby dostępnych rachunków płatniczych obliczona w oparciu o przewidywaną liczbę dostępnych rachunków płatniczych jest niższa niż 50 000 euro, przyjmuje się, że wartość wskaźnika liczby dostępnych rachunków płatniczych wynosi 50 000 euro.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "69f8390f296ef2cd6f04e0ff8544c79953be9245e7467d27c6a36b8e494ef352",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przyjmuje wartość 50 000 euro, w przypadku gdy wnioskodawca lub dostawca prowadzi działalność w zakresie świadczenia usług innych niż usługa dostępu do informacji o rachunku i nie zachodzą okoliczności wskazane w pkt 2;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przyjmuje wartość 0, w przypadku gdy wnioskodawca lub dostawca prowadzi działalność w zakresie świadczenia usług innych niż usługa dostępu do informacji o rachunku oraz posiada odpowiednie ubezpieczenie, gwarancję bankową, gwarancję ubezpieczeniową lub inny rodzaj zabezpieczenia odpowiadający zobowiązaniom wynikającym z prowadzenia takiej działalności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przyjmuje wartość 0, w przypadku gdy wnioskodawca lub dostawca prowadzi działalność w zakresie świadczenia wyłącznie usługi dostępu do informacji o rachunku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wskaźnik, o którym mowa w § 2 pkt 3:"
+    },
+    {
+      "content_hash": "949f5c8708ace9cfb9e6c4a695a3e6635566b209a3b0c8eeab0140e2e38df0f5",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "40% części U do 100 użytkowników włącznie,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "25% części U powyżej 100 do 10 000 użytkowników włącznie,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "10% części U powyżej 10 000 do 100 000 użytkowników włącznie,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "5% części U powyżej 100 000 do 1 000 000 użytkowników włącznie,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "0,025% części U powyżej 1 000 000 użytkowników – gdzie „U” oznacza całkowitą liczbę użytkowników, którzy korzystali z usługi dostępu do informacji o rachunku świadczonej przez danego dostawcę w okresie ostatnich 12 miesięcy."
+            }
+          ],
+          "text": "Wartość wskaźnika, o którym mowa w § 2 pkt 4, oblicza się jako wyrażoną w euro sumę następujących elementów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku wnioskodawcy lub dostawcy, którzy nie świadczyli usługi dostępu do informacji o rachunku w okresie ostatnich 12 miesięcy, sumę, o której mowa w ust. 1, oblicza się w oparciu o liczbę użytkowników przewidywaną przez wnioskodawcę lub przez dostawcę na potrzeby złożenia wniosku, o którym mowa w art. 117b ust. 3 ustawy; w przypadku nieokreślenia przewidywanej liczby użytkowników lub gdy wartość wskaźnika liczby użytkowników obliczona w oparciu o przewidywaną liczbę użytkowników jest niższa niż 50 000 euro, przyjmuje się, że wartość wskaźnika liczby użytkowników wynosi 50 000 euro.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "72be30379b843dedd232ff68e055f2571ec896f2c87c161a14908ecc638bdcfd",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Na potrzeby obliczenia wartości wskaźnika, o którym mowa w § 2 pkt 1, wartość wniosków o odszkodowanie w walucie innej niż euro oblicza się z zastosowaniem średniego kursu ogłaszanego przez Narodowy Bank Polski po raz pierwszy w roku, w którym zawierana jest umowa w zakresie ubezpieczenia odpowiedzialności cywilnej, gwarancji bankowej, gwarancji ubezpieczeniowej lub innego zabezpieczenia, o których mowa w art. 117a ust. 3 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minimalną sumę przelicza się na złote z zastosowaniem średniego kursu euro ogłaszanego przez Narodowy Bank Polski po raz pierwszy w roku, w którym zawierana jest umowa w zakresie ubezpieczenia odpowiedzialności cywilnej, gwarancji bankowej, gwarancji ubezpieczeniowej lub innego zabezpieczenia, o których mowa w art. 117a ust. 3 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d9ce83daacb4827000d80611a95e3376a96b7d81025488a36cef2356db57f77f",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Finansów: M. Banaś"
+    }
+  ],
+  "content_hash": "7bd5a59b70c023c5d2fdaa49d64ffada8d91b4e828ddc95fd229311edf03ef9c",
   "eli": "DU/2019/1458",
   "metadata": {
     "act_type": "Rozporządzenie",

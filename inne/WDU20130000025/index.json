@@ -1,7 +1,390 @@
 {
   "address": "WDU20130000025",
-  "articles": [],
-  "content_hash": "543974151cb3eebe65bb1e21fd06c7d8ebcdc55247a4c97e900ec749a0e655e1",
+  "articles": [
+    {
+      "content_hash": "836212d4dfa7f11290afa75f5487a83b1c2152c8fa5212559934443f89493eee",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "formę i układ rejestru;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zawartość rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "okres przechowywania rejestru."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób prowadzenia rejestru wyrobów zawierających azbest, zwanego dalej „rejestrem”, w tym:"
+    },
+    {
+      "content_hash": "68fe7f6fff86a4160c5a7f26c25a7206a4354cbfc0f2b19b0a20592f01a09d5f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rejestr jest prowadzony w formie elektronicznej przy użyciu systemu teleinformatycznego w rozumieniu art. 3 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. Nr 64, poz. 565, z późn. zm. ), zwanego dalej „systemem teleinformatycznym”, i stanowi integralną część bazy azbestowej administrowanej przez ministra właściwego do spraw gospodarki dostępnej za pośrednictwem sieci Internet pod adresem www.bazaazbestowa.gov.pl."
+    },
+    {
+      "content_hash": "53d640c7a706b3c6b67eaba953a8ae90d0e068491cc0452e6a4f26bb20282a2f",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Układ rejestru jest określony w załączniku do rozporządzenia."
+    },
+    {
+      "content_hash": "aa751836d54333941989144e88663ef62b30406ff6a39e83266ed2342ed4ffc4",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rok, którego dotyczą informacje,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "identyfikator województwa, powiatu i gminy zgodny z krajowym rejestrem urzędowym podziału terytorialnego kraju, o którym mowa w ustawie z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2012 r. poz. 591 oraz z 2013 r. poz. 2), zwanym dalej „rejestrem TERYT”,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "rodzaj gminy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacje ogólne:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "miejscowość, w której wyrób jest zlokalizowany,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ulica, jeżeli istnieje,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer domu, jeżeli istnieje,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer działki ewidencyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "obręb ewidencyjny,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "rodzaj zabudowy,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "nazwa miejsca, urządzenia lub instalacji,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "nazwa i rodzaj wyrobu,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "przewidywany termin usunięcia wyrobów,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "ilość posiadanych wyrobów,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "ilość odpadów zawierających azbest przekazanych do unieszkodliwienia,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "stopień pilności,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "nazwa i numer dokumentu, na którym jest oznaczone miejsce występowania wyrobu,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "data ostatniej aktualizacji dokumentu;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacje dotyczące wyrobu zawierającego azbest:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nazwa,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "miejscowość,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ulica,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer domu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer lokalu, jeżeli istnieje,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "kod pocztowy,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "telefon, jeżeli podano,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "e-mail, jeżeli podano;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informacje dotyczące wykorzystującego wyroby zawierające azbest:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "data wprowadzenia informacji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data ostatniej zmiany informacji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "imię i nazwisko osoby dokonującej wpisu do rejestru."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "informacje dotyczące wprowadzania i zmian informacji:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rejestr zawiera następujące informacje:"
+    },
+    {
+      "content_hash": "a65e703d93801654a2632247b556389aa19d1d2bb73c6cee3eb62c8a8f4e022e",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wizualizacji informacji na mapie gminy, powiatu, województwa i kraju;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "analiz porównawczych informacji w wybranym okresie, na wskazanym terenie."
+            }
+          ],
+          "text": "System teleinformatyczny umożliwia gromadzenie i przetwarzanie informacji na poziomie gminnym, powiatowym i wojewódzkim oraz graficzne przedstawienie tych informacji, w szczególności dokonanie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "aktualizację informacji dotyczących województw, powiatów, gmin, miejscowości i ulic zgodnie z rejestrem TERYT;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rejestrowanie dat oraz danych osób wprowadzających informacje do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewnienie bezpieczeństwa przechowywanych w nim informacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ochronę informacji, w szczególności przed ich usunięciem lub zniekształceniem."
+            }
+          ],
+          "text": "System teleinformatyczny umożliwia także:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7f2cec022b32661a73504141fd40ac6998a16b2a111ee9b1762367ca61b47908",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rejestr przechowuje się zgodnie z przepisami ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2011 r. Nr 123, poz. 698 i Nr 171, poz. 1016)."
+    },
+    {
+      "content_hash": "083acaf8cfcd7fc64156f202bc8eab65ad6bc09c7df350544ca41531861a29a7",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Środowiska: M. Korolec UkłaD REjESTRU wYRobów ZawIERającYch aZbEST Lp. Opis pola Informacje Informacje ogólne 1 Rok, którego dotyczą informacje 2 Identyfikator województwa 3 Identyfikator powiatu 4 Identyfikator gminy 5 Rodzaj gminy Informacje dotyczące wyrobu zawierającego azbest 6 Miejscowość, w której wyrób jest zlokalizowany 7 Ulica 8 Numer domu 9 Numer działki ewidencyjnej 10 obręb ewidencyjny 11 Rodzaj zabudowy 12 Nazwa miejsca, urządzenia lub instalacji 13 Nazwa i rodzaj wyrobu 14 Przewidywany termin usunięcia wyrobów 15 Ilość posiadanych wyrobów 16 Ilość odpadów zawierających azbest przekazanych do unieszkodliwienia 17 Stopień pilności 18 Nazwa i numer dokumentu, na którym jest oznaczone miejsce występowania wyrobu 19 Data ostatniej aktualizacji dokumentu Informacje dotyczące wykorzystującego wyroby zawierające azbest 20 Nazwa 21 Miejscowość 22 Ulica 23 Numer domu 24 Numer lokalu 25 kod pocztowy 26 Telefon 27 E-mail Informacje dotyczące wprowadzania i zmian informacji 28 Data wprowadzenia informacji 29 Data ostatniej zmiany informacji 30 Imię i nazwisko osoby dokonującej wpisu do rejestru"
+    }
+  ],
+  "content_hash": "21fbdfa4a64d02ab36da53224f90d47cc535db83bdc0494c8abbabcb0b441752",
   "eli": "DU/2013/25",
   "metadata": {
     "act_type": "Rozporządzenie",

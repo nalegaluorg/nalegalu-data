@@ -1,7 +1,310 @@
 {
   "address": "WDU20180001598",
-  "articles": [],
-  "content_hash": "b6ca8ad882fd8cf274b51d9ac198606e9b3d2c3e7ef78eae9e77c405f89a0e22",
+  "articles": [
+    {
+      "content_hash": "79c7dc8551053812a231763a7232e5f7cbbec1f101db22ece7e91172737a95a6",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiot prowadzący Rejestr Medycznie Wspomaganej Prokreacji, zwany dalej „rejestrem”, oraz sposób jego prowadzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "usługodawców obowiązanych do przekazywania danych do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób i termin przekazywania danych przez usługodawców do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zakres i rodzaj danych przetwarzanych w rejestrze spośród danych określonych w art. 4 ust. 3 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzaje identyfikatorów przetwarzanych w rejestrze spośród identyfikatorów określonych w art. 17c ust. 2–5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "960d1b2d31cca81394acd4cbd69a9462e4d27d87ddecb0e6f40a2ab35e76ce6a",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiotem prowadzącym rejestr utworzony rozporządzeniem Ministra Zdrowia z dnia 14 czerwca 2013 r. w sprawie Rejestru Medycznie Wspomaganej Prokreacji (Dz. U. poz. 721) jest minister właściwy do spraw zdrowia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Rejestr jest prowadzony z wykorzystaniem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "fc7836358c67fa3b6ddadfeea35a5bf1a442a3f161f57704b426cad9809ecfec",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do przekazywania danych do rejestru są obowiązane podmioty wykonujące zadania związane z realizacją programu polityki zdrowotnej ministra właściwego do spraw zdrowia pod nazwą „Program – Leczenie Niepłodności Metodą Zapłodnienia Pozaustrojowego na lata 2013–2016”, zwanego dalej „programem”, na podstawie umowy zawartej z ministrem właściwym do spraw zdrowia."
+    },
+    {
+      "content_hash": "579d147072485430e54349c4d78991ab9033bd9aaa0ca653735a20a17ae00a7b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane, o których mowa w § 5 pkt 3 lit. a–j, są przekazywane do rejestru w postaci elektronicznej niezwłocznie po ich uzyskaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane, o których mowa w § 5 pkt 3 lit. k–o, są przekazywane do rejestru nie później niż w terminie 14 dni od dnia uzyskania informacji przez usługodawcę.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bfab90f00e3ce319a8413dcf66e7f46856cc02522e6b62036acb7ad5cfbb2d30",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "identyfikator usługodawcy udzielającego świadczeń opieki zdrowotnej w zakresie leczenia niepłodności w ramach programu, o którym mowa w art. 17c ust. 3 pkt 1 ustawy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer PESEL, a w przypadku osób, które nie mają nadanego numeru PESEL, numer paszportu albo innego dokumentu stwierdzającego tożsamość,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "płeć,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data urodzenia – w przypadku kobiet;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane osobowe dotyczące usługobiorcy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "data zgłoszenia do programu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "data zakwalifikowania do programu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "data rezygnacji z programu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "kryteria zakwalifikowania do programu lub kryteria wykluczenia z programu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "informacja o przyczynie niepłodności,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "liczba i rodzaj badań wykonanych w ramach programu,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "liczba i jakość pobranych w ramach programu gamet,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "zastosowana w ramach programu procedura medycznie wspomaganej prokreacji (jej rodzaj, sposób przeprowadzania i przebieg),"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "liczba i charakterystyka utworzonych, przeniesionych do organizmu biorczyni i przechowywanych w ramach programu zarodków,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "informacja o powikłaniach wynikających z przeprowadzonej w ramach programu procedury medycznie wspomaganej prokreacji,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "liczba ciąż powstałych w wyniku przeprowadzonej w ramach programu procedury medycznie wspomaganej prokreacji,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "informacja o przebiegu ciąży powstałej w wyniku przeprowadzonej w ramach programu procedury medycznie wspomaganej prokreacji,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "informacja o zakończeniu ciąży powstałej w wyniku przeprowadzonej w ramach programu procedury medycznie wspomaganej prokreacji,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "informacja o dacie narodzin dziecka urodzonego w wyniku przeprowadzonej w ramach programu procedury medycznie wspomaganej prokreacji,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "informacja o płci i stanie zdrowia dziecka urodzonego w wyniku przeprowadzonej w ramach programu procedury medycznie wspomaganej prokreacji, do zakończenia okresu noworodkowego;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "jednostkowe dane medyczne dotyczące usługobiorcy:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator miejsca udzielania świadczenia opieki zdrowotnej, o którym mowa w art. 17c ust. 4 pkt 1 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator pracownika medycznego wprowadzającego dane do rejestru, o którym mowa w art. 17c ust. 5 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W rejestrze przetwarza się dane i identyfikatory obejmujące:"
+    },
+    {
+      "content_hash": "df97a1172cf7591fc2efa95f621c80474bee47f91573477097f84e27d6d039d9",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane przekazane do ministra właściwego do spraw zdrowia w okresie od dnia 1 stycznia 2018 r. do dnia wejścia w życie niniejszego rozporządzenia zgodnie z wymaganiami określonymi w rozporządzeniu Ministra Zdrowia z dnia 7 marca 2016 r. w sprawie Rejestru Medycznie Wspomaganej Prokreacji (Dz. U. poz. 316) uważa się za przekazane w sposób zgodny z wymaganiami niniejszego rozporządzenia."
+    },
+    {
+      "content_hash": "2d1c6b03f4d637f4c3d145ff99677d8c8e93b436760ad53bbf3fb11540a04c49",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: wz. J. Szczurek-Żelazko"
+    }
+  ],
+  "content_hash": "26fd6402051536959b1e121e886b595531904ce7ee1255251ac7b6d33db1a1e1",
   "eli": "DU/2018/1598",
   "metadata": {
     "act_type": "Rozporządzenie",

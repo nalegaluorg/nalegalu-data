@@ -1,7 +1,166 @@
 {
   "address": "WDU20180000833",
-  "articles": [],
-  "content_hash": "28f6ae9fed130715f7aa0593e2c89effdf047bcc1de20e55ba9fb09d45b84453",
+  "articles": [
+    {
+      "content_hash": "397a4ee1e9726142cbb32d4fadf969a0fa27533b746366ce46f78eefcc2df72c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa sposób sporządzenia elektronicznego wypisu i wyciągu z aktu notarialnego, warunki organizacyjno-techniczne ich umieszczania przez notariuszy w Centralnym Repozytorium Elektronicznych Wypisów Aktów Notarialnych, o którym mowa w art. 92a § 1 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie, zwanym dalej „Repozytorium”, ich przechowywania, a także tryb informowania Ministra Sprawiedliwości, notariuszy, sądów oraz innych organów państwowych uprawnionych na podstawie przepisów szczególnych do dostępu do Repozytorium o ewentualnych przerwach w dostępie do Repozytorium."
+    },
+    {
+      "content_hash": "c62af674f767db276b9e47c025b1c2a09e5aeaefccf620a29d1b819f75e7a7f7",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Elektroniczny wypis lub wyciąg z aktu notarialnego sporządza się przez utworzenie dokumentu elektronicznego w formacie ASiC, zawierającego treść oryginału aktu notarialnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "treść aktu notarialnego, odpowiadającą treści oryginału tego dokumentu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "elektroniczne kopie załączników do aktu notarialnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "oznaczenie notariusza wraz ze wskazaniem siedziby jego kancelarii, a w sytuacji gdy wypis lub wyciąg z aktu notarialnego sporządził zastępca notarialny, notariusz emerytowany lub aplikant notarialny wykonujący czynności notarialne w trybie art. 22a ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie – również oznaczenie zastępcy notarialnego, notariusza emerytowanego lub aplikanta notarialnego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "oznaczenie podmiotu uprawnionego, któremu wydano wypis lub wyciąg z aktu notarialnego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kwalifikowany podpis elektroniczny notariusza, zastępcy notarialnego, notariusza emerytowanego lub aplikanta notarialnego wykonującego czynności notarialne w trybie art. 22a ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer repertorium A aktu notarialnego oraz numer repertorium A wypisu lub wyciągu z aktu notarialnego."
+            }
+          ],
+          "text": "Umieszczenie elektronicznego wypisu lub wyciągu z aktu notarialnego w Repozytorium odbywa się przy użyciu dokumentu elektronicznego, o którym mowa w ust. 1, który zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Każdemu elektronicznemu wypisowi lub wyciągowi z aktu notarialnego z chwilą umieszczenia go w Repozytorium nadaje się automatycznie numer, zwany dalej „numerem Rep. N”, oraz odnotowuje się datę i czas umieszczenia go w Repozytorium.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ee3271816302e5f8d6905f8dc2e8cb91d29eedf0722d7e133830658041fde390",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "niezmienność przechowywanych danych, o których mowa w § 2;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odnotowanie każdej zmiany oddziaływującej na treść oryginału aktu notarialnego lub elektronicznego wypisu lub wyciągu z aktu notarialnego przechowywanego w Repozytorium;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opatrzenie ich zaawansowaną pieczęcią elektroniczną w momencie ich wydawania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wypisy i wyciągi z aktów notarialnych umieszczone w Repozytorium przechowuje się w warunkach zapewniających:"
+    },
+    {
+      "content_hash": "2e6779295b2f3703932c414f0ca7a37b0947afcaf9574db8c57d2600072a6c3a",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Krajowa Rada Notarialna informuje niezwłocznie za pomocą środków komunikacji elektronicznej Ministra Sprawiedliwości, notariuszy, sądy oraz inne organy państwowe uprawnione na podstawie przepisów szczególnych do dostępu do Repozytorium o ewentualnych przerwach w dostępie do Repozytorium."
+    },
+    {
+      "content_hash": "89ad01455a04928b7102bad71f14c8bef8f190b01023ccb3cb9ac8db98495d5b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do dnia 29 lutego 2020 r. dopuszcza się opatrywanie elektronicznego wypisu lub wyciągu z aktu notarialnego pieczęcią elektroniczną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Krajowa Rada Notarialna publikuje w systemie teleinformatycznym, w którym jest prowadzone Repozytorium, dane do weryfikacji pieczęci elektronicznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6e2ca65923ab8520951595cbebefc94038c0029a58b6905a6d4a0a48e56083ac",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Sprawiedliwości: Z. Ziobro"
+    }
+  ],
+  "content_hash": "5b17f7042b8f7a44df5777c1c221a96d3f906547f91abec9db4f89d15b0292cf",
   "eli": "DU/2018/833",
   "metadata": {
     "act_type": "Rozporządzenie",

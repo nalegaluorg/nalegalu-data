@@ -1,7 +1,789 @@
 {
   "address": "WDU20230001353",
-  "articles": [],
-  "content_hash": "f4d7d13fdf422ad64a2bc9fb522401ca07b7bd938557244c608fd18bc0462aad",
+  "articles": [
+    {
+      "content_hash": "7fa3f1b8d4d3547b3b13001769652c620c952826c374189ceb81250206440626",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa program pilotażowy opieki nad pacjentem z zespołem stopy cukrzycowej, zwany dalej „programem pilotażowym”."
+    },
+    {
+      "content_hash": "c555fbbd31c62cd3a84285da5908829a4839abdf9c9afe86adbc35096c9b562d",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "plan leczenia – indywidualny plan opieki nad świadczeniobiorcą zakwalifikowanym do programu pilotażowego, obejmujący informacje na temat zaplanowanych rodzajów leczenia, z uwzględnieniem stanu klinicznego świadczeniobiorcy, ich kolejności i czasu trwania, przybliżonych terminów podjęcia leczenia oraz modyfikowany w sytuacjach uzasadnionych stanem zdrowia świadczeniobiorcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "współczynnik korygujący – współczynnik określający wysokość mnożnika dla wskaźników oceny efektu zdrowotnego w ramach programu pilotażowego, za pomocą którego jest obliczana wysokość zobowiązania Narodowego Funduszu Zdrowia, wobec ośrodka pilotażowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "bc826128ce30d6873d11e5f7c7e54da07e5c873034bf044de11db21f1c0dc88f",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Celem programu pilotażowego jest ocena organizacji, jakości i efektów opieki nad świadczeniobiorcami z zespołem stopy cukrzycowej w ramach połączonych świadczeń na oddziałach chorób wewnętrznych i chirurgii z pooperacyjną kontrolą procesu gojenia."
+    },
+    {
+      "content_hash": "5f1f87400b92e3c4f7c8184a3f383d5ded23ebf66219b15dea76a2481ab44eb5",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "etap organizacji, który trwa do miesiąca od dnia wejścia w życie rozporządzenia i kończy się z dniem zawarcia z Narodowym Funduszem Zdrowia, zwanym dalej „Funduszem”, umowy na realizację programu pilotażowego przez ośrodek pilotażowy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "etap realizacji, który trwa 17 miesięcy od dnia podpisania umowy, o której mowa w pkt 1, przy czym kwalifikacja nowych świadczeniobiorców trwa do dnia 31 lipca 2024 r.;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "etap ewaluacji, który trwa 3 miesiące od dnia zakończenia etapu realizacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Okres realizacji programu pilotażowego obejmuje:"
+    },
+    {
+      "content_hash": "bb0009980070c9caf42eaf5e142c1fd0526f41cfd44d4cc7030991a72879e99b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Programem pilotażowym zostanie objętych nie więcej niż 200 świadczeniobiorców."
+    },
+    {
+      "content_hash": "5aa49209db73bdcc68b4bd116adc844cae64dcfe1c084d8ea8d2c1d2c7a52f6c",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "E10 Cukrzyca insulinozależna lub"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "E11 Cukrzyca insulinoniezależna, lub"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "E12 Cukrzyca związana z niedożywieniem, lub"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "E13 Inne określone postacie cukrzycy, lub"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "E14 Cukrzyca nieokreślona – z towarzyszącym owrzodzeniem na stopie w lokalizacji poniżej kostek – L97 Owrzodzenie kończyny dolnej, niesklasyfikowane gdzie indziej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ma rozpoznaną cukrzycę opisaną następującymi kodami ICD-10:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "występuje u niego ciężka infekcja,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "występuje u niego infekcja umiarkowana, która utrzymuje się bez miejscowej poprawy klinicznej, pomimo co najmniej dwutygodniowego leczenia jej w warunkach ambulatoryjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "występuje u niego infekcja patogenem wymagającym zastosowania antybiotyku dożylnego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "występuje u niego infekcja patogenem alarmowym wymagającym zastosowania antybiotyku dożylnego, a także izolacji chorego,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "występuje u niego przewlekła infekcja z towarzyszącym zapaleniem kości wymagającym jej resekcji,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "istnieje u niego wskazanie do wykonania przeszczepu skóry celem przyspieszenia całkowitego wygojenia rany;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "spełnia co najmniej jeden z poniższych warunków:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nie stwierdzono u niego krytycznego niedokrwienia stopy, wymagającego leczenia rewaskularyzującego albo jest już po skutecznym leczeniu rewaskularyzacyjnym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rokuje odzyskanie funkcji podporowej stopy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "został poinformowany przez ośrodek pilotażowy o zakresie i zasadach realizacji świadczeń opieki zdrowotnej przewidzianych w programie pilotażowym oraz wyraził zgodę na udział w programie pilotażowym."
+            }
+          ],
+          "text": "Świadczenia opieki zdrowotnej w ramach programu pilotażowego są udzielane świadczeniobiorcy, w rozumieniu art. 2 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, zwanej dalej „ustawą”, który ukończył 18. rok życia oraz:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "diabetologii lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "endokrynologii, lub"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "angiologii, lub"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "chorób wewnętrznych posiadającego co najmniej 5-letnie doświadczenie w leczeniu chorych z zespołem stopy cukrzycowej."
+            }
+          ],
+          "text": "Kwalifikacji świadczeniobiorcy do programu pilotażowego, na podstawie kryteriów kwalifikacji i wyników badań, podczas wizyty kwalifikacyjnej w ośrodku pilotażowym w Poradni Diabetologicznej, dokonuje lekarz, który posiada II stopień specjalizacji lub tytuł specjalisty w dziedzinie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "diabetologii lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "endokrynologii, lub"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "chirurgii, lub"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "chirurgii naczyniowej, lub"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "angiologii, lub"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "chorób wewnętrznych posiadającego co najmniej 5-letnie doświadczenie w leczeniu chorych z zespołem stopy cukrzycowej."
+            }
+          ],
+          "text": "Podstawą przeprowadzenia kwalifikacji świadczeniobiorcy do programu pilotażowego jest skierowanie do programu pilotażowego wystawione przez lekarza, który posiada II stopień specjalizacji lub tytuł specjalisty w dziedzinie:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "49ae6fa90020eae317c4c6c7d964848b2d2d76c3b53691b6eb083132ce4bd69e",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Program pilotażowy obejmuje świadczenia opieki zdrowotnej z zakresów określonych w art. 15 ust. 2 pkt 2 i 3 ustawy, znajdujących zastosowanie do rozpoznań określonych w § 6 ust. 1 pkt 1."
+    },
+    {
+      "content_hash": "dc910cd783c47a51cb256479d3f238d2181061e636d6b73d10ad92c144168d91",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wykonuje niezbędne badania diagnostyczne,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ustala i prowadzi leczenie świadczeniobiorcy w zakresie niezbędnym do stabilizacji cukrzycy,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ustala i prowadzi antybiotykoterapię,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "ustala zakres leczenia chirurgicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "przeprowadza zabieg operacyjny stopy w niezbędnym zakresie,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "prowadzi terapię miejscową z wykorzystaniem co najmniej 3 opatrunków podciśnieniowych;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "leczenia szpitalnego, nie krótszego niż 11 dni, w trakcie którego opiekę nad świadczeniobiorcą zapewniają we współpracy oddział chorób wewnętrznych oraz oddział chirurgii ogólnej, w ramach którego ośrodek pilotażowy:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pierwszą wizytę kwalifikacyjną,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "sześć wizyt kontrolnych, które odbywają się pomiędzy 2. a 21. tygodniem od dnia zakończenia hospitalizacji, w ramach których ośrodek pilotażowy: – ocenia postęp gojenia rany, – ocenia sytuację infekcyjną stopy i podejmuje decyzję o kontynuacji lub zakończeniu antybiotykoterapii doustnej, a w przypadku pogorszenia się sytuacji infekcyjnej stopy, wykonuje kontrolne badania mikrobiologiczne oraz decyduje o konieczności rehospitalizacji, – ocenia skuteczność odciążania stopy zaleconego świadczeniobiorcy po hospitalizacji oraz ocenia stopień realizacji zalecenia przez świadczeniobiorcę, a w przypadku jego nieskuteczności zleca jego modyfikację, – w przypadku braku postępu gojenia rany wykonuje kontrolne badanie radiologiczne (RTG) stopy, – w przypadku podejrzenia pogorszenia ukrwienia wykonuje pilne badanie dopplerowskie tętnic kończyn dolnych, a w przypadku stabilnego klinicznie ukrwienia wykonuje 1 badanie dopplerowskie tętnic kończyn dolnych w okresie 5-miesięcznej obserwacji po hospitalizacji."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ambulatoryjnej opieki specjalistycznej, w ramach której świadczeniobiorca ma zapewnioną:"
+            }
+          ],
+          "text": "Program pilotażowy obejmuje świadczenia opieki zdrowotnej z zakresu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pkt 1, które są udzielane zgodnie z warunkami określonymi w rozporządzeniu Ministra Zdrowia z dnia 22 listopada 2013 r. w sprawie świadczeń gwarantowanych z zakresu leczenia szpitalnego (Dz. U. z 2023 r. poz. 870 i 978);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pkt 2, które są udzielane zgodnie z warunkami określonymi w rozporządzeniu Ministra Zdrowia z dnia 6 listopada 2013 r. w sprawie świadczeń gwarantowanych z zakresu ambulatoryjnej opieki specjalistycznej (Dz. U. z 2016 r. poz. 357, z późn. zm. ), z wyjątkiem kwalifikacji personelu medycznego, określonych w § 6 ust. 2, dokonującego kwalifikacji do programu pilotażowego w ramach wizyty kwalifikacyjnej."
+            }
+          ],
+          "text": "Warunki organizacji i realizacji świadczeń opieki zdrowotnej, w tym dotyczące personelu medycznego oraz wyposażenia w sprzęt i aparaturę medyczną, odpowiadają wymaganiom określonym w przepisach wydanych na podstawie art. 31d ustawy w zakresie realizowania świadczeń, o których mowa w ust. 1:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6c2c2953a01fdae0999a10e0f5fc1bf559b25587df52deebf42f62dfebdf9f03",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "opracowuje, aktualizuje, modyfikuje i wdraża wytyczne dotyczące postępowania w procesie diagnostyki i leczenia świadczeniobiorcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opracowuje plan leczenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "we współpracy z Funduszem na etapie organizacji opracuje wzór anonimowych ankiet badających satysfakcję świadczeniobiorców leczonych w ramach programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dokumentuje proces gojenia ran u świadczeniobiorców zakwalifikowanych do programu pilotażowego, dla których ustalono plan leczenia, w tym wykonuje zdjęcia fotograficzne, co najmniej przy przyjęciu i wypisie świadczeniobiorcy ze szpitala oraz w trakcie każdej wizyty kontrolnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sporządza we współpracy z Funduszem sprawozdania okresowe za okres 3 miesięcy i sprawozdanie z etapu realizacji programu pilotażowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ośrodek pilotażowy, którym jest Samodzielny Publiczny Zakład Opieki Zdrowotnej w Szamotułach:"
+    },
+    {
+      "content_hash": "c49a3909876e5df16b4c0bd57469ebe4ea35a79021cf3bc1386228180ea95e3e",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "mierników i wskaźników, o których mowa w § 11 i 12;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "danych zgromadzonych na podstawie ankiet, o których mowa w § 9 pkt 3;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "danych w zakresie diagnostyki wykonanej u świadczeniobiorców;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykazu świadczeniobiorców zakwalifikowanych do programu pilotażowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Sprawozdania okresowe i sprawozdanie końcowe, o których mowa w § 9 pkt 5, są sporządzane z uwzględnieniem:"
+    },
+    {
+      "content_hash": "da753385222496379cc0d2f87f2094d1c214be9f2ea304ad4c04f9294092fbd8",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "liczby świadczeniobiorców zakwalifikowanych do programu pilotażowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczby świadczeniobiorców, którzy zakończyli pełny cykl opieki, obejmujący świadczenia opieki zdrowotnej wymienione w § 8 ust. 1;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczby świadczeniobiorców, u których w ciągu 5 miesięcy od hospitalizacji uzyskano pełne wygojenie rany;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "liczby świadczeniobiorców, u których w ciągu 5 miesięcy od hospitalizacji uzyskano pełne wyziarninowanie rany bez całkowitego wygojenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "liczby świadczeniobiorców, u których w ciągu 5 miesięcy od zakończenia hospitalizacji wystąpiła konieczność ponownej hospitalizacji z powodu zmian w obrębie tej samej stopy;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "liczby świadczeniobiorców, u których w ciągu 5 miesięcy od hospitalizacji dokonano amputacji goleniowej lub udowej kończyny dolnej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ocena opieki nad świadczeniobiorcą w ramach pilotażu jest prowadzona z uwzględnieniem następujących mierników:"
+    },
+    {
+      "content_hash": "b4e6d91a4036ffa8101c5b610c34bb3fc811d675c9ceb34479b94af69f0670de",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pełne wygojenie rany – odsetek świadczeniobiorców zakwalifikowanych do programu, u których w ciągu 5 miesięcy od hospitalizacji doszło do pełnego wygojenia rany;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pełne wyziarninowanie bez wygojenia rany – odsetek świadczeniobiorców hospitalizowanych, u których w okresie 5 miesięcy od hospitalizacji doszło do pełnego wyziarninowania i wypłycenia rany, tzn. brak jakichkolwiek kieszonek w ranie, ale nie doszło do pełnego wynaskórkowania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wysoka amputacja – odsetek świadczeniobiorców zakwalifikowanych do programu, u których w ciągu 5 miesięcy od hospitalizacji doszło do amputacji goleniowej lub udowej kończyny dolnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rehospitalizacja – odsetek świadczeniobiorców zakwalifikowanych do programu, u których w ciągu 5 miesięcy od hospitalizacji wystąpiła konieczność ponownej hospitalizacji z powodu zmian w obrębie tej samej stopy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ocena satysfakcji świadczeniobiorców ze sprawowanej opieki na podstawie ankiet, o których mowa w § 9 pkt 3."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wskaźnikami realizacji programu pilotażowego są:"
+    },
+    {
+      "content_hash": "6974809b093344a35b32f2fc77c7ce004406a27d4780a30c4dfbada132354758",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kwoty 420,00 zł za wizytę kwalifikacyjną;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kwoty 300,00 zł za każdą ambulatoryjną wizytę kontrolną – zgodnie z planem leczenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "współczynnik korygujący 1,15 – w odniesieniu do hospitalizacji, zgodnie z warunkami określonymi w § 8 ust. 1, w przypadku całkowitego wygojenia w ciągu 5 miesięcy od hospitalizacji, albo"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "współczynnik korygujący 1,05 – w odniesieniu do hospitalizacji, zgodnie z warunkami określonymi w § 8 ust. 1, w przypadku pełnego wyziarninowania bez ostatecznego wygojenia rany."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozliczanie świadczeń opieki zdrowotnej zrealizowanych w ramach programu pilotażowego jest dokonywane na podstawie zawartej z Funduszem umowy na realizację programu pilotażowego, w oparciu o sumowanie produktów rozliczeniowych w ramach oddziałów chorób wewnętrznych oraz chirurgii ogólnej, oraz z wykorzystaniem produktów i wskaźników:"
+    },
+    {
+      "content_hash": "e9cc1b90ae76d1b4d42a23d386553f9a18bbee1a4c28b50737a3070720a24080",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sprawozdania okresowe za okres 3 miesięcy oraz wykazy świadczeniobiorców włączonych do programu pilotażowego – nie później niż w terminie 30 dni od dnia zakończenia okresu, którego dotyczą;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawozdanie z etapu realizacji programu pilotażowego – nie później niż w terminie 30 dni od dnia zakończenia jego realizacji."
+            }
+          ],
+          "text": "Ośrodek pilotażowy sporządza i przekazuje oddziałowi wojewódzkiemu Funduszu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "co 6 miesięcy, począwszy od dnia rozpoczęcia etapu realizacji programu pilotażowego, informacje o przebiegu realizacji programu pilotażowego, na podstawie sprawozdań okresowych, o których mowa w ust. 1 pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w okresie 3 miesięcy od dnia zakończenia etapu realizacji programu pilotażowego sprawozdanie końcowe z realizacji programu pilotażowego, na podstawie sprawozdania z zakończenia etapu realizacji programu pilotażowego, o którym mowa w ust. 1 pkt 2."
+            }
+          ],
+          "text": "Fundusz sporządza i przekazuje ministrowi właściwemu do spraw zdrowia:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0eafd1f2a29691414cc2710b0f62b5e054601722f803bf558667bda138f663cf",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ocena wyników programu pilotażowego jest dokonywana przez Fundusz na podstawie sprawozdania końcowego z realizacji programu pilotażowego, o którym mowa w § 14 ust. 2 pkt 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Fundusz sporządza raport końcowy zawierający analizę i ocenę realizacji programu pilotażowego i przekazuje go ministrowi właściwemu do spraw zdrowia wraz z kopią sprawozdania końcowego z zakończenia etapu realizacji programu pilotażowego nie później niż w terminie 3 miesięcy od dnia zakończenia programu pilotażowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Raport końcowy jest publikowany w Biuletynie Informacji Publicznej na stronie podmiotowej Funduszu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ee9db7f9f17a77a5ed5fbf3b522cb7106cd44ffa691c79e60fd35cebc108cf3e",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmiotem obowiązanym do wdrożenia, monitorowania, ewaluacji i finansowania programu pilotażowego jest Fundusz."
+    },
+    {
+      "content_hash": "c2364964fef310ea6f4a35e8d71f529a5273245f015048686acbc241343b394b",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: A. Niedzielski"
+    }
+  ],
+  "content_hash": "2f68b4da2982f19ce3e8789021697218e3bca68a91c95ec082dc2238668e0c02",
   "eli": "DU/2023/1353",
   "metadata": {
     "act_type": "Rozporządzenie",

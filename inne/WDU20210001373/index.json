@@ -1,7 +1,661 @@
 {
   "address": "WDU20210001373",
-  "articles": [],
-  "content_hash": "d689643b477af15ac1adeb6884ff0c92562bcc761168e97c56ea96e13beeb2ad",
+  "articles": [
+    {
+      "content_hash": "0716391a1428ea405f7cec9b2636dabce731f5bae49fdf2d52367c2a4036e881",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zakres informacji gromadzonych w bazie danych państwowego rejestru granic i powierzchni jednostek podziałów terytorialnych kraju, zwanego dalej „PRG”;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "tryb przekazywania Głównemu Geodecie Kraju przez inne organy administracji publicznej informacji i zbiorów danych niezbędnych do tworzenia i aktualizacji PRG,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "tryb udostępniania danych z PRG."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "organizację, tryb i standardy techniczne tworzenia, aktualizacji i okresowej weryfikacji PRG, w tym:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "ee953376f71aa62ce007b26910fc285766db9c3c515b57c023d9cdd6b044af8a",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawa – ustawę z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zasób – państwowy zasób geodezyjny i kartograficzny, o którym mowa w art. 2 pkt 10 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "PL-2000 lub PL-1992 – układy współrzędnych płaskich prostokątnych, o których mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "system teleinformatyczny PRG – system teleinformatyczny wspomagający realizację zadań określonych w art. 7a ust. 1 pkt 6 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "interfejs – oprogramowanie umożliwiające komunikację użytkownika lub systemu zewnętrznego z systemem teleinformatycznym PRG;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "ZSIN – zintegrowany system informacji o nieruchomościach, o którym mowa w art. 24b ustawy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "TERYT – krajowy rejestr urzędowy podziału terytorialnego kraju, o którym mowa w art. 41 ust. 1 pkt 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2021 r. poz. 955)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "79cf840c41d99d676d50b3ebcb88b31e0ca7aa3a4e7f8e6eeac86acc4765ef5f",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "granic państwa,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "granic zasadniczego trójstopniowego podziału terytorialnego państwa,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "granic jednostek ewidencyjnych oraz obrębów ewidencyjnych, o których mowa w przepisach wydanych na podstawie art. 26 ust. 2 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "granic rejonów statystycznych i obwodów spisowych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "granic podziału kraju ze względu na właściwość miejscową: – sądów powszechnych: apelacyjnych, okręgowych oraz rejonowych, – wojewódzkich sądów administracyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "granic podziału kraju ze względu na właściwość miejscową prokuratur: regionalnych, okręgowych oraz rejonowych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "granic podziału kraju ze względu na obszary działania służb podległych ministrowi właściwemu do spraw wewnętrznych: – Policji, w tym komend wojewódzkich, Komendy Stołecznej, komend powiatowych (miejskich) i rejonowych oraz komisariatów, – Straży Pożarnej, w tym komend wojewódzkich i powiatowych (miejskich), – Straży Granicznej, w tym oddziałów, placówek i dywizjonów, – szefów obrony cywilnej województw, powiatów i gmin,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "granic podziału kraju ze względu na właściwość miejscową organów i jednostek organizacyjnych administracji specjalnej: – archiwów państwowych, – urzędów skarbowych, – izb administracji skarbowej, – urzędów celno-skarbowych, – nadleśnictw, – regionalnych dyrekcji Lasów Państwowych, – zarządów zlewni Państwowego Gospodarstwa Wodnego Wody Polskie, – regionalnych zarządów gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie, – urzędów morskich, – urzędów żeglugi śródlądowej i ich delegatur,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "granic pasa nadbrzeżnego, w tym ochronnego i technicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "granic portów i przystani morskich,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "granic red,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "morskiej linii brzegowej,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "linii podstawowej morza terytorialnego Rzeczypospolitej Polskiej,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "granicy morza terytorialnego Rzeczypospolitej Polskiej,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "granicy wyłącznej strefy ekonomicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "p",
+                  "kind": "litera",
+                  "label": "p)",
+                  "text": "granic morskich wód wewnętrznych,"
+                },
+                {
+                  "children": [],
+                  "key": "q",
+                  "kind": "litera",
+                  "label": "q)",
+                  "text": "granic strefy przyległej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przebiegu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "terytorium Rzeczypospolitej Polskiej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "jednostek zasadniczego trójstopniowego podziału terytorialnego państwa,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "jednostek ewidencyjnych oraz obrębów ewidencyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "obszarów morskich Rzeczypospolitej Polskiej: – morskich wód wewnętrznych, – morza terytorialnego, – wyłącznej strefy ekonomicznej, – strefy przyległej;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pól powierzchni:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "adresów i ich lokalizacji przestrzennej wraz z identyfikatorem TERYT: gminy, miejscowości oraz nazwy ulicy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazw, identyfikatorów REGON i siedzib podmiotów, których właściwość miejscową lub obszary działania określają granice wymienione w pkt 1 lit. b oraz e–h;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "oznaczeń, w tym identyfikatorów lub kodów oraz nazw jednostek podziałów terytorialnych, wynikających z przepisów wydanych na podstawie art. 49 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej oraz ustalonych przez właściwe organy administracji publicznej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Zakres informacji gromadzonych w bazie danych PRG"
+      ],
+      "text": "W PRG gromadzi się informacje dotyczące:"
+    },
+    {
+      "content_hash": "c9386d2dc57593b1f7b56f8cafeaa024bb9ae0c0a5f274e39ab0c26f0dfb98ed",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane przestrzenne PRG pozyskuje się w układzie współrzędnych PL-2000 lub PL-1992 i przechowuje się w układzie współrzędnych geocentrycznych geodezyjnych GRS80h, o którym mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pola powierzchni, o których mowa w § 3 pkt 2, oblicza się na powierzchni elipsoidy odniesienia, o której mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy, na podstawie granic, o których mowa w § 3 pkt 1 lit. a–c oraz n–p.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przestrzeń nazw, utworzona z identyfikatora zbioru danych przestrzennych, do którego należy dany obiekt przestrzenny, według ewidencji zbiorów oraz usług danych przestrzennych infrastruktury informacji przestrzennej, o której mowa w przepisach wydanych na podstawie art. 13 ust. 5 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej (Dz. U. z 2021 r. poz. 214), uzupełniona po kropce skrótem „PRG”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikator lokalny wyróżniający w sposób jednoznaczny dany obiekt bazy danych od innych obiektów zapisanych w tej bazie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "identyfikator wersji obiektu."
+            }
+          ],
+          "text": "Obiektom przestrzennym PRG nadawany jest identyfikator infrastruktury informacji przestrzennej, zwany dalej „IdIIP”, na który składają się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Elementy identyfikatora IdIIP, o których mowa w ust. 3 pkt 1 i 2, nie mogą być zmieniane.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Organizacja, tryb i standardy techniczne tworzenia, aktualizacji i okresowej weryfikacji PRG"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d35eeba65157f3ad47f03070e44a95c03fd294ebe5ea5de479db5c42028536d9",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kontrolę dostępu do danych i autoryzację użytkowników systemu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "tworzenie i aktualizację PRG;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "import danych z ewidencji gruntów i budynków, dotyczących granic jednostek ewidencyjnych i obrębów ewidencyjnych, oraz danych z ewidencji miejscowości, ulic i adresów, dotyczących adresów i ich lokalizacji przestrzennej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wizualizację danych w postaci kartograficznej i tworzenie raportów."
+            }
+          ],
+          "text": "PRG prowadzi się z wykorzystaniem systemu teleinformatycznego PRG, który zapewnia w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "granic jednostek ewidencyjnych i obrębów ewidencyjnych – za pośrednictwem systemu ZSIN;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "adresów i ich lokalizacji przestrzennej – za pośrednictwem systemów teleinformatycznych ewidencji miejscowości, ulic i adresów."
+            }
+          ],
+          "text": "System teleinformatyczny PRG komunikuje się z ewidencją gruntów i budynków oraz z ewidencją miejscowości, ulic i adresów przez interfejs zapewniający przekazywanie do systemu teleinformatycznego PRG nowych lub zmienionych danych dotyczących:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Organizacja, tryb i standardy techniczne tworzenia, aktualizacji i okresowej weryfikacji PRG"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e8aecc902285bfe4da527d049cd05edb35f79d37cdbe65bdc53302ebc1a55dc8",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "umów międzynarodowych i związanej z tymi umowami dokumentacji geodezyjnej i kartograficznej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dokumentacji przekazanej Głównemu Geodecie Kraju przez Straż Graniczną oraz właściwe organy administracji morskiej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "granic państwa – na podstawie:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zasadniczego trójstopniowego podziału terytorialnego państwa – na podstawie przepisów prawa wprowadzających zmiany w tym podziale;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "granic jednostek ewidencyjnych i obrębów ewidencyjnych – na podstawie danych ewidencji gruntów i budynków przekazanych przez starostów do systemu ZSIN;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "adresów oraz ich lokalizacji przestrzennej – na podstawie danych ewidencji miejscowości, ulic i adresów, w związku z aktualizacją tej ewidencji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "granic jednostek podziałów terytorialnych, o których mowa w § 3 pkt 1 lit. d–h, oraz danych, o których mowa w § 3 pkt 4 i 5 – na podstawie danych przekazywanych przez właściwe organy administracji publicznej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "podziałów terytorialnych, o których mowa w § 3 pkt 1 lit. i–q – na podstawie informacji i danych przekazywanych przez właściwe organy administracji morskiej."
+            }
+          ],
+          "text": "Aktualizacji PRG dokonuje się z urzędu w zakresie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w terminie 14 dni od dnia zmiany zasadniczego trójstopniowego podziału terytorialnego kraju, określonego w akcie prawnym wprowadzającym tę zmianę;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w terminie 30 dni od dnia przekazania informacji lub danych przez właściwe organy administracji publicznej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "na bieżąco w powiązaniu ze zmianami dokonywanymi w ewidencji miejscowości, ulic i adresów oraz danymi dostępnymi w systemie ZSIN."
+            }
+          ],
+          "text": "Aktualizacji PRG dokonuje się w trybie czynności materialno-technicznych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Właściwe organy administracji publicznej przekazują Głównemu Geodecie Kraju posiadane informacje i zbiory danych, o których mowa w ust. 1 pkt 1, 5 i 6, niezwłocznie, nie później niż w terminie 30 dni od dnia powstania zmian.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Organizacja, tryb i standardy techniczne tworzenia, aktualizacji i okresowej weryfikacji PRG"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6f9a73c8c457107f245587f1ff7ab2aefae7e46b779ca7274a8d23757de2cdbb",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane PRG są weryfikowane na bieżąco na podstawie dokumentów i danych, o których mowa w § 6 ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Niezgodności stwierdzone w wyniku weryfikacji podlegają usunięciu w trybie aktualizacji PRG.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Organizacja, tryb i standardy techniczne tworzenia, aktualizacji i okresowej weryfikacji PRG"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6aa6debf9c87bddf9643fb43fa306248d27a02b8cba57c81cc8ec5d7bdf92892",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane zawarte w PRG udostępnia się za pomocą usług sieciowych przeglądania i pobierania, o których mowa w art. 9 ust. 1 pkt 2 i 3 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Specyfikację usług sieciowych, o których mowa w ust. 1, dotyczących udostępniania danych z PRG, określa załącznik do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Oprócz aktualnych danych dotyczących granic zasadniczego trójstopniowego podziału terytorialnego państwa, z PRG udostępniane są także dane tych granic według stanu na dzień 1 stycznia w latach wcześniejszych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb udostępniania danych zawartych w PRG"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "25d5a2eae69ba2bfdd1758f9f3b353fdbd27443af12d2f70f45a634a7048dd43",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Baza danych państwowego rejestru granic i powierzchni jednostek podziałów terytorialnych kraju prowadzona na podstawie przepisów dotychczasowych staje się bazą danych państwowego rejestru granic i powierzchni jednostek podziałów terytorialnych kraju w rozumieniu niniejszego rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "System teleinformatyczny PRG prowadzony na podstawie przepisów dotychczasowych staje się systemem teleinformatycznym PRG w rozumieniu niniejszego rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Przepisy przejściowe i końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "52163865b9cda9bd489935cb75b8b51b71fd56e2d62a8736f17c83e39490bed3",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 31 lipca 2021 r."
+    }
+  ],
+  "content_hash": "70f42685f3b00434438d7e07c4e1f57eaae04a8c52318b2056d0c11194dc8b9b",
   "eli": "DU/2021/1373",
   "metadata": {
     "act_type": "Rozporządzenie",

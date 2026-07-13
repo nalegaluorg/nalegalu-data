@@ -1,7 +1,577 @@
 {
   "address": "WDU20240000138",
-  "articles": [],
-  "content_hash": "b132ebc8b19230816f4b770088955d595bdd5fe4a7f3799ac38544eac9e0eddb",
+  "articles": [
+    {
+      "content_hash": "906584d427558da94333d959884a75368ab7dc0612a54a1bc59021266dd6f651",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaje niepożądanych odczynów poszczepiennych i kryteria ich rozpoznawania na potrzeby nadzoru epidemiologicznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób zgłaszania niepożądanych odczynów poszczepiennych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wzory formularzy zgłoszeń niepożądanych odczynów poszczepiennych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób prowadzenia rejestru zgłoszeń niepożądanych odczynów poszczepiennych, udostępniania danych nim objętych oraz okres ich przechowywania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "9ad0e7e1510b1e6c9dfde7668d53a567375db594470e40f3cb13d24866685d8f",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rodzaje niepożądanych odczynów poszczepiennych i kryteria ich rozpoznawania na potrzeby nadzoru epidemiologicznego określa załącznik nr 1 do rozporządzenia."
+    },
+    {
+      "content_hash": "29c0845286864d055c50f47c888844d6309cafe8136c44abef0661bef675561c",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Formularz zgłoszenia niepożądanego odczynu poszczepiennego po szczepieniu innym niż przeciw gruźlicy (BCG) i szczepieniu przeciw gruźlicy (BCG) stanowi karta zgłoszenia niepożądanego odczynu poszczepiennego, której wzór określa załącznik nr 2 do rozporządzenia."
+    },
+    {
+      "content_hash": "82ec520aea1e2f5759c660f6cb52e1c0a22e8423a3fa76c7536e0f85670ff083",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sporządza i przesyła w postaci elektronicznej z bezpośrednim wykorzystaniem systemu wymiany informacji w ramach systemów wymiany informacji w zakresie dotyczącym zadań Państwowej Inspekcji Sanitarnej, o których mowa w przepisach wydanych na podstawie art. 8a ust. 2 ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej (Dz. U. z 2023 r. poz. 338 i 1688), lub z udziałem współpracującego z tym systemem narzędzia informatycznego udostępnionego przez jednostkę podległą ministrowi właściwemu do spraw zdrowia właściwą w zakresie systemów informacyjnych ochrony zdrowia w ramach systemu teleinformatycznego, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2023 r. poz. 2465), z uwzględnieniem zakresu danych wynikających z karty zgłoszenia niepożądanego odczynu poszczepiennego, albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sporządza w postaci elektronicznej, w formie dokumentu elektronicznego – karty zgłoszenia niepożądanego odczynu poszczepiennego – i przesyła za pomocą środków komunikacji elektronicznej w postaci zaszyfrowanej – jeżeli pozwalają na to możliwości techniczne nadawcy i odbiorcy."
+            }
+          ],
+          "text": "Zgłoszenie niepożądanego odczynu poszczepiennego lekarz lub felczer:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zgłoszenie niepożądanego odczynu poszczepiennego przesyłane w sposób określony w ust. 1 podpisuje się podpisem zaufanym, kwalifikowanym podpisem elektronicznym albo podpisem osobistym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cdc45e84ba74b29a69a3cda92fc7ff550bcc11176617df28d4276c9dd7f5575b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Lekarz lub felczer, który rozpoznaje niepożądany odczyn poszczepienny lub podejrzewa jego wystąpienie po szczepieniu innym niż BCG lub po szczepieniu BCG, uzupełnia dane określone w części I–VII karty zgłoszenia niepożądanego odczynu poszczepiennego w przypadku, gdy szczepienie było przeprowadzone w miejscu rozpoznania lub podejrzenia niepożądanego odczynu poszczepiennego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Lekarz lub felczer, który rozpoznaje niepożądany odczyn poszczepienny lub podejrzewa jego wystąpienie po szczepieniu innym niż BCG lub po szczepieniu BCG, uzupełnia dane określone w części I–VII karty zgłoszenia niepożądanego odczynu poszczepiennego w przypadku, gdy szczepienie zostało przeprowadzone w miejscu innym, niż rozpoznano niepożądany odczyn poszczepienny, lub podejrzewa się wystąpienie niepożądanego odczynu poszczepiennego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Państwowy powiatowy inspektor sanitarny uzupełnia dane określone w części VI karty zgłoszenia niepożądanego odczynu poszczepiennego, jeżeli nie zostały uzupełnione przez lekarza lub felczera, i części VIII karty zgłoszenia niepożądanego odczynu poszczepiennego albo przekazuje zgłoszenie niepożądanego odczynu poszczepiennego państwowemu powiatowemu inspektorowi sanitarnemu właściwemu ze względu na miejsce szczepienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "38f97f18458e9217952d4c51e10774829559272c945473000e55a4a83101ebb2",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku stwierdzenia oczywistej omyłki w zgłoszeniu niepożądanego odczynu poszczepiennego właściwy państwowy powiatowy inspektor sanitarny dokonuje korekty tego zgłoszenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Korekty zgłoszenia niepożądanego odczynu poszczepiennego można dokonać w postaci elektronicznej – w formie dokumentu elektronicznego, telefonicznie, faksem lub z użyciem innego urządzenia do teletransmisji danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Telefoniczną korektę zgłoszenia niepożądanego odczynu poszczepiennego należy niezwłocznie potwierdzić pisemnie w postaci elektronicznej – w formie dokumentu elektronicznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4e959607129b82877a338723cc34e78f55b0df61ef712c9cf03647e8be8a6852",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku wystąpienia ciężkiego lub poważnego niepożądanego odczynu poszczepiennego właściwy państwowy powiatowy inspektor sanitarny, nie później niż po upływie godziny po powzięciu wiadomości, udostępnia informacje o fakcie wystąpienia takiego odczynu właściwemu państwowemu wojewódzkiemu inspektorowi sanitarnemu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Państwowy wojewódzki inspektor sanitarny, nie później niż po upływie godziny od powzięcia wiadomości, o której mowa w ust. 1, niezwłocznie udostępnia tę informację Głównemu Inspektorowi Sanitarnemu, wskazanej przez niego specjalistycznej jednostce i wojewódzkiemu inspektorowi farmaceutycznemu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6cbb68f051caf0c8f6af836c31f6d5c1af32d84ab1a6f599f970d33a30cb7d30",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Państwowy powiatowy inspektor sanitarny prowadzi w postaci elektronicznej powiatowy rejestr zgłoszeń niepożądanych odczynów poszczepiennych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Państwowy wojewódzki inspektor sanitarny prowadzi w postaci elektronicznej wojewódzki rejestr zgłoszeń niepożądanych odczynów poszczepiennych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "210b537143b8da8fa5429006f6d89aa0adc3d96170281a5d61f73f579d475772",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dane zgromadzone w rejestrze zgłoszeń niepożądanych odczynów poszczepiennych, o których mowa w § 8, są przechowywane przez 10 lat od dnia zgłoszenia niepożądanego odczynu poszczepiennego."
+    },
+    {
+      "content_hash": "d7999b009e174aa3dc58eaa0515882d86e73541eebc064eaa2f66aa580b255b5",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "okazanie rejestru zgłoszeń niepożądanych odczynów poszczepiennych do wglądu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sporządzenie wydruków z rejestru zgłoszeń niepożądanych odczynów poszczepiennych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przesłanie rejestru zgłoszeń niepożądanych odczynów poszczepiennych za pomocą środków porozumiewania się na odległość lub wydanie na informatycznym nośniku danych podmiotu ubiegającego się o udostępnienie."
+            }
+          ],
+          "text": "Dane z rejestru zgłoszeń niepożądanych odczynów poszczepiennych są udostępniane przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane z rejestru zgłoszeń niepożądanych odczynów poszczepiennych są udostępniane również zbiorczo Głównemu Inspektorowi Sanitarnemu lub wskazanej przez niego specjalistycznej jednostce celem przygotowania i podania do publicznej wiadomości informacji o niepożądanych odczynach poszczepiennych zgłoszonych na obszarze kraju.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6222e06e2dbe8586f7c0dd5c0aa5fe814162f503cbeaa87bdc9da9584cfeb635",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Powiatowe wykazy zgłoszeń niepożądanych odczynów poszczepiennych i wojewódzkie wykazy niepożądanych odczynów poszczepiennych prowadzone przed dniem wejścia w życie niniejszego rozporządzenia stają się odpowiednio powiatowymi rejestrami zgłoszeń niepożądanych odczynów poszczepiennych i wojewódzkimi rejestrami zgłoszeń niepożądanych odczynów poszczepiennych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zgłoszenia niepożądanych odczynów poszczepiennych dokonane przed dniem wejścia w życie niniejszego rozporządzenia właściwy państwowy inspektor sanitarny uzupełnia na podstawie przepisów dotychczasowych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f7f2a5073fab6ff1d9c893b43098e50e9fdae0868c97eac7fa9ece7ef0c35f51",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wymagać hospitalizacji w celu ratowania zdrowia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "prowadzić do trwałego ubytku sprawności fizycznej lub umysłowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kończyć się śmiercią."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nie wymaga zwykle hospitalizacji w celu ratowania zdrowia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nie prowadzi do trwałego uszczerbku dla zdrowia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nie stanowi zagrożenia dla życia."
+            }
+          ],
+          "text": "Jako poważny niepożądany odczyn poszczepienny kwalifikuje się niepożądany odczyn poszczepienny, który charakteryzuje się dużym nasileniem objawów w postaci znacznego obrzęku kończyny, silnego jej zaczerwienienia, wysokiej gorączki, ale:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "miejscowego obrzęku kończyny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "silnego miejscowego zaczerwienienia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "gorączki. II. Szczegółowe rodzaje i kryteria niepożądanych odczynów poszczepiennych na potrzeby nadzoru epidemiologicznego"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "obrzęk,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "powiększenie węzłów chłonnych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ropień w miejscu wstrzyknięcia;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odczyny miejscowe, w tym odczyny miejscowe po szczepieniu BCG:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "encefalopatia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "drgawki gorączkowe,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "drgawki niegorączkowe,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "porażenie wiotkie wywołane wirusem szczepionkowym,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "zapalenie mózgu,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "zapalenie opon mózgowo-rdzeniowych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "zespół Guillaina-Barrégo;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "niepożądane odczyny poszczepienne ze strony ośrodkowego układu nerwowego (OUN):"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "bóle stawowe,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "epizod hipotensyjno-hiporeaktywny,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "gorączka powyżej 39°C,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "małopłytkowość,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "nieutulony ciągły płacz,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "posocznica, w tym wstrząs septyczny,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "reakcja anafilaktyczna,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "reakcje alergiczne,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "uogólnione zakażenie BCG,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "wstrząs anafilaktyczny,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "zapalenie jąder,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "zapalenie ślinianek,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "porażenie splotu barkowego,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "inne poważne odczyny występujące do 4 tygodni po szczepieniu."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "inne niepożądane odczyny poszczepienne: Załącznik Załącznik do do rozporządzenia rozporządzenia Ministra Ministra Zdrowia Zdrowia DU Pozycja XXX DDUTJ.5572.43.2024 JS KOLOR łamanie — 1 lutego 2024 Załącznik r. do rozporządzenia Ministra Zdrowia z dnia Załącznik ……………………. do rozporządzenia r. (poz. Ministra …………….) Zdrowia WZÓR WZÓR WZÓR WZÓR NOP NOP WZÓR NOP KARTA KARTA ZGŁOSZENIA ZGŁOSZENIA NIEPOŻĄDANEGO NIEPOŻĄDANEGO NOP KARTA ZGŁOSZENIA NIEPOŻĄDANEGO KARTA ODCZYNU ODCZYNU ODCZYNU ZGŁOSZENIA POSZCZEPIENNEGO POSZCZEPIENNEGO POSZCZEPIENNEGO NIEPOŻĄDANEGO (NOP) (NOP) (NOP) ODCZYNU POSZCZEPIENNEGO (NOP) I. I.Identyfikacja Identyfikacja placówki placówki opieki opieki zdrowotnej zdrowotnej I. Identyfikacja placówki opieki zdrowotnej I. Identyfikacja placówki opieki zdrowotnej II.Dane II. Dane osoby, osoby, u u której której wystąpił wystąpił NOP NOP II. Dane osoby, u której wystąpił NOP II. Dane osoby, u której wystąpił NOP III.Informacje III. Informacje o o szczepieniu szczepieniu III. Informacje o szczepieniu III. Informacje o szczepieniu DU Pozycja XXX DDUTJ.5572.43.2024 JS KOLOR łamanie — 1 lutego 2024 r. DDzziieennnniikk UUssttaaww –– 88 –– PoPz.o 1z3. 80 NOP IV.A. NOP po szczepieniach innych niż BCG Reakcja miejscowa Reakcja ogólna DU Pozycja XXX DDUTJ.5572.43.2024 JS KOLOR łamanie — 1 lutego 2024 r. DDzziieennnniikk UUssttaaww –– 99 –– PozP.o 1z3. 80 NOP Powikłania IV.B. NOP po szczepieniu BCG (p/gruźlicy) D U Pozycja XXX DDUTJ.5572.43.2024 JS KOLOR łamanie — 1 lutego 2024 r. DDzziieennnniikk UUssttaaww –– 1100 –– PoPzo. z1.3 08 NOP V.Kwalifikacja VI.Dane o szczepionce i szczepieniu DU Pozycja XXX DDUTJ.5572.43.2024 JS KOLOR łamanie — 1 lutego 2024 r. DDzziieennnniikk UUssttaaww –– 1111 –– PoPz.o 1z.3 80 NOP VII.Potwierdzenie złożenia zgłoszenia VIII.Wypełnia pracownik PSSE"
+            }
+          ],
+          "text": "Jako łagodny niepożądany odczyn poszczepienny kwalifikuje się niepożądany odczyn poszczepienny, który nie ma szczególnie dużego nasilenia, a charakteryzuje się występowaniem:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2011 r. RODZAJE I KRYTERIA ROZPOZNAWANIA NIEPOŻĄDANYCH ODCZYNÓW POSZCZEPIENNYCH NA POTRZEBY NADZORU EPIDEMIOLOGICZNEGO* I. Ogólne rodzaje i kryteria niepożądanych odczynów poszczepiennych na potrzeby nadzoru epidemiologicznego 1. Jako ciężki niepożądany odczyn poszczepienny kwalifikuje się niepożądany odczyn poszczepienny, który zagraża życiu i może:"
+    }
+  ],
+  "content_hash": "cdc4c6263b9745833b6c9b699f6c5bbab461fbf126aed3f73ac28e92ca630b12",
   "eli": "DU/2024/138",
   "metadata": {
     "act_type": "Obwieszczenie",

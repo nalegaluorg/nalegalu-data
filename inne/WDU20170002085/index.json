@@ -1,7 +1,1929 @@
 {
   "address": "WDU20170002085",
-  "articles": [],
-  "content_hash": "6e73ebfc85c651724a88f13c3138af2fc125bb98899a03a674ae208fe5ce0861",
+  "articles": [
+    {
+      "content_hash": "fa78b25072641ba937ec110e2733aab08d9271b470270e36ba29c75da462a18f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa dane, których podanie jest wymagane do udostępnienia poszczególnych danych z centralnej ewidencji pojazdów, zwanej dalej „ewidencją”, oraz szczegółowy zakres udostępnianych danych."
+    },
+    {
+      "content_hash": "385dc09ac467b4677d6e0501a322d4d308f930f914c7fcfabcca72009a96e016",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "o numerze rejestracyjnym pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "o numerze, dacie wydania, rodzaju dokumentu oraz dacie początku i końca obowiązywania świadectwa homologacji typu WE pojazdu, świadectwa homologacji typu pojazdu, dopuszczenia jednostkowego pojazdu, świadectwa dopuszczenia indywidualnego WE pojazdu albo świadectwa dopuszczenia do ruchu drogowego pojazdu z końcowej partii produkcji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "o numerze VIN albo numerze nadwozia, podwozia lub ramy pojazdu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer, datę i godzinę wykonania badania technicznego albo jego przerwania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "odczyt liczników przebiegu pojazdu w momencie badania technicznego, wraz z jednostką miary,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wynik badania technicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "rodzaj badania technicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "stwierdzone w toku badania technicznego usterki, w tym oznaczenie przedmiotu i zakresu badania, oznaczenie usterki skutkującej uznaniem stanu technicznego za niezadowalający oraz wytyczne dotyczące oceny usterek,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "rodzaj dodatkowego badania technicznego, o którym mowa w art. 81 ust. 11 albo ust. 11a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "termin badania technicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "oznaczenie o wpisaniu do dowodu rejestracyjnego terminu badania technicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "oznaczenie o wydaniu zaświadczenia o przeprowadzonym badaniu technicznym,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "przyczynę przerwania wykonania badania technicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "opis usterki,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "kod rozpoznawczy stacji kontroli pojazdów;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "o badaniach technicznych pojazdu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "serię i numer dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę zamówienia dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę wydania dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę odbioru dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "datę ważności dokumentu, jeżeli występuje takie ograniczenie,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "oznaczenie organu wydającego dokument,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "adnotacje urzędowe zamieszczone w dokumencie oraz datę ich wpisu i obowiązywania,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "datę utraty, zniszczenia oraz datę odnalezienia dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "powód utraty dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "datę i przyczynę unieważnienia dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "dane osoby wskazanej w dokumencie jako właściciel, posiadacz lub użytkownik,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "dane techniczne pojazdu zamieszczone w dokumencie,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "termin badania technicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "numer świadectwa homologacji typu pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "datę zwrotu do organu rejestrującego;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "o dowodzie rejestracyjnym lub jego wtórniku:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "serię i numer dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę wydania dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę odbioru dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę ważności dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "datę przedłużenia ważności dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "cel wydania dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "oznaczenie organu wydającego dokument,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "adnotacje urzędowe zamieszczone w dokumencie oraz datę ich wpisu i obowiązywania,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "datę utraty, zniszczenia oraz datę odnalezienia dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "powód utraty dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "datę i przyczynę unieważnienia dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "dane osoby wskazanej w dokumencie jako właściciel, posiadacz lub użytkownik,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "dane techniczne pojazdu zamieszczone w dokumencie,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "numer świadectwa homologacji typu pojazdu;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "o pozwoleniu czasowym lub jego wtórniku:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "serię i numer dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę wydania dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "cel wydania dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę przedłużenia ważności dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "oznaczenie organu wydającego dokument,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "adnotacje urzędowe zamieszczone w dokumencie oraz datę ich wpisu i obowiązywania,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "datę utraty, zniszczenia oraz datę odnalezienia dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "powód utraty dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "datę i przyczynę unieważnienia dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "datę ważności dokumentu w zakresie każdego z oznaczonych pojazdów,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "dane osoby wskazanej w dokumencie jako właściciel, posiadacz lub użytkownik,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "dane techniczne pojazdów zamieszczone w dokumencie;"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "o pozwoleniu czasowym do wielokrotnego stosowania lub jego wtórniku:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "serię i numer dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę wydania dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oznaczenie podmiotu wydającego dokument,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "adnotacje urzędowe zamieszczone w dokumencie oraz datę ich wpisu i obowiązywania,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "datę utraty, zniszczenia oraz datę odnalezienia dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "powód utraty dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "dane techniczne pojazdu zamieszczone w dokumencie,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "datę odbioru dokumentu;"
+                }
+              ],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "o karcie pojazdu lub jej wtórniku:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę wydania tablicy rejestracyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer rejestracyjny,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "rodzaj tablic ze względu na ich przeznaczenie oraz wielkość,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "informację, czy tablica rejestracyjna była wydana przed dniem 1 maja 2000 r.,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "datę utraty, zniszczenia tablic oraz datę odnalezienia tablic,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "powód utraty tablic,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "datę zwrotu tablic rejestracyjnych;"
+                }
+              ],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "o tablicach rejestracyjnych, w tym tymczasowych, tymczasowych badawczych, dyplomatycznych, zabytkowych, indywidualnych oraz dodatkowej tablicy rejestracyjnej do oznaczania bagażnika, lub ich wtórnikach:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę wydania znaków legalizacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "serię i numer nalepki legalizacyjnej, a w przypadku nalepki legalizacyjnej na tablice tymczasowe datę ważności tej nalepki,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę utraty, zniszczenia znaków legalizacyjnych oraz datę ich odnalezienia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "powód utraty znaków legalizacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "datę zwrotu znaków legalizacyjnych;"
+                }
+              ],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "o znakach legalizacyjnych:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę wydania nalepki kontrolnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę utraty, zniszczenia lub datę odnalezienia nalepki kontrolnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "powód utraty nalepki kontrolnej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "serię i numer nalepki kontrolnej;"
+                }
+              ],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "o nalepkach kontrolnych lub ich wtórnikach:"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "o organie, który dokonał rejestracji pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "o których mowa w art. 80b ust. 1 pkt 2–4 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nowy numer nadwozia lub podwozia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "rodzaj numeru nadwozia lub podwozia;"
+                }
+              ],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "o nadaniu i wybiciu nowego numeru nadwozia lub podwozia:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę albo przedział dat kradzieży oraz datę jej zgłoszenia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę odnotowania odnalezienia pojazdu albo datę odwołania poszukiwań,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "jednostkę Policji wprowadzającą dane o kradzieży i odnalezieniu;"
+                }
+              ],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "o kradzieży i odnalezieniu pojazdu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę zatrzymania dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przyczynę zatrzymania dokumentu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oznaczenie podmiotu zatrzymującego dokument,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę zwrotu dokumentu;"
+                }
+              ],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "o zatrzymaniu dowodu rejestracyjnego, pozwolenia czasowego albo pozwolenia czasowego do wielokrotnego stosowania:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko (nazwę lub firmę) ubezpieczonego i jego adres zamieszkania (siedziby),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "numer PESEL, a w przypadku osoby nieposiadającej numeru PESEL – serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę i miejsce urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer identyfikacyjny REGON,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "dane zakładu ubezpieczeń, który zawarł umowę obowiązkowego ubezpieczenia odpowiedzialności cywilnej posiadacza pojazdu: – unikalny identyfikator zakładu ubezpieczeń, – handlową nazwę zakładu ubezpieczeń, – pełną nazwę zakładu ubezpieczeń,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "dane o umowie obowiązkowego ubezpieczenia odpowiedzialności cywilnej posiadacza pojazdu: – cechy identyfikujące dokument potwierdzający zawarcie umowy ubezpieczenia, – datę zawarcia umowy ubezpieczenia, – datę początku i końca okresu ubezpieczenia, – datę rozwiązania umowy ubezpieczenia przed końcem okresu ubezpieczenia określonego w umowie, – rodzaj umowy ubezpieczenia;"
+                }
+              ],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "o obowiązkowym ubezpieczeniu odpowiedzialności cywilnej posiadacza pojazdu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "markę,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kategorię pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "typ,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "model (nazwę handlową),"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wariant,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wersję,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "rodzaj pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "podrodzaj pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "przeznaczenie pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "pochodzenie pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "rodzaj tabliczki znamionowej,"
+                },
+                {
+                  "children": [],
+                  "key": "l",
+                  "kind": "litera",
+                  "label": "l)",
+                  "text": "sposób produkcji,"
+                },
+                {
+                  "children": [],
+                  "key": "m",
+                  "kind": "litera",
+                  "label": "m)",
+                  "text": "rok produkcji,"
+                },
+                {
+                  "children": [],
+                  "key": "n",
+                  "kind": "litera",
+                  "label": "n)",
+                  "text": "datę pierwszej oraz datę każdej kolejnej rejestracji w kraju,"
+                },
+                {
+                  "children": [],
+                  "key": "o",
+                  "kind": "litera",
+                  "label": "o)",
+                  "text": "datę pierwszej rejestracji za granicą,"
+                },
+                {
+                  "children": [],
+                  "key": "p",
+                  "kind": "litera",
+                  "label": "p)",
+                  "text": "pojemność skokową silnika,"
+                },
+                {
+                  "children": [],
+                  "key": "q",
+                  "kind": "litera",
+                  "label": "q)",
+                  "text": "stosunek maksymalnej mocy netto silnika do masy własnej (dotyczy tylko motocykli),"
+                },
+                {
+                  "children": [],
+                  "key": "r",
+                  "kind": "litera",
+                  "label": "r)",
+                  "text": "maksymalną moc netto silnika,"
+                },
+                {
+                  "children": [],
+                  "key": "s",
+                  "kind": "litera",
+                  "label": "s)",
+                  "text": "maksymalną moc netto silnika elektrycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "t",
+                  "kind": "litera",
+                  "label": "t)",
+                  "text": "maksymalną moc netto silnika (silników) pojazdu hybrydowego, jeżeli dotyczy,"
+                },
+                {
+                  "children": [],
+                  "key": "u",
+                  "kind": "litera",
+                  "label": "u)",
+                  "text": "rodzaj zasilania silnika,"
+                },
+                {
+                  "children": [],
+                  "key": "v",
+                  "kind": "litera",
+                  "label": "v)",
+                  "text": "masę własną,"
+                },
+                {
+                  "children": [],
+                  "key": "w",
+                  "kind": "litera",
+                  "label": "w)",
+                  "text": "masę pojazdu gotowego do jazdy,"
+                },
+                {
+                  "children": [],
+                  "key": "x",
+                  "kind": "litera",
+                  "label": "x)",
+                  "text": "dopuszczalną masę całkowitą,"
+                },
+                {
+                  "children": [],
+                  "key": "y",
+                  "kind": "litera",
+                  "label": "y)",
+                  "text": "maksymalną masę całkowitą,"
+                },
+                {
+                  "children": [],
+                  "key": "z",
+                  "kind": "litera",
+                  "label": "z)",
+                  "text": "dopuszczalną ładowność, za) maksymalną ładowność, zb) dopuszczalną masę całkowitą zespołu pojazdów, zc) maksymalną masę całkowitą zespołu pojazdów, zd) liczbę osi, ze) największy dopuszczalny nacisk osi, zf) największy maksymalny nacisk osi, zg) maksymalną masę całkowitą ciągniętej przyczepy z hamulcem, zh) maksymalną masę całkowitą ciągniętej przyczepy bez hamulca, zi) liczbę miejsc ogółem, zj) liczbę miejsc siedzących, zk) liczbę miejsc stojących, zl) rodzaj paliwa, zm) rodzaj pierwszego paliwa alternatywnego, zn) rodzaj drugiego paliwa alternatywnego, zo) średnie zużycie paliwa, zp) indywidualne poziomy emisji CO dla każdego wymienionego w lit. zl–zn rodzaju paliwa, zq) poziom emisji zanieczyszczeń (normy EURO), zr) rodzaj zawieszenia, zs) wyposażenie i rodzaj urządzenia radarowego bliskiego zasięgu, zt) zamontowany hak, zu) zamontowaną kierownicę po prawej stronie, zv) zamontowaną kierownicę po prawej stronie pierwotnie, zw) zamontowany katalizator/pochłaniacz, zx) nazwę producenta, zy) kod Instytutu Transportu Samochodowego, zz) nazwę producenta pojazdu podstawowego i producenta ostatniego etapu budowy pojazdu, zza) rozstaw osi, zzb) rozstaw kół osi kierowanej i rozstaw kół pozostałych osi, zzc) maksymalny rozstaw kół, zzd) średni rozstaw kół, zze) minimalny rozstaw kół, zzf) kod zastosowanej technologii innowacyjnej lub grupy technologii innowacyjnych w celu redukcji emisji spalin, zzg) redukcję emisji spalin w wyniku zastosowania technologii innowacyjnej lub grupy technologii innowacyjnych, zzh) zużycie energii elektrycznej, zzi) datę pierwszej rejestracji;"
+                }
+              ],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "techniczne o pojeździe:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "identyfikator szkody istotnej nadawany przez zakład ubezpieczeń,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kategorię szkody istotnej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę zdarzenia wyrządzającego szkodę i datę wprowadzenia do ewidencji danych o szkodzie istotnej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "unikalny identyfikator zakładu ubezpieczeń,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "handlową nazwę zakładu ubezpieczeń,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "pełną nazwę zakładu ubezpieczeń;"
+                }
+              ],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "o szkodach istotnych:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę zgłoszenia zbycia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę zbycia pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dane nabywcy: – imię i nazwisko (nazwę lub firmę), – numer identyfikacyjny REGON;"
+                }
+              ],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "o zbyciu pojazdu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę początku i końca okresu czasowego wycofania pojazdu z ruchu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę przedłużenia okresu czasowego wycofania pojazdu z ruchu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "datę ponownego dopuszczenia pojazdu do ruchu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "dodatkową informację o wycofaniu, jeżeli występuje;"
+                }
+              ],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "o czasowym wycofaniu i ponownym dopuszczeniu pojazdu do ruchu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę wyrejestrowania pojazdu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przyczynę wyrejestrowania pojazdu;"
+                }
+              ],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "o wyrejestrowaniu pojazdu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "datę dokonania wpisu w rejestrze zastawów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "imię i nazwisko (nazwę lub firmę) zastawnika,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer PESEL zastawnika,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer identyfikacyjny REGON zastawnika,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer pozycji w rejestrze zastawów,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "datę wykreślenia zastawu z rejestru zastawów,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "nazwę (oznaczenie) sądu, który dokonał wpisu;"
+                }
+              ],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "o zastawach rejestrowych ustanowionych na pojeździe:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer zawiadomienia o zabezpieczeniu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę ustanowienia zabezpieczenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oznaczenie podmiotu, który ustanowił zabezpieczenie lub zajęcie,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "datę zniesienia zabezpieczenia, a także numer zawiadomienia o zniesieniu zawiadomienia,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "dodatkową informację o zabezpieczeniach lub zajęciach, jeżeli występuje;"
+                }
+              ],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "o zabezpieczeniach ustanowionych na pojeździe, w tym o zajęciu pojazdu przez organ egzekucyjny, oraz ich zniesieniu:"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "o liczbie właścicieli i posiadaczy pojazdu, wraz z określeniem daty ich zmiany oraz ich statusu prawnego, a także o organach rejestrujących, które rejestrowały pojazd."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który został uwierzytelniony w systemie teleinformatycznym ewidencji przy użyciu mechanizmów określonych w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2017 r. poz. 570), udostępnia się dotyczące go dane:"
+    },
+    {
+      "content_hash": "6ae863a6613a91dd884c5f077f6cbfac6bdd5dbf7377f94797e32ae648736acc",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "markę;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kategorię pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "typ;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "model (nazwę handlową);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wariant;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wersję;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rodzaj pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "podrodzaj pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "przeznaczenie pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "numer VIN albo numer nadwozia, podwozia lub ramy pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "rok produkcji;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "datę pierwszej rejestracji w kraju;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "datę pierwszej rejestracji za granicą;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "pojemność skokową silnika;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "maksymalną moc netto silnika;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "rodzaj paliwa;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "indywidualne poziomy emisji CO dla każdego rodzaju paliwa;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "średnie zużycie paliwa;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "liczbę miejsc ogółem;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "liczbę miejsc siedzących;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "liczbę miejsc stojących;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "masę własną;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "maksymalną masę całkowitą ciągniętej przyczepy z hamulcem;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "maksymalną masę całkowitą ciągniętej przyczepy bez hamulca;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "dopuszczalną ładowność;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "dopuszczalną masę całkowitą;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "liczbę osi;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "rozstaw osi;"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "największy dopuszczalny nacisk osi;"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "odczyt licznika przebiegu pojazdu w momencie badania technicznego, wraz z jednostką miary;"
+            },
+            {
+              "children": [],
+              "key": "31",
+              "kind": "punkt",
+              "label": "31)",
+              "text": "datę wydania dowodu rejestracyjnego lub jego wtórnika;"
+            },
+            {
+              "children": [],
+              "key": "32",
+              "kind": "punkt",
+              "label": "32)",
+              "text": "datę wydania karty pojazdu lub jej wtórnika;"
+            },
+            {
+              "children": [],
+              "key": "33",
+              "kind": "punkt",
+              "label": "33)",
+              "text": "liczbę właścicieli i posiadaczy pojazdu, wraz z określeniem daty ich zmiany oraz ich statusu prawnego;"
+            },
+            {
+              "children": [],
+              "key": "34",
+              "kind": "punkt",
+              "label": "34)",
+              "text": "o kradzieży pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "35",
+              "kind": "punkt",
+              "label": "35)",
+              "text": "nazwę województw, w których pojazd był zarejestrowany;"
+            },
+            {
+              "children": [],
+              "key": "36",
+              "kind": "punkt",
+              "label": "36)",
+              "text": "datę i przyczynę wyrejestrowania pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "37",
+              "kind": "punkt",
+              "label": "37)",
+              "text": "datę początku i końca okresu czasowego wycofania pojazdu z ruchu oraz datę jego ponownego dopuszczenia do ruchu;"
+            },
+            {
+              "children": [],
+              "key": "38",
+              "kind": "punkt",
+              "label": "38)",
+              "text": "termin badania technicznego;"
+            },
+            {
+              "children": [],
+              "key": "39",
+              "kind": "punkt",
+              "label": "39)",
+              "text": "o posiadaniu aktualnego badania technicznego lub o braku informacji o aktualnym badaniu technicznym;"
+            },
+            {
+              "children": [],
+              "key": "40",
+              "kind": "punkt",
+              "label": "40)",
+              "text": "o posiadaniu aktualnej umowy obowiązkowego ubezpieczenia odpowiedzialności cywilnej posiadacza pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "41",
+              "kind": "punkt",
+              "label": "41)",
+              "text": "numer świadectwa homologacji typu WE pojazdu, świadectwa homologacji typu pojazdu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który uwierzytelnił się w systemie teleinformatycznym ewidencji, podając numer rejestracyjny, numer VIN albo numer nadwozia, podwozia lub ramy i datę pierwszej rejestracji, udostępnia się następujące dane o pojeździe:"
+    },
+    {
+      "content_hash": "d73941573bd51720deb3ce58cc6e0d953326b29c411df1382b54b55d91a847a4",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "markę;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kategorię pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "typ;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "model (nazwę handlową);"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wariant;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wersję;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "rodzaj pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "podrodzaj pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "przeznaczenie pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "numer rejestracyjny;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "numer VIN albo numer nadwozia, podwozia lub ramy pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "rok produkcji;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "liczbę miejsc ogółem;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "liczbę miejsc stojących;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "liczbę miejsc siedzących;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "masę własną;"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "maksymalną masę całkowitą ciągniętej przyczepy z hamulcem;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "maksymalną masę całkowitą ciągniętej przyczepy bez hamulca;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "dopuszczalną ładowność;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "dopuszczalną masę całkowitą;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "liczbę osi;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "odczyt licznika przebiegu pojazdu w momencie badania, wraz z jednostką miary;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "datę wydania dowodu rejestracyjnego lub jego wtórnika;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "o kradzieży pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "nazwę województw, w których pojazd był zarejestrowany;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "datę i przyczynę wyrejestrowania pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "datę początku okresu czasowego wycofania pojazdu z ruchu;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "termin badania technicznego;"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "o posiadaniu aktualnego badania technicznego lub o braku informacji o aktualnym badaniu technicznym;"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "o posiadaniu aktualnej umowy obowiązkowego ubezpieczenia odpowiedzialności cywilnej posiadacza pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "31",
+              "kind": "punkt",
+              "label": "31)",
+              "text": "numer świadectwa homologacji typu WE pojazdu lub świadectwa homologacji typu pojazdu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który uwierzytelnił się w systemie teleinformatycznym ewidencji, podając numer rejestracyjny autobusu, pojazdu przeznaczonego do przewozu osób, trolejbusu, udostępnia się następujące dane o pojeździe:"
+    },
+    {
+      "content_hash": "cd0f5adb8c2a7e03066aa968f82f09eee4a056b325e5525236af5368b92d51da",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "terminie badania technicznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dacie końca okresu obowiązkowego ubezpieczenia odpowiedzialności cywilnej posiadacza pojazdu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "dowodu rejestracyjnego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pozwolenia czasowego;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dacie ważności dokumentów rejestracyjnych:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "szkodzie istotnej wymagającej przeprowadzenia dodatkowego badania technicznego, o którym mowa w art. 81 ust. 11 pkt 5 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kradzieży pojazdu, w tym datę albo przedział dat kradzieży oraz datę jej zgłoszenia;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "odnalezieniu pojazdu, w tym datę odnotowania odnalezienia pojazdu albo datę odwołania poszukiwań;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "utracie i odnalezieniu tablic rejestracyjnych, w tym datę utraty i datę odnalezienia tablic;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zatrzymaniu dowodu rejestracyjnego albo pozwolenia czasowego, w tym datę zatrzymania dokumentu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "braku informacji o aktualnej umowie obowiązkowego ubezpieczenia odpowiedzialności cywilnej posiadacza pojazdu;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "braku informacji o aktualnym badaniu technicznym."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użytkownikowi, który został uwierzytelniony w systemie teleinformatycznym ewidencji przy użyciu mechanizmów określonych w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne i podał swój adres poczty elektronicznej w celu przesyłania danych, udostępnia się dane o:"
+    },
+    {
+      "content_hash": "d9948b6ab875c5412f1a0edd18009d9b9db843ab89ac6608116c2fee8b7dd50e",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w § 2, udostępnia się od dnia 21 grudnia 2017 r., z wyjątkiem danych określonych w pkt 19 i 23, które udostępnia się od dnia 4 czerwca 2018 r.;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w § 5, udostępnia się od dnia 3 września 2018 r."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dane, o których mowa:"
+    },
+    {
+      "content_hash": "10562176bb39330c53691d6d6827eb33964ca19e9a15e842e9c7662825d26774",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Cyfryzacji z dnia 26 lipca 2016 r. w sprawie zakresu danych udostępnianych w postaci elektronicznej z centralnej ewidencji pojazdów (Dz. U. poz. 1162 i 2127)."
+    },
+    {
+      "content_hash": "94217edf54a788e18fdf7b43808e06d6d3807bb7901f24d0d620db92c11a3e80",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 13 listopada 2017 r. Minister Cyfryzacji: A. Streżyńska"
+    }
+  ],
+  "content_hash": "3f8b58bb1a92474024cdca4859ae78603e3ae48525fdb530255fb698d3b9461c",
   "eli": "DU/2017/2085",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,416 @@
 {
   "address": "WDU20230000423",
-  "articles": [],
-  "content_hash": "07f0d52d770a065ec2c4d38bf3d134c88c476c97e4fbed78af0cb7df5f60a920",
+  "articles": [
+    {
+      "content_hash": "6dc29870f0d832f7b77d71710e509e604db42ba214a8ff1dc59bda6b0de670f3",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób i tryb przetwarzania danych biometrycznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób i tryb weryfikacji dopasowań opartych na porównaniu danych daktyloskopijnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "4319a032755bc5cc6fefcd1dec987f6784665fe12bd8ad5e31fa765e13e137df",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane biometryczne – dane, o których mowa w art. 3 pkt 13 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1861 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie odpraw granicznych, zmiany konwencji wykonawczej do układu z Schengen oraz zmiany i uchylenia rozporządzenia (WE) nr 1987/2006 (Dz. Urz. UE L 312 z 07.12.2018, str. 14, z późn. zm. ), zwanego dalej „rozporządzeniem 2018/1861”, oraz art. 3 pkt 12 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1862 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie współpracy policyjnej i współpracy wymiarów sprawiedliwości w sprawach karnych, zmiany i uchylenia decyzji Rady 2007/533/WSiSW oraz uchylenia rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1986/2006 i decyzji Komisji 2010/261/UE (Dz. Urz. UE L 312 z 07.12.2018, str. 56, z późn. zm. ), zwanego dalej „rozporządzeniem 2018/1862”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pary danych daktyloskopijnych – dopasowane przez System Informacyjny Schengen, zwany dalej „SIS”, pary danych daktyloskopijnych składające się z danych daktyloskopijnych, przy użyciu których prowadzi się wyszukiwanie w SIS, i danych daktyloskopijnych będących wynikiem tego wyszukania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wizerunek twarzy – dane, o których mowa w art. 3 pkt 15 rozporządzenia 2018/1861 oraz w art. 3 pkt 14 rozporządzenia 2018/1862;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ślady palców lub dłoni – dane stanowiące kompletne lub niekompletne zestawy odbitek linii papilarnych palców lub dłoni nieznanego pochodzenia znalezione na miejscu popełnienia przestępstw o charakterze terrorystycznym lub innych poważnych przestępstw będących przedmiotem postępowania przygotowawczego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "profil DNA – dane, o których mowa w art. 3 pkt 15 rozporządzenia 2018/1862;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "właściwy format NIST – format zgodny z minimalnymi normami jakości danych i specyfikacjami technicznymi określonymi w załączniku do decyzji wykonawczej Komisji (UE) 2021/31 z dnia 13 stycznia 2021 r. w sprawie ustanowienia zasad stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1862 w odniesieniu do minimalnych norm jakości danych i specyfikacji technicznych dotyczących wprowadzania fotografii, profili DNA i danych daktyloskopijnych do Systemu Informacyjnego Schengen (SIS) w dziedzinie współpracy policyjnej i współpracy wymiarów sprawiedliwości w sprawach karnych oraz uchylającej decyzję wykonawczą Komisji (UE) 2016/1345 (Dz. Urz. UE L 15 z 18.01.2021, str. 1) oraz w dokumencie kontroli interfejsu SIS;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "dopasowanie – dopasowanie, o którym mowa w art. 3 pkt 7 rozporządzenia 2018/1861 oraz w art. 3 pkt 6 rozporządzenia 2018/1862."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "abe5b749fb7cfc22cd29239327b46c57b0725c4149ee605932cd09fbbba2029f",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Organ, o którym mowa w art. 3 ust. 1 ustawy z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym, zwanej dalej „ustawą”, w zakresie swoich ustawowych uprawnień, pobiera dane daktyloskopijne od osób, o których mowa w art. 21h ust. 2 pkt 1 lit. a–g ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2023 r. poz. 171, z 2022 r. poz. 2600 oraz z 2023 r. poz. 185, 240, 289 i 347), zwanej dalej „ustawą o Policji”, na potrzeby wprowadzenia tych danych do SIS, wykorzystując w tym celu karty daktyloskopijne, których wzory określają przepisy wykonawcze wydane na podstawie art. 20 ust. 1o ustawy o Policji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Organ, o którym mowa w art. 3 ust. 1 ustawy, w zakresie swoich ustawowych uprawnień zabezpiecza dane daktyloskopijne, o których mowa w art. 21h ust. 2 pkt 1 lit. h oraz i ustawy o Policji, na potrzeby wprowadzenia tych danych do SIS.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przed wprowadzeniem do SIS danych daktyloskopijnych organ, o którym mowa w art. 3 ust. 1 ustawy, wyszukuje je w SIS.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Pobrane lub zabezpieczone dane daktyloskopijne, o których mowa w ust. 1 i 2, organ, o którym mowa w art. 3 ust. 1 ustawy, przekształca do właściwego formatu NIST i wprowadza do SIS.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku braku możliwości przekształcenia we własnym zakresie danych daktyloskopijnych, o których mowa w ust. 1 i 2, do właściwego formatu NIST organ, o którym mowa w art. 3 ust. 1 ustawy, przekazuje te dane do organu posiadającego taką możliwość w celu ich przekształcenia do właściwego formatu NIST, a następnie wprowadza je do SIS.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Przetwarzanie danych daktyloskopijnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2148308b78b8c80cb0c2f872c2f9dd4d74469e685f3bb8346885784ce673e7c6",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Przetwarzanie danych daktyloskopijnych"
+      ],
+      "text": "W celu wprowadzenia do SIS danych daktyloskopijnych przetwarzanych w zbiorach danych daktyloskopijnych, o których mowa w art. 21h ust. 1 ustawy o Policji, organ, o którym mowa w art. 3 ust. 1 ustawy, zwraca się w postaci pisemnej lub elektronicznej do Centralnego Laboratorium Kryminalistycznego Policji, zwanego dalej „CLKP”, o przekazanie danych daktyloskopijnych we właściwym formacie NIST."
+    },
+    {
+      "content_hash": "d4acbf01f8fc710dece623f17c2289c84ad3d8072aed53c6f8c82f950392d910",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Przetwarzanie danych daktyloskopijnych"
+      ],
+      "text": "Organ, o którym mowa w art. 4 ust. 1 ustawy, pobiera dane daktyloskopijne na potrzeby potwierdzenia lub ustalenia tożsamości osoby, a następnie wykorzystuje te dane do wyszukania w SIS. Przepis § 3 ust. 5 stosuje się odpowiednio."
+    },
+    {
+      "content_hash": "af6ec50e3f9f2aa935d5156ecdb1c09b4a675a617c707802daffae7c2ec319ec",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Przetwarzanie danych daktyloskopijnych"
+      ],
+      "text": "W przypadku uzyskania przez organ, o którym mowa w art. 3 ust. 1 ustawy, informacji dotyczących jakości przetwarzanych danych daktyloskopijnych, udostępnionych przez CLKP, organ ten prowadzi konsultacje z CLKP, w celu wyjaśnienia i sprostowania ewentualnych rozbieżności dotyczących jakości tych danych."
+    },
+    {
+      "content_hash": "d6f9a5c9e4fccecaded00bfd7b19b3c188bfb687287496b57b9aea832de33fae",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dopasowanie danych w SIS oparte na porównaniu danych daktyloskopijnych, powstałe w wyniku wyszukiwania, o którym mowa w § 3 ust. 3 lub § 5, wymaga potwierdzenia przez funkcjonariuszy lub pracowników CLKP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pary danych daktyloskopijnych dopasowane w SIS i wymagające weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych przekazuje się automatycznie, poprzez Krajowy System Informatyczny (KSI), z wykorzystaniem opracowanego interfejsu wymiany danych, do CLKP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Funkcjonariusze lub pracownicy CLKP dokonują weryfikacji dopasowanych par danych daktyloskopijnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wynik zweryfikowanego dopasowania opartego na porównaniu danych daktyloskopijnych przekazuje się automatycznie, poprzez Krajowy System Informatyczny (KSI), do organu, o którym mowa w art. 3 ust. 1 lub art. 4 ust. 1 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Weryfikacja dopasowań opartych na porównaniu danych daktyloskopijnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e07ea2340167c3c0d9aa75d10dc0c64f722202883becdf827c1d19fa7ef4cc6f",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku otrzymania przez biuro SIRENE informacji o konieczności weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych udostępnionych przez inne państwo z danymi daktyloskopijnymi lub śladami palców lub dłoni znajdującymi się we wpisie utworzonym przez organ, o którym mowa w art. 3 ust. 1 ustawy, biuro SIRENE przekazuje niezwłocznie taką informację do CLKP w celu weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "CLKP niezwłocznie informuje biuro SIRENE i organ, o którym mowa w art. 3 ust. 1 ustawy, o wyniku weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Po uzyskaniu informacji, o której mowa w ust. 2, biuro SIRENE informuje państwo, o którym mowa w ust. 1, w drodze wymiany informacji uzupełniających, o wyniku weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Weryfikacja dopasowań opartych na porównaniu danych daktyloskopijnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ac2b1f80b6feebdfb1f6f08d6c9955b6c4b8f11463e26f10d83b6c2ec2412f19",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli w wyniku wyszukiwania, o którym mowa w § 3 ust. 3 lub § 5, organ, o którym mowa w art. 3 ust. 1 lub art. 4 ust. 1 ustawy, uzyska dopasowanie oparte na porównaniu danych daktyloskopijnych wprowadzonych do SIS przez inne państwo, zwraca się z wnioskiem do CLKP o dokonanie weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "O wyniku weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych, o której mowa w ust. 1, CLKP niezwłocznie informuje organ wskazany w art. 3 ust. 1 lub art. 4 ust. 1 ustawy, który zwrócił się z wnioskiem o dokonanie weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "O potwierdzeniu dopasowania opartego na porównaniu danych daktyloskopijnych organ wskazany w art. 3 ust. 1 lub art. 4 ust. 1 ustawy, który zwrócił się z wnioskiem o dokonanie weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych, informuje biuro SIRENE w celu uzyskania informacji uzupełniających oraz przesyła jednocześnie dane daktyloskopijne we właściwym formacie NIST.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Biuro SIRENE informuje państwo, o którym mowa w ust. 1, w drodze wymiany informacji uzupełniających, o potwierdzeniu dopasowania opartego na porównaniu danych daktyloskopijnych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Weryfikacja dopasowań opartych na porównaniu danych daktyloskopijnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2832affaf99b19048a1a6780401c7a8cd14db06d103297febc90c2a0d2cbf5be",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku uzyskania przez organ, o którym mowa w art. 3 ust. 1 lub art. 4 ust. 1 ustawy, potwierdzenia dopasowania opartego na porównaniu danych daktyloskopijnych do danych daktyloskopijnych wprowadzonych do SIS przez inne państwo, gdy dane alfanumeryczne znajdujące się we wpisie danych SIS nie są tożsame, organ ten zwraca się do biura SIRENE z wnioskiem o wystąpienie do państwa, które utworzyło wpis danych SIS, w celu uzyskania informacji uzupełniających oraz odpowiedniej aktualizacji danych SIS oraz przesyła jednocześnie dane daktyloskopijne we właściwym formacie NIST.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku uzyskania przez organ, o którym mowa w art. 3 ust. 1 lub art. 4 ust. 1 ustawy, dopasowania opartego na porównaniu danych daktyloskopijnych do danych daktyloskopijnych wprowadzonych do SIS przez inne państwo, gdy dane alfanumeryczne znajdujące się we wpisie danych SIS są tożsame, organ ten zwraca się z wnioskiem do CLKP o weryfikację dopasowania opartego na porównaniu danych daktyloskopijnych, jeżeli jest to niezbędne do podjęcia dalszych działań.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Biuro SIRENE lub odpowiednio CLKP informuje organ, o którym mowa w art. 3 ust. 1 lub art. 4 ust. 1 ustawy, o wyniku weryfikacji dopasowania opartego na porównaniu danych daktyloskopijnych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Weryfikacja dopasowań opartych na porównaniu danych daktyloskopijnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "619c98256341f7e5cdcadd904f7492f3189ee35070f84a34e0885d6b3aa9cc71",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Rejestrze Dowodów Osobistych prowadzonym na podstawie art. 55 ustawy z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2022 r. poz. 671), w zakresie określonym w art. 3 ust. 1 pkt 1–3 i 7–11 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Rejestrze Dokumentów Paszportowych prowadzonym na podstawie art. 78 ustawy z dnia 27 stycznia 2022 r. o dokumentach paszportowych (Dz. U. z 2023 r. poz. 410), w zakresie określonym w art. 3 ust. 1 pkt 1–3 i 7–11 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Krajowym Systemie Informacyjnym Policji prowadzonym na podstawie art. 21nb ustawy o Policji, w zakresie określonym w art. 3 ust. 1 pkt 6 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykazie prowadzonym przez Szefa Urzędu ds. Cudzoziemców na podstawie art. 434 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2021 r. poz. 2354, z późn. zm. ), w zakresie określonym w art. 3 ust. 1 pkt 4 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "innych systemach lub zbiorach danych prowadzonych przez organy, o których mowa w art. 3 ust. 1 ustawy, jeżeli cele przetwarzania danych w tych systemach lub zbiorach danych są zgodne z celami przetwarzania danych w SIS, oraz w związku z realizacją uprawnień, o których mowa w art. 3 ust. 1 pkt 1–11 ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przetwarzanie fotografii i wizerunków twarzy"
+      ],
+      "text": "W celu wprowadzenia do SIS danych w postaci fotografii i wizerunków twarzy organ, o którym mowa w art. 3 ust. 1 ustawy, pobiera dane w postaci fotografii i wizerunków twarzy przetwarzane w:"
+    },
+    {
+      "content_hash": "83df7564766553935dce7bfed6d98047d811f6c230539b64096f6c6d2e77b56e",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu udostępnienia, na potrzeby wprowadzenia do SIS, profili DNA osób, o których mowa w art. 21a ust. 2 pkt 1 lit. a–f, i oraz j ustawy o Policji, organ, o którym mowa w art. 3 ust. 1 ustawy, zwraca się z wnioskiem do CLKP o przekazanie profili DNA.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wymiana informacji dotyczących profili DNA pomiędzy organami, o których mowa w art. 3 ust. 1 lub art. 4 ust. 1 ustawy, biurem SIRENE i CLKP odbywa się w drodze teletransmisji danych, a w uzasadnionych przypadkach przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2022 r. poz. 896, 1933 i 2042).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Przetwarzanie profili DNA"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a4a9ac24373c32ba6df3ff4aa1fede008d965f62b0fd5792b55337c2009cdd95",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 7 marca 2023 r. Minister Spraw Wewnętrznych i Administracji: wz. M. Wąsik"
+    }
+  ],
+  "content_hash": "fd765bdeeda366fdafb7be5f3887c4e90ad8f1c3b5ea3cbfc747cb2d4981fc17",
   "eli": "DU/2023/423",
   "metadata": {
     "act_type": "Rozporządzenie",

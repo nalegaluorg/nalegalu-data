@@ -1,7 +1,243 @@
 {
   "address": "WDU20180000854",
-  "articles": [],
-  "content_hash": "ab5fdd3dbe6b63987519c5f1ebce19c34df86006cfb459d47ab2e2aff9c28fe0",
+  "articles": [
+    {
+      "content_hash": "e4375ae4fa11de9b40f2d5aac56e6967f9578f6a4b26808e686012a015bb0cfd",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Inspekcja wstępna, okresowa, pośrednia i odnowieniowa przeprowadzana jest na wniosek armatora, nie później niż 3 miesiące od dnia złożenia wniosku przez armatora."
+    },
+    {
+      "content_hash": "3c045d4595442dd6601424e8dc8e8173f96fa832a272e64e6b5c377436459282",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Inspekcja doraźna przeprowadzana jest z urzędu."
+    },
+    {
+      "content_hash": "678420ec69f0e617b7a956ebab3d596ccf846609db8d2aba469f40ce0b7f9dbe",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Inspektor, przed podjęciem czynności inspekcyjnych na statku, zgłasza swoją obecność kapitanowi statku, z wyjątkiem przypadków, gdy zgłoszenie to mogłoby mieć wpływ na wynik inspekcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zgłoszenia swojej obecności kapitanowi statku, przed przystąpieniem do inspekcji, inspektor okazuje kapitanowi statku dokument identyfikacyjny, o którym mowa w art. 18 ust. 9 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2018 r. poz. 181), w sposób umożliwiający odczytanie i zanotowanie jego danych osobowych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "5070a3f2f1d44fe2ed7ba71b96b31375b48b68a0ee2ca5e02c32e54b5361819b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Kapitan statku zapewnia inspektorowi warunki i środki niezbędne do sprawnego przeprowadzenia inspekcji, a w szczególności niezwłocznie przedstawia żądane dokumenty i materiały oraz udostępnia urządzenia techniczne, a w miarę możliwości, oddzielne pomieszczenie w celu przygotowania protokołu, o którym mowa w § 6 ust. 1."
+    },
+    {
+      "content_hash": "83c2914f36e5fe05129cc84e7333b9c754654f4a8450ae52aefda78a169490a4",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Inspektor zachowuje w tajemnicy okoliczności umożliwiające ustalenie tożsamości, w tym danych osobowych, marynarza, który udzielił inspektorowi informacji w zakresie objętym inspekcją, jeżeli ujawnienie tych danych mogłoby narazić marynarza na jakikolwiek uszczerbek lub zarzut z powodu udzielenia tej informacji."
+    },
+    {
+      "content_hash": "7420730182022f5f925e3dc9f8fff2c4236c75a350a5fa00dff1d1099434c724",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ustalenia z inspekcji są dokumentowane w formie protokołu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę i siedzibę armatora oraz numer identyfikacji podatkowej (NIP);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę rozpoczęcia działalności przez armatora;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer IMO statku nadany przez Międzynarodową Organizację Morską (IMO), a w razie jego braku, numer rejestrowy statku;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "imię i nazwisko kapitana statku;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "imię i nazwisko oraz stanowisko służbowe inspektora;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "oznaczenie dni, w których przeprowadzano inspekcję;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "opis stwierdzonych naruszeń oraz inne informacje wynikające z zakresu inspekcji mające istotne znaczenie dla wyników tej inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "imiona i nazwiska marynarzy udzielających informacji podczas inspekcji, z zastrzeżeniem § 5;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "treść zaleceń dla kapitana lub armatora statku oraz informację o ich realizacji;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "wyszczególnienie załączników stanowiących składową część protokołu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "wzmiankę o wniesieniu lub niewniesieniu przez kapitana statku zastrzeżeń do treści protokołu oraz ewentualnym usunięciu stwierdzonych nieprawidłowości przed zakończeniem inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "datę i miejsce podpisania protokołu przez inspektora i kapitana statku."
+            }
+          ],
+          "text": "Protokół z inspekcji zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Protokół podpisuje inspektor prowadzący inspekcję oraz kapitan statku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Kapitanowi statku przysługuje prawo zgłoszenia inspektorowi, przed podpisaniem protokołu, umotywowanych zastrzeżeń do ustaleń zawartych w protokole. Protokół powinien zawierać pouczenie o możliwości zgłoszenia zastrzeżeń.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Zastrzeżenia zgłasza się inspektorowi na piśmie w terminie 7 dni od dnia przedstawienia protokołu, jednak nie później niż przed dniem opuszczenia portu przez statek.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W razie zgłoszenia zastrzeżeń, o których mowa w ust. 4, inspektor obowiązany jest je rozpatrzyć, a w przypadku stwierdzenia zasadności zastrzeżeń – zmienić lub uzupełnić odpowiednią część protokołu przez dokonanie stosownej adnotacji na jego końcu, informującej o wprowadzeniu zmiany i wskazaniu, na czym zmiana ta polega.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "W przypadku odmowy podpisania protokołu przez kapitana statku inspektor wpisuje w protokole adnotację o odmowie złożenia podpisu przez kapitana statku i jej przyczynie, jeżeli jest ona znana.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Odmowa podpisania protokołu przez kapitana statku nie stanowi przeszkody w realizacji ustaleń zawartych w protokole.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "W protokole nie można dokonywać poprawek, skreśleń ani uzupełnień bez omówienia ich na końcu protokołu, z wyjątkiem sprostowania oczywistych omyłek pisarskich i rachunkowych, które parafuje inspektor.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "Protokół sporządza się w języku polskim i angielskim, w trzech jednobrzmiących egzemplarzach, z których jeden egzemplarz otrzymuje kapitan statku, drugi – przedstawiciel załogi, a trzeci – organ inspekcyjny.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "22a48b6b548bfc787cfbc3a988af74f03aa533d1e441d7bc5e57a2f04b51d73e",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do inspekcji wszczętych i niezakończonych przed dniem wejścia w życie niniejszego rozporządzenia stosuje się przepisy dotychczasowe."
+    },
+    {
+      "content_hash": "12b6ef0a1b1b45d8753ee2b47f120ba6d88469a13cd0f4a0680d99e14cc976fc",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Gospodarki Morskiej i Żeglugi Śródlądowej: M. Gróbarczyk"
+    }
+  ],
+  "content_hash": "39726c3856af8a38721f5d9687384eec6c2e9b54099375a676cf460e7e5de6fe",
   "eli": "DU/2018/854",
   "metadata": {
     "act_type": "Rozporządzenie",

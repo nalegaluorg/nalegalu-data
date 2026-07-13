@@ -1,7 +1,834 @@
 {
   "address": "WDU20220001458",
-  "articles": [],
-  "content_hash": "75ff0e6374e212aa6b705052a092935fed3da6cc8adc44f551f1a00a645030bc",
+  "articles": [
+    {
+      "content_hash": "619fe472d578616e69291335ad808ed1b7ef29aba36a5b5180529399807a2574",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób sporządzania dokumentacji w związku z zarządzeniem kontroli operacyjnej, zwanej dalej „kontrolą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób dokumentowania kontroli;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób przechowywania i przekazywania wniosków i zarządzeń dotyczących kontroli;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób przechowywania, przekazywania oraz przetwarzania, kopiowania i niszczenia materiałów uzyskanych podczas stosowania kontroli;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zakres danych gromadzonych w rejestrach, o których mowa w art. 19 ust. 16a–16c ustawy z dnia 6 kwietnia 1990 r. o Policji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wzory druków i rejestrów stosowanych w ramach kontroli."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "e14f65c17e538ed1b08dbba6a8a795797a129e61f1a85fa70a3a6397e942e1c3",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "adnotacjach – należy przez to rozumieć dokument elektroniczny, stanowiący odrębną całość znaczeniową zbiór danych uporządkowanych w określonej strukturze wewnętrznej i zapisany na informatycznym nośniku danych, o którym mowa w art. 3 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2021 r. poz. 2070 oraz z 2022 r. poz. 1087), zwanym dalej „nośnikiem”, powiązany z zapisem i zawierający informacje dotyczące przebiegu kontroli, informacje o rozpoczęciu, przebiegu i zakończeniu wypowiedzi osób, wobec których jest prowadzona kontrola, umożliwiające automatyczne znalezienie wskazanego fragmentu zapisu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "metadanych – należy przez to rozumieć skrót informacji logicznie powiązanych z zapisem plików w bazach danych, opisujących ten plik, ułatwiający wyszukiwanie, kontrolowanie, zrozumienie i długotrwałe przechowywanie oraz zarządzanie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nośniku pierwotnym – należy przez to rozumieć nośnik, na którym utrwalono zapis obrazu lub dźwięku podczas stosowania kontroli, a jeżeli taki zapis utrwalono za pomocą systemu teleinformatycznego, to należy przez to rozumieć ten system;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nośniku wtórnym – należy przez to rozumieć nośnik, na który skopiowano zapis z nośnika pierwotnego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "nośniku kopii – należy przez to rozumieć nośnik, na który skopiowano zapis z nośnika wtórnego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "b0f8e35161a47e459cebebdaf3016c31170f8757de1badd266ec9e3ee43b8cbc",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "nośników, na których zostały utrwalone treści rozmów prowadzonych przy użyciu środków technicznych, w tym za pomocą sieci telekomunikacyjnych, lub innych przekazów informacji albo treści korespondencji lub zawartości przesyłek,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kopii wykonanych z nośników,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dokumentów sporządzonych na podstawie informacji utrwalonych na nośnikach;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w odrębnych zbiorach tworzonych dla poszczególnych podmiotów lub przedmiotów, wobec których jest stosowana kontrola, materiałów zgromadzonych podczas jej stosowania, w szczególności:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w odrębnych zbiorach dokumentów związanych z realizacją czynności operacyjno-rozpoznawczych pozostałej dokumentacji kontroli."
+            }
+          ],
+          "text": "Kontrolę dokumentuje się przez gromadzenie przez policjantów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wzór formularza zawierającego wniosek Komendanta Głównego Policji, Komendanta Centralnego Biura Śledczego Policji, Komendanta Biura Spraw Wewnętrznych Policji, Komendanta Centralnego Biura Zwalczania Cyberprzestępczości albo komendanta wojewódzkiego (Stołecznego) Policji, zwanych dalej „organami Policji”, do sądu okręgowego o zarządzenie lub przedłużenie kontroli, decyzję Prokuratora Generalnego lub prokuratora okręgowego w zakresie zgody na złożenie tego wniosku oraz postanowienie sądu okręgowego w przedmiocie zarządzenia lub przedłużenia kontroli, który jest określony w załączniku nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wzór formularza zawierającego wniosek właściwego organu Policji do Prokuratora Generalnego lub prokuratora okręgowego o wyrażenie zgody na zarządzenie kontroli w przypadkach niecierpiących zwłoki, decyzję Prokuratora Generalnego lub prokuratora okręgowego w zakresie tego wniosku, zarządzenie kontroli przez właściwy organ Policji w przypadkach niecierpiących zwłoki oraz wniosek właściwego organu Policji do sądu okręgowego w przedmiocie kontynuowania kontroli zarządzonej przez właściwy organ Policji w przypadkach niecierpiących zwłoki i postanowienie sądu okręgowego w zakresie tego wniosku, który jest określony w załączniku nr 2 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wzór notatki urzędowej z przeprowadzonej kontroli, sporządzonej przez policjanta prowadzącego sprawę, w ramach której zarządzono kontrolę, który jest określony w załączniku nr 3 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wzór zarządzenia właściwego organu Policji o protokolarnym i komisyjnym zniszczeniu materiałów uzyskanych podczas stosowania kontroli, który jest określony w załączniku nr 4 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wzór protokołu komisyjnego zniszczenia materiałów uzyskanych podczas stosowania kontroli, który jest określony w załączniku nr 5 do rozporządzenia."
+            }
+          ],
+          "text": "Dokumenty kontroli sporządza się według następujących wzorów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wniosek organu Policji do sądu okręgowego o zarządzenie lub przedłużenie kontroli;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pisemną zgodę Prokuratora Generalnego lub prokuratora okręgowego na wystąpienie przez właściwy organ Policji z wnioskiem o zarządzenie lub przedłużenie przez sąd okręgowy kontroli;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "postanowienie sądu okręgowego w przedmiocie zarządzenia lub przedłużenia kontroli;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wniosek właściwego organu Policji do Prokuratora Generalnego lub prokuratora okręgowego o wyrażenie zgody na zarządzenie kontroli w przypadkach niecierpiących zwłoki;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "pisemną zgodę Prokuratora Generalnego lub prokuratora okręgowego na zarządzenie przez właściwy organ Policji kontroli w przypadkach niecierpiących zwłoki;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zarządzenie kontroli przez właściwy organ Policji w przypadku niecierpiącym zwłoki;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "postanowienie sądu okręgowego w przedmiocie kontynuowania kontroli zarządzonej przez właściwy organ Policji w przypadkach niecierpiących zwłoki;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "notatkę urzędową z przeprowadzonej kontroli, sporządzoną przez policjanta prowadzącego sprawę, w ramach której zarządzono kontrolę."
+            }
+          ],
+          "text": "W trzech egzemplarzach sporządza się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zażalenie właściwego organu Policji na postanowienie sądu okręgowego w przedmiocie kontroli;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zażalenie Prokuratora Generalnego lub prokuratora okręgowego na postanowienie sądu okręgowego w przedmiocie nieudzielenia zgody na kontynuowanie kontroli zarządzonej przez właściwy organ Policji w przypadkach niecierpiących zwłoki;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zarządzenie właściwego organu Policji o protokolarnym i komisyjnym zniszczeniu materiałów uzyskanych podczas stosowania kontroli, przy czym zarządzenie może być sporządzane w jednym egzemplarzu w przypadku przekazywania go w drodze teletransmisji z zastosowaniem odpowiednich urządzeń i narzędzi kryptograficznych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "protokół komisyjnego zniszczenia materiałów uzyskanych podczas stosowania kontroli, przy czym protokół może być sporządzany w jednym egzemplarzu w przypadku przekazywania go w drodze teletransmisji z zastosowaniem odpowiednich urządzeń i narzędzi kryptograficznych."
+            }
+          ],
+          "text": "W dwóch egzemplarzach sporządza się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W odniesieniu do spraw realizowanych przez Biuro Spraw Wewnętrznych Policji dokumentacja kontroli, o której mowa w ust. 3 pkt 1–7, jest przekazywana w formie kopii do wiadomości Inspektora Nadzoru Wewnętrznego w terminie 7 dni od dnia otrzymania postanowienia, o którym mowa w ust. 3 pkt 3 i 7, a w przypadku braku zgody, o której mowa w ust. 3 pkt 2 i 5 – od dnia otrzymania pisemnej informacji o braku tej zgody.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Sąd okręgowy przechowuje pierwsze egzemplarze wydanych postanowień, pisemnych zgód prokuratora, wniosków o zarządzenie lub przedłużenie kontroli i zarządzeń kontroli, a także zażaleń organów Policji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Prokurator Generalny lub prokurator okręgowy przechowuje drugie egzemplarze postanowień sądu, pisemnych zgód, wniosków o zarządzenie lub przedłużenie kontroli i zarządzeń kontroli oraz pierwsze egzemplarze notatek urzędowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Organ Policji zarządzający kontrolę lub wnioskujący o zarządzenie kontroli przechowuje trzecie egzemplarze postanowień sądu, pisemnych zgód prokuratora, wniosków o zarządzenie lub przedłużenie kontroli i zarządzeń kontroli, drugie egzemplarze notatek urzędowych i zażaleń na postanowienia sądu oraz pierwsze egzemplarze zarządzeń w sprawie protokolarnego i komisyjnego zniszczenia materiałów uzyskanych podczas stosowania kontroli i protokołów komisyjnego zniszczenia materiałów uzyskanych podczas stosowania kontroli.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Komórka organizacyjna Policji wykonująca zarządzenia w sprawie kontroli przechowuje kopie trzecich egzemplarzy postanowień sądu, pisemnych zgód prokuratora, wniosków o zarządzenie lub przedłużenie kontroli i zarządzeń w tej sprawie lub wyciągów z tych zarządzeń niezawierających uzasadnień, drugie egzemplarze zarządzeń organów Policji w sprawie protokolarnego i komisyjnego zniszczenia materiałów uzyskanych podczas stosowania kontroli i protokołów komisyjnego zniszczenia materiałów uzyskanych podczas stosowania kontroli oraz trzecie egzemplarze notatek urzędowych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "948bfe871be975753d578a8eb7c2959db9a64fbbc0086e4d025453b0aea96187",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określenie organu wnioskującego o wydanie postanowienia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer wniosku lub zarządzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzaj rozstrzygnięcia i datę wydania postanowienia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "okres, na który zarządzono kontrolę;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "inne dane mające związek z wpisem do rejestru."
+            }
+          ],
+          "text": "Wzór rejestru postanowień sądu okręgowego dotyczących kontroli prowadzonej przez Policję jest określony w załączniku nr 6 do rozporządzenia, który zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określenie organu wnioskującego o wyrażenie zgody;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer wniosku lub zarządzenia;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "imię, nazwisko i stanowisko prokuratora oraz informację o jego decyzji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rodzaj rozstrzygnięcia i datę wydania postanowienia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "okres, na który zarządzono kontrolę;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sposób wykorzystania w postępowaniu karnym materiałów z kontroli lub dane identyfikujące postępowanie;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "inne dane mające związek z wpisem do rejestru."
+            }
+          ],
+          "text": "Wzór rejestru zgód Prokuratora Generalnego lub prokuratora okręgowego dotyczących kontroli prowadzonej przez Policję jest określony w załączniku nr 7, który zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podstawę prawną zarządzenia kontroli;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podstawę prawną przedłużenia kontroli;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer wniosku lub zarządzenia kontroli;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwę organu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer sprawy i jej kryptonim;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "kwalifikację prawną przestępstwa;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "informacje o zgodzie prokuratora w przedmiocie zarządzenia kontroli albo o braku tej zgody;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "datę wydania postanowienia i rodzaj rozstrzygnięcia sądu w przedmiocie kontroli;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "rodzaj kontroli i dane identyfikujące obiekt;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "imię i nazwisko, numer PESEL oraz adres zamieszkania osoby, wobec której jest stosowana kontrola;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "okres, na który zarządzono kontrolę lub o który przedłużono jej stosowanie;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "datę i przesłanki zakończenia kontroli;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "informacje o przekazaniu prokuratorowi materiałów z kontroli;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "numer i datę protokołu komisyjnego zniszczenia materiałów z kontroli;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "informacje o zmianie sytuacji, rezygnacji zleceniodawcy;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "efekty zakończonej kontroli."
+            }
+          ],
+          "text": "Wzór rejestru organu Policji wniosków i zarządzeń dotyczących kontroli prowadzonej przez Policję oraz wzór rejestru centralnego Komendanta Głównego Policji wniosków i zarządzeń dotyczących kontroli prowadzonej przez organy Policji w zakresie przewidzianym dla prowadzonych przez nie rejestrów jest określony w załączniku nr 8, który zawiera:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "399dec73a852ede0ff2c692dd6318a95a6e333b7a6d0f07f19224537d200558f",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przekazywanie dokumentacji kontroli odbywa się za pośrednictwem przedstawiciela właściwego organu Policji, posiadającego pisemne upoważnienie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przedstawiciel właściwego organu Policji osobiście dostarcza wniosek o zarządzenie lub przedłużenie kontroli lub zarządzenie kontroli wydane w przypadku niecierpiącym zwłoki przez właściwy organ Policji, wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli, bezpośrednio do Prokuratora Generalnego lub prokuratora właściwego z uwagi na siedzibę składającego wniosek organu Policji, prokuratora okręgowego oraz właściwego sądu okręgowego, a także osobiście odbiera od tych podmiotów dokumenty po podjęciu przez nie stosownej decyzji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "018297cbecf4dcd80d30221f92aa9e1659b8dde0ec7d50e1a42f174c869fac3e",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku kontroli polegającej na stosowaniu środków technicznych umożliwiających uzyskiwanie w sposób niejawny informacji i dowodów oraz ich utrwalanie, w szczególności obrazu, treści rozmów telefonicznych i innych informacji przekazywanych za pomocą sieci telekomunikacyjnej, a także zawartych na nośnikach, telekomunikacyjnych urządzeniach końcowych, systemach informatycznych i teleinformatycznych, informacje i dowody uzyskane w trakcie jej prowadzenia dokumentuje się w formie komunikatów obejmujących treści zarejestrowane, z uwzględnieniem cech identyfikacyjnych adresata i nadawcy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informacje i dowody, o których mowa w ust. 1, pozwalające na wszczęcie postępowania karnego lub mające znaczenie dla toczącego się postępowania karnego dokumentuje się w sposób odzwierciedlający zarejestrowaną treść, w formie dosłownego, pisemnego przekładu zapisu dźwięku utrwalonego na nośniku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Informacje i dowody, o których mowa w ust. 1, niepozwalające na wszczęcie postępowania karnego lub niemające znaczenia dla toczącego się postępowania karnego można dokumentować w formie streszczenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Streszczenie, o którym mowa w ust. 3, stanowi pisemną informację o treści utrwalonego na nośniku zapisu, ograniczoną do danych istotnych ze względu na cel kontroli, i powinno umożliwiać przeprowadzenie analizy informacji uzyskanych podczas stosowania kontroli.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku zarejestrowania informacji i dowodów, o których mowa w ust. 1, w języku obcym dokumentuje się je, niezależnie od trybu określonego w ust. 2–4, w języku polskim jako tłumaczenie z języka obcego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f44a9712a7b48e6303ce7200cabdfb728b29d0991d8f8a68c1b295c907509f49",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli utrwalenie zapisu obrazu, dźwięku lub komunikatu następuje za pomocą systemu teleinformatycznego, to dla zapisu tworzy się metadane.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zapis utrwala się w sposób umożliwiający jego automatyczne wyodrębnienie oraz wyodrębnienie poszczególnych metadanych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Do zapisu utrwalonego za pomocą systemu teleinformatycznego można sporządzić adnotacje.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "System teleinformatyczny przyporządkowuje metadane adnotacjom sporządzonym dla danego zapisu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "61088ceb4734353a0908b142e7982f83d891f22216ef7ae72a4475eb73505276",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dla każdego nośnika kopii sporządza się metrykę dokumentu elektronicznego zgodnie z wymogami przepisów o ochronie informacji niejawnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Metrykę opatruje się numerem ewidencyjnym nadanym zgodnie z kolejnością wykonywania zapisów i ich kopii w danej sprawie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Numer metryki, numer ewidencyjny lub sygnaturę akt umieszcza się na powierzchni przeznaczonej do opisywania nośnika, o ile nośnik ją posiada.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oryginał metryki przechowuje się w zbiorach, o których mowa w § 3 ust. 1 pkt 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Kopie metryki przechowuje się wraz z nośnikiem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "90c183b6d290344b48283dcf1bf99064489069baa52fab9672307154f1848e27",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "System teleinformatyczny automatycznie generuje sumy kontrolne plików utrwalonych w ramach kontroli i zapisu do pliku wynikowego na nośniku wraz z kopiowanym materiałem."
+    },
+    {
+      "content_hash": "3ab519aebc075d80dec786ae7c96630571c1f99f84d82d737ea31f3d4e34c477",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kopię zapisu cyfrowego wykonuje się w tym samym formacie, w którym utrwalono zapis na nośniku pierwotnym lub wtórnym, bez dzielenia plików ani wprowadzania jakichkolwiek zmian w stosunku do zapisu zarejestrowanego podczas prowadzenia kontroli.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zapis cyfrowy uznaje się za skopiowany, jeżeli każda suma kontrolna skopiowanego pliku jest zgodna z sumą kontrolną pliku, z którego dokonano kopiowania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy materiał został zarejestrowany w formacie uniemożliwiającym odczyt za pomocą standardowego oprogramowania, należy wykonać kopie pliku źródłowego, dokonać jego konwersji, w sposób niewpływający na jakość materiału.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a463f14f2be8899886219425937e6fd20755e73421c42281942dec34cadf31bf",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "fizyczne zniszczenie dokumentów, o których mowa w § 3 ust. 1 pkt 1 lit. c;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "usunięcie zapisów informacji utrwalonych na nośnikach, o których mowa w § 3 ust. 1 pkt 1 lit. a i b, w sposób uniemożliwiający odtworzenie treści tych zapisów."
+            }
+          ],
+          "text": "Protokolarnego zniszczenia materiałów niezawierających dowodów pozwalających na wszczęcie postępowania karnego lub niemających znaczenia dla toczącego się postępowania karnego albo uzyskanych w toku kontroli zarządzonej w przypadku niecierpiącym zwłoki, na której kontynuację sąd okręgowy nie wyraził zgody, a także materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne, dokonuje się przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy usunięcie z nośników, o których mowa w § 3 ust. 1 pkt 1 lit. a i b, zapisów informacji utrwalonych na tych nośnikach nie jest możliwe, uszkadza się je w sposób uniemożliwiający ich odczytanie albo dokonuje się ich fizycznego zniszczenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1ac8879e097e90f5e06d6ade2c0937c79c6d7aac5670847b9f828f1c5144d6b4",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przechowywanie i przekazywanie wniosków, zarządzeń i materiałów uzyskanych podczas stosowania kontroli, a także przetwarzanie i niszczenie tych materiałów odbywa się w sposób zapewniający zachowanie w tajemnicy informacji zawartych w dokumentach i materiałach oraz uniemożliwiający dostęp do nich osób nieuprawnionych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do przekazywanych materiałów uzyskanych podczas stosowania kontroli zawierających dowody pozwalające na wszczęcie postępowania karnego lub mające znaczenie dla toczącego się postępowania karnego dołącza się poświadczone za zgodność z oryginałem kopie postanowienia sądu okręgowego w przedmiocie wyrażenia zgody lub przedłużenia kontroli lub postanowienia sądu okręgowego w przedmiocie wyrażenia zgody na kontynowanie kontroli zarządzonej w przypadkach niecierpiących zwłoki.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6437b4f2229b4b370082980c00bd07b8cd8c5fb482f938fb7fb1c75fd9aa1ebb",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 12 lipca 2022 r. Minister Spraw Wewnętrznych i Administracji: wz. M. Wąsik Załącznik nr 1 WZÓR WZÓR Załącznik nr 2 WZÓR WZÓR Załącznik nr 3 WZÓR WZÓR PROKURATOR GENERALNY / PROKURATOR OKRĘGOWY w ………………………...……………. NOTATKA URZĘDOWA Z PRZEPROWADZONEJ KONTROLI OPERACYJNEJ Na podstawie art. 19 ust. 14 i 17a ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2021 r. poz. 1882, z późn. zm.) w związku z: – zarządzeniem do wniosku nr ………………………. Komendanta Głównego Policji / Komendanta Centralnego Biura Śledczego Policji / Komendanta Biura Spraw Wewnętrznych Policji / Komendanta Centralnego Biura Zwalczania Cyberprzestępczości / Komendanta Stołecznego Policji / Komendanta Wojewódzkiego Policji w ………………………..……. z dnia ……………….………. wydanym w trybie art. 19 ust. 3 ustawy z dnia 6 kwietnia 1990 r. o Policji , – postanowieniem Sądu Okręgowego w …………….. sygn. …………….. z dnia ………...…... wydanym w trybie art. 19 ust. 1 / art. 19 ust. 3 / art. 19 ust. 8 / art. 19 ust. 9 ustawy z dnia 6 kwietnia 1990 r. o Policji na wniosek nr …………………….. Komendanta Głównego Policji / Komendanta Centralnego Biura Śledczego Policji / Komendanta Biura Spraw Wewnętrznych Policji / Komendanta Centralnego Biura Zwalczania Cyberprzestępczości / Komendanta Stołecznego Policji / Komendanta Wojewódzkiego Policji w …………..………………… z dnia ………………………..……….…….. informuję o wynikach kontroli operacyjnej po jej zakończeniu oraz o wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów z kontroli operacyjnej , prowadzonej w sprawie ………………………………………………………………………………………………………..……… związanej z przestępstwem wymienionym w art. 19 ust. 1 pkt …… ustawy z dnia 6 kwietnia 1990 r. o Policji i określonym w art. …………………………………….., stosowanej wobec ……………………......................................................................................................................................... …………………………………………………………………………………………………………..…..., polegającej na ......................................................... o kryptonimie obiektu „……………………………...” 1. Kontrolę operacyjną rozpoczęto …………...……………………….…..………………………………. 2. Kontrolę operacyjną zakończono ....................................... …………….………………….…………… 3. W wyniku kontroli operacyjnej: – uzyskano dowody pozwalające na wszczęcie postępowania karnego lub mające znaczenie dla toczącego się postępowania karnego , – nie uzyskano dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego . 4. Komisja powołana na podstawie zarządzenia o zniszczeniu materiałów nr ………....…… Komendanta Głównego Policji / Komendanta Centralnego Biura Śledczego Policji / Komendanta Biura Spraw Wewnętrznych Policji / Komendanta Centralnego Biura Zwalczania Cyberprzestępczości / Komendanta Stołecznego Policji / Komendanta Wojewódzkiego Policji w ………………………… z dnia ………………….. zgodnie z protokołem …………………………. komisyjnego zniszczenia materiałów uzyskanych podczas stosowania kontroli operacyjnej nr ………………, w dniu ………………., dokonała protokolarnego i komisyjnego zniszczenia uzyskanych podczas stosowania tej kontroli operacyjnej materiałów. 5. Dodatkowe informacje o wynikach kontroli operacyjnej: ………………….…………………………... …………………………………………………………………………………..…………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… 6. Informacja dotycząca ustalenia właściciela numeru MSISDN (w przypadku gdy we wniosku o zarządzenie kontroli nie wskazano użytkownika numeru MSISDN) …………………………………… ………………………………………………………….…………………….……………………………… …………………………………………………………………………………..…………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… ……………………………………………………………………………………..………………………… …………………………………………………………………………………….…….…………………… ………………..……………………………………. WZÓR WZÓR ZARZĄDZENIE NR ……….. Na podstawie art. 19 ust. 3 / art. 19 ust. 15f pkt 1 / art. 19 ust. 17 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2021 r. poz. 1882, z późn. zm.) zarządzam komisyjne i protokolarne ZNISZCZENIE uzyskanych podczas stosowania kontroli operacyjnej materiałów, prowadzonej w związku z wnioskiem / zarządzeniem nr ...................... Komendanta Głównego Policji / Komendanta Centralnego Biura Śledczego Policji / Komendanta Biura Spraw Wewnętrznych Policji / Komendanta Centralnego Biura Zwalczania Cyberprzestępczości / Komendanta Stołecznego Policji / Komendanta Wojewódzkiego Policji w ................................. z dnia ………….. przez..............................................................................., w sprawie ......................................................., polegającej na ……………..………………………………. kryptonim obiektu „..........................................”, stosowanej od ............................. do …………………...., wobec . ..............................................................................................................................................., w związku z przestępstwem wymienionym w art. 19 ust. 1 pkt ...................... ustawy z dnia 6 kwietnia 1990 r. o Policji i określonym w art. ..............................................................................., z uwagi na fakt, że:  Sąd Okręgowy w …………………………….., ................................................................................ nie udzielił zgody na kontynuowanie kontroli zarządzonej przez Komendanta Głównego Policji / Komendanta Centralnego Biura Śledczego Policji / Komendanta Biura Spraw Wewnętrznych Policji / Komendanta Centralnego Biura Zwalczania Cyberprzestępczości / Komendanta Stołecznego Policji / Komendanta Wojewódzkiego Policji w ………………… w przypadkach niecierpiących zwłoki ,  uzyskane podczas stosowania kontroli operacyjnej materiały zawierają informacje, o których mowa w art. 178 Kodeksu postępowania karnego ,  uzyskane podczas stosowania kontroli operacyjnej materiały nie zawierają dowodów pozwalających na wszczęcie postępowania karnego lub dowodów mających znaczenie dla toczącego się postępowania karnego . KOMENDANT GŁÓWNY POLICJI / KOMENDANT CENTRALNEGO BIURA ŚLEDCZEGO POLICJI / KOMENDANT BIURA SPRAW WEWNĘTRZNYCH POLICJI / KOMENDANT CENTRALNEGO BIURA ZWALCZANIA CYBERPRZESTĘPCZOŚCI / KOMENDANT STOŁECZNY POLICJI / KOMENDANT WOJEWÓDZKI POLICJI w………………………….……………………..…. ......................................................................................."
+    }
+  ],
+  "content_hash": "a7aae15c157087beb2511738cf85b45a5419c87e16ef27719749c7e020b82139",
   "eli": "DU/2022/1458",
   "metadata": {
     "act_type": "Rozporządzenie",

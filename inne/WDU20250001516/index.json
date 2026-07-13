@@ -1,7 +1,384 @@
 {
   "address": "WDU20250001516",
-  "articles": [],
-  "content_hash": "9d9eb7db838f4034f2db55d675d6176ffa482e8b24dbd724f3b409118a04c342",
+  "articles": [
+    {
+      "content_hash": "c78bc816437930e8769f80d2546f511f9540dcbf81aed347fc4430db3ebe6197",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowy zakres danych uwzględnianych w informacji, o której mowa w art. 139a ust. 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, zwanej dalej „informacją”, oraz sposób i terminy przekazywania informacji Komisji Nadzoru Finansowego, zwanej dalej „Komisją”."
+    },
+    {
+      "content_hash": "5cbea1f238b374cf62b7151ed77828d4a14ed9540db3cefdfbb50d9284381ab7",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kod banku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę banku;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko oraz numer PESEL, a w przypadku braku numeru PESEL – datę urodzenia, serię i numer dokumentu potwierdzającego tożsamość – w przypadku osoby fizycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "firmę (nazwę) oraz adres siedziby – w przypadku osoby prawnej;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane podmiotu nabywającego portfel wierzytelności:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "identyfikator krajowy funduszu – identyfikator nadawany przez Komisję w przypadku, gdy podmiotem nabywającym portfel wierzytelności jest fundusz wierzytelności, o którym mowa w art. 183 ust. 1 ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2024 r. poz. 1034, z późn. zm. );"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "kod LEI w rozumieniu art. 3 ust. 1 pkt 6 ustawy z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów (Dz. U. z 2025 r. poz. 146), o ile został nadany podmiotowi nabywającemu portfel wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "datę sprzedaży portfela wierzytelności oraz tryb sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "informację, czy sprzedaż portfela wierzytelności nastąpiła na podstawie ustawy z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wartość brutto i wartość netto: – portfela wierzytelności bez utraty wartości i znaczącego wzrostu ryzyka kredytowego – w przypadku gdy bank stosuje Międzynarodowe Standardy Rachunkowości, Międzynarodowe Standardy Sprawozdawczości Finansowej oraz związane z nimi interpretacje ogłoszone w formie rozporządzeń Komisji Europejskiej, zwane dalej „MSR”, zgodnie z art. 2 ust. 3 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, z późn. zm. ), zwanej dalej „ustawą o rachunkowości”, – portfela ekspozycji kredytowych zaklasyfikowanych do kategorii „normalne” w rozumieniu przepisów wydanych na podstawie art. 81 ust. 2 pkt 8 lit. c ustawy o rachunkowości – w przypadku gdy bank nie stosuje MSR,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wartość brutto i wartość netto: – portfela wierzytelności bez utraty wartości oraz z istotnym wzrostem ryzyka kredytowego – w przypadku gdy bank stosuje MSR, – portfela ekspozycji kredytowych zaklasyfikowanych do kategorii „pod obserwacją” w rozumieniu przepisów wydanych na podstawie art. 81 ust. 2 pkt 8 lit. c ustawy o rachunkowości – w przypadku gdy bank nie stosuje MSR,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wartość brutto i wartość netto: – portfela wierzytelności ze stwierdzoną utratą wartości – w przypadku gdy bank stosuje MSR, – portfela ekspozycji kredytowych zaklasyfikowanych do kategorii „zagrożone” w rozumieniu przepisów wydanych na podstawie art. 81 ust. 2 pkt 8 lit. c ustawy o rachunkowości – w przypadku gdy bank nie stosuje MSR,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "wartość brutto i wartość netto aktywów finansowych ze stwierdzoną utratą wartości w momencie początkowego ujęcia;"
+                }
+              ],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "strukturę portfela wierzytelności w podziale na:"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wartość bilansową portfela wierzytelności brutto obejmującą wartość ekspozycji kredytowych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "wartość bilansową netto sprzedanego portfela wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "wartość bilansową brutto pozostałego do spłaty kapitału kredytu i odsetek;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko oraz numer PESEL, a w przypadku braku numeru PESEL – datę urodzenia, serię i numer dokumentu potwierdzającego tożsamość – w przypadku osoby fizycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "firmę (nazwę) oraz adres siedziby – w przypadku osoby prawnej;"
+                }
+              ],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "listę oferentów, którzy złożyli ofertę nabycia portfela wierzytelności, w tym:"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "wartość nominalną zadłużenia ekspozycji kredytowych wykazywaną w bilansie;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "wartość nominalną zadłużenia ekspozycji kredytowych wykazywaną w ewidencji pozabilansowej;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "procentowy udział walut, w których są wyrażone wierzytelności, w ogóle wierzytelności w sprzedanym portfelu wierzytelności;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "gospodarstwa domowe, które zaciągnęły kredyt konsumpcyjny lub mieszkaniowy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przedsiębiorstwa, które zaciągnęły kredyt operacyjny lub inwestycyjny,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "podmioty inne niż wskazane w lit. a i b, które zaciągnęły kredyt, w tym jednostki samorządu terytorialnego;"
+                }
+              ],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "rodzaj i wartość ekspozycji kredytowych w podziale na:"
+            },
+            {
+              "children": [],
+              "key": "17",
+              "kind": "punkt",
+              "label": "17)",
+              "text": "liczbę ekspozycji w sprzedanym portfelu wierzytelności ze wskazaniem liczby ekspozycji kredytowych wobec konsumentów;"
+            },
+            {
+              "children": [],
+              "key": "18",
+              "kind": "punkt",
+              "label": "18)",
+              "text": "rodzaje zabezpieczeń wierzytelności sprzedanego portfela wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "19",
+              "kind": "punkt",
+              "label": "19)",
+              "text": "wartość zabezpieczenia hipotecznego portfela wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "20",
+              "kind": "punkt",
+              "label": "20)",
+              "text": "wartość odpisów i rezerw z tytułu utraty wartości z tytułu ryzyka kredytowego;"
+            },
+            {
+              "children": [],
+              "key": "21",
+              "kind": "punkt",
+              "label": "21)",
+              "text": "wartość zawiązanych rezerw z tytułu ryzyka innego niż ryzyko kredytowe;"
+            },
+            {
+              "children": [],
+              "key": "22",
+              "kind": "punkt",
+              "label": "22)",
+              "text": "określenie ryzyk innych niż ryzyko kredytowe, na które zawiązano rezerwy;"
+            },
+            {
+              "children": [],
+              "key": "23",
+              "kind": "punkt",
+              "label": "23)",
+              "text": "cenę sprzedaży portfela wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "24",
+              "kind": "punkt",
+              "label": "24)",
+              "text": "drugą najlepszą proponowaną cenę sprzedanego portfela wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "25",
+              "kind": "punkt",
+              "label": "25)",
+              "text": "maksymalną proponowaną cenę sprzedanego portfela wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "26",
+              "kind": "punkt",
+              "label": "26)",
+              "text": "minimalną proponowaną cenę sprzedanego portfela wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "27",
+              "kind": "punkt",
+              "label": "27)",
+              "text": "medianę ofert cenowych sprzedanego portfela wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "28",
+              "kind": "punkt",
+              "label": "28)",
+              "text": "kryteria wyboru podmiotu nabywającego portfel wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "29",
+              "kind": "punkt",
+              "label": "29)",
+              "text": "liczbę kredytów w sprzedanym portfelu wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "30",
+              "kind": "punkt",
+              "label": "30)",
+              "text": "treść klauzul umownych dotyczących warunków odkupu sprzedanego portfela wierzytelności;"
+            },
+            {
+              "children": [],
+              "key": "31",
+              "kind": "punkt",
+              "label": "31)",
+              "text": "średnią liczbę dni przeterminowania zobowiązania kredytowego (średnia ważona);"
+            },
+            {
+              "children": [],
+              "key": "32",
+              "kind": "punkt",
+              "label": "32)",
+              "text": "prawdopodobieństwo niewykonania zobowiązania kredytowego przez kredytobiorcę;"
+            },
+            {
+              "children": [],
+              "key": "33",
+              "kind": "punkt",
+              "label": "33)",
+              "text": "etap postępowania egzekucyjnego, w tym informację, w stosunku do jakiej części wartości brutto ekspozycji kredytowych stwierdzono bezskuteczność egzekucji;"
+            },
+            {
+              "children": [],
+              "key": "34",
+              "kind": "punkt",
+              "label": "34)",
+              "text": "średnią liczbę miesięcy od dnia wszczęcia egzekucji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "W informacji uwzględnia się:"
+    },
+    {
+      "content_hash": "f9aef0b1e2ec9091b26620d97bea45f351fa035cdda34d73330c7cad2ed9cac3",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Bank przekazuje informację w postaci elektronicznej za pośrednictwem systemu teleinformatycznego udostępnionego przez Komisję na stronie internetowej Komisji."
+    },
+    {
+      "content_hash": "d4675f884e48721d338ffd4447b26388d0c23237d4d065650eaa2e78d683b826",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Bank przekazuje informację w terminie do ostatniego dnia miesiąca następującego po zakończeniu półrocza."
+    },
+    {
+      "content_hash": "c32df9c9bd3e77515e814edd0a66bfb2aaf226f591eb03131bdf4fe5ac27d9a1",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przepisy rozporządzenia mają zastosowanie po raz pierwszy do informacji przekazywanej za drugie półrocze 2025 r."
+    },
+    {
+      "content_hash": "f1425a3a0aab0ff56788632c665e63b7328aacc7e14e714456f43c9dbdf9a71f",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Finansów i Gospodarki: wz. J. Drop"
+    }
+  ],
+  "content_hash": "95636ecc91925d5801b109f6cc8aa2b0e4d85c24c57e43c69ace2b1f6be23db3",
   "eli": "DU/2025/1516",
   "metadata": {
     "act_type": "Rozporządzenie",

@@ -1,7 +1,776 @@
 {
   "address": "WDU20210002204",
-  "articles": [],
-  "content_hash": "772bb30086a3d455e6dc914c658d0d7c82c5824d0ddac578c7fa515ecea11c6f",
+  "articles": [
+    {
+      "content_hash": "f18246c8542eee462438883250e0cd69499a969161e65c7b65af43120496be0c",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa tryb zakładania i udostępniania konta oraz sposób korzystania z konta i zamykania konta w systemie teleinformatycznym obsługującym postępowanie sądowe."
+    },
+    {
+      "content_hash": "f16a257d1d16e85494324d255e02513fc0f672c1650cb0c01e457ff6b8752798",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "właścicielu konta – należy przez to rozumieć podmiot, dla którego założono konto w systemie teleinformatycznym obsługującym postępowanie sądowe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "koncie – należy przez to rozumieć zbiór danych identyfikujących tożsamość właściciela konta, wraz z przyporządkowanymi zasobami systemu teleinformatycznego obsługującego postępowanie sądowe;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "użytkowniku konta – należy przez to rozumieć osobę fizyczną, dla której założono konto w systemie teleinformatycznym obsługującym postępowanie sądowe;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwie użytkownika – należy przez to rozumieć niepowtarzalny identyfikator użytkownika konta w systemie teleinformatycznym obsługującym postepowanie sądowe;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zarządzaniu kontem – należy przez to rozumieć wprowadzanie do systemu teleinformatycznego obsługującego postępowanie sądowe i zmianę w tym systemie konfigurowalnych danych, w szczególności wskazywanie uprawnień poszczególnych użytkowników kont, adresu poczty elektronicznej do powiadomień oraz aktualizacji danych podmiotu niebędącego osobą fizyczną;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "administratorze konta – należy przez to rozumieć użytkownika konta, który posiada uprawnienie do zarządzania kontem na koncie własnym lub koncie innego właściciela konta;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "uprawnionym użytkowniku – należy przez to rozumieć użytkownika konta, który posiada uprawnienie do wykonywania czynności innych niż zarządzanie kontem na koncie własnym lub koncie innego właściciela konta;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "uwierzytelnieniu – należy przez to rozumieć proces elektroniczny, który umożliwia identyfikację elektroniczną użytkownika konta w systemie teleinformatycznym obsługującym postępowanie sądowe;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "osobisty krajowy numer identyfikacyjny – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "identyfikator podatkowy – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer osobistego dokumentu identyfikacyjnego – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "inny identyfikator odczytany z kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli jest zgodny z normą ETSI TS 119 412-1;"
+                }
+              ],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "identyfikatorze osoby fizycznej – należy przez to rozumieć:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "numer w Krajowym Rejestrze Sądowym,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "NIP,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "inny niż polski identyfikator podatku od wartości dodanej – kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "inny niż polski identyfikator krajowego rejestru handlowego − kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "numer autoryzacji dostawcy usług płatniczych zgodnie z dyrektywą Parlamentu Europejskiego i Rady (UE) 2015/2366 z dnia 25 listopada 2015 r. w sprawie usług płatniczych w ramach rynku wewnętrznego, zmieniającą dyrektywy 2002/65/WE, 2009/110/WE, 2013/36/UE i rozporządzenie (UE) nr 1093/2010 oraz uchylającą dyrektywę 2007/64/WE (Dz. Urz. UE L 337 z 23.12.2015, str. 35, z późn. zm. ) − kraj, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "globalny identyfikator podmiotu prawnego według ISO 17442 – oznaczenie kraju według ISO 3166 równe XG, wartość,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "inny identyfikator odczytany z kwalifikowanego certyfikatu pieczęci elektronicznej, jeżeli jest zgodny z normą ETSI TS 119 412-1;"
+                }
+              ],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "identyfikatorze podmiotu niebędącego osobą fizyczną – należy przez to rozumieć jeden z poniższych identyfikatorów:"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "identyfikatorze konta – należy przez to rozumieć niepowtarzalny identyfikator przypisany do konta podczas jego zakładania w systemie teleinformatycznym obsługującym postępowanie sądowe;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "zamknięciu konta – należy przez to rozumieć brak możliwości uwierzytelnienia osoby fizycznej na koncie za pomocą dostępnych sposobów uwierzytelnienia, a w przypadku podmiotu niebędącego osobą fizyczną brak możliwości udostępnienia tego konta uprawnionemu użytkownikowi i administratorowi konta."
+            }
+          ],
+          "text": "Ilekroć w rozporządzeniu jest mowa o:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przez osobisty krajowy numer identyfikacyjny, identyfikator podatkowy, osobisty dokument identyfikacyjny, o których mowa w ust. 1 pkt 9 lit. a–c, rozumie się w szczególności odpowiednio numer PESEL, numer identyfikacji podatkowej (NIP), numer dowodu osobistego albo paszportu albo numer karty pobytu w Rzeczypospolitej Polskiej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a6059cf8893fbfe24f01f9d5ea22348bf3773f116818e168881d1891dcc4aa6e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konto osoby fizycznej zakłada się w systemie teleinformatycznym obsługującym postępowanie sądowe, zwanym dalej „systemem teleinformatycznym”, po określeniu nazwy użytkownika, adresu poczty elektronicznej do powiadomień, hasła oraz złożeniu podpisu zaufanego, kwalifikowanego podpisu elektronicznego, podpisu osobistego albo uwierzytelnieniu przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Identyfikator osoby fizycznej, imię lub imiona i nazwisko są ustalane na podstawie danych odpowiednio z kwalifikowanego podpisu elektronicznego, podpisu osobistego lub podpisu zaufanego albo na podstawie danych identyfikujących osobę fizyczną przekazanych za pomocą środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej i zapisywane na koncie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Z chwilą założenia konta osoba fizyczna, która je założyła, staje się administratorem konta i uprawnionym użytkownikiem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Zmiana hasła lub nazwy użytkownika wymaga potwierdzenia przez użytkownika konta podpisem zaufanym, kwalifikowanym podpisem elektronicznym, podpisem osobistym albo uwierzytelnienia przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Zmiana lub dodanie imienia lub nazwiska lub dodanie identyfikatora osoby fizycznej wymaga ponownego potwierdzenia podpisem zaufanym, kwalifikowanym podpisem elektronicznym, podpisem osobistym albo uwierzytelnienia przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Dodanie lub zmiana identyfikatora osoby fizycznej wymaga potwierdzenia, o którym mowa w ust. 5, umożliwiającego zweryfikowanie zgodności imienia i nazwiska z imieniem i nazwiskiem zapisanym na koncie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Zmiana imienia lub nazwiska wymaga potwierdzenia, o którym mowa w ust. 5, umożliwiającego zweryfikowanie zgodności identyfikatora osoby fizycznej z identyfikatorem zapisanym na koncie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "W przypadku potrzeby dokonania zmiany, o której mowa w ust. 5, i braku możliwości jej potwierdzenia w sposób, o którym mowa w ust. 6 i 7, osoba fizyczna może zwrócić się z wnioskiem do Ministra Sprawiedliwości, który po pozytywnej weryfikacji wniosku dokonuje zmian na koncie osoby fizycznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "1568e9a10604bef89278298d645d821412244b04cc84647f705b96f35574f563",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przez wpisanie nazwy użytkownika i hasła;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przez użycie danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, który zawiera identyfikator zapisany na koncie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej."
+            }
+          ],
+          "text": "Osoba fizyczna może zostać uwierzytelniona w jeden z następujących sposobów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po uwierzytelnieniu osobie fizycznej udostępnia się konta, w odniesieniu do których jest właścicielem konta, administratorem konta i uprawnionym użytkownikiem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8677657b941142bd9ec11186fa0d960cfddfe9a9e8d6a446284cc94092e5204f",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sąd − po złożeniu za pośrednictwem systemu teleinformatycznego w imieniu tego podmiotu pisma procesowego albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Minister Sprawiedliwości − po zgłoszeniu za pośrednictwem systemu teleinformatycznego potrzeby posiadania konta − wraz z jednoczesnym zgłoszeniem administratora lub administratorów konta."
+            }
+          ],
+          "text": "Konto podmiotu niebędącego osobą fizyczną zakłada w systemie teleinformatycznym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do zgłoszenia, o którym mowa w ust. 1 pkt 2, dołącza się dokumenty potwierdzające umocowanie do działania w imieniu podmiotu niebędącego osobą fizyczną, chyba że stwierdzenie umocowania jest możliwe na podstawie wykazu lub innego rejestru, do którego Minister Sprawiedliwości ma dostęp drogą elektroniczną; okoliczność tę należy wskazać w treści zgłoszenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę lub firmę, pod którą podmiot działa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oznaczenie formy prawnej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "siedzibę i adres;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numer w Krajowym Rejestrze Sądowym lub NIP, a w przypadku ich braku − inny identyfikator;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "imię lub imiona i nazwisko administratora konta oraz identyfikator jego konta w systemie teleinformatycznym."
+            }
+          ],
+          "text": "Zgłoszenie podmiotu niebędącego osobą fizyczną zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "negatywnej weryfikacji danych identyfikujących podmiot na podstawie danych we właściwych rejestrach lub ewidencjach;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ustalenia, że istnieje w systemie teleinformatycznym konto tego podmiotu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ustalenia, że nie istnieje konto osoby wskazanej jako administrator konta tego podmiotu."
+            }
+          ],
+          "text": "Konta podmiotu niebędącego osobą fizyczną nie zakłada się w przypadku:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e7555c04d309c015e14f84a759a809523fc60d5c4d640d80addc39f3379f50cc",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dopuszczalne jest wyznaczenie na koncie więcej niż jednego administratora konta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podmiot niebędący osobą fizyczną może wyznaczyć nowego administratora konta lub odwołać dotychczasowego administratora przez zgłoszenie złożone za pośrednictwem systemu teleinformatycznego do Ministra Sprawiedliwości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Osoby działające na koncie jako administratorzy konta i uprawnieni użytkownicy działają w imieniu i na rzecz właściciela konta.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b79a2ff26160b31e1dc77639925c6a0e5e51f0dca07252b75b28fab008710b0d",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konto osoby fizycznej może być przez nią zamknięte za pośrednictwem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Konto podmiotu niebędącego osobą fizyczną jest zamykane na skutek zgłoszenia właściciela konta złożonego za pośrednictwem systemu teleinformatycznego do Ministra Sprawiedliwości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 2, przepis § 5 ust. 2 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6eed120bb67e5d6c15d3505198b1acf00818a66cb6212b34388ae7aef6b48386",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Przepisów § 3–7 nie stosuje się do kont wykorzystywanych w elektronicznym postępowaniu upominawczym oraz postępowaniu wieczystoksięgowym wszczynanym za pośrednictwem systemu teleinformatycznego."
+    },
+    {
+      "content_hash": "6a7f4fbdbdd5386d78e34a33a4129ef0f81712d17d673f47ebfa183fc70a5910",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W elektronicznym postępowaniu upominawczym konto zakłada się w systemie teleinformatycznym na wniosek złożony za pośrednictwem tego systemu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek zawiera imię lub imiona i nazwisko wnioskodawcy, a także jego numer PESEL, jeżeli został nadany, datę i miejsce urodzenia, numer dokumentu tożsamości, adres poczty elektronicznej oraz adres do korespondencji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Po złożeniu wniosku wnioskodawca określa nazwę użytkownika i hasło.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Konto zakłada się i udostępnia użytkownikowi konta po automatycznej weryfikacji imienia lub imion i nazwiska oraz numeru PESEL, jeżeli został nadany, na podstawie rejestru PESEL.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Po założeniu konta i udostępnieniu go użytkownikowi konta użytkownik konta może zmienić hasło za pośrednictwem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Przepisy dotyczące kont wykorzystywanych w elektronicznym postępowaniu upominawczym"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "dcf4adb5dbfab16a4454c35b0a834284e3eb2e499cdb224b3facb1679fa46393",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przez wpisanie nazwy użytkownika i hasła;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Przepisy dotyczące kont wykorzystywanych w elektronicznym postępowaniu upominawczym"
+      ],
+      "text": "Konto udostępnia się użytkownikowi konta po uwierzytelnieniu, które następuje w jeden z następujących sposobów:"
+    },
+    {
+      "content_hash": "42295ce8afc2aa34a434d9db650c97727de431f6c573d6e106916da57b4ea689",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Przepisy dotyczące kont wykorzystywanych w elektronicznym postępowaniu upominawczym"
+      ],
+      "text": "Sąd Rejonowy Lublin-Zachód w Lublinie zamyka konto na wniosek użytkownika konta złożony w formie pisemnej do tego sądu."
+    },
+    {
+      "content_hash": "afad63f3fcec94c1cad2580ba48e69dde5f0974188ff0a775654f9ffa8fa5f6f",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W postępowaniu wieczystoksięgowym wszczynanym za pośrednictwem systemu teleinformatycznego konto dla notariusza, zastępcy notarialnego, emerytowanego notariusza, komornika, asesora komorniczego, naczelnika urzędu skarbowego lub zastępcy naczelnika urzędu skarbowego, przewodniczącego Komisji do spraw reprywatyzacji nieruchomości warszawskich, wydanych z naruszeniem prawa, zwanej dalej „Komisją”, lub jej członka zakłada się w systemie teleinformatycznym na ich wniosek złożony do Ministra Sprawiedliwości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek zawiera imię lub imiona i nazwisko wnioskodawcy, a także jego numer PESEL oraz adres poczty elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wniosek składany przez notariusza, zastępcę notarialnego lub emerytowanego notariusza zawiera także dane kancelarii notarialnej, którą reprezentują, obejmujące jej NIP, nazwę, adres oraz adres poczty elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wniosek składany przez zastępcę notarialnego lub emerytowanego notariusza zawiera także jego oświadczenie o wyznaczeniu go, na podstawie art. 21 § 1 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2020 r. poz. 1192 i 2320 oraz z 2021 r. poz. 1177), do zastępowania notariusza albo − w przypadku zastępcy notarialnego − o upoważnieniu go, na podstawie art. 76a § 2 tej ustawy, do wykonywania czynności notarialnych obejmujących sporządzanie aktów notarialnych, ze wskazaniem czasu, na jaki to wyznaczenie albo upoważnienie następuje.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Wniosek składany przez komornika albo asesora komorniczego zawiera także dane kancelarii komorniczej, którą reprezentuje, obejmujące unikatowy identyfikator kancelarii komorniczej (GUID), jej NIP, nazwę, adres oraz adres poczty elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Wniosek składany przez komornika albo asesora komorniczego w związku z zastępowaniem komornika na podstawie art. 43 ust. 1 ustawy z dnia 22 marca 2018 r. o komornikach sądowych (Dz. U. z 2021 r. poz. 850 i 1090) zawiera także oświadczenie komornika albo asesora komorniczego o wyznaczeniu go, na podstawie art. 43 ust. 1 ustawy z dnia 22 marca 2018 r. o komornikach sądowych, na zastępcę komornika, ze wskazaniem czasu, na jaki to wyznaczenie następuje. Do wniosku dołącza się kopię zarządzenia prezesa właściwego sądu rejonowego o wyznaczeniu zastępcy komornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Wniosek składany przez komornika w związku z zastępowaniem innego komornika na podstawie art. 45 ust. 1 ustawy z dnia 22 marca 2018 r. o komornikach sądowych zawiera także oświadczenie komornika o wyznaczeniu go, na podstawie art. 45 ust. 1 ustawy z dnia 22 marca 2018 r. o komornikach sądowych, na zastępcę innego komornika, ze wskazaniem czasu, na jaki to wyznaczenie następuje. Do wniosku dołącza się kopię zarządzenia prezesa właściwego sądu apelacyjnego albo Ministra Sprawiedliwości o wyznaczeniu zastępcy komornika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Wniosek składany przez naczelnika urzędu skarbowego lub zastępcę naczelnika urzędu skarbowego zawiera także dane właściwego urzędu skarbowego, obejmujące jego NIP, nazwę, adres siedziby oraz adres poczty elektronicznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przepisy dotyczące kont wykorzystywanych w postępowaniu wieczystoksięgowym"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5562645bc08723133de074d0da398be80cdc73d917b602da33dcd54c61eaa92d",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przepisy dotyczące kont wykorzystywanych w postępowaniu wieczystoksięgowym"
+      ],
+      "text": "Wniosek niespełniający wymagań, o których mowa w § 12, Minister Sprawiedliwości pozostawia bez rozpatrzenia, o czym zawiadamia się wnioskodawcę. Zawiadomienie z podaniem przyczyny nierozpatrzenia doręcza się na adres wskazany we wniosku, chyba że nie został wskazany."
+    },
+    {
+      "content_hash": "93aeb50844768774d97ab22650d3e904e2abf9cce1254326a88d6c02df388ce1",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Konto, o którym mowa w § 12 ust. 1, zakłada się i udostępnia użytkownikowi konta po automatycznej weryfikacji danych notariusza, zastępcy notarialnego, komornika, asesora komorniczego, naczelnika urzędu skarbowego lub zastępcy naczelnika urzędu skarbowego zgodnie z ich listą prowadzoną na podstawie – odpowiednio – art. 41a § 1 ustawy z dnia 14 lutego 1991 r. − Prawo o notariacie, art. 216 ustawy z dnia 22 marca 2018 r. o komornikach sądowych lub art. 15 ust. 1 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2021 r. poz. 422, z późn. zm. ).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po założeniu konta notariusz, zastępca notarialny, emerytowany notariusz, komornik, asesor komorniczy, naczelnik urzędu skarbowego lub zastępca naczelnika urzędu skarbowego, przewodniczący Komisji lub jej członek otrzymują certyfikat dostępowy umożliwiający uwierzytelnienie w systemie teleinformatycznym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przepisy dotyczące kont wykorzystywanych w postępowaniu wieczystoksięgowym"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3269255dde7a972be85d7a6e41efefbc54a5ac89926315dc0384a12e1cef986c",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przepisy dotyczące kont wykorzystywanych w postępowaniu wieczystoksięgowym"
+      ],
+      "text": "W postępowaniu wieczystoksięgowym wszczynanym za pośrednictwem systemu teleinformatycznego konto zakłada się, jeżeli nie założono w systemie teleinformatycznym konta umożliwiającego składanie wniosków o wyszukanie ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych w trybie art. 36 ust. 8 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2019 r. poz. 2204 oraz z 2021 r. poz. 1177 i 1978)."
+    },
+    {
+      "content_hash": "1b9f471caa10ce1f2d0c497e6aaa46c6e2c1fc062df0ccbf9c88433a72a20bc1",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Przepisy dotyczące kont wykorzystywanych w postępowaniu wieczystoksięgowym"
+      ],
+      "text": "W postępowaniu wieczystoksięgowym wszczynanym za pośrednictwem systemu teleinformatycznego, w przypadku gdy uczestnik postępowania zażądał w akcie notarialnym zawiadomienia go o wpisie za pośrednictwem systemu teleinformatycznego, konto zakłada się na wniosek osoby fizycznej, automatycznie po jej uwierzytelnieniu przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, złożony za pośrednictwem systemu teleinformatycznego."
+    },
+    {
+      "content_hash": "8b0c95736da7b8040f4b3ee7672b8983162eb5fec440e040322f05789d927f0a",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W postępowaniu wieczystoksięgowym wszczynanym za pośrednictwem systemu teleinformatycznego uwierzytelnienie notariusza, zastępcy notarialnego, emerytowanego notariusza, komornika, asesora komorniczego, naczelnika urzędu skarbowego lub zastępcy naczelnika urzędu skarbowego, przewodniczącego Komisji lub jej członka następuje przez certyfikat dostępowy, o którym mowa w § 14 ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W postępowaniu wieczystoksięgowym wszczynanym za pośrednictwem systemu teleinformatycznego uwierzytelnienie użytkownika konta, któremu założono konto w celu doręczenia uczestnikowi postępowania zawiadomienia o wpisie, następuje przez użycie środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przepisy dotyczące kont wykorzystywanych w postępowaniu wieczystoksięgowym"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e155e460673196b49a5729eb4e6ff9b255ca83d14e7d93a95b4b22c3e3b3e4b9",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zamknięcie konta, o którym mowa w § 12 ust. 1, następuje przez unieważnienie certyfikatu dostępowego, o którym mowa w § 14 ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Konto, o którym mowa w § 16, jest zamykane przez administratora systemu teleinformatycznego obsługującego postępowanie sądowe na wniosek złożony w formie pisemnej do Ministra Sprawiedliwości.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przepisy dotyczące kont wykorzystywanych w postępowaniu wieczystoksięgowym"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c86400782682a43771a96c23c4c033d5436aeb46f1c3b530eca234b254d97e3f",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 grudnia 2021 r., z wyjątkiem § 10 pkt 2, który wchodzi w życie 1 stycznia 2022 r. Minister Sprawiedliwości: Z. Ziobro"
+    }
+  ],
+  "content_hash": "ddf862ce5b1667573834084c5dba15226582ef3ca95a61adc039a3c9e4422195",
   "eli": "DU/2021/2204",
   "metadata": {
     "act_type": "Rozporządzenie",

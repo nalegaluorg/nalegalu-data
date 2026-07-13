@@ -1,7 +1,558 @@
 {
   "address": "WDU20240000828",
-  "articles": [],
-  "content_hash": "9ba22e0c0470c6dde8a7a0bb9c63cd0d14bb4d5922df38631f57879b9eabef45",
+  "articles": [
+    {
+      "content_hash": "4321c578e23c528a1777c67a464e75700f8515e8bb9c12b191bf9c52fb9cb4a6",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "warunki i sposób przygotowania i wykorzystania systemów łączności na potrzeby obronne państwa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "właściwość organów w sprawach, o których mowa w pkt 1."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "808f2b588ee9f6768b3665e0d059833b333c4d50d5a6882170ace74a77544bc7",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dedykowanych sieciach telekomunikacyjnych – należy przez to rozumieć sieci i usługi telekomunikacyjne wydzielone lub wydzierżawione z infrastruktury telekomunikacyjnej przedsiębiorców telekomunikacyjnych lub sieci wybudowane wyłącznie na potrzeby organów realizujących zadania na potrzeby obronne państwa, a także infrastrukturę telekomunikacyjną przedsiębiorców świadczących usługi drogą elektroniczną przeznaczoną do zapewnienia realizacji zadań na rzecz obronności, bezpieczeństwa państwa oraz bezpieczeństwa i porządku publicznego – w zakresie telekomunikacji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "świadczenia usług telekomunikacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "dostarczania sieci telekomunikacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "świadczenia usług pocztowych – z uwzględnieniem pierwszeństwa dla organów realizujących zadania na potrzeby obronne państwa;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "preferencyjnej obsłudze – należy przez to rozumieć przedsięwzięcia organizacyjno-techniczne zapewniające utrzymanie ciągłości, a w przypadku jej utraty odtwarzanie:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "systemie łączności – należy przez to rozumieć telekomunikację, teleinformatykę oraz pocztę przygotowane i wykorzystane w celu realizowania wymiany informacji między elementami systemu obronnego państwa;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ustawie – należy przez to rozumieć ustawę z dnia 11 marca 2022 r. o obronie Ojczyzny;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wojskach sojuszniczych i koalicyjnych – należy przez to rozumieć jednostki sił zbrojnych państw sojuszniczych i koalicyjnych przebywające czasowo na terytorium Rzeczypospolitej Polskiej na podstawie umów, których Rzeczpospolita Polska jest stroną."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "ba061034d42cff3f6e002424a35360c74e59c09c51502858bd2213d500bf6393",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapewnienie interoperacyjności – co oznacza zdolność do wymiany informacji z użytkownikami innych systemów, w tym systemów łączności państw sojuszniczych i koalicyjnych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewnienie skalowalności – co oznacza zdolność do rekonfiguracji, a także możliwość systemu do dostosowania się do zmian jego wielkości, z zapewnieniem odpowiedniej jakości usług i zaspokajanie zmieniających się potrzeb wymiany informacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewnienie żywotności – co oznacza ciągłość działania systemu jako zdolność do odtworzenia określonych funkcji w czasie wystąpienia niepożądanych zmian lub zakłóceń;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zapewnienie orientacji na usługi – co oznacza architekturę systemu zorientowaną na usługi zapewniające obsługę użytkowników oraz efektywne użycie posiadanych zasobów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zapewnienie bezpieczeństwa – co oznacza zdolność do zapewnienia bezpieczeństwa teleinformatycznego oraz cyberbezpieczeństwa osiągane przez zrównoważoną kombinację odpowiedniego projektowania systemu, jego ciągłej oceny oraz wprowadzania środków niwelujących wykryte podatności."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Przygotowanie i wykorzystanie systemu łączności na potrzeby obronne państwa obejmują spełnienie następujących warunków:"
+    },
+    {
+      "content_hash": "a942e970b16109dfa750f7615bd7c3601c879546e643a253dc5d83f13a3e5b2b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapewnienia funkcjonowania państwa w warunkach zagrożenia jego bezpieczeństwa i w czasie wojny;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "systemu kierowania bezpieczeństwem narodowym, o którym mowa w art. 27 ust. 1 pkt 3 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "współdziałania i wymiany informacji, w tym z Siłami Zbrojnymi Rzeczypospolitej Polskiej oraz siłami zbrojnymi państw sojuszniczych i koalicyjnych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "realizacji przedsięwzięć gospodarczo-obronnych oraz zadań wykonywanych na rzecz Sił Zbrojnych Rzeczypospolitej Polskiej oraz wojsk sojuszniczych i koalicyjnych, o których mowa w art. 27 ust. 1 pkt 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "uruchamiania przedsięwzięć i procedur systemu zarządzania kryzysowego, o którym mowa w art. 7 ust. 4 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2023 r. poz. 122);"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "utrzymania i podwyższania gotowości obronnej państwa, w tym utrzymania systemu stałych dyżurów na czas zewnętrznego zagrożenia bezpieczeństwa państwa i wojny, o których mowa w art. 27 ust. 1 pkt 7 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "ostrzegania i alarmowania o uderzeniach z powietrza."
+            }
+          ],
+          "text": "Przygotowanie systemów łączności na potrzeby obronne państwa realizuje się przez planowanie, organizowanie i realizację przedsięwzięć związanych z uruchomieniem systemów łączności na potrzeby:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wykorzystanie systemów łączności na potrzeby obronne państwa realizuje się przez użytkowanie i rozwój uruchomionych systemów łączności na potrzeby określone w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Systemy łączności na potrzeby obronne państwa wykorzystuje się również w stanie stałej gotowości obronnej państwa w razie wystąpienia zagrożeń terrorystycznych, zagrożeń cyberbezpieczeństwa lub innych szczególnych zdarzeń oraz podczas ćwiczeń i treningów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c5b2de408c925d9cead2cd5fa4d14612b904370fe07e3aef1c532dc161de53b3",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określaniu potrzeb i wymagań w zakresie organizacji systemów łączności na potrzeby obronne państwa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyznaczeniu osób odpowiedzialnych za planowanie, organizowanie i realizację przedsięwzięć związanych z uruchomieniem systemów łączności na potrzeby obronne państwa;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ujęciu zasad i sposobu użycia systemów łączności na potrzeby obronne państwa w planach operacyjnych, w rozumieniu art. 2 pkt 21 ustawy oraz innych dokumentach planistycznych opracowywanych na czas zagrożenia bezpieczeństwa państwa i wojny;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wdrażaniu zaplanowanych systemów łączności na potrzeby obronne państwa, w tym realizację dedykowanych projektów obejmujących w szczególności prowadzenie inwestycji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "nadzorowaniu i monitorowaniu przedsięwzięć związanych z przygotowaniem systemów łączności na potrzeby obronne."
+            }
+          ],
+          "text": "Przygotowanie systemów łączności na potrzeby obronne państwa polega na:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dążenie do integracji systemów łączności na potrzeby obronne państwa;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ustalenie zakresów częstotliwości radiowych, będących w zainteresowaniu użytkowników rządowych, przeznaczonych w Krajowej Tablicy Przeznaczeń Częstotliwości, o której mowa w art. 111 ust. 1 ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne (Dz. U. z 2024 r. poz. 34 i 731), zwanej dalej „Krajową Tablicą Przeznaczeń Częstotliwości”, do użytkowania rządowego i cywilno-rządowego."
+            }
+          ],
+          "text": "Przygotowanie systemów łączności na potrzeby obronne państwa w zakresie telekomunikacji realizuje się przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przygotowanie systemów łączności na potrzeby obronne państwa w zakresie poczty realizuje się przez określanie potrzeb obejmujących współdziałanie operatora wyznaczonego z wojskową pocztą polową, z działającą w jednostkach organizacyjnych Policji pocztą specjalną podlegającą ministrowi właściwemu do spraw wewnętrznych oraz z pocztą dyplomatyczną podległą ministrowi właściwemu do spraw zagranicznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "efbb7f94ab774ab219dc042a94844b4a28c9416dc0cea09726ef462cf1879579",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ogólnokrajowych oraz podległych ministrom kierującym działami administracji rządowej sieci i systemów telekomunikacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dedykowanych sieci telekomunikacyjnych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "innych niż określone w pkt 1 i 2 sieci telekomunikacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "systemów teleinformatycznych;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "użytkowanych na potrzeby zarządzania państwem oraz kierowania bezpieczeństwem narodowym:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "infrastruktury operatora wyznaczonego oraz pozostałych operatorów pocztowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wojskowej poczty polowej, działającej w jednostkach organizacyjnych Policji poczty specjalnej podlegającej ministrowi właściwemu do spraw wewnętrznych oraz poczty dyplomatycznej podległej ministrowi właściwemu do spraw zagranicznych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Systemy łączności na potrzeby obronne państwa przygotowuje się z wykorzystaniem:"
+    },
+    {
+      "content_hash": "cd701f5746799cc6d3de389964db2465ac484241792bc733f6bb2fe722ed8f5b",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rządowego – po uzgodnieniu z Ministrem Obrony Narodowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "cywilno-rządowego – po przyznaniu uprawnienia przez Prezesa Urzędu Komunikacji Elektronicznej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Do organizacji systemów łączności na potrzeby obronne państwa wykorzystuje się częstotliwości radiowe przeznaczone w Krajowej Tablicy Przeznaczeń Częstotliwości do użytkowania:"
+    },
+    {
+      "content_hash": "ba6a69455af99142b087db9d267353e27fbf2937b4c7edf16465602b8889825a",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przygotowania systemów łączności na potrzeby obronne państwa dokonuje się w stałej gotowości obronnej państwa, przy uwzględnieniu konieczności ich rozwinięcia, rozbudowy i rekonfiguracji w czasie prowadzenia ćwiczeń i treningów, podwyższenia gotowości obronnej państwa i w czasie wojny."
+    },
+    {
+      "content_hash": "e8927508a7a896a07d0b766c6f6c5a467b2555995a9c339119a230ad468cb795",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Prezes Urzędu Komunikacji Elektronicznej realizuje przedsięwzięcie, o którym mowa w § 5 ust. 2 pkt 1, w zakresie telekomunikacji w szczególności przez przygotowanie rekomendacji w zakresie współpracy przedsiębiorców telekomunikacyjnych z podmiotami i służbami wykonującymi zadania na rzecz obronności, bezpieczeństwa państwa lub bezpieczeństwa i porządku publicznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "minister właściwy do spraw informatyzacji koordynuje przygotowanie i wykorzystanie systemów łączności na potrzeby obronne państwa w zakresie telekomunikacji;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "koordynuje przygotowanie i wykorzystanie systemów łączności na potrzeby obronne państwa w zakresie poczty,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "określa, współdziałając z ministrem właściwym do spraw informatyzacji oraz Prezesem Urzędu Komunikacji Elektronicznej, wymagania eksploatacyjne w zakresie poczty dla urządzeń łączności wykorzystywanych w systemach łączności na potrzeby obronne państwa oraz nadzoruje ich wdrażanie w uzgodnieniu z Prezesem Urzędu Komunikacji Elektronicznej;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "minister właściwy do spraw łączności realizuje przedsięwzięcia, o których mowa w § 5 ust. 3, a także:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wskazuje potrzeby Sił Zbrojnych Rzeczypospolitej Polskiej w zakresie telekomunikacji, teleinformatyki i poczty,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "realizuje przedsięwzięcia, o których mowa w § 5 ust. 2 pkt 2;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "Minister Obrony Narodowej:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "minister właściwy do spraw wewnętrznych opracowuje, w uzgodnieniu z ministrem właściwym do spraw informatyzacji, ministrem właściwym do spraw łączności, Ministrem Obrony Narodowej oraz Szefem Agencji Bezpieczeństwa Wewnętrznego, wykaz organów administracji rządowej uprawnionych do preferencyjnej obsługi i przekazuje go, za pośrednictwem Prezesa Urzędu Komunikacji Elektronicznej, przedsiębiorcom telekomunikacyjnym oraz operatorowi wyznaczonemu i pozostałym operatorom pocztowym;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "określa potrzeby w zakresie łączności jednostek organizacyjnych podległych i nadzorowanych, przedsiębiorców, dla których jest organem założycielskim, oraz przedsiębiorców niebędących jednostkami organizacyjnymi podległymi lub nadzorowanymi przez ministrów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "planuje, realizuje i organizuje przedsięwzięcia związane z przygotowaniem systemów łączności na potrzeby obronne państwa z podmiotami, o których mowa w lit. a,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "opracowuje, w uzgodnieniu z ministrem właściwym do spraw wewnętrznych, wykaz podmiotów, o których mowa w lit. a, uprawnionych do preferencyjnej obsługi i przekazuje go, za pośrednictwem Prezesa Urzędu Komunikacji Elektronicznej, przedsiębiorcom telekomunikacyjnym oraz operatorowi wyznaczonemu i pozostałym operatorom pocztowym."
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wojewoda:"
+            }
+          ],
+          "text": "W ramach przygotowania i wykorzystania systemów łączności na potrzeby obronne państwa organy, według swojej właściwości, zaspokajają potrzeby dotyczące funkcjonowania systemów łączności na potrzeby obronne państwa w szczególności na stanowiskach kierowania, realizując przedsięwzięcia, o których mowa w § 5 ust. 1, a ponadto:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przedsięwzięcia, o których mowa w ust. 1 pkt 1–3 oraz § 5 ust. 1 pkt 1–4, ust. 2 pkt 1 i ust. 3, są realizowane w uzgodnieniu z Ministrem Obrony Narodowej i ministrem właściwym do spraw wewnętrznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "670893ad0ff3ba9c01c5cff5a0a6970fc2626c07f8b9612a52bb3cc6b1eb7ff5",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia."
+    }
+  ],
+  "content_hash": "3927ecd0eada5b6e151db58d3b0567f07dc1843205f5cdfb0eba212fa9f77dba",
   "eli": "DU/2024/828",
   "metadata": {
     "act_type": "Rozporządzenie",

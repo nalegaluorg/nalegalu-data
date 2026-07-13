@@ -1,7 +1,2425 @@
 {
   "address": "WDU20220001670",
-  "articles": [],
-  "content_hash": "cc067a4219a982ff35d4dd1386521cfa5676112b6ae74b0e97c0dbb8050fc07b",
+  "articles": [
+    {
+      "content_hash": "ffdcbc72506bda7cf10c81efe3bdd38ae5ae66c1a06c531afb82f38ac574fd63",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wykonywania geodezyjnych pomiarów sytuacyjnych i wysokościowych,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opracowywania i przekazywania wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych do państwowego zasobu geodezyjnego i kartograficznego, zwanego dalej „zasobem” – na potrzeby: ewidencji gruntów i budynków, geodezyjnej ewidencji sieci uzbrojenia terenu, podziałów nieruchomości, typowych postępowań sądowych i administracyjnych, zagospodarowania przestrzennego, budownictwa, w tym geodezyjnej obsługi inwestycji budowlanych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa standardy techniczne:"
+    },
+    {
+      "content_hash": "65930e235979b266106a69ca1393e819ba76d5e3de96484b1fdb9a552cafd6cb",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "geodeta uprawniony – osobę posiadającą uprawnienia zawodowe w dziedzinie geodezji i kartografii, o których mowa w art. 43 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, zwanej dalej „ustawą”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykonawca – wykonawcę prac geodezyjnych, o którym mowa w art. 11 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kierownik prac geodezyjnych – geodetę uprawnionego, ustanowionego przez wykonawcę zgłoszonych prac geodezyjnych do kierowania tymi pracami na podstawie art. 11 ust. 2 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "geodezyjny pomiar sytuacyjny – zespół czynności technicznych polegających w szczególności na określeniu położenia szczegółów terenowych w państwowym układzie współrzędnych prostokątnych płaskich oraz pozyskaniu ich podstawowych atrybutów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "geodezyjny pomiar wysokościowy – zespół czynności technicznych polegających na określeniu wysokości charakterystycznych punktów szczegółów terenowych w państwowym układzie wysokościowym;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "tyczenie – zespół czynności polegających na wyznaczeniu i oznaczeniu położenia w terenie elementów niezbędnych do realizacji projektu obiektu budowlanego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "1f2f406012176945e671804009c9ba71295b0e751205bfc0c9f9c4d86b5aec72",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Geodezyjne pomiary sytuacyjne i wysokościowe wykonuje się z wykorzystaniem metod, technik i technologii zapewniających uzyskanie dokładności położenia punktów szczegółów terenowych i spełnienie warunków wykonywania pomiarów, określonych w § 16 oraz § 20, z uwzględnieniem zasad określonych w § 18.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wybór stosowanych metod, technik i technologii, spełnienie warunków wykonywania pomiarów oraz zapewnienie wymaganej dokładności spoczywa na kierowniku prac geodezyjnych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bef3dd18507a39f816a337e70703bbc5ea4d9e4fa3503c530566cb5176976b8e",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wyniki pomiarów długości oraz współrzędne prostokątne płaskie przy wykonywaniu geodezyjnych pomiarów sytuacyjnych wyraża się w metrach z precyzją zapisu do 0,01 m, a dla pomiarów wymagających wyższej dokładności – w metrach z precyzją zapisu do 0,001 m.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wyniki geodezyjnego pomiaru wysokościowego i wartość wysokości wyraża się w metrach z precyzją zapisu do 0,1 m, 0,01 m albo 0,001 m – w zależności od dokładności wykonywanego pomiaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wyniki pomiaru kierunków i kątów przy wykonywaniu geodezyjnych pomiarów sytuacyjnych i wysokościowych wyraża się w gradach, z precyzją zapisu do 0,0001 .",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "376934467a89ffde4c1672f010deabaa453eb3ae55d604510ce5d1ddbf77f2ca",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Geodezyjne pomiary sytuacyjne i wysokościowe wykonuje się w nawiązaniu do punktów poziomej i wysokościowej osnowy geodezyjnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy gęstość punktów osnów geodezyjnych jest niewystarczająca do wykonania geodezyjnych pomiarów sytuacyjnych i wysokościowych, pomiary można wykonać w oparciu o osnowę pomiarową nawiązaną do osnowy geodezyjnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2a",
+          "label": "2a.",
+          "points": [],
+          "text": "Nie stanowią osnowy pomiarowej punkty pomierzone techniką GNSS, które są wykorzystywane wyłącznie do pomiaru punktu szczegółu terenowego niedostępnego do pomiaru bezpośredniego tą techniką.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przy wykonywaniu geodezyjnych pomiarów sytuacyjnych i wysokościowych związanych z obsługą inwestycji budowlanych może być stosowana osnowa realizacyjna dostosowana, pod względem konstrukcji geometrycznej oraz dokładności położenia jej punktów, do charakteru inwestycji oraz wymagań określonych w dokumentacji budowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Osnowa realizacyjna na obiektach budowlanych wymagających w trakcie użytkowania okresowego badania przemieszczeń obiektu i podłoża oraz odkształceń obiektu powinna być zaprojektowana w sposób umożliwiający wykonanie pomiaru pierwotnego oraz pomiarów następnych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "6a6d52e3f332baa164061743f2cbe586792beee2605f3c1961652ba0d5d8c5d7",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "znaki i punkty graniczne,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "znaki geodezyjne,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "naziemne obiekty budowlane i urządzenia budowlane, w tym elementy naziemne sieci uzbrojenia terenu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "I grupa – szczegóły terenowe jednoznacznie identyfikowalne w terenie, zachowujące długookresową niezmienność kształtu i położenia, w szczególności:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "budowle i urządzenia ziemne w postaci nasypów, wykopów, grobli, zapór ziemnych, wałów przeciwpowodziowych, rowów, kanałów oraz sztuczne zbiorniki wodne,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "podziemne obiekty budowlane i urządzenia budowlane, w tym elementy podziemne sieci uzbrojenia terenu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "elementy zagospodarowania terenu, w szczególności: parki, zieleńce, trawniki, place zabaw i wypoczynku, skwery, pojedyncze drzewa oraz boiska sportowe;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "II grupa – szczegóły terenowe o mniej wyraźnych konturach lub obiekty podziemne, w szczególności:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "kontury użytków gruntowych oraz odkrywki glebowe dla potrzeb gleboznawczej klasyfikacji gruntów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "cieki i zbiorniki wodne o naturalnych liniach brzegowych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "oddziały leśne na obszarach lasów i parków narodowych."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "III grupa – szczegóły terenowe, których jednoznaczna identyfikacja w terenie jest utrudniona i zależna od oceny osoby wykonującej pomiar, w szczególności:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ze względu na wymaganą dokładność określenia położenia punktów szczegółów terenowych w państwowym układzie współrzędnych prostokątnych płaskich wyróżnia się następujące grupy szczegółów terenowych:"
+    },
+    {
+      "content_hash": "4069dd13cd5c6f0ec0aafd57f9a31e0e0cc9ec1cbf9cf7830613ae3fea8538f2",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Przy wykonywaniu prac geodezyjnych wykorzystuje się materiały zasobu, jeżeli wyniki analizy tych materiałów, przeprowadzone przez kierownika prac geodezyjnych pod względem dokładności, aktualności i kompletności, wskazują na ich przydatność do osiągnięcia celu pracy geodezyjnej i dokładności określonych w § 16 oraz § 20, z uwzględnieniem zasad określonych w § 18."
+    },
+    {
+      "content_hash": "bf6ef581da6c68357aeed95b40358086f39707396f91d8e42fe0c9f0cb0c6e10",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podczas wykonywania geodezyjnych pomiarów sytuacyjnych i wysokościowych, których celem jest sporządzenie mapy do celów projektowych, należy porównać treść mapy zasadniczej udostępnionej z zasobu lub mapy, o której mowa w art. 4 ust. 2 ustawy, ze stanem faktycznym w terenie, a wyniki przedstawić na mapie porównania z terenem ze wskazaniem na niej kolorem czerwonym elementów do usunięcia oraz elementów do pomiaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepis ust. 1 stosuje się odpowiednio przy realizacji innych celów niż sporządzenie mapy do celów projektowych, jeżeli kierownik prac geodezyjnych uzna to za konieczne.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3e02d67f1e72bce5beda79ba9024b796ac2f21d7da8e8d7a3bbbf7b47f570e91",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do wykonywania geodezyjnych pomiarów sytuacyjnych i wysokościowych z wykorzystaniem technik satelitarnych GNSS wykorzystuje się system stacji referencyjnych ASG-EUPOS.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dopuszcza się wykorzystanie innych systemów stacji referencyjnych, jeżeli dane określające położenie tych stacji włączone zostały do zasobu, a serwisy tych systemów zapewniają osiągnięcie dokładności określenia położenia szczegółów terenowych, o której mowa w § 16.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przynajmniej raz dziennie, przed rozpoczęciem pomiarów z wykorzystaniem kinematycznych technik satelitarnych GNSS, należy sprawdzić poprawność działania sprzętu i otrzymywanych danych korekcyjnych w oparciu o pomiar kontrolny na punkcie o znanych współrzędnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do pomiaru kontrolnego można wykorzystać punkt osnowy geodezyjnej, punkt osnowy pomiarowej lub jednoznacznie zidentyfikowany punkt szczegółu terenowego I grupy w odległości nie większej niż 7 km od punktów będących przedmiotem pomiaru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Wyniki pomiaru kontrolnego muszą spełniać warunki: dx ≤ 0,12 m i dy ≤ 0,12 m oraz dh ≤ 0,09 m, jeżeli punkt kontrolny posiada określoną wysokość.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku wystąpienia odchyłek przekraczających wartości określone w ust. 5, w celu sprawdzenia spójności państwowego systemu odniesień przestrzennych realizowanego przez sieć stacji referencyjnych z układem współrzędnych realizowanym przez punkty osnowy geodezyjnej, wykonuje się pomiar kontrolny na co najmniej dwóch punktach osnowy geodezyjnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Jeżeli wyniki pomiaru kontrolnego, na co najmniej dwóch punktach osnowy geodezyjnej, wykazują systematyczne odchyłki pomiędzy współrzędnymi, wykonuje się odpowiednią transformację współrzędnych pomierzonych punktów do układu realizowanego przez osnowę geodezyjną, a informację o wykonanej transformacji umieszcza się w sprawozdaniu technicznym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "4a3e21aab8ab3adeaba3e1036fba3fab2b9293706f6b0a221ac5ac74577a83b1",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "O geometrycznej konstrukcji osnowy pomiarowej i wyborze metody jej pomiaru decyduje kierownik prac geodezyjnych, biorąc pod uwagę wymagane parametry dokładnościowe punktów tej osnowy oraz cel i zakres wykonywanych pomiarów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Średni błąd położenia punktów pomiarowej osnowy poziomej nie może być większy niż 0,10 m względem punktów poziomej osnowy geodezyjnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Średni błąd wysokości punktów pomiarowej osnowy wysokościowej nie może być większy niż 0,05 m względem punktów wysokościowej osnowy geodezyjnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Średni błąd wysokości punktów pomiarowej osnowy wysokościowej wykorzystywanej do określenia wysokości szczegółów terenowych, o których mowa w § 19 ust. 3 pkt 1 i 2, nie może być większy niż 0,02 m.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Osnowy pomiarowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e5a8dfdd0926d88d54201fba41223e074d603e89b8ac8f5a2c6aa93c81cc9d92",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Osnowy pomiarowe"
+      ],
+      "text": "Wyznaczanie współrzędnych pomiarowej osnowy poziomej może być realizowane z wykorzystaniem technik GNSS lub pomiarów kątowo-liniowych."
+    },
+    {
+      "content_hash": "85cfd6b94a47b717a054271bade8045cbedf71e45bbb714b3c005895817027e1",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przy wykorzystaniu techniki statycznej GNSS dane obserwacyjne wyrównuje się metodą najmniejszych kwadratów w układzie sieci jednorzędowej w dowiązaniu do osnowy geodezyjnej przy założeniu bezbłędności punktów nawiązania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przy wykorzystaniu techniki kinematycznej GNSS wyznaczenie współrzędnych punktu osnowy pomiarowej odbywa się przez co najmniej dwa niezależne pomiary oraz obliczenie z nich średniej arytmetycznej, przy czym różnice współrzędnych obliczone na podstawie tych pomiarów nie mogą przekraczać 0,05 m;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wielopunktowe nawiązanie do punktów poziomej osnowy geodezyjnej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wyrównanie danych obserwacyjnych metodą najmniejszych kwadratów w układzie sieci jednorzędowej przy założeniu bezbłędności punktów nawiązania."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przy zakładaniu poziomych osnów pomiarowych z wykorzystaniem pomiarów kątowo-liniowych należy zapewnić:"
+            }
+          ],
+          "text": "Przy wyznaczaniu współrzędnych punktów pomiarowej osnowy poziomej technikami, o których mowa w § 11, stosuje się następujące zasady:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Miarą dokładności pomiarowej osnowy poziomej są błędy średnie położenia jej punktów po wyrównaniu, a w przypadku zakładania osnowy pomiarowej technikami kinematycznymi GNSS – dokładność wykorzystanego serwisu pozycjonowania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Osnowy pomiarowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5b4ab2aeeea1f343eacd8295d9a296ddb981cdad50476f8a7d2667dc65c54bd4",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "metodą niwelacji geometrycznej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "metodą niwelacji trygonometrycznej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "metodą niwelacji satelitarnej z wykorzystaniem techniki statycznej GNSS;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "techniką statyczną GNSS z wykorzystaniem obliczeń postprocessingu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "techniką kinematyczną GNSS."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Osnowy pomiarowe"
+      ],
+      "text": "Pomiarową osnowę wysokościową realizuje się:"
+    },
+    {
+      "content_hash": "cb86df85993f091a3000e697702e0408205b9b5228510a3fb4f07419b7e81436",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dane obserwacyjne pozyskane przy wykonywaniu pomiarów metodami, o których mowa w § 13 pkt 1–3, wyrównuje się metodą najmniejszych kwadratów w układzie sieci jednorzędowej w dowiązaniu do co najmniej dwóch punktów wysokościowej osnowy geodezyjnej przy założeniu bezbłędności punktów nawiązania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podczas zakładania pomiarowej osnowy wysokościowej z wykorzystaniem technik GNSS w przypadku braku możliwości wykonania pomiaru bezpośrednio na punkcie dopuszcza się przeniesienie wysokości na reper roboczy za pomocą metod, o których mowa w § 13 pkt 1 lub 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podczas zakładania pomiarowej osnowy wysokościowej z wykorzystaniem techniki kinematycznej GNSS wyznaczenie wysokości punktu osnowy pomiarowej odbywa się przez co najmniej dwa niezależne pomiary oraz obliczenie z nich średniej arytmetycznej, przy czym różnice uzyskanych wysokości na podstawie tych pomiarów nie mogą przekraczać 0,05 m.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wyznaczenie wysokości z wykorzystaniem technik, o których mowa w § 13 pkt 4 i 5, realizowane jest przez wpasowanie matematyczne w oparciu o punkty łączne lub za pomocą przeliczenia wysokości elipsoidalnej do wysokości w państwowym układzie wysokościowym z uwzględnieniem obowiązującego modelu quasigeoidy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Miarą dokładności pomiarowej osnowy wysokościowej są błędy średnie wysokości jej punktów po wyrównaniu, a w przypadku zakładania osnowy pomiarowej technikami kinematycznymi GNSS – dokładność wykorzystanego serwisu pozycjonowania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Osnowy pomiarowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5ef8cfa96963777f1d4a8acf236ae7803b495a88ee710cdd4bcb6c48f1e27001",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Geodezyjne pomiary sytuacyjne i wysokościowe"
+      ],
+      "text": "Przedmiotem geodezyjnych pomiarów sytuacyjnych i wysokościowych są szczegóły terenowe, w szczególności stanowiące treść mapy zasadniczej."
+    },
+    {
+      "content_hash": "26d3346387dec7712b79a53896afed53a21790b0aaa945be9023cfa7033f4c13",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "0,10 m – w przypadku szczegółów terenowych I grupy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "0,30 m – w przypadku szczegółów terenowych II grupy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "0,50 m – w przypadku szczegółów terenowych III grupy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Geodezyjne pomiary sytuacyjne i wysokościowe"
+      ],
+      "text": "Geodezyjny pomiar sytuacyjny wykonuje się w sposób zapewniający określenie położenia szczegółu terenowego względem punktów poziomej osnowy geodezyjnej lub pomiarowej, z dokładnością nie mniejszą niż:"
+    },
+    {
+      "content_hash": "d026091bae16288f991c13e34383f5ef3dee321133ea03848cb995228b49aa10",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Geodezyjne pomiary sytuacyjne mające na celu wznowienie znaków granicznych lub wyznaczenie punktów granicznych wykonuje się z wykorzystaniem materiałów zasobu umożliwiających odtworzenie położenia tych punktów w terenie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wznowione znaki graniczne lub wyznaczone punkty graniczne po ich stabilizacji lub zamarkowaniu podlegają geodezyjnemu pomiarowi sytuacyjnemu w nawiązaniu do poziomej osnowy geodezyjnej lub pomiarowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "oznaczenie kancelaryjne zgłoszenia pracy geodezyjnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikator oraz nazwę obrębu ewidencyjnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numery działek ewidencyjnych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "imię i nazwisko oraz numer uprawnień geodety uprawnionego sporządzającego protokół;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "datę sporządzenia protokołu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wskazanie przepisów, na podstawie których wykonane zostały czynności wznowienia znaków granicznych lub wyznaczenia punktów granicznych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "oznaczenie oraz nazwa dokumentów, na podstawie których dokonano wznowienia znaków granicznych lub wyznaczenia punktów granicznych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "imiona i nazwiska właścicieli nieruchomości, użytkowników wieczystych lub innych władających wykazanych w księgach wieczystych lub ewidencji gruntów i budynków albo osób ich reprezentujących;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "oznaczenie punktów granicznych objętych czynnościami wznowienia znaków granicznych lub wyznaczenia punktów granicznych z uwzględnieniem oznaczeń tych punktów w operacie ewidencyjnym;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "opis sposobu stabilizacji lub markowania punktów granicznych;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "oświadczenia osób, o których mowa w pkt 8, dotyczące czynności wznowienia znaków granicznych lub wyznaczenia punktów granicznych;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "szkic określający położenie wznowionych znaków granicznych lub wyznaczonych punktów granicznych w odniesieniu do granic działek ewidencyjnych i trwałych szczegółów terenowych;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "wzmiankę o odczytaniu dokumentu przed podpisaniem;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "omówienie skreśleń i poprawek;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "podpis geodety uprawnionego sporządzającego protokół oraz podpisy osób, o których mowa w pkt 8, na każdej stronie protokołu;"
+            },
+            {
+              "children": [],
+              "key": "16",
+              "kind": "punkt",
+              "label": "16)",
+              "text": "informacje o ewentualnych przyczynach braku podpisu osób, o których mowa w pkt 8."
+            }
+          ],
+          "text": "Wyniki wznowienia znaków granicznych lub wyznaczenia punktów granicznych zamieszcza się w protokole, o którym mowa w art. 39 ust. 4 ustawy, zawierającym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy protokół wznowienia znaków granicznych lub protokół wyznaczenia punktów granicznych dotyczy znaków lub punktów granicznych związanych z wieloma nieruchomościami, podpisy osób, o których mowa w ust. 3 pkt 8, są wymagane na tych stronach protokołu, które zawierają informacje dotyczące znaków lub punktów granicznych związanych z nieruchomościami stanowiącymi ich własność, przedmiot użytkowania wieczystego lub innej formy władania ujawnionej w ewidencji gruntów i budynków, oraz na ostatniej stronie protokołu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Geodezyjne pomiary sytuacyjne i wysokościowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "1534e35252909f3ed3df7ac6ab767ce14a7d478b60f992783e8624c9342da77c",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku szczegółów terenowych I grupy – 0,10 m;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku szczegółów terenowych II grupy – 0,30 m;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w przypadku szczegółów terenowych III grupy – 0,50 m."
+            }
+          ],
+          "text": "Przy wykonywaniu geodezyjnych pomiarów sytuacyjnych pomija się punkty szczegółu terenowego, których odchylenie od linii prostej konturu tego szczegółu sytuacyjnego, ustalonej przez dwa sąsiednie pomierzone punkty, nie przekracza:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisu ust. 1 nie stosuje się w przypadku, gdy punkty szczegółów terenowych określają jednocześnie przebieg granicy działki ewidencyjnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przy określaniu zasięgu konturów klasyfikacyjnych kontury o powierzchni mniejszej niż 0,10 ha włącza się do konturu przyległego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Geodezyjne pomiary sytuacyjne i wysokościowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "445ad2b49d31c51de3f8f61a03c97a1b5c8710b86139daf60612bd9d63564b76",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przedmiotem geodezyjnego pomiaru wysokościowego są elementy szczegółów terenowych oraz pikiety.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przekroje poprzeczne ulic i dróg urządzonych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "elementy naziemne podziemnego uzbrojenia terenu."
+            }
+          ],
+          "text": "W przypadku naziemnych szczegółów terenowych przedmiotem geodezyjnego pomiaru wysokościowego są:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dna studzienek i komór kanalizacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dna wlotów i wylotów przewodów kanalizacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "osie pozostałych przewodów rurowych niewymienionych w pkt 1 i 2, a także górne powierzchnie rur ochronnych lub obudów ochronnych tych przewodów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "górne krawędzie powłok kabli lub wierzchy rur ochronnych tych kabli;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "górne powierzchnie i dna kanałów, komór i studni sieci uzbrojenia terenu innych niż kanalizacyjne;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "załamania pionowe i poziome osi przewodów sieci uzbrojenia terenu, a także górnych powierzchni rur ochronnych lub obudów ochronnych tych przewodów."
+            }
+          ],
+          "text": "W przypadku podziemnych szczegółów terenowych przedmiotem geodezyjnego pomiaru wysokościowego są dostępne do pomiaru:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Pikietami mogą być punkty powierzchni terenu charakteryzujące jego rzeźbę, w tym charakterystyczne punkty naturalnych lub sztucznych form terenu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przedmiotem pomiaru wysokościowego, na wniosek uczestników procesu budowlanego, mogą być także inne niż wymienione w ust. 1–3 szczegóły terenowe.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Geodezyjne pomiary sytuacyjne i wysokościowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e3d16f4d275135023fb1bb67ede74de8b1cb0fbb2e0b98690a03a6fab57aae60",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "0,02 m – dla przewodów i urządzeń kanalizacyjnych, o których mowa w § 19 ust. 3 pkt 1 i 2;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "0,05 m – dla obiektów budowlanych i urządzeń budowlanych oraz pikiet markowanych w terenie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "0,1 m – dla budowli ziemnych, elastycznych lub mierzonych elektromagnetycznie podziemnych obiektów sieci uzbrojenia terenu oraz pikiet niemarkowanych w terenie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Geodezyjne pomiary sytuacyjne i wysokościowe"
+      ],
+      "text": "Geodezyjny pomiar wysokościowy wykonuje się w sposób zapewniający określenie wysokości szczegółu terenowego względem punktów wysokościowej osnowy geodezyjnej lub pomiarowej, z dokładnością nie mniejszą niż:"
+    },
+    {
+      "content_hash": "dcbf8617c6aed05d127499d7d6bdb58a05360c79baa8b42b7543961dc0f8f814",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "projektu zagospodarowania działki lub terenu, o którym mowa w art. 34 ust. 3 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2021 r. poz. 2351 oraz z 2022 r. poz. 88 i 1557);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "planu sytuacyjnego, o którym mowa w art. 29a ust. 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane."
+            }
+          ],
+          "text": "Tyczenie obiektów budowlanych oraz geodezyjną obsługę budowy i montażu obiektów budowlanych wykonuje się w szczególności na podstawie wyników geodezyjnego opracowania:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przy geodezyjnym opracowaniu projektu zagospodarowania działki lub terenu wykorzystuje się, o ile jest to niezbędne, inne dokumenty wchodzące w skład dokumentacji budowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wykonanie tyczenia geodeta uprawniony potwierdza dokonaniem odpowiedniego wpisu w dzienniku budowy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Pomiary dla potrzeb procesu budowlanego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "80a89f7aa8a3ee313e05580d6bb62cb8db714deff2a2221fb3651e17cbfc5498",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane dotyczące osnowy geodezyjnej, pomiarowej lub realizacyjnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rysunek obiektów podlegających wytyczeniu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane niezbędne do wytyczenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wyniki pomiaru kontrolnego wytyczonych elementów obiektów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "podpis geodety uprawnionego wykonującego tyczenie oraz podpis kierownika budowy."
+            }
+          ],
+          "text": "Wyniki tyczenia utrwala się na szkicu tyczenia zawierającym w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Treść projektowaną przedstawia się na szkicu tyczenia w kolorze czerwonym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane określające wyniki pomiaru kontrolnego wpisuje się na szkicu tyczenia kolorem czarnym w nawiasie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oryginał szkicu tyczenia jest przekazywany kierownikowi budowy, a jeżeli nie został ustanowiony – inwestorowi, zaś jego kopia pozostaje w dyspozycji geodety uprawnionego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Pomiary dla potrzeb procesu budowlanego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "184978ef41d5b46b229062ec9877683366ca6ab68971d2e34dac7e6c68bcbdfa",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "geodezyjną obsługę budowy i montażu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "pomiar przemieszczeń i odkształceń obiektów budowlanych lub ich podłoża;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "geodezyjną inwentaryzację powykonawczą obiektów lub ich elementów."
+            }
+          ],
+          "text": "Pomiar geodezyjny w toku budowy obejmuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Czynności, o których mowa w ust. 1 pkt 1 i 2, wykonuje się, jeżeli są one przewidziane w projekcie budowlanym lub na wniosek uczestnika procesu budowlanego, a powstałą dokumentację dołącza się do dokumentacji budowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wykonanie czynności, o których mowa ust. 1 pkt 1 i 2, geodeta uprawniony potwierdza wpisem do dziennika budowy lub dziennika montażu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W razie stwierdzenia rozbieżności między wynikami pomiarów a ustaleniami projektu budowlanego fakt ten należy odnotować w dzienniku budowy lub dzienniku montażu oraz udokumentować szkicami.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dokumentację geodezyjną sporządzaną na poszczególnych etapach budowy przekazuje się kierownikowi budowy, a jeżeli nie został ustanowiony – inwestorowi.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Pomiary dla potrzeb procesu budowlanego"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "41df913cd65d0fadcf44caf55f6800c94df1494ce52d9d575061ce1a93a21e15",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "mapy z projektem podziału nieruchomości, o których mowa w przepisach wydanych na podstawie art. 100 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2021 r. poz. 1899),"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "mapy z projektem scalenia i podziału nieruchomości, o których mowa w przepisach wydanych na podstawie art. 108 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "mapy z projektem podziału nieruchomości, do których nie mają zastosowania przepisy działu III rozdziału 1 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami, zwane dalej „mapami z projektem podziału nieruchomości rolnej lub leśnej”,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "mapy z projektem scalenia gruntów,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "mapy z projektem wymiany gruntów,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "mapy klasyfikacyjne,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "mapy gruntów objętych wnioskiem w sprawie stwierdzenia nabycia prawa własności na skutek zasiedzenia, zwane dalej „mapami do zasiedzenia”,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "mapy do ustalenia służebności gruntowych,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "inne opracowania geodezyjne do celów prawnych;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "mapy do celów prawnych:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rejestry lub wykazy zawierające dane dotyczące gruntów lub ich części składowych."
+            }
+          ],
+          "text": "Na potrzeby podziałów nieruchomości, typowych postępowań sądowych i administracyjnych sporządza się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Mapę do celów prawnych sporządza się w skali dostosowanej do obszaru objętego opracowaniem, zapewniającej czytelność rysunku mapy, nie mniejszej niż 1:5000.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dokumenty, o których mowa w ust. 1, kierownik prac geodezyjnych opatruje podpisem własnoręcznym, a w przypadku sporządzenia opracowań w postaci elektronicznej – kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym, jeżeli możliwości techniczne podpisu zaufanego na to pozwalają.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Mapa do celów prawnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "26f1405868111ca18f468a5375c1bab8a54a94909d0f9a5378ca425a8772fed6",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "materiałach zasobu, w tym w ewidencji gruntów i budynków;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "księgach wieczystych, aktach ksiąg wieczystych lub zbiorach dokumentów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "orzeczeniach sądowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "aktach notarialnych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "decyzjach administracyjnych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "dokumentach geodezyjnych i kartograficznych przechowywanych w archiwach państwowych lub będących w posiadaniu zainteresowanych stron."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Mapa do celów prawnych"
+      ],
+      "text": "Przy opracowywaniu dokumentów, o których mowa w § 24 ust. 1, wykorzystuje się wyniki wykonanych pomiarów geodezyjnych oraz informacje zawarte w:"
+    },
+    {
+      "content_hash": "387372c37adaf91d2b146cfc9356b2d626c4d782643d8b71a4c6d7ed8fdb89c6",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacje określające przebieg granic działek ewidencyjnych w powiązaniu z granicami działek sąsiednich oraz użytków gruntowych i konturów klasyfikacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numery działek ewidencyjnych, a także oznaczenia użytków gruntowych i konturów klasyfikacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane określające zasięg i rodzaj istniejących lub projektowanych służebności gruntowych, z wyłączeniem map, o których mowa w § 24 ust. 1 pkt 1 lit. f;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "istotne dla przedmiotu opracowania szczegóły terenowe."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Mapa do celów prawnych"
+      ],
+      "text": "Na treść mapy do celów prawnych składają się:"
+    },
+    {
+      "content_hash": "510df41db87b225a3801d11dcd0715c60fb23c7a855499b7e330fc23edd8295a",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "projektowane punkty i linie graniczne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oznaczenia projektowanych działek ewidencyjnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykaz zmian danych ewidencyjnych dotyczących obiektów objętych podziałem, sporządzony zgodnie z przepisami dotyczącymi ewidencji gruntów i budynków, który może być sporządzony także w formie odrębnego dokumentu."
+            }
+          ],
+          "text": "Mapa z projektem podziału nieruchomości rolnej lub leśnej oprócz treści, o której mowa w § 26, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Elementy, o których mowa w ust. 1 pkt 1 i 2, oraz projektowane służebności gruntowe przedstawia się na mapie kolorem czerwonym. Rodzaj służebności gruntowej określa się na mapie w formie opisowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli podział działki ewidencyjnej polega na wydzieleniu z niej działek o łącznej powierzchni do 33% powierzchni dzielonej działki, pole powierzchni działek wydzielanych oblicza się na podstawie numerycznego opisu przebiegu ich granic z dokładnością 0,0001 ha, zaś pole powierzchni pozostałej części działki podlegającej podziałowi może być obliczone jako różnica pola powierzchni tej działki i sumy pól powierzchni działek wydzielanych i zapisane z taką samą precyzją zapisu, jak pole powierzchni działki podlegającej podziałowi wykazane w ewidencji gruntów i budynków.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przepisy ust. 1–3 stosuje się odpowiednio przy opracowaniu innych map do celów prawnych, o ile przepisy odrębne nie stanowią inaczej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Zasięg istniejących służebności gruntowych wyróżnia się na mapach do celów prawnych linią przerywaną w kolorze brązowym, zaś rodzaj służebności gruntowej określa się na mapie w formie opisowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Mapa do celów prawnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ef3170a87a9e92bef488ec604fb7d2ec000749df175d52041cd5951f1d583a0c",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tytuł mapy wskazujący cel opracowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "skala;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "położenie obszaru opracowania;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwa gminy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator i nazwa obrębu ewidencyjnego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer księgi wieczystej, jeżeli jest prowadzona dla nieruchomości;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "nazwa wykonawcy prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "identyfikator zgłoszenia prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "imię, nazwisko oraz numer uprawnień zawodowych kierownika prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "data opracowania mapy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Mapa do celów prawnych"
+      ],
+      "text": "Integralną częścią mapy do celów prawnych jest jej opis, który stanowią w szczególności:"
+    },
+    {
+      "content_hash": "c1708b36f406f2b14837411ff6202a6053d339420abd6eaa2f9a67f10654d00c",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Mapa do celów prawnych"
+      ],
+      "text": "Przepisy niniejszego rozdziału stosuje się przy opracowywaniu map, o których mowa w § 24 ust. 1 pkt 1 lit. a i b, w zakresie nieuregulowanym przepisami ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami oraz przepisami wydanymi na podstawie art. 100 i art. 108 tej ustawy."
+    },
+    {
+      "content_hash": "26c903802a643e0263031d5fbf8091ea337a9f153149cd1ae899e5d723ab275b",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Mapę do celów projektowych wykonuje się dla obszaru wskazanego w zgłoszeniu prac geodezyjnych obejmującego obszar niezbędny do sporządzenia dokumentacji projektowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "materiały udostępnione z zasobu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyniki wykonanych pomiarów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opracowania planistyczne;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "inne dokumenty lub informacje dotyczące obszaru projektowanego zamierzenia budowlanego lub terenów sąsiednich, jeżeli mają znaczenie dla zamierzenia budowlanego."
+            }
+          ],
+          "text": "Do sporządzenia mapy do celów projektowych wykonawca wykorzystuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Mapę do celów projektowych kierownik prac geodezyjnych opatruje podpisem własnoręcznym, a w przypadku sporządzenia mapy do celów projektowych w postaci elektronicznej – kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym, jeżeli możliwości techniczne podpisu zaufanego na to pozwalają.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Mapa do celów projektowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "85f980680b1e44d47e744f054bafa8fa1ef99315d3976bcf1c9f01ff9f5c49fb",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "budynków w odległości mniejszej lub równej 4 m lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "innych obiektów budowlanych w odległości mniejszej lub równej 3 m – od granicy nieruchomości, a w zasobie brak jest danych określających położenie punktów granicznych tej granicy z dokładnością właściwą dla szczegółów terenowych I grupy, wykonawca określa położenie tych punktów w drodze pomiaru."
+            }
+          ],
+          "text": "W przypadku gdy w zamierzeniu budowlanym przewiduje się usytuowanie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy punkty graniczne nie są oznaczone na gruncie znakami granicznymi lub nie stanowią jednoznacznie identyfikowalnych elementów szczegółów terenowych, pomiar, o którym mowa w ust. 1, wykonawca poprzedza czynnościami mającymi na celu ustalenie przebiegu granic działek ewidencyjnych w trybie przepisów wydanych na podstawie art. 26 ust. 2 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Mapa do celów projektowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "723c781e9c4fd4a90216e1afcdaa0001a3aa7e2a6c1ce886a13098e346e2f80b",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Treścią mapy do celów projektowych są szczegóły terenowe stanowiące treść mapy zasadniczej, usytuowanie zieleni wysokiej ze wskazaniem pomników przyrody, a także określone przez projektanta lub inwestora inne szczegóły terenowe i informacje, w tym miary liniowe.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Treść i skalę mapy do celów projektowych dostosowuje się do rodzaju i wielkości zamierzenia budowlanego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Przy redakcji mapy do celów projektowych stosuje się oznaczenia i symbole graficzne obiektów właściwe dla treści mapy zasadniczej, a jeżeli na mapie występują również inne obiekty, należy na niej umieścić stosowną legendę.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Mapa do celów projektowych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "789096a54e1aebc356a2d8345fe19e5595ef08b33db75f7c11c82fa3f982f8e7",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tytuł mapy „Mapa do celów projektowych”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "skala;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "położenie obszaru opracowania;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwa gminy;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator i nazwa obrębu ewidencyjnego;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "nazwa wykonawcy prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "identyfikator zgłoszenia prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "imię i nazwisko oraz numer uprawnień zawodowych kierownika prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "oznaczenie układu współrzędnych prostokątnych płaskich oraz układu wysokości;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "określenie obszaru, który był przedmiotem aktualizacji;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "data oraz imię i nazwisko osoby, która opracowała mapę."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Mapa do celów projektowych"
+      ],
+      "text": "Integralną częścią mapy do celów projektowych jest jej opis, który stanowią w szczególności:"
+    },
+    {
+      "content_hash": "379f92a0e6536283d2d3589ea01f6fd25d5e1ad7dbc7b9929747dba7369f4e2d",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Opracowanie wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych obejmuje wykonanie analiz i obliczeń niezbędnych do zrealizowania celu prac.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obliczenia geodezyjne wykonuje się z zachowaniem zasad rachunku wyrównawczego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokumentację sporządza się z zastosowaniem oznaczeń i symboli graficznych właściwych dla treści mapy zasadniczej."
+            }
+          ],
+          "text": "Przy opracowywaniu wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Opracowanie i przekazywanie wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych do zasobu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "74b2a2c1598e5db9a46369987679161e30250cad2ed1b4834f533ab45b867acd",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumentację zawierającą wyniki geodezyjnych pomiarów sytuacyjnych i wysokościowych powstałą w wyniku prac geodezyjnych podlegających obowiązkowi zgłoszenia do organu Służby Geodezyjnej i Kartograficznej oraz wyniki opracowania tych pomiarów kompletuje się w postaci operatu technicznego i przekazuje do organu łącznie z plikami danych służących do aktualizacji odpowiednich baz danych zasobu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Operat techniczny sporządza się w postaci jednego dokumentu elektronicznego w formacie PDF opatrzonego przez kierownika prac geodezyjnych kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym, jeżeli możliwości techniczne podpisu zaufanego na to pozwalają.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podpisanie operatu przez kierownika prac geodezyjnych oznacza jednocześnie poświadczenie przez niego za zgodność z oryginałem kopii dokumentów wchodzących w skład operatu w rozumieniu art. 42 ust. 4 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obiekty zmodyfikowane zachowują identyfikatory pierwotne uzyskane z zasobu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "obiekty nowe otrzymują identyfikatory nadane przez wykonawcę, wyróżniające te obiekty w pliku GML."
+            }
+          ],
+          "text": "Dane do aktualizacji baz danych zasobu sporządza się w postaci plików w formacie GML, w których:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pierwszy jest identyfikatorem zgłoszenia prac geodezyjnych albo numerem zamówienia publicznego, w ramach którego jest wykonywana praca geodezyjna;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "EGiB – w przypadku bazy danych ewidencji gruntów i budynków,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "GESUT – w przypadku bazy danych geodezyjnej ewidencji sieci uzbrojenia terenu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "BDOT500 – w przypadku bazy danych obiektów topograficznych o szczegółowości zapewniającej tworzenie standardowych opracowań kartograficznych w skalach 1:500–1:5000."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "drugi jest skróconą nazwą bazy danych zasobu, do którego odnoszą się zawarte w pliku dane:"
+            }
+          ],
+          "text": "Oznaczenie plików danych służących do aktualizacji odpowiednich baz danych zasobu składa się z dwóch członów rozdzielonych myślnikiem, z których:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Opracowanie i przekazywanie wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych do zasobu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2c345b697a66afd0b7dbcf16b2db66c8d65daa8d220d8171ac4960ded8007297",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "spis treści;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sprawozdanie techniczne;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dokumentację osnowy pomiarowej, jeżeli taka osnowa była założona;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "mapę porównania z terenem;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykazy pomierzonych lub obliczonych współrzędnych punktów szczegółów terenowych, a także szkice jednoznacznie ilustrujące rozmieszczenie tych punktów i powiązanych z nimi szczegółów terenowych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "poświadczone za zgodność z oryginałem kopie protokołów, aktów ugody, dowodów doręczeń zawiadomień, dowodów doręczeń wezwań, jeżeli takie dokumenty powstały;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "w przypadku przeprowadzania gleboznawczej klasyfikacji gruntów – poświadczoną za zgodność z oryginałem kopię protokołu klasyfikacyjnego oraz opisy odkrywek glebowych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "poświadczone za zgodność z oryginałem kopie innych dokumentów niepochodzących z zasobu, które zostały wykorzystane przez wykonawcę;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "dokumentację niezbędną do aktualizacji ewidencji gruntów i budynków, jeżeli kierownik zgłoszonych prac geodezyjnych stwierdzi zmiany w tym zakresie podczas ich wykonywania;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "kopie dokumentów, o których mowa w § 24 ust. 1."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Opracowanie i przekazywanie wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych do zasobu"
+      ],
+      "text": "Operat techniczny zawiera:"
+    },
+    {
+      "content_hash": "d40ecdab2770848aca535f53cea117dd892372d19428c4bb95319e3f5e216174",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "określenie celu wykonanych prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "identyfikator zgłoszenia prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykonawcę prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "imię i nazwisko oraz numer uprawnień zawodowych kierownika prac geodezyjnych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "imiona i nazwiska innych osób biorących udział w realizacji prac geodezyjnych z podaniem numerów ich uprawnień zawodowych, jeżeli takie uprawnienia posiadają;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "datę rozpoczęcia i zakończenia prac geodezyjnych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zakres wykorzystania materiałów zasobu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zastosowane technologie i metody pomiarowe;"
+                }
+              ],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "opis przebiegu i wyniki wykonanych prac geodezyjnych, zawierający, w szczególności:"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "informację dotyczącą przekazywania plików do aktualizacji baz danych zasobu;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "datę oraz imię i nazwisko osoby, która sporządziła sprawozdanie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Opracowanie i przekazywanie wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych do zasobu"
+      ],
+      "text": "Sprawozdanie techniczne opisuje przebieg prac geodezyjnych i zawiera co najmniej:"
+    },
+    {
+      "content_hash": "349b06cda8246a6069f833b1961f2ec80771bbfe038904b31114b66314c80412",
+      "key": "38",
+      "label": "§ 38.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane obserwacyjne;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokumentacja procesu wyrównania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykaz współrzędnych punktów osnowy pomiarowej z ich charakterystyką dokładnościową po wyrównaniu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "szkic osnowy pomiarowej z niezbędnymi elementami konstrukcyjnymi;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "imię i nazwisko osoby, która sporządziła dokumentację, oraz data jej sporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Opracowanie i przekazywanie wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych do zasobu"
+      ],
+      "text": "Na treść dokumentacji dotyczącej osnowy pomiarowej składają się:"
+    },
+    {
+      "content_hash": "c7059fe2ba4d74ecb277b64ce07770025f8407796c9e8d1859b94ef64f4949cd",
+      "key": "39",
+      "label": "§ 39.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "działek ewidencyjnych z oznaczeniem granic spornych, jeżeli wykonawca uzyskał informację o takich granicach,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "punktów granicznych z informacją o ich stabilizacji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "budynków,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "użytków gruntowych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "konturów klasyfikacyjnych;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szkiców przedstawiających aktualne usytuowanie:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pozyskanych z zasobu i niepodlegających modyfikacji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "pozyskanych z zasobu i zmodyfikowanych w ramach realizacji prac geodezyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "projektowanych i nowo utworzonych w ramach realizacji prac geodezyjnych;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykazów współrzędnych punktów granicznych przyjętych do obliczenia pól powierzchni działek ewidencyjnych:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wykazu zmian danych ewidencyjnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Opracowanie i przekazywanie wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych do zasobu"
+      ],
+      "text": "Dokumentacja służąca do aktualizacji ewidencji gruntów i budynków, o której mowa w § 36 pkt 9, w zakresie obiektów objętych zgłoszonymi pracami geodezyjnymi zawiera informacje dotyczące istniejących lub projektowanych działek ewidencyjnych i ich punktów granicznych, budynków, użytków gruntowych i konturów klasyfikacyjnych, w postaci:"
+    },
+    {
+      "content_hash": "ba1b0b15a06fe342542919278ac818d26b96758c5357c520a534095de4b77992",
+      "key": "40",
+      "label": "§ 40.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Modyfikacji współrzędnych punktów granicznych dokonuje się w wyniku analizy dokumentacji zasobu stanowiącej podstawę wykazywania przebiegu granic działek ewidencyjnych w ewidencji gruntów i budynków, uzupełnionej czynnościami geodezyjnymi wykonanymi w terenie, uznanymi przez kierownika prac geodezyjnych za niezbędne do określenia współrzędnych punktów granicznych na podstawie tej dokumentacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Modyfikacji współrzędnych punktów granicznych dokonuje się, jeżeli odchyłka wyrażona przez pierwiastek z sumy kwadratów różnic między dotychczasowymi współrzędnymi punktu granicznego i współrzędnymi tego punktu uzyskanymi w wyniku czynności, o których mowa w ust. 1, jest większa niż 0,15 m.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku gdy odchyłka, o której mowa w ust. 2, nie przekracza 0,15 m, modyfikacja współrzędnych punktów granicznych może być dokonana z inicjatywy kierownika prac geodezyjnych w uzgodnieniu z organem prowadzącym ewidencję gruntów i budynków.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy brakuje dokumentacji, o której mowa w ust. 1, lub gdy dane w niej zawarte nie pozwalają na określenie współrzędnych punktów granicznych, współrzędne pozyskane z bazy danych ewidencji gruntów i budynków modyfikuje się w wyniku pomiaru poprzedzonego ustaleniem przebiegu granic w trybie przepisów wydanych na podstawie art. 26 ust. 2 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku rozgraniczenia nieruchomości modyfikacji współrzędnych punktów granicznych dokonuje się z wyłączeniem zasad określonych w ust. 1–4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Opracowanie i przekazywanie wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych do zasobu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "e812d9695dce4adf8186a8e7e9794728f07983d098a777735df3652dbcc07d24",
+      "key": "41",
+      "label": "§ 41.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wykazanie w dokumentach będących wynikiem prac geodezyjnych pola powierzchni działki ewidencyjnej innego niż ujawnione w ewidencji gruntów i budynków może nastąpić, jeżeli analiza materiałów zasobu i wyników pomiaru wykazała, że przebieg wszystkich granic tej działki został ustalony w postępowaniu administracyjnym, sądowym lub w trybie przepisów wydanych na podstawie art. 26 ust. 2 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Obliczone na podstawie wyników geodezyjnych pomiarów sytuacyjnych pola powierzchni użytków gruntowych i konturów klasyfikacyjnych w granicach działki ewidencyjnej wyrównuje się do pola powierzchni tej działki i wykazuje się z taką samą precyzją zapisu, jak pole powierzchni działki ewidencyjnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Pola powierzchni zabudowy budynków przewidzianych do ujawnienia w ewidencji gruntów i budynków oblicza się na podstawie numerycznego opisu konturu tych budynków i podaje się w metrach kwadratowych z precyzją zapisu do 1 m .",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Opracowanie i przekazywanie wyników geodezyjnych pomiarów sytuacyjnych i wysokościowych do zasobu"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ab76c798866870f9fa83de8aef6f3c7103e9b4e12fe36421385819bff2225815",
+      "key": "42",
+      "label": "§ 42.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dla prac geodezyjnych zgłoszonych od dnia 31 lipca 2020 r. dopuszcza się zamiast plików w formacie GML, o których mowa w § 35 ust. 4, przekazywanie danych do aktualizacji baz danych zasobu w postaci plików w formacie uzgodnionym między wykonawcą a organem prowadzącym zasób, nie dłużej jednak niż do dnia 31 grudnia 2022 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dla prac geodezyjnych zgłoszonych od dnia 31 lipca 2020 r. dopuszcza się sporządzanie operatów technicznych na podstawie dotychczasowych przepisów, nie dłużej jednak niż do dnia 31 grudnia 2020 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dla prac geodezyjnych zgłoszonych od dnia 31 lipca 2020 r. dopuszcza się przekazywanie operatów technicznych w postaci papierowej, nie dłużej jednak niż do dnia 31 grudnia 2021 r.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do prac geodezyjnych zgłoszonych od dnia 31 lipca 2020 r., których wyniki nie zostały przyjęte do państwowego zasobu geodezyjnego i kartograficznego przed dniem wejścia w życie niniejszego rozporządzenia, stosuje się przepisy dotychczasowe.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Przepisy przejściowe i końcowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2c241202d4ef5a71fcb6098ec32d212998570b13f73b04e6d1736acff0dd2a3a",
+      "key": "43",
+      "label": "§ 43.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Przepisy przejściowe i końcowe"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia ."
+    }
+  ],
+  "content_hash": "db0021574e354a67f5c2cb046208576aa338527d86b8c069d14cecde5b0197a8",
   "eli": "DU/2022/1670",
   "metadata": {
     "act_type": "Obwieszczenie",

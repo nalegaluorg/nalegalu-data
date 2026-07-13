@@ -1,7 +1,2688 @@
 {
   "address": "WDU20250000441",
-  "articles": [],
-  "content_hash": "969e316f8304e7c15d36de80f28979d3d01f18782b4b9ca6ec63ce898ce67cb2",
+  "articles": [
+    {
+      "content_hash": "f5eabdd0b07d9ff4d4b5a8c344f23e05a20cd63f903c33cb91a3dbe1d4ef883f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jednostkową wartość nominalną obligacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "walutę, w której może następować emisja;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zasady i tryb sprzedaży, w tym termin lub sposób ustalenia ceny sprzedaży emitowanych obligacji na rynku pierwotnym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "podmioty, którym obligacje danej emisji są oferowane do nabycia na rynku pierwotnym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "ograniczenia co do obrotu obligacjami na rynku pierwotnym i wtórnym;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sposób realizacji świadczeń z tytułu obligacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa warunki emitowania obligacji skarbowych oferowanych w sprzedaży hurtowej, zwanych dalej „obligacjami”, w szczególności:"
+    },
+    {
+      "content_hash": "1f43895a61fabe82238a565cc87cfc117c8c7eb22598a31d53b0b476ec69ce7a",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "agencie emisji – rozumie się przez to podmiot odpowiedzialny za organizację przetargów obligacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "elektronicznym systemie przetargowym – rozumie się przez to system teleinformatyczny prowadzony przez agenta emisji, przeznaczony do obsługi przetargów obligacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Krajowym Depozycie – rozumie się przez to Krajowy Depozyt Papierów Wartościowych S.A.;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "komunikacie – rozumie się przez to informację dotyczącą obligacji oferowanych na przetargach, publikowaną przez Ministra Finansów na podstawie rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "liście emisyjnym – rozumie się przez to list emisyjny, wydawany przez Ministra Finansów na podstawie art. 98 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, zawierający szczegółowe warunki emisji obligacji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "narosłych odsetkach – rozumie się przez to wartość odsetek, stanowiących należność uboczną z tytułu jednej obligacji, obliczoną na dzień dokonywania kalkulacji;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "współczynniku indeksacji – rozumie się przez to wartość, na podstawie której jest waloryzowana wartość nominalna obligacji indeksowanych, obliczoną na dzień dokonywania kalkulacji w sposób określony w liście emisyjnym; w przypadku obligacji, których wartość nominalna nie podlega indeksacji, współczynnik ten w każdym przypadku wynosi 1 (jeden);"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "cenie czystej – rozumie się przez to cenę za wartość nominalną jednej obligacji o danym terminie wykupu, wyrażoną z dokładnością do dwóch miejsc po przecinku;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "minimalnej cenie sprzedaży – rozumie się przez to cenę czystą, ustaloną przez Ministra Finansów dla danego przetargu sprzedaży, stanowiącą najniższą przyjętą cenę czystą obligacji o danym terminie wykupu;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "minimalnej cenie zamiany – rozumie się przez to cenę czystą, ustaloną przez Ministra Finansów, stanowiącą najniższą przyjętą cenę czystą obligacji o danym terminie wykupu oferowanych do sprzedaży, ustaloną na podstawie ofert złożonych przez uczestników przetargu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "ofercie niekonkurencyjnej – rozumie się przez to niezawierającą ceny czystej ofertę zakupu, zamiany lub sprzedaży obligacji o danym terminie wykupu;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "dniu ustalenia praw – rozumie się przez to dzień, na który ustala się podmioty uprawnione do otrzymania, w dniu wymagalności, świadczeń z tytułu wykupu obligacji lub odsetek oraz wielkości tych świadczeń;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "DSPW – rozumie się przez to banki, instytucje kredytowe lub instytucje finansowe, a także ich oddziały, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222), z którymi Minister Finansów zawarł umowę w sprawie pełnienia funkcji Dealera Skarbowych Papierów Wartościowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "b88a648a0fb3a04c7b9600ddadeea01b7937b2273394ae0ca2b8cc6066b1414e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Obligacje są nabywane i zbywane na przetargach, z zastrzeżeniem ust. 2 i § 28a ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W celu zarządzania długiem Skarbu Państwa Minister Finansów może zawierać umowy z podmiotami, o których mowa w § 6 ust. 1, przyznające prawo zakupu lub przedstawienia do odkupu obligacji poza przetargiem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Informacje o zawarciu umowy, o której mowa w ust. 2, Minister Finansów podaje do wiadomości publicznej w sposób określony w § 7.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "9e5f551f8df93f344aad20493e42c031d3dab3833d323f315b5cbf90205bb05d",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Obligacje są nominowane w walucie polskiej lub w euro.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wartość nominalna jednej obligacji wynosi 1000 (jeden tysiąc) jednostek waluty określonej w ust. 1 lub wielokrotność tej kwoty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Walutę obligacji, wartość nominalną jednej obligacji oraz łączną wartość nominalną emitowanych obligacji określa list emisyjny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zerokuponowe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "o stałej stopie procentowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "o zmiennej stopie procentowej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "indeksowane."
+            }
+          ],
+          "text": "Obligacje mogą być emitowane, w szczególności, jako obligacje:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5fb419ef0d431da021e6a5cc84c633d42ed713a22748bce5b821194e78bb8707",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Obligacje są papierami wartościowymi na okaziciela.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Obligacje nie mają formy dokumentu i są rejestrowane w depozycie papierów wartościowych prowadzonym przez Krajowy Depozyt.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "5ba17acbe98e15c9d0f7ae780819ae601e3866d925db5b077c2112ad3429b0f1",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Obligacje mogą być nabywane przez osoby fizyczne, osoby prawne lub spółki nieposiadające osobowości prawnej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Obligacje mogą być przedmiotem obrotu między podmiotami, o których mowa w ust. 1, przy zachowaniu warunków określonych w przepisach regulujących obrót dewizowy, a także obrót instrumentami finansowymi, ofertę publiczną i warunki wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz nadzór nad rynkiem kapitałowym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d830737d54cd253b0ca7231bee542965e4324b72210a134013cbe5a67acc94ce",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Listy emisyjne i komunikaty są publikowane na stronie internetowej Ministerstwa Finansów lub w innych środkach masowego przekazu o zasięgu ogólnopolskim."
+    },
+    {
+      "content_hash": "4250048930d223ad7a5e843486c265a784bd24b0f8ae4bf0f18662f7993e7748",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "DSPW,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "banki państwowe w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, nieposiadające statusu DSPW – zwani dalej „uczestnikami przetargu”."
+            }
+          ],
+          "text": "W przetargach mogą brać udział:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Szczegółowe warunki uczestnictwa w przetargach podmiotów, o których mowa w ust. 1 pkt 2, zostaną określone w umowie zawartej z Ministrem Finansów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Uczestnicy przetargów"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "48c6a20038d911da4753b47a3d856ca7f1707c7c452bdc95878b446411f68cf9",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Uczestnicy przetargów"
+      ],
+      "text": "Uczestnicy przetargu nabywają obligacje we własnym imieniu i na własny rachunek. Obowiązek zapłacenia ceny zakupu obligacji ciąży na uczestniku przetargu."
+    },
+    {
+      "content_hash": "d32eeb4ea683f18ae966f134e71095494ef2d0fe699d224bf117f8133531878b",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przetargi obligacji są organizowane przez agenta emisji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Agent emisji działa na podstawie umowy zawartej z Ministrem Finansów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Minister Finansów może, bez podania przyczyny, odwołać albo unieważnić przetarg przed przyjęciem ofert lub ogłosić dodatkowy przetarg.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przetargi obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3446ae0a1122d1b1517493a141a61a0b533be684e1128eb67440a44f2590ee1b",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Uczestnicy przetargu składają oferty w postaci elektronicznej, za pomocą elektronicznego systemu przetargowego, w dniu przetargu, do godziny określonej w komunikacie o przetargu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku awarii elektronicznego systemu przetargowego uczestnicy przetargu składają oferty za pomocą środków bezpośredniego porozumiewania się na odległość (telefon, faks) na adres wskazany przez agenta emisji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Uczestnik przetargu może odwołać złożoną ofertę przed upływem terminu, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przetargi obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "834c458669fa3f78c6c7478b1989e317a1ec95f1990adfa3d5a367696fdfb384",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Umowa sprzedaży obligacji zostaje zawarta w dniu przetargu z chwilą przyjęcia przez Ministra Finansów oferty złożonej przez uczestnika przetargu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Uczestnicy przetargu otrzymują od agenta emisji, najpóźniej drugiego roboczego dnia po dniu, w którym odbył się przetarg, informację potwierdzającą przyjęcie bądź odrzucenie oferty przez Ministra Finansów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Nie przydziela się ułamkowych części obligacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przetargi obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8e8bd96f0ddc220bcea9a5f2e9a2742210ec145d63abc23b624d2ad8ea46b4c3",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wartość nominalna oferty przedstawionej przez uczestnika przetargu nie może być mniejsza od określonej w komunikacie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oferty nabycia obligacji złożone niezgodnie z warunkiem określonym w ust. 1 lub błędne pod względem rachunkowym, a także złożone po upływie terminu określonego w komunikacie zostają odrzucone.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Przetargi obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2f230a3ce2b8ce497080f3077d336a601108f3503484ee290469569ac41cda86",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Przetarg sprzedaży"
+      ],
+      "text": "Obligacje są oferowane na przetargach, w terminach określonych w liście emisyjnym."
+    },
+    {
+      "content_hash": "59fafb3110c7ac8379b3b42c5f4847e3f27df8e55361aee41d8b28d9475b292e",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przetarg wielu cen – gdy każdy uczestnik przetargu sprzedaży, którego oferty zakupu zostały przyjęte, jest obowiązany zapłacić za nabyte obligacje kwotę wynikającą z iloczynu ich liczby, ceny czystej oraz współczynnika indeksacji, powiększoną o wartość narosłych odsetek, obliczoną zgodnie z załącznikiem nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przetarg jednej ceny – gdy wszyscy uczestnicy przetargu sprzedaży, których oferty zakupu zostały przyjęte, są obowiązani zapłacić za nabyte obligacje kwotę wynikającą z iloczynu ich liczby, minimalnej ceny sprzedaży oraz współczynnika indeksacji, powiększoną o wartość narosłych odsetek, obliczoną zgodnie z załącznikiem nr 1 do rozporządzenia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przetarg sprzedaży"
+      ],
+      "text": "Wyróżnia się następujące rodzaje przetargów sprzedaży obligacji:"
+    },
+    {
+      "content_hash": "44dc274a718d0b8a4d57c3e01a091e9931f2f1397c5949a13b9fc96881532283",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaj przetargu sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę przetargu oraz godzinę upływu terminu składania ofert;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "datę i godzinę rozrachunku przetargu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "termin wykupu i kod ISIN obligacji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "przewidywaną wartość nominalną obligacji oferowanych na przetargu sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "minimalną wartość nominalną oferty;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wartość narosłych odsetek na dzień rozrachunku przetargu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "informację o dopuszczalności składania ofert niekonkurencyjnych;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "prognozowany udział ofert niekonkurencyjnych w łącznej wartości sprzedaży na przetargu, jeżeli dopuszczono składanie ofert niekonkurencyjnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przetarg sprzedaży"
+      ],
+      "text": "Najpóźniej w dniu przetargu sprzedaży Minister Finansów ogłasza komunikat o przetargu sprzedaży, zawierający w szczególności:"
+    },
+    {
+      "content_hash": "bfb1b404db13b03c5d1da671cc7672344d32f0663dacc0530678a5f79ec1718b",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Uczestnicy przetargu sprzedaży mogą składać oferty niekonkurencyjne, jeżeli dopuszczono składanie ofert niekonkurencyjnych na danym przetargu sprzedaży.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Na przetargu sprzedaży uczestnik przetargu może złożyć jedną ofertę niekonkurencyjną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku przetargu wielu cen – po cenie wynikającej z iloczynu liczby nabywanych obligacji, średniej ważonej ceny czystej dla przyjętych ofert zawierających cenę czystą oraz współczynnika indeksacji, powiększonej o wartość narosłych odsetek, obliczonej zgodnie z załącznikiem nr 1 do rozporządzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku przetargu jednej ceny – po cenie wynikającej z iloczynu liczby nabywanych obligacji, minimalnej ceny sprzedaży oraz współczynnika indeksacji, powiększonej o wartość narosłych odsetek, obliczonej zgodnie z załącznikiem nr 1 do rozporządzenia."
+            }
+          ],
+          "text": "Składając ofertę niekonkurencyjną, uczestnik przetargu wyraża zgodę na zawarcie transakcji:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Minister Finansów ma prawo do redukcji ofert niekonkurencyjnych po terminie składania ofert. W przypadku redukcji ofert niekonkurencyjnych Minister Finansów określa wartość nominalną obligacji sprzedanych w tym trybie i podaje stopę redukcji ofert niekonkurencyjnych z dokładnością do dwóch miejsc po przecinku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Liczba obligacji w ofercie niekonkurencyjnej podlegającej redukcji będzie zaokrąglana w górę do najbliższej wielokrotności 1000 (jednego tysiąca), z zastrzeżeniem nieprzekroczenia liczby obligacji określonej w danej ofercie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku gdy zostaną złożone tylko oferty niekonkurencyjne, przetarg obligacji o danym terminie wykupu zostaje odwołany.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przetarg sprzedaży"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "155c78ef8954f87183de042ca8f95c54aa2f2267d22bc00cc72c979e59a09d9d",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "adres agenta emisji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "termin wykupu i kod ISIN obligacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "cenę czystą obligacji będących przedmiotem oferty, chyba że oferta zakupu stanowi ofertę niekonkurencyjną;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "liczbę oraz wartość nominalną obligacji będących przedmiotem oferty;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "upoważnienie dla Krajowego Depozytu do obciążenia rachunku bankowego w Narodowym Banku Polskim, wraz z podaniem jego numeru, kwotą odstępnego w sytuacji, o której mowa w § 30 ust. 4‒6;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer konta depozytowego lub rachunku papierów wartościowych bądź rachunku zbiorczego w Krajowym Depozycie, na które uczestnik nabywa obligacje."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przetarg sprzedaży"
+      ],
+      "text": "Oferta zakupu obligacji na przetargu sprzedaży powinna zawierać w szczególności:"
+    },
+    {
+      "content_hash": "468c5906cd997a91477e4c6542e9cec16bf7abd84cac050b6f3d086f400ee62f",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po upływie terminu składania ofert zakupu Minister Finansów określa dla danego przetargu sprzedaży minimalną cenę sprzedaży.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "z ceną wyższą od minimalnej ceny sprzedaży – zostają przyjęte w całości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z ceną równą minimalnej cenie sprzedaży – mogą być przyjęte w całości lub w części przy zastosowaniu redukcji ofert."
+            }
+          ],
+          "text": "Oferty zakupu obligacji:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku redukcji ofert Minister Finansów określa wartość nominalną sprzedanych obligacji o danym terminie wykupu i podaje stopę redukcji ofert w procentach, z dokładnością do dwóch miejsc po przecinku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przepis § 17 ust. 5 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przetarg sprzedaży"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "449ec963a24bdedd37e452b1abbd7be92119548d45aba042d3d68c81ae0fb03b",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaj przetargu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę przetargu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "datę i godzinę rozrachunku przetargu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "termin wykupu i kod ISIN obligacji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wartość nominalną obligacji oferowanych do sprzedaży;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wartość nominalną obligacji, na które otrzymano ofertę zakupu, z wyszczególnieniem ofert niekonkurencyjnych, jeżeli dopuszczono ich składanie;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wartość nominalną przyjętych ofert, z wyszczególnieniem ofert niekonkurencyjnych, jeżeli dopuszczono ich składanie;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "minimalną cenę sprzedaży i odpowiadającą jej rentowność, z dokładnością do trzech miejsc po przecinku;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "średnią ważoną cenę czystą ustaloną dla przyjętych ofert zawierających cenę czystą i odpowiadającą jej rentowność, z dokładnością do trzech miejsc po przecinku;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "najwyższą przyjętą cenę czystą i odpowiadającą jej rentowność, z dokładnością do trzech miejsc po przecinku;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "stopę redukcji ofert zawierających minimalną cenę sprzedaży, z dokładnością do dwóch miejsc po przecinku, z wyszczególnieniem ofert niekonkurencyjnych, jeżeli dopuszczono ich składanie;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "godziny, w jakich można składać oferty w ramach sprzedaży dodatkowej."
+            }
+          ],
+          "text": "Po przetargu sprzedaży Minister Finansów ogłasza komunikat o wynikach przetargu sprzedaży zawierający w szczególności następujące dane:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku sprzedaży obligacji na przetargu jednej ceny komunikat, o którym mowa w ust. 1, nie zawiera danych, o których mowa w ust. 1 pkt 9 i 10.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Przetarg sprzedaży"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7e889ee149a9b3a02017ab090da3fe31712c7da39b257215a15be0f74ff57ae4",
+      "key": "28a",
+      "label": "§ 28a.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "DSPW, którzy nabyli obligacje na przetargu sprzedaży, mogą nabywać dodatkowe obligacje poza przetargiem sprzedaży (sprzedaż dodatkowa) na zasadach określonych w niniejszym rozdziale.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sprzedaż dodatkowa jest organizowana w dniu przetargu sprzedaży.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Do sprzedaży dodatkowej przepisy rozdziału 3 stosuje się odpowiednio, z zastrzeżeniem że minimalna wartość nominalna oferty wynosi 1000 (jeden tysiąc) złotych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5a Sprzedaż dodatkowa"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3852045cb2556c5294661a3d3370583ade7c914c9e052d4cf202c087a3fb0ff6",
+      "key": "28b",
+      "label": "§ 28b.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "po średniej ważonej cenie czystej, w przypadku gdy obligacje były sprzedawane na przetargu wielu cen;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po minimalnej cenie sprzedaży, w przypadku gdy obligacje były sprzedawane na przetargu jednej ceny."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5a Sprzedaż dodatkowa"
+      ],
+      "text": "W ramach sprzedaży dodatkowej obligacje o danym terminie wykupu są sprzedawane:"
+    },
+    {
+      "content_hash": "56959402b18e85ee39e8ff9a1a76f65ba4e39825cb09c9a345d4316dd1b8f051",
+      "key": "28c",
+      "label": "§ 28c.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Każdy DSPW może nabyć w ramach zakupu dodatkowego dowolne obligacje oferowane na przetargu sprzedaży w kwocie odpowiadającej iloczynowi wartości nominalnej wszystkich obligacji nabytych przez tego DSPW na przetargu sprzedaży i procentowego mnożnika odpowiadającego miejscu tego DSPW w ostatnim opublikowanym rankingu DSPW. Kwota, o której mowa w zdaniu pierwszym, jest zaokrąglana w górę do najbliższej wielokrotności 1 000 000 (jednego miliona) złotych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minister Finansów publikuje w sposób, o którym mowa w § 7, zestawienie zawierające mnożniki, o których mowa w ust. 1, wraz z odpowiadającymi im miejscami w rankingu DSPW.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Ranking DSPW na dany kwartał ustalany jest według kryteriów określonych w regulaminie pełnienia funkcji Dealera Skarbowych Papierów Wartościowych, stanowiącym integralną część umowy w sprawie pełnienia funkcji Dealera Skarbowych Papierów Wartościowych, zawieranej przez Ministra Finansów z DSPW, i na jego podstawie ogłaszany przez Ministra Finansów na stronie internetowej Ministerstwa Finansów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5a Sprzedaż dodatkowa"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ce4134afb0aa5ca12ee511d04a1acf38eb16e02966e605dfb3ca7b3d09f7684e",
+      "key": "28d",
+      "label": "§ 28d.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "DSPW może składać oferty w ramach sprzedaży dodatkowej w godzinach określonych w komunikacie, o którym mowa w § 20 ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "adres agenta emisji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "termin wykupu i kod ISIN obligacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "liczbę oraz wartość nominalną obligacji będących przedmiotem oferty;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "upoważnienie dla Krajowego Depozytu do obciążenia rachunku bankowego w Narodowym Banku Polskim, wraz z podaniem jego numeru, kwotą odstępnego w sytuacji, o której mowa w § 30 ust. 4–6;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer konta depozytowego lub rachunku papierów wartościowych bądź rachunku zbiorczego w Krajowym Depozycie, na które uczestnik nabywa obligacje."
+            }
+          ],
+          "text": "Oferta zakupu obligacji składana przez DSPW w ramach sprzedaży dodatkowej powinna zawierać w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Łączna wartość nominalna ofert zakupu złożonych w ramach sprzedaży dodatkowej przez jednego DSPW nie może być większa od wartości, o której mowa w § 28c ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oferta złożona przez danego DSPW w ramach sprzedaży dodatkowej przekraczająca wartość, o której mowa w ust. 3, zostaje odrzucona.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5a Sprzedaż dodatkowa"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "fa40663cb25db64762e929655751c349f33545a6f1a884dbdad8ed71164cf6e2",
+      "key": "28e",
+      "label": "§ 28e.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "datę przeprowadzenia sprzedaży dodatkowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę i godzinę rozrachunku sprzedaży dodatkowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "termin wykupu i kod ISIN obligacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "cenę, o której mowa w § 28b;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wartość nominalną sprzedanych obligacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5a Sprzedaż dodatkowa"
+      ],
+      "text": "Po zakończeniu sprzedaży dodatkowej Minister Finansów ogłasza komunikat o jej wynikach, zawierający w szczególności:"
+    },
+    {
+      "content_hash": "4e1b6c1ad95a5d626227b2f8682203dbee23f1b34845b46f20b19641a00d59b7",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Sposób obliczenia ceny zakupu obligacji nabytych na przetargu sprzedaży określa załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Uczestnicy przetargu sprzedaży, których oferty zakupu zostały przyjęte, są obowiązani zapłacić cenę zakupu w dniu rozrachunku przetargu sprzedaży do godziny określonej zgodnie z § 20 ust. 1 pkt 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zapłata ceny zakupu następuje za pośrednictwem Krajowego Depozytu i jest dokonywana z wykorzystaniem rachunków bieżących banków prowadzonych przez Narodowy Bank Polski. Rozrachunki przetargów obligacji odbywają się w trybie i na zasadach określonych w umowie pomiędzy Ministrem Finansów a Krajowym Depozytem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Obciążenie rachunków, o których mowa w ust. 3, wykorzystywanych do dokonywania rozrachunków oraz uznanie rachunku budżetu państwa odbywa się na podstawie zlecenia Krajowego Depozytu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Rozrachunek przetargu sprzedaży i sprzedaży dodatkowej"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a7cc137e96258ae383279a48e6a55640cf774117b25c92e79179dd5614453442",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku nieuiszczenia w dniu zapłaty ceny zakupu będą naliczane odsetki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wysokość odsetek za każdy dzień niedotrzymania terminu zapłaty, o której mowa w ust. 1, obliczona będzie jako iloczyn oprocentowania kredytu lombardowego ustalanego przez Narodowy Bank Polski i kwoty nierozrachowanej pojedynczej transakcji, podzielony przez 365. Przez pojedynczą transakcję rozumie się zakup obligacji przez uczestnika przetargu, który złożył ofertę na określoną liczbę obligacji po danej cenie czystej na jedno konto depozytowe lub rachunek papierów wartościowych bądź rachunek zbiorczy, prowadzone przez Krajowy Depozyt.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Nie można dokonać częściowego rozrachunku pojedynczej transakcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Jeżeli cena zakupu, powiększona o narosłe odsetki w wysokości, o której mowa w ust. 2, nie zostanie zapłacona najpóźniej piątego dnia roboczego po dniu rozrachunku przetargu, uważa się, że odstąpiono od nabycia obligacji, a uczestnik przetargu zobowiązany jest do zapłaty odstępnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Wysokość odstępnego, o którym mowa w ust. 4, obliczona będzie jako iloczyn dwukrotności oprocentowania kredytu lombardowego ustalanego przez Narodowy Bank Polski, kwoty nierozrachowanej pojedynczej transakcji oraz 5/365.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Odstępne jest pobierane z rachunku, o którym mowa w § 18 pkt 5, w następnym dniu roboczym po dniu, o którym mowa w ust. 4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Rozrachunek przetargu sprzedaży i sprzedaży dodatkowej"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3fc62187491f592441761d4aef7b015fd106bdec336ac40d9e24b87cfe434425",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Rozrachunek przetargu sprzedaży i sprzedaży dodatkowej"
+      ],
+      "text": "W przypadku sprzedaży dodatkowej przepisy § 29 i § 30 stosuje się odpowiednio."
+    },
+    {
+      "content_hash": "0a096566cf1fdd377d8ae75ef1822f16f4903707128da009b52a8b6422cefa31",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": "Minister Finansów może oferować na przetargach obligacje w drodze sprzedaży w zamian za odkupione od posiadaczy obligacje, których termin wykupu jeszcze nie upłynął, poprzez zaliczenie wierzytelności posiadaczom tych obligacji z tytułu odkupu na poczet ceny nabywanych przez nich obligacji kolejnych emisji (przetargi zamiany)."
+    },
+    {
+      "content_hash": "72742952dbb7ace9d206ee132b0bcf00f5778915e5be5cf842cffaea86de8439",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przetarg zamiany wielu cen – gdy każdy uczestnik przetargu zamiany, którego oferty zostały przyjęte, nabywa lub zbywa obligacje w liczbie ustalonej z zastosowaniem wzoru, o którym mowa w pkt 3 załącznika nr 2 do rozporządzenia, z wykorzystaniem ceny zawartej w ofercie zamiany;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przetarg zamiany jednej ceny – gdy każdy uczestnik przetargu zamiany, którego oferty zostały przyjęte, nabywa obligacje w liczbie ustalonej z zastosowaniem wzoru, o którym mowa w pkt 3 załącznika nr 2 do rozporządzenia, z wykorzystaniem minimalnej ceny zamiany."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": "Wyróżnia się następujące rodzaje przetargów zamiany obligacji:"
+    },
+    {
+      "content_hash": "c448092f4df82dfb70c753bd6ca9748ff707957bdaf24e6ddddbeea9687ef690",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaj przetargu zamiany;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę przetargu oraz godzinę upływu terminu składania ofert;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "datę i godzinę rozrachunku przetargu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "termin wykupu i kod ISIN odkupowanych obligacji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "termin wykupu i kod ISIN oferowanych obligacji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wartość narosłych odsetek na dzień rozrachunku przetargu dla obligacji określonych w pkt 4 i 5;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wykaz obligacji, których cenę czystą uczestnik przetargu jest obowiązany podać w ofercie;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "minimalną wartość nominalną oferty;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "informację o dopuszczalności składania ofert niekonkurencyjnych;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "prognozowany udział ofert niekonkurencyjnych w łącznej wartości sprzedaży obligacji o danym terminie wykupu na przetargu zamiany, jeżeli dopuszczono składanie ofert niekonkurencyjnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": "Najpóźniej w dniu przetargu zamiany Minister Finansów ogłasza komunikat o przetargu zamiany, zawierający w szczególności:"
+    },
+    {
+      "content_hash": "c3d3fa28348492882fe1c1109cbc5656e3e479421fe1157f74c4c4171711b802",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "cenę czystą odkupowanych obligacji albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "cenę czystą oferowanych obligacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": "Najpóźniej w dniu przetargu zamiany Minister Finansów ogłasza komunikat o cenach na przetargu zamiany, zawierający w szczególności:"
+    },
+    {
+      "content_hash": "b7335dad584ee1066448de312ba7659c530f83e2c927720d75a949b68cb37e96",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Uczestnicy przetargu zamiany mogą składać oferty niekonkurencyjne, jeżeli dopuszczono składanie ofert niekonkurencyjnych na danym przetargu zamiany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Na przetargu zamiany uczestnik przetargu może złożyć jedną ofertę niekonkurencyjną zakupu obligacji o danym terminie wykupu oferowanych do sprzedaży w zamian za oferowane do odkupu obligacje o danym terminie wykupu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku przetargu zamiany wielu cen – nabycie lub zbycie obligacji po średniej ważonej cenie dla przyjętych ofert zawierających cenę czystą;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku przetargu zamiany jednej ceny – nabycie obligacji po minimalnej cenie zamiany."
+            }
+          ],
+          "text": "Składając ofertę niekonkurencyjną, uczestnik przetargu wyraża zgodę na:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przepisy § 17 ust. 4‒6 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "273a3a6570aa534a19a58b7dbcff4cc4266ab0c3ae457dd6f82c833e60c58fc5",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "adres agenta emisji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "termin wykupu i kod ISIN odkupowanych obligacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "termin wykupu i kod ISIN oferowanych obligacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "liczbę oraz wartość nominalną obligacji będących przedmiotem oferty;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "oferowanych obligacji w przypadku, o którym mowa w § 35 pkt 1, albo"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "odkupowanych obligacji w przypadku, o którym mowa w § 35 pkt 2 – chyba że oferta stanowi ofertę niekonkurencyjną;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "cenę czystą:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "upoważnienie dla Krajowego Depozytu do obciążenia rachunku bankowego w Narodowym Banku Polskim, wraz z podaniem jego numeru, kwotą odstępnego w sytuacji, o której mowa w § 39 ust. 7–9;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "numer konta depozytowego lub rachunku papierów wartościowych bądź rachunku zbiorczego w Krajowym Depozycie, z którego uczestnik zbywa oraz na które nabywa obligacje."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": "Oferta zamiany obligacji na przetargu zamiany powinna zawierać w szczególności:"
+    },
+    {
+      "content_hash": "19de0ffc961a99087b8403c5277922c1ba903bee23dec3e6870257cd92efd4ad",
+      "key": "38",
+      "label": "§ 38.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": "Sposób obliczenia ceny jednej obligacji odkupowanej, ceny jednej obligacji oferowanej do sprzedaży oraz liczby obligacji nabywanych na przetargu zamiany określa załącznik nr 2 do rozporządzenia."
+    },
+    {
+      "content_hash": "003348b7fbc4b94cbd077c0d39b5613139db26a383a495eff4222a2a5defe4e0",
+      "key": "39",
+      "label": "§ 39.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po upływie terminu składania ofert zamiany Minister Finansów określa dla danego przetargu zamiany przyjętą cenę czystą dla obligacji o danym terminie wykupu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Liczba obligacji przyznanych w zamian za odkupione obligacje jest zaokrąglana do najbliższej wartości całkowitej, w dół lub w górę, na zasadach ogólnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W terminie rozrachunku przetargu zamiany uczestnicy przetargu, których oferty zostały przyjęte, są obowiązani posiadać, na koncie depozytowym lub rachunku papierów wartościowych bądź rachunku zbiorczym, obligacje będące przedmiotem oferty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku braku w dniu rozrachunku przetargu zamiany odpowiedniej liczby obligacji na koncie depozytowym lub rachunku papierów wartościowych bądź rachunku zbiorczym uczestnika przetargu będzie naliczana kara umowna.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Wysokość kary umownej za każdy dzień niedotrzymania terminu dostarczenia obligacji, o której mowa w ust. 4, obliczona będzie jako iloczyn oprocentowania kredytu lombardowego ustalanego przez Narodowy Bank Polski, liczby obligacji oferowanych do odkupu w ramach nierozrachowanej transakcji zamiany oraz ceny określonej w pkt 1 załącznika nr 2 do rozporządzenia, podzielony przez 365.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Nie można dokonać częściowego rozrachunku transakcji zamiany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Jeżeli uczestnik przetargu nie dostarczy odpowiedniej liczby obligacji oraz nie uiści kary umownej najpóźniej piątego dnia roboczego po dniu rozrachunku przetargu, uważa się, że odstąpiono od sprzedaży obligacji, a uczestnik przetargu zobowiązany jest do zapłaty odstępnego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "Wysokość odstępnego, o którym mowa w ust. 7, obliczona będzie jako iloczyn dwukrotności oprocentowania kredytu lombardowego ustalanego przez Narodowy Bank Polski, ceny określonej w pkt 1 załącznika nr 2 do rozporządzenia, liczby obligacji oferowanych do odkupu w ramach nierozrachowanej transakcji zamiany oraz 5/365.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [],
+          "text": "Odstępne jest pobierane z rachunku, o którym mowa w § 37 pkt 6, w następnym dniu roboczym po dniu, o którym mowa w ust. 7.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "3c4664743d73f4428c901bff0650a893bd3abcdb4003b018af23eae6b4f66c31",
+      "key": "40",
+      "label": "§ 40.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": "Obligacje odkupione przez Ministra Finansów na przetargu zamiany ulegają umorzeniu z chwilą dokonania rozrachunku, z wyjątkiem obligacji nabywanych przez Ministra Finansów w celu zarządzania długiem Skarbu Państwa."
+    },
+    {
+      "content_hash": "d7005aa28dd6e2c8c0e7f242d9ff2941f07d32bd06daeb3402ceeeec8eb7a1b1",
+      "key": "41",
+      "label": "§ 41.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rodzaj przetargu zamiany;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę przetargu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "datę i godzinę rozrachunku przetargu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "termin wykupu i kod ISIN odkupowanych obligacji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "termin wykupu i kod ISIN oferowanych obligacji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "cenę określoną w komunikacie, o którym mowa w § 35;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wartość nominalną obligacji, na które otrzymano ofertę przetargową, z wyszczególnieniem ofert niekonkurencyjnych, jeżeli dopuszczono ich składanie;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "wartość nominalną przyjętych ofert przetargowych, z wyszczególnieniem ofert niekonkurencyjnych, jeżeli dopuszczono ich składanie;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wartość nominalną sprzedanych obligacji;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "najniższą przyjętą cenę czystą przyjętych ofert i odpowiadającą jej rentowność;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "średnią ważoną cenę czystą przyjętych ofert i odpowiadającą jej rentowność;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "najwyższą przyjętą cenę czystą i odpowiadającą jej rentowność;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "stopę redukcji ofert niekonkurencyjnych, jeżeli dopuszczono ich składanie;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "dopuszczalność zakupu gotówkowego, o którym mowa w § 42 ust. 1;"
+            },
+            {
+              "children": [],
+              "key": "15",
+              "kind": "punkt",
+              "label": "15)",
+              "text": "datę i godzinę, do której uczestnicy przetargu zamiany przyjmują ofertę zakupu gotówkowego."
+            }
+          ],
+          "text": "Po przetargu zamiany Minister Finansów ogłasza komunikat o wynikach przetargu zamiany, zawierający w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku przetargu zamiany jednej ceny, o którym mowa w § 33 pkt 2, komunikat nie zawiera danych, o których mowa w ust. 1 pkt 11 i 12.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "681b046e273a5cf7cf85ef06be7905f8d9a91fdc0fb3e9ce4c5e033e2c164b4d",
+      "key": "42",
+      "label": "§ 42.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister Finansów może zaoferować uczestnikom, którzy nabyli obligacje o danym terminie wykupu na przetargu zamiany, nabycie dodatkowych obligacji o tym samym terminie wykupu w drodze zakupu gotówkowego w liczbie stanowiącej różnicę pomiędzy sumą papierów o danym terminie wykupu nabytych przez uczestnika przetargu na przetargu zamiany a najbliższą wielokrotnością tysiąca.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepis § 11 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "93da7c8cfecb2d7f8ce041a15e730d32a2e1aa7414ee8d3de6a957c2aa14814a",
+      "key": "43",
+      "label": "§ 43.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "średniej ważonej ceny dla przyjętych ofert obligacji oferowanych do sprzedaży zawierających cenę czystą, w przypadku, o którym mowa w § 35 pkt 1,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "ceny oferowanych do sprzedaży obligacji ogłoszonej przez Ministra Finansów, w przypadku, o którym mowa w § 35 pkt 2;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w przypadku przetargu wielu cen – po cenie wynikającej z iloczynu liczby nabywanych obligacji i:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku przetargu jednej ceny – po cenie wynikającej z iloczynu liczby nabywanych obligacji i minimalnej ceny zamiany."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisy § 29 ust. 2–4 i § 30 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": "Przyjmując ofertę zakupu gotówkowego, uczestnik przetargu wyraża zgodę na zawarcie transakcji:"
+    },
+    {
+      "content_hash": "a1effabfc9a91214d9dbcee1504df3f65508b7e0e7f057887d8a4f46f75a9e39",
+      "key": "44",
+      "label": "§ 44.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Przetarg zamiany obligacji"
+      ],
+      "text": "Po upływie terminu, o którym mowa w § 41 ust. 1 pkt 15, Minister Finansów ogłasza komunikat o liczbie obligacji nabytych w drodze zakupu gotówkowego."
+    },
+    {
+      "content_hash": "841f06e4d879f358e82ef8a3c7345c4ad728644d6600964e03a723fc34809b8e",
+      "key": "45",
+      "label": "§ 45.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister Finansów może odkupować obligacje przed upływem terminu, na jaki zostały wyemitowane.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do przetargu odkupu obligacji stosuje się odpowiednio § 15 pkt 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Odkupione obligacje ulegają umorzeniu z chwilą zapłaty za nie, z wyjątkiem obligacji nabywanych przez Ministra Finansów w celu zarządzania długiem Skarbu Państwa.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Przetarg odkupu obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "132d976fd9d5919fb7c4b9f7eaa22e52de06b0f2a3a5c647867b8b6ad353905c",
+      "key": "46",
+      "label": "§ 46.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "datę przetargu oraz godzinę upływu terminu składania ofert;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę i godzinę rozrachunku przetargu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "termin wykupu i kod ISIN obligacji przewidywanych do odkupu;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wartość nominalną obligacji przewidywanych do odkupu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "minimalną wartość nominalną oferty;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wartość narosłych odsetek na dzień rozrachunku przetargu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "informację o dopuszczalności składania ofert niekonkurencyjnych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "prognozowany udział ofert niekonkurencyjnych w łącznej wartości odkupu na przetargu, jeżeli dopuszczono składanie ofert niekonkurencyjnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Przetarg odkupu obligacji"
+      ],
+      "text": "Najpóźniej w dniu przetargu odkupu Minister Finansów ogłasza komunikat o przetargu odkupu, zawierający w szczególności:"
+    },
+    {
+      "content_hash": "492771bfed9a30bdda464bca49ea110914780ffb6fe0d1e46616c613eff2a67e",
+      "key": "47",
+      "label": "§ 47.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Przetarg odkupu obligacji"
+      ],
+      "text": "Uczestnicy przetargu odkupu mogą składać oferty niekonkurencyjne, jeżeli dopuszczono składanie ofert niekonkurencyjnych na danym przetargu odkupu. Przepisy § 17 ust. 2‒6 stosuje się odpowiednio."
+    },
+    {
+      "content_hash": "fc50162f4cba8143c82ae2e1f5812104c6d7d02dc0437eda49bffd6b785ab8e6",
+      "key": "48",
+      "label": "§ 48.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "adres agenta emisji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "termin wykupu i kod ISIN obligacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "cenę czystą obligacji będących przedmiotem oferty, chyba że oferta odkupu obligacji stanowi ofertę niekonkurencyjną;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "liczbę oraz wartość nominalną obligacji będących przedmiotem oferty;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "upoważnienie dla Krajowego Depozytu do obciążenia rachunku bankowego w Narodowym Banku Polskim, wraz z podaniem jego numeru, kwotą odstępnego w sytuacji, o której mowa w § 39 ust. 7–9;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "numer konta depozytowego lub rachunku papierów wartościowych bądź rachunku zbiorczego w Krajowym Depozycie, z którego uczestnik zbywa obligacje."
+            }
+          ],
+          "text": "Oferta sprzedaży obligacji na przetargu odkupu powinna zawierać w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepis § 13 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Przetarg odkupu obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "42148999d0dccd950c826516208993b38a21d8ef0f89e8f9d00a6350e7679ccb",
+      "key": "49",
+      "label": "§ 49.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po upływie terminu składania ofert sprzedaży Minister Finansów określa dla danego przetargu odkupu najwyższą przyjętą cenę czystą dla obligacji o danym terminie wykupu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "z ceną niższą od najwyższej ceny czystej – zostają przyjęte w całości;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z ceną równą najwyższej przyjętej cenie czystej – mogą być przyjęte w całości lub częściowo przy zastosowaniu redukcji ofert."
+            }
+          ],
+          "text": "Oferty sprzedaży obligacji:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku redukcji ofert Minister Finansów określa stopę redukcji ofert w procentach, z dokładnością do dwóch miejsc po przecinku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przepis § 17 ust. 5 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Przetarg odkupu obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "1563b75016cd192f7b15b6df67ff0813b39d46e49f3ab890dd71e28ee7d03c7b",
+      "key": "50",
+      "label": "§ 50.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "datę przetargu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę i godzinę rozrachunku przetargu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "termin wykupu i kod ISIN obligacji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wartość nominalną obligacji przewidywanych do odkupu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wartość nominalną obligacji, objętych ofertami odkupu, z wyszczególnieniem ofert niekonkurencyjnych, jeżeli dopuszczono ich składanie;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wartość nominalną odkupionych obligacji, z wyszczególnieniem ofert niekonkurencyjnych, jeżeli dopuszczono ich składanie;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "najniższą przyjętą cenę czystą i odpowiadającą jej rentowność, z dokładnością do trzech miejsc po przecinku;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "średnią ważoną cenę czystą dla przyjętych ofert zawierających cenę czystą i odpowiadającą jej rentowność, z dokładnością do trzech miejsc po przecinku;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "najwyższą przyjętą cenę czystą i odpowiadającą jej rentowność, z dokładnością do trzech miejsc po przecinku;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "stopę redukcji ofert z najwyższą ceną czystą, z dokładnością do dwóch miejsc po przecinku, z wyszczególnieniem ofert niekonkurencyjnych, jeżeli dopuszczono ich składanie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Przetarg odkupu obligacji"
+      ],
+      "text": "Po przetargu odkupu Minister Finansów ogłasza komunikat o wynikach przetargu odkupu, zawierający w szczególności:"
+    },
+    {
+      "content_hash": "cb4bcfb1b7574c9a361413a9247fb9b6f08c17521b50e1e98facadb15ed5a49e",
+      "key": "51",
+      "label": "§ 51.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Przetarg odkupu obligacji"
+      ],
+      "text": "Sposób obliczenia ceny odkupu obligacji zbywanych na przetargu odkupu określa załącznik nr 3 do rozporządzenia."
+    },
+    {
+      "content_hash": "15664f101bbfdb231cc11d7af178b1c4e2c564dcb31ed3a1191337b2e3a507b9",
+      "key": "52",
+      "label": "§ 52.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Przetarg odkupu obligacji"
+      ],
+      "text": "W przypadku przetargu odkupu przepisy § 39 ust. 3–9 oraz § 40 stosuje się odpowiednio."
+    },
+    {
+      "content_hash": "cf0baba5ba0c86fc1e72a0e086e711b5a4a67b0f44f8f4a1fae98d3fa9d10955",
+      "key": "53",
+      "label": "§ 53.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zapłata ceny odkupu przez Ministra Finansów następuje za pośrednictwem Krajowego Depozytu i jest dokonywana z wykorzystaniem rachunków bieżących banków prowadzonych przez Narodowy Bank Polski. Rozrachunki przetargu odkupu odbywają się w trybie i na zasadach określonych w umowie pomiędzy Ministrem Finansów a Krajowym Depozytem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Uznanie rachunków, o których mowa w ust. 1, oraz obciążenie rachunku budżetu państwa odbywa się za pośrednictwem Krajowego Depozytu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Przetarg odkupu obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c2cb3858a2a14a787714b933d0c16168ebc6304be41f5e3e19ce025b7f5043fd",
+      "key": "54",
+      "label": "§ 54.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Obligacje są oprocentowane według stopy procentowej, której wysokość lub sposób obliczenia określa list emisyjny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Począwszy od dnia wykupu, obligacje nie podlegają oprocentowaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wykaz okresów odsetkowych, dni ustalenia praw do odsetek oraz dni wymagalności odsetek od obligacji zawiera list emisyjny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Narosłe odsetki naliczane są zgodnie z wzorem określonym w załączniku nr 4 do rozporządzenia, jeżeli list emisyjny nie stanowi inaczej. Wartość narosłych odsetek jest wyrażona z dokładnością do dwóch miejsc po przecinku.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 9 Oprocentowanie obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "60acf2018c457a8d1c9aebe056f6218095d23a49016beb90eb77ff1e38b79581",
+      "key": "55",
+      "label": "§ 55.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 9 Oprocentowanie obligacji"
+      ],
+      "text": "W przypadku obligacji o zmiennej stopie procentowej Minister Finansów ogłasza, w drodze komunikatu, wysokość stopy procentowej oraz wartość należnych odsetek od jednej obligacji w kolejnych okresach odsetkowych."
+    },
+    {
+      "content_hash": "72c0dab4f3b55fc51ad580bc66701ad67f57c79f11579af25888d3832bd568ed",
+      "key": "56",
+      "label": "§ 56.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 9 Oprocentowanie obligacji"
+      ],
+      "text": "Odsetki od obligacji są naliczane od wartości nominalnej obligacji w sposób określony w załączniku nr 4 do rozporządzenia, w okresach odsetkowych określonych w liście emisyjnym."
+    },
+    {
+      "content_hash": "ed2aaaf07f0e5834cec78e9a4df998fccc3948b105033463ea83f9cdf316bee6",
+      "key": "57",
+      "label": "§ 57.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister Finansów zastrzega sobie prawo do wezwania posiadaczy wybranych serii obligacji o określonym terminie wykupu do bezwarunkowego przedstawienia ich do przedterminowego wykupu. W takim przypadku obligacje nie podlegają oprocentowaniu od następnego dnia po przedterminowym wykupie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Cena wykupu obligacji może być niższa, równa lub wyższa od wartości nominalnej obligacji. Warunki przedterminowego wykupu, w tym termin wcześniejszego wykupu, określa list emisyjny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Uczestnicy przetargu składają u agenta emisji obligacje do przedterminowego wykupu obligacji w imieniu własnym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 10 Przedterminowy wykup obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "634506c5dd339e956c4ca4a6dbf7442783abe5999d65b3e1261b7256f292ba82",
+      "key": "58",
+      "label": "§ 58.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minister Finansów może przyznać posiadaczowi obligacji, w liście emisyjnym, prawo bezwarunkowego wezwania emitenta do przedterminowego wykupu obligacji, po upływie ustalonego okresu i po określonej cenie, która może być niższa, równa lub wyższa od wartości nominalnej obligacji. W przypadku skorzystania przez posiadacza obligacji z prawa, o którym mowa w zdaniu poprzednim, obligacje nie podlegają oprocentowaniu, począwszy od następnego dnia wymagalności z tytułu przedterminowego wykupu, wskazanego w liście emisyjnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Szczegółowe warunki przedterminowego wykupu, w tym wartość nominalną obligacji, które mogą być wcześniej wykupywane, lub sposób jej ustalenia określa list emisyjny.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Uczestnicy przetargu składają u agenta emisji dyspozycje przedterminowego wykupu obligacji w imieniu własnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku gdy łączna wartość obligacji przedstawionych do przedterminowego wykupu przekracza wartość nominalną obligacji, o której mowa w ust. 2, Minister Finansów ma prawo dokonać redukcji zleceń wynikających z dyspozycji przedstawienia do przedterminowego wykupu. Stopa redukcji jest ogłaszana w odpowiednim komunikacie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 10 Przedterminowy wykup obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c1a0bc196d465b06ae7d709ae12e0a40660bb2173518857236e032ba630c154f",
+      "key": "59",
+      "label": "§ 59.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wykup obligacji następuje według ich wartości nominalnej, w dniu określonym w liście emisyjnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w drodze zapłaty, ze środków budżetu państwa, z wykorzystaniem rachunków, o których mowa w § 53 ust. 1,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przez zaliczenie wierzytelności posiadaczom obligacji na poczet ceny nabywanych przez nich obligacji kolejnych emisji; sposób zaliczenia określa list emisyjny;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "według wartości nominalnej w terminie wykupu:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w drodze wezwania posiadaczy obligacji do bezwarunkowego przedstawienia obligacji do przedterminowego wykupu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w drodze bezwarunkowego wezwania emitenta przez posiadaczy obligacji do przedterminowego wykupu."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "według wartości nominalnej, poniżej wartości nominalnej lub powyżej wartości nominalnej, w drodze zapłaty, ze środków budżetu państwa, z wykorzystaniem rachunków, o których mowa w § 53 ust. 1, w przypadku przedterminowego wykupu obligacji:"
+            }
+          ],
+          "text": "Wykup obligacji oraz wypłata należnych odsetek następują za pośrednictwem Krajowego Depozytu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku obligacji indeksowanych wykup następuje według wartości obligacji odpowiadającej początkowej wartości nominalnej z uwzględnieniem przyrostu kapitału, wynikającego z indeksacji lub kapitalizacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wierzytelność z obligacji może być zaliczona na poczet ceny zakupu obligacji kolejnych emisji, z zastrzeżeniem ust. 5.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Minister Finansów, najpóźniej na miesiąc przed terminem zapłaty odsetek z tytułu obligacji lub ich wykupu, ogłasza komunikat zawierający wykaz obligacji kolejnych emisji, za które ich nabywcy mogą dokonać zapłaty w sposób określony w ust. 4.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 11 Wykup obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "05ebf26d2b2540264525937fc97ffb42ddf9245ab653f28fe2122cb21170b91f",
+      "key": "60",
+      "label": "§ 60.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Spełnienie świadczenia z obligacji następuje według stanu posiadania obligacji w dniu ustalenia praw do świadczeń z obligacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dzień ustalenia praw do świadczenia z tytułu obligacji przypada w terminach określonych w liście emisyjnym.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 11 Wykup obligacji"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "23184780a31e2a81518b64b920e66d80d815023be1d10d39d5c62b74d9e50217",
+      "key": "61",
+      "label": "§ 61.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 11 Wykup obligacji"
+      ],
+      "text": "Jeżeli dzień, w którym na podstawie rozporządzenia lub listu emisyjnego powstaje obowiązek wykonania czynności, przypada na dzień ustawowo wolny od pracy lub sobotę, termin wykonania tej czynności upływa w pierwszym dniu roboczym po tym dniu."
+    },
+    {
+      "content_hash": "6b1e5763b9c9dbac47d9032075127f1abd738fbe6b20dbd5c0d625a6b8453e48",
+      "key": "62",
+      "label": "§ 62.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 11 Wykup obligacji"
+      ],
+      "text": "Minister Finansów może złożyć wniosek do Krajowego Depozytu o objęcie wspólnym kodem (asymilację) różnych emisji obligacji."
+    },
+    {
+      "content_hash": "c4b7364b63fd251fea39b98e434dd0fac486cd4b329a6a2f694f2c3095a85181",
+      "key": "63",
+      "label": "§ 63.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 11 Wykup obligacji"
+      ],
+      "text": "Do sprzedaży, odkupu i zamiany obligacji, które zostaną wyemitowane na podstawie listów emisyjnych, opublikowanych do dnia wejścia w życie niniejszego rozporządzenia, stosuje się zasady i tryb określone w niniejszym rozporządzeniu, z tym że do obligacji, które zostaną zaoferowane na przetargach, ogłoszonych w komunikatach opublikowanych przed dniem wejścia w życie niniejszego rozporządzenia stosuje się przepisy rozporządzenia, o którym mowa w § 64."
+    },
+    {
+      "content_hash": "5e29d6a819541d3b03d905300a2d8967d35e3570f8764fbd5c11ac873b5af7f0",
+      "key": "64",
+      "label": "§ 64.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 11 Wykup obligacji"
+      ],
+      "text": "Traci moc rozporządzenie Ministra Finansów z dnia 20 grudnia 2010 r. w sprawie warunków emitowania obligacji skarbowych oferowanych w sprzedaży hurtowej (Dz. U. poz. 1680)."
+    },
+    {
+      "content_hash": "0762036885898a01b3a27dbd01d8a9f0ff985ae77c840e4cc8997d25e0c4ee08",
+      "key": "65",
+      "label": "§ 65.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "cenie czystej określonej przez uczestnika przetargu w i-tej ofercie,"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "w przypadku ofert niekonkurencyjnych, średniej ważonej cenie czystej dla przyjętych ofert, zawierających cenę czystą,"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "w przypadku każdej oferty złożonej na przetargu jednej ceny, minimalnej cenie sprzedaży, SI – współczynnik indeksacji na dzień rozrachunku przetargu, O – wartość narosłych odsetek na dzień rozrachunku przetargu, L – liczba obligacji, na którą opiewa i-ta oferta zakupu, lub liczba obligacji po zastosowaniu redukcji ofert."
+            }
+          ],
+          "text": "SPOSÓB OBLICZENIA CENY JEDNEJ OBLIGACJI ODKUPOWANEJ, CENY JEDNEJ OBLIGACJI OFEROWANEJ DO SPRZEDAŻY ORAZ LICZBY OBLIGACJI NABYWANYCH NA PRZETARGU ZAMIANY",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "w przypadku, o którym mowa w § 35 pkt 1 rozporządzenia, cenie czystej jednej obligacji odkupowanej, ogłoszonej przez Ministra Finansów,"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "w przypadku, o którym mowa w § 35 pkt 2 rozporządzenia, cenie zgłoszonej przez uczestnika przetargu w i-tej ofercie,"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "w przypadku ofert niekonkurencyjnych, średniej ważonej cenie czystej dla przyjętych ofert, zawierających cenę czystą."
+            }
+          ],
+          "text": "Cena jednej obligacji odkupowanej dla i-tej oferty jest obliczana według poniższego wzoru, z zaokrągleniem do dwóch miejsc po przecinku: C = C × SI + O gdzie: C – cena jednej obligacji odkupowanej dla i-tej oferty, C – cena która odpowiada: SI – współczynnik indeksacji dla obligacji odkupowanej na dzień rozrachunku przetargu, O – wartość narosłych odsetek dla obligacji odkupowanej na dzień rozrachunku przetargu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "w przypadku każdej oferty złożonej na przetargu jednej ceny, minimalnej cenie zamiany,"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "w przypadku, o którym mowa w § 35 pkt 1 rozporządzenia, na przetargu wielu cen: – cenie czystej jednej obligacji oferowanej do sprzedaży, zgłoszonej przez uczestnika przetargu w i-tej ofercie, – w przypadku ofert niekonkurencyjnych ‒ średniej ważonej cenie czystej dla przyjętych ofert zawierających cenę czystą,"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "w przypadku, o którym mowa w § 35 pkt 2 rozporządzenia, cenie ogłoszonej przez Ministra Finansów, SI – współczynnik indeksacji dla obligacji oferowanej do sprzedaży na dzień rozrachunku przetargu, O – wartość narosłych odsetek dla obligacji oferowanej do sprzedaży na dzień rozrachunku przetargu."
+            }
+          ],
+          "text": "Cena jednej obligacji oferowanej do sprzedaży dla i-tej oferty jest obliczana według poniższego wzoru, z zaokrągleniem do dwóch miejsc po przecinku: C = C × SI + O gdzie: C – cena jednej obligacji oferowanej do sprzedaży dla i-tej oferty, C – cena, która odpowiada:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "cenie czystej określonej przez uczestnika przetargu w i-tej ofercie,"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "w przypadku ofert niekonkurencyjnych ‒ średniej ważonej cenie czystej dla przyjętych ofert zawierających cenę czystą, SI – współczynnik indeksacji na dzień rozrachunku przetargu, O – wartość narosłych odsetek na dzień rozrachunku przetargu, L – liczba obligacji, na którą opiewa i-ta oferta sprzedaży, lub liczba obligacji po zastosowaniu redukcji ofert."
+            }
+          ],
+          "text": "Liczba obligacji nabywanych przez uczestnika przetargu zamiany w wyniku przyjęcia i-tej oferty przez Ministra Finansów jest obliczana według poniższego wzoru, z zaokrągleniem do najbliższej wartości całkowitej: L = (C / C ) × L gdzie: L – liczba obligacji nabywanych przez uczestnika przetargu zamiany w wyniku przyjęcia i-tej oferty, L – liczba obligacji odkupowanych, na którą opiewa i-ta oferta, C – cena jednej obligacji odkupowanej dla i-tej oferty, obliczona zgodnie z pkt 1, C – cena jednej obligacji oferowanej do sprzedaży dla i-tej oferty, obliczona zgodnie z pkt 2. SPOSÓB OBLICZENIA CENY ODKUPU OBLIGACJI ZBYWANYCH NA PRZETARGU ODKUPU Cena odkupu obligacji zbywanych na przetargu odkupu w wyniku przyjęcia i-tej oferty sprzedaży przez Ministra Finansów jest obliczana według wzoru: Z = (C × SI + O ) × L przy czym iloczyn „C × SI ” podlega zaokrągleniu do dwóch miejsc po przecinku, gdzie: Z – cena odkupu obligacji zbywanych na przetargu odkupu w wyniku przyjęcia i-tej oferty sprzedaży przez Ministra Finansów, C – cena, która odpowiada: SPOSÓB OBLICZENIA WARTOŚCI NAROSŁYCH ODSETEK OD JEDNEJ OBLIGACJI I. Sposób obliczenia wartości narosłych odsetek od jednej obligacji, z wyłączeniem obligacji o zmiennym oprocentowaniu kalkulowanym w oparciu o stopę procentową składaną wyliczaną na bazie wskaźnika referencyjnego Wartość narosłych odsetek od jednej obligacji na dzień „d”, na który dokonywane są obliczenia, jest obliczana według poniższego wzoru, z zaokrągleniem do dwóch miejsc po przecinku: O a = N × SI × r × D × F gdzie poszczególne symbole oznaczają: O – wartość narosłych odsetek od jednej obligacji na dzień „d”, N – wartość nominalną jednej obligacji, SI – wartość współczynnika indeksacji dla obligacji na dzień „d”, r – oprocentowanie obligacji w danym okresie odsetkowym, a – liczbę dni kalendarzowych od pierwszego dnia danego okresu odsetkowego, z włączeniem tego dnia, do dnia „d”, z wyłączeniem dnia „d”, D – liczbę dni kalendarzowych w danym okresie odsetkowym, z włączeniem pierwszego dnia okresu odsetkowego oraz z wyłączeniem ostatniego dnia okresu odsetkowego, F – częstotliwość płatności kuponowych w roku. II. Sposób obliczenia wartości narosłych odsetek od jednej obligacji o zmiennym oprocentowaniu kalkulowanym w oparciu o stopę procentową składaną wyliczaną na bazie wskaźnika referencyjnego",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wartość narosłych odsetek od jednej obligacji o zmiennym oprocentowaniu kalkulowanym w oparciu o stopę procentową składaną wyliczaną na bazie wskaźnika referencyjnego na dzień roboczy „d”, na który dokonywane są obliczenia, jest obliczana według poniższego wzoru, z zaokrągleniem do dwóch miejsc po przecinku: O = N × r × –––– a 365 gdzie poszczególne symbole oznaczają: O – wartość narosłych odsetek od jednej obligacji na dzień „d”, N – wartość nominalną jednej obligacji, r – stopę procentową składaną obligacji na dzień „d”, a – l iczbę dni kalendarzowych od pierwszego dnia okresu odsetkowego zawierającego dzień „d”, z włączeniem tego dnia, do dnia „d”, z wyłączeniem dnia „d”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przez stopę procentową składaną obligacji na dzień „d” (rd) rozumie się stopę procentową obliczaną według poniższego wzoru dla wartości wyrażonej w procentach, z zaokrągleniem do pięciu miejsc po przecinku: gdzie poszczególne symbole oznaczają: r – stopę procentową składaną obligacji na dzień „d”, RFR_CI – wartość wskazanego w liście emisyjnym RFR Indeksu Jednopodstawowego dla dnia „x”, przez który rozumie się dzień o pięć dni roboczych wcześniejszy w stosunku do pierwszego dnia okresu odsetkowego obligacji zawierającego dzień „d”, RFR_CI – wartość wskazanego w liście emisyjnym RFR Indeksu Jednopodstawowego dla dnia „y”, przez który rozumie się dzień o pięć dni roboczych wcześniejszy w stosunku do dnia „d”, c – liczbę dni kalendarzowych od dnia „x”, z włączeniem tego dnia, do dnia „y”, z wyłączeniem tego dnia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dzień roboczy – rozumie się dzień kalendarzowy od poniedziałku do piątku, z wyjątkiem dni ustawowo wolnych od pracy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "RFR Indeks Jednopodstawowy – rozumie się wyrażoną w punktach indeksowych skumulowaną wartość inwestycji, która odnawia się, z uwzględnieniem kapitalizacji odsetek, zgodnie z oprocentowaniem równym wartości RFR, tj. wartości wskaźnika referencyjnego stóp procentowych w rozumieniu art. 3 ust. 1 pkt 22 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/1011 z dnia 8 czerwca 2016 r. w sprawie indeksów stosowanych jako wskaźniki referencyjne w instrumentach finansowych i umowach finansowych lub do pomiaru wyników funduszy inwestycyjnych i zmieniającego dyrektywy 2008/48/WE i 2014/17/UE oraz rozporządzenie (UE) nr 596/2014 (Dz. Urz. UE L 171 z 29.06.2016, str. 1, z późn. zm. ), zwanego dalej „BMR”, wyznaczonego na podstawie stóp procentowych transakcji depozytowych o terminie zapadalności overnight, na podstawie którego wyznacza się wskaźniki z rodziny wskaźników referencyjnych w rozumieniu art. 3 ust. 1 pkt 4 BMR; RFR Indeks Jednopodstawowy oraz RFR wyznacza i publikuje administrator wpisany zgodnie z BMR do rejestru."
+            }
+          ],
+          "text": "Przez użyte w ust. 1 lub 2 określenia:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 11 Wykup obligacji"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 października 2013 r. SPOSÓB OBLICZENIA CENY ZAKUPU OBLIGACJI NABYTYCH NA PRZETARGU SPRZEDAŻY Cena zakupu obligacji nabytych na przetargu w wyniku przyjęcia i-tej oferty zakupu przez Ministra Finansów jest obliczana według poniższego wzoru: P = (C × SI + O ) × L przy czym iloczyn „C × SI ” podlega zaokrągleniu do dwóch miejsc po przecinku, gdzie: P – cena zakupu obligacji nabytych na przetargu w wyniku przyjęcia i-tej oferty zakupu przez Ministra Finansów, C – cena, która odpowiada:"
+    }
+  ],
+  "content_hash": "5610a99b49e9128f1a6ca3e32d7fd8f6eff36b178d4c11ca2877a4daa20c0449",
   "eli": "DU/2025/441",
   "metadata": {
     "act_type": "Obwieszczenie",

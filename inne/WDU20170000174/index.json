@@ -1,7 +1,508 @@
 {
   "address": "WDU20170000174",
-  "articles": [],
-  "content_hash": "5e76050d33321bfb4503127588d7d2475eff6226c295af56f5eb783948d6913b",
+  "articles": [
+    {
+      "content_hash": "1133fc022fdfde1a1ed3cbd86a2729c83dc699ab814a9da4eb146b01c3f08b9f",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tryb zakładania konta w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób dostępu do konta;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób korzystania z systemu teleinformatycznego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "sposób podejmowania czynności związanych z wnoszeniem karty zgłoszenia kandydata na wolne stanowisko sędziowskie, zwanej dalej „kartą zgłoszenia”, i dołączonych dokumentów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "szczegółowy tryb doręczeń i zawiadomień elektronicznych;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sposób przechowywania, udostępniania i usuwania dokumentów zamieszczonych w systemie teleinformatycznym po zakończeniu postępowania w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "dc7de3849f5c5d872bb5d2976fa2f99288bcca3e594d9772893102ef74905eca",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "system teleinformatyczny – system teleinformatyczny w rozumieniu art. 2 pkt 3 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2016 r. poz. 1030 i 1579) służący do obsługi postępowania w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "użytkownik – osobę fizyczną, która założyła konto w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "konto – zbiór danych określających użytkownika wraz z zasobami systemu teleinformatycznego przyporządkowanymi do tego użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwa użytkownika – jawne, niepowtarzalne i przyporządkowane do użytkownika dane wykorzystywane przez użytkownika do zakładania konta i uwierzytelniania w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "identyfikator – jednorazowy, otrzymany w sądzie unikatowy ciąg znaków alfanumerycznych służący do jednorazowego uwierzytelnienia użytkownika w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "uwierzytelnienie – proces, który umożliwia identyfikację użytkownika w systemie teleinformatycznym na potrzeby uzyskania przez niego dostępu do konta w zakresie posiadanych uprawnień;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "repozytorium – elektroniczny zbiór dokumentów, pism i powiadomień użytkownika w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "pracownik sądu – osobę wyznaczoną przez prezesa sądu do wykonywania czynności w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "certyfikat kwalifikowany – kwalifikowany certyfikat podpisu elektronicznego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "e17f3590b5cb4c6f78b19df677fea5e8e052ed8a60835a5a53e2d5d8bea35602",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "z wykorzystaniem certyfikatu kwalifikowanego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "z wykorzystaniem profilu zaufanego ePUAP;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "za pośrednictwem pracownika sądu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Konto w systemie teleinformatycznym zakłada się:"
+    },
+    {
+      "content_hash": "19be061f29d32a4fea51ec2eff8bfca86193e1f1ac5e85654af73e2acbcaf241",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zaznaczeniu w systemie teleinformatycznym sposobu potwierdzenia tożsamości – certyfikat kwalifikowany lub profil zaufany ePUAP;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podaniu nazwy użytkownika i hasła, imienia i nazwiska, numeru PESEL, numeru dokumentu tożsamości, adresu poczty elektronicznej, miejsca urodzenia, zawodu."
+            }
+          ],
+          "text": "Konto zakłada się w systemie teleinformatycznym z wykorzystaniem certyfikatu kwalifikowanego lub profilu zaufanego ePUAP po:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Aktywacja konta użytkownika następuje po potwierdzeniu tożsamości z wykorzystaniem certyfikatu kwalifikowanego lub profilu zaufanego ePUAP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Użytkownik jest uprawniony do zmiany hasła za pośrednictwem systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku utraty hasła, o którym mowa w ust. 1 pkt 2 lub ust. 3, użytkownik może wnioskować za pośrednictwem systemu teleinformatycznego o przesłanie hasła tymczasowego na adres poczty elektronicznej. Użytkownik po uwierzytelnieniu za pomocą hasła tymczasowego określa nowe hasło.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1f51a8ab55f20dd332eabd0f6ba8f0aa371f76afdf81ae9892325a8dc30d791b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "po zaznaczeniu w systemie teleinformatycznym sposobu potwierdzenia tożsamości – potwierdzenie osobiste oraz po podaniu nazwy użytkownika i hasła, imienia i nazwiska, numeru PESEL, adresu poczty elektronicznej, miejsca urodzenia, zawodu, a następnie potwierdzeniu tożsamości kandydata i aktywacji konta przez pracownika sądu, albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "po potwierdzeniu przez pracownika sądu tożsamości kandydata oraz po podaniu w systemie teleinformatycznym przez pracownika sądu: nazwy użytkownika, imienia i nazwiska, numeru PESEL, adresu poczty elektronicznej, miejsca urodzenia, zawodu, a następnie przekazaniu użytkownikowi przez pracownika sądu jednorazowego identyfikatora do pierwszego uwierzytelnienia w systemie teleinformatycznym."
+            }
+          ],
+          "text": "Założenie konta za pośrednictwem pracownika sądu następuje:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisy § 4 ust. 3 i 4 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6b1429cce89b1bc495ee0af137eef8e25cf854e08d3dde49b9ad9d4875d246b0",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Użytkownik uzyskuje dostęp do konta w systemie teleinformatycznym po uwierzytelnieniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Uwierzytelnienie następuje za pomocą wprowadzenia hasła przyporządkowanego do nazwy użytkownika.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cebd88d28203bcda1b0706d9436dc092137cc245c5d7bae44e6c9b80ed1851f1",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Prezes właściwego sądu, Minister Sprawiedliwości oraz Przewodniczący Krajowej Rady Sądownictwa, wyznaczając osoby, inne niż użytkownicy, do wykonywania czynności w systemie teleinformatycznym, umożliwiają im działanie w tym systemie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Prezes danego sądu ma zapewniony dostęp do danych zawartych w systemie teleinformatycznym w zakresie umożliwiającym realizację ustawowych zadań związanych z przeprowadzeniem postępowania w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "System teleinformatyczny gromadzi informacje o dokonywanych w nim czynnościach w taki sposób, że daną czynność można jednoznacznie przypisać do konkretnej osoby, która wykonała ją w systemie, oraz do konkretnego obwieszczenia o wolnym stanowisku sędziowskim.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "72bfb126a54630f9e577931888149b0ba48e1bbd2bd7aa29af8fdc67fa2778eb",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uwierzytelnienie w systemie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wypełnienie karty zgłoszenia w systemie teleinformatycznym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opatrzenie karty zgłoszenia podpisem elektronicznym nadanym przez ten system, podpisem potwierdzonym profilem zaufanym ePUAP albo kwalifikowanym podpisem elektronicznym."
+            }
+          ],
+          "text": "Użytkownik dokonuje wniesienia karty zgłoszenia za pomocą systemu teleinformatycznego przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Niezwłocznie po wniesieniu karty zgłoszenia system teleinformatyczny wytwarza elektroniczne potwierdzenie wniesienia karty zgłoszenia i automatycznie umieszcza je w repozytorium oraz przesyła na adres poczty elektronicznej użytkownika.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9097e3d97a83c22d5e2c78578a760a43239e2ed11e83089d0db36e658ea906c6",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Kopię dokumentu mającego w oryginale postać papierową użytkownik dołącza do karty zgłoszenia w postaci elektronicznej."
+    },
+    {
+      "content_hash": "8ea0716803f83ee52cd8d946cd0f7a090bf57c6d2a30dd057177c50ba6b40fe8",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "utworzenie pisma z wykorzystaniem własnego oprogramowania przeznaczonego do edycji tekstów i zapisanie wytworzonego pisma w postaci elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wprowadzenie pisma w postaci elektronicznej, o której mowa w pkt 1, do systemu teleinformatycznego i opatrzenie go podpisem elektronicznym nadanym przez ten system, podpisem potwierdzonym profilem zaufanym ePUAP albo kwalifikowanym podpisem elektronicznym."
+            }
+          ],
+          "text": "Wniesienie pisma przez użytkownika dokonuje się kolejno przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Niezwłocznie po wniesieniu pisma system teleinformatyczny wytwarza elektroniczne zawiadomienie potwierdzające wniesienie pisma i automatycznie umieszcza je w odpowiednim repozytorium.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Doręczenie pisma za pośrednictwem systemu teleinformatycznego następuje przez umieszczenie tego pisma w systemie teleinformatycznym w sposób umożliwiający użytkownikowi zapoznanie się z jego treścią za pośrednictwem konta.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "98a01830edd683d5e6ddf114d747bb24d60c7333a50fbd856dc7bda76076d188",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wymagania techniczne, w szczególności w zakresie formatów danych określonych w załączniku nr 2 do rozporządzenia Rady Ministrów z dnia 12 kwietnia 2012 r. w sprawie Krajowych Ram Interoperacyjności, minimalnych wymagań dla rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych (Dz. U. z 2016 r. poz. 113 i 1744), dotyczące dokumentów elektronicznych, o których mowa w § 8–10, są udostępniane za pośrednictwem strony internetowej Krajowej Rady Sądownictwa."
+    },
+    {
+      "content_hash": "853cf5ba42394dd2419d1b4932cc981759edf8a3b74dec90cad4d358cfebade1",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty są gromadzone w systemie teleinformatycznym w repozytorium dotyczącym zgłoszenia konkretnego użytkownika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Repozytorium, o którym mowa w ust. 1, jest tworzone automatycznie po aktywacji konta.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane przechowywane w repozytorium są automatycznie grupowane według postępowań, w których użytkownik brał udział, wraz z informacjami o formie i treści zgromadzonych w nim dokumentów i pism.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Do czasu brakowania dokumentów kandydat na dane stanowisko sędziowskie posiada dostęp do tych dokumentów za pośrednictwem konta w systemie teleinformatycznym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Dokumenty przechowywane w systemie teleinformatycznym brakuje prezes sądu, któremu zgłoszono kandydatury na dane stanowisko sędziowskie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Brakowanie dokumentacji kandydata na dane stanowisko sędziowskie polega na ocenie jej przydatności, wydzieleniu dokumentacji nieprzydatnej zawartej w repozytorium, o którym mowa w ust. 1, i jej zniszczeniu w sposób właściwy dla danej technologii zapisu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Brakowanie dokumentacji z systemu teleinformatycznego może nastąpić po jej przeniesieniu do właściwego archiwum.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "19d7348b54c928536a583130e67f832dbb164a9d9a484ee91e37d0a2647249b4",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc rozporządzenie Ministra Sprawiedliwości z dnia 10 września 2014 r. w sprawie konta w systemie teleinformatycznym obsługującym zgłoszenie na wolne stanowisko sędziowskie (Dz. U. poz. 1289)."
+    },
+    {
+      "content_hash": "f779ed8cdb31632a8aa0756d968efc54cc7cf5daf0156984022a6f525890dc76",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Sprawiedliwości: Z. Ziobro"
+    }
+  ],
+  "content_hash": "7f7a24871d2893ee774af09b2cdfe8efe9a462e4d6f42205ae0c3a2ba3521d4b",
   "eli": "DU/2017/174",
   "metadata": {
     "act_type": "Rozporządzenie",

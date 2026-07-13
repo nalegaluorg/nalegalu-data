@@ -1,7 +1,550 @@
 {
   "address": "WDU20220002041",
-  "articles": [],
-  "content_hash": "b35938f7acda94948efcb020c43f289179f279a6a7fb7604d9602a3c931142e9",
+  "articles": [
+    {
+      "content_hash": "f56c1686d10bfcdf198b60a0d643e1522ad66a11aabc4485a74759aef8b825cf",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowe zasady i tryb wydawania, posługiwania się, przechowywania i ewidencji dokumentów uniemożliwiających ustalenie danych identyfikujących policjanta, osobę udzielającą pomocy Policji oraz środków, którymi posługują się podczas wykonywania czynności operacyjno-rozpoznawczych albo udzielania pomocy."
+    },
+    {
+      "content_hash": "9fe7bba936e4bee5b3354e5bd1edf9aace087df398751d91495d06d159da2da5",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W Policji organem uprawnionym do wydawania dokumentów uniemożliwiających ustalenie danych identyfikujących policjanta lub osobę udzielającą pomocy Policji oraz środków, którymi posługują się przy wykonywaniu czynności operacyjno-rozpoznawczych lub udzielaniu pomocy, a także faktu pełnienia służby, celu, form i metod wykonywania zadań służbowych, zwanych dalej „dokumentami”, jest Komendant Główny Policji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wnioski o wydanie dokumentów składane są do Komendanta Głównego Policji za pośrednictwem Komendanta Centralnego Biura Śledczego Policji, zwanego dalej „Komendantem CBŚP”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2a",
+          "label": "2a.",
+          "points": [],
+          "text": "Wnioski, o których mowa w ust. 2, składane przez Komendanta CBŚP, kierowane są bezpośrednio do Komendanta Głównego Policji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kierownicy komórek organizacyjnych Komendy Głównej Policji, 1a) Komendant CBŚP, 1b) Komendant Biura Spraw Wewnętrznych Policji, 1c) Komendant Centralnego Biura Zwalczania Cyberprzestępczości,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "komendanci wojewódzcy Policji,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kierownicy organów, służb i instytucji państwowych uprawnionych do posługiwania się dokumentami na podstawie odrębnych przepisów, zwani dalej „wnioskodawcami”."
+            }
+          ],
+          "text": "Wnioski, o których mowa w ust. 2, składają:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę jednostki lub komórki organizacyjnej, w której dokument będzie wykorzystywany;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uzasadnienie potrzeby posiadania dokumentu przy wykonywaniu czynności operacyjno-rozpoznawczych lub udzielaniu pomocy oraz określenie okoliczności, w jakich będzie wykorzystywany;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę i miejsce urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "miejsce zamieszkania i zameldowania;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rzeczywiste i fikcyjne dane osobowe użytkownika, w zakresie niezbędnym do opracowania danego rodzaju dokumentu, obejmujące w szczególności:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "inne informacje konieczne do opracowania treści dokumentu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "potwierdzenie posiadania uprawnień lub kwalifikacji w przypadku występowania o wydanie dokumentu, o którym mowa w § 5;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "potwierdzenie wykonania badań technicznych środka transportu w przypadku występowania o wydanie dokumentu rejestracyjnego;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "aktualny wzór dokumentu;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "kryptonim i numer rejestracyjny teczki obiektu w przypadku występowania o wydanie dokumentów dotyczących obiektu."
+            }
+          ],
+          "text": "Pisemny wniosek o wydanie dokumentu powinien zawierać:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W uzasadnionych przypadkach wnioskodawca, o którym mowa w ust. 3 pkt 1‒2, może wystąpić, z zachowaniem trybu określonego w ust. 2 i 2a, o upoważnienie go do wydawania określonego rodzaju dokumentu we własnym zakresie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku wydania dokumentu na podstawie upoważnienia, o którym mowa w ust. 5, wnioskodawca obowiązany jest zawiadomić pisemnie o tym fakcie Komendanta CBŚP.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c266f97a321467a5fa396d9927e92f1d2bb6308ac6d6b4328f8fe7301da0e24e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Komendant Główny Policji na pisemne wystąpienie wnioskodawcy, o którym mowa w § 2 ust. 3 pkt 1‒2, złożone za pośrednictwem Komendanta CBŚP, może pisemnie upoważnić policjanta lub osobę udzielającą pomocy do podjęcia czynności mających na celu uzyskanie na podstawie posiadanego dokumentu kolejnego dokumentu, wydawanego przez organy administracji rządowej, samorządu terytorialnego lub inne podmioty, w sposób określony w odrębnych przepisach o wydawaniu dokumentów. Przepis § 2 ust. 4 stosuje się odpowiednio.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku otrzymania dokumentu na podstawie upoważnienia, o którym mowa w ust. 1, wnioskodawca obowiązany jest zawiadomić pisemnie o tym fakcie Komendanta CBŚP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Ewidencję upoważnień, o których mowa w ust. 1 oraz w § 2 ust. 5, prowadzi Komendant CBŚP.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "0ffba71af954d45145a74e96f8cf8ff8e823bc73f6e9bea98a69db8f226723e3",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku potrzeby uzyskania dokumentu od organów administracji rządowej i samorządu terytorialnego oraz organów, służb i instytucji państwowych uprawnionych do prowadzenia czynności operacyjno-rozpoznawczych, a także od zagranicznych i międzynarodowych organizacji, instytucji i jednostek organizacyjnych właściwych do zapobiegania i zwalczania przestępczości, z wnioskiem o wydanie dokumentu występuje Komendant Główny Policji."
+    },
+    {
+      "content_hash": "7cd406f53c8f48dc51a8e1beaae24ecb8e6ff4d60e5f08d7212e531c7872ff37",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokument potwierdzający określone uprawnienia lub kwalifikacje można wydać policjantowi lub osobie udzielającej pomocy uprawnionym do uzyskania takiego dokumentu na podstawie odrębnych przepisów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W szczególnym przypadku, uzasadnionym wagą sprawy, dokument, o którym mowa w ust. 1, można wydać policjantowi lub osobie udzielającej pomocy nieposiadającym uprawnień wymaganych przez odrębne przepisy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 2, zabronione jest podejmowanie przez policjanta lub osobę udzielającą pomocy czynności, do których wykonywania uprawnia dokument.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9b6d6129dbc34175ac0dee9406300fb68261f2d610b5c1a9137d6687d600a135",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do użytku służbowego mogą być wydane krajowe i zagraniczne dokumenty, a także przedmioty służące do ich zabezpieczenia lub zapewnienia kamuflażu."
+    },
+    {
+      "content_hash": "b641628f2e14d491dbd982e1e0830db6c7d6552315c17c993805ccb3de9e0fda",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dokumentem można posługiwać się wyłącznie w okolicznościach określonych we wniosku, o którym mowa w § 2 ust. 4."
+    },
+    {
+      "content_hash": "3caead18cef781226a90c67fbaf601c7dd563b5ad367972fb9d4925b7038407b",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty wydaje się policjantowi lub osobie udzielającej pomocy na okres niezbędny do wykonania zadania służbowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokumenty, które utraciły ważność lub są nieprzydatne, podlegają niezwłocznemu zwrotowi do Komendanta CBŚP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "aktualizacji i zwrotowi do wnioskodawcy ‒ w odniesieniu do dokumentów, które utraciły ważność, a istnieje potrzeba dalszego ich wykorzystywania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przechowywaniu w odrębnych zbiorach, okresowo weryfikowanych pod względem ewentualnej przydatności dokumentów w przyszłości ‒ w odniesieniu do dokumentów nieprzydatnych w danej sprawie;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "komisyjnemu, protokolarnemu zniszczeniu ‒ w odniesieniu do dokumentów, które trwale utraciły swoją przydatność."
+            }
+          ],
+          "text": "Dokumenty, o których mowa w ust. 2, podlegają:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku uzyskania dokumentu w trybie określonym w § 2 ust. 5 oraz w § 3 ust. 1 czynności, o których mowa w ust. 3, wykonuje jednostka lub komórka organizacyjna, w której dokument był wykorzystywany, powiadamiając Komendanta CBŚP.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przepisów ust. 1‒4 nie stosuje się do dokumentów wydanych bez obowiązku ich zwrotu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "13a7dea272d14205b0a611e374daea6c1d83b5e9171d816547c9e3dc6ee55fd4",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dokumentację dotyczącą wykonania, wydawania, przedłużania, zwrotu oraz wykorzystywania dokumentów prowadzą w postaci wyodrębnionych zbiorów policjanci wyznaczeni przez wnioskodawców."
+    },
+    {
+      "content_hash": "7296e3aaedc6033775a2c27e2ed729996fc0c1123db7e2b91524ef323ebd4bc3",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ewidencję dokumentów prowadzi Komendant CBŚP w odniesieniu do dokumentów wydanych w trybie określonym w § 2 oraz § 3 ust. 1 oraz komórka organizacyjna wnioskodawcy w odniesieniu do wszystkich dokumentów posiadanych przez tę komórkę organizacyjną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwie i cechach identyfikacyjnych dokumentu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "datę i miejsce urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "miejsce zamieszkania i zameldowania;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rzeczywistych i fikcyjnych danych osobowych użytkownika, w zakresie niezbędnym do opracowania danego rodzaju dokumentu, obejmujących w szczególności:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwie jednostki lub komórki organizacyjnej, w której jest wykorzystywany dokument;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dacie i numerze rejestracyjnym wniosku o wydanie dokumentu oraz korespondencji związanej z przekazaniem, przedłużaniem oraz zwrotem dokumentu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "w przypadku dokumentu rejestracyjnego ‒ danych identyfikujących środek transportu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "skreśleniu dokumentu z ewidencji w przypadku jego utraty lub zniszczenia."
+            }
+          ],
+          "text": "Ewidencja, o której mowa w ust. 1, może być prowadzona w postaci kartoteki albo w systemie elektronicznym i powinna zawierać informacje o:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "61472c6180716cd7b9927b934368b75334a2a7133858e887b9a05396af85f42c",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Użytkowane dokumenty przechowują policjanci wyznaczeni przez wnioskodawcę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przepisu ust. 1 nie stosuje się, jeżeli zachodzi potrzeba stałego posiadania dokumentu przez użytkownika.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wydanie i zwrot dokumentu przez użytkownika odbywa się za pokwitowaniem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane osobowe pobierającego dokument użytkownika;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę pobrania i zwrotu dokumentu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "oznaczenie sprawy, w związku z którą pobrano dokument;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "pokwitowanie pobrania i zwrotu dokumentu."
+            }
+          ],
+          "text": "Policjanci, o których mowa w ust. 1, prowadzą ewidencję wykorzystywania dokumentów, zawierającą w szczególności następujące informacje:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "1add5e49b345f21d6b0d8681226e63418385f427270d80670fe4d529c3d0f03a",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku utraty lub całkowitego zniszczenia dokumentu wnioskodawca przeprowadza czynności wyjaśniające w celu określenia przyczyn i skutków utraty lub zniszczenia oraz występuje do Komendanta Głównego Policji, za pośrednictwem Komendanta CBŚP, z wnioskiem o skreślenie tego dokumentu z ewidencji. We wniosku umieszcza się informację o wynikach czynności wyjaśniających."
+    },
+    {
+      "content_hash": "ed44c0d19cde7a8fce94a55a3dbd117b6708fbc64bf764e7e29124af3fce1104",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "organizowania służby i określania zadań w sposób niezagrażający bezpieczeństwu policjanta lub osoby udzielającej pomocy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "niezwłocznego podjęcia działań w celu usunięcia lub maksymalnego ograniczenia skutków zdarzeń grożących ujawnieniem wykonywanych zadań służbowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Przy zlecaniu zadań służbowych z wykorzystaniem dokumentów przełożeni obowiązani są do:"
+    },
+    {
+      "content_hash": "80f864347f3c1fd66c7c4b8b1fadc8c3ee7c9348a7b94e223d2244580cd632a7",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Do wydawania, posługiwania się, przechowywania i ewidencji dokumentów stosuje się przepisy o ochronie informacji niejawnych."
+    },
+    {
+      "content_hash": "75b118c267ab78ff0382725ad1586a2d765d902e13e8abea622c6065d4619fff",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Traci moc zarządzenie nr 5/99 Ministra Spraw Wewnętrznych i Administracji z dnia 12 lutego 1999 r. w sprawie szczegółowych zasad i trybu wydawania, posługiwania się i przechowywania dokumentów, które uniemożliwiają ustalenie danych identyfikujących policjanta oraz środków, którymi posługuje się przy wykonywaniu zadań służbowych (Dz. Urz. MSWiA poz. 14)."
+    },
+    {
+      "content_hash": "f50ed407f2e309b65256d33c03799a9250b7610f5ab766e97f24a19f90aa842b",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia ."
+    }
+  ],
+  "content_hash": "2f84e69842a48b1b1ac420730dba7aaf1209f8b9b5b16992b6f4e27d654b2681",
   "eli": "DU/2022/2041",
   "metadata": {
     "act_type": "Obwieszczenie",

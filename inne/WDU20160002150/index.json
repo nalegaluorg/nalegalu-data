@@ -1,7 +1,577 @@
 {
   "address": "WDU20160002150",
-  "articles": [],
-  "content_hash": "3d40666c02b38f4614d363b766e9b3226b013db071b78567c7df4099e127f9c5",
+  "articles": [
+    {
+      "content_hash": "1720ade8683f3c4768e1b63294c83c0451f46106a889ae12f1bb34d67852a533",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa regulamin konkursu na stanowisko kuratora oświaty, zwanego dalej „konkursemˮ, wzór ogłoszenia o konkursie, tryb pracy komisji konkursowej oraz sposób głosowania, a także możliwość unieważnienia konkursu w przypadku naruszenia przepisów dotyczących jego przeprowadzania."
+    },
+    {
+      "content_hash": "dc250a6e97f047776fac883f73977cc2df467b6572b9672d9cd3b0dfa4f19e77",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Ogłoszenie o konkursie zamieszcza się na stronie podmiotowej Biuletynu Informacji Publicznej wojewody oraz w miejscu ogólnodostępnym w siedzibie urzędu wojewódzkiego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Ogłoszenie o konkursie może być również zamieszczone w dzienniku o zasięgu ogólnokrajowym lub dzienniku o zasięgu wojewódzkim.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Termin składania ofert przez osoby przystępujące do konkursu na stanowisko kuratora oświaty, zwane dalej „kandydatamiˮ, nie może być krótszy niż 14 dni od dnia zamieszczenia ogłoszenia o konkursie w sposób określony w ust. 1 i 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wzór ogłoszenia o konkursie stanowi załącznik do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8512ae4ba499216225c541a4964aa28504f819844d92514912f95c5a1faee9f2",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pierwszy etap – obejmuje formalną ocenę zgłoszonych ofert;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "drugi etap – obejmuje merytoryczną ocenę kandydatów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Konkurs składa się z dwóch etapów:"
+    },
+    {
+      "content_hash": "b39b5ac69a06d2d76abed1f77354d057b92d54c0b7d812aa1800e3bf72b65f57",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pracami komisji konkursowej kieruje przewodniczący wyznaczony przez wojewodę spośród członków tej komisji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Prace komisji konkursowej są prowadzone, jeżeli w posiedzeniu bierze udział co najmniej 2/3 jej członków.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f8ef637ba16ed93ca3a15d40eeef9488876d3053638c9f1db8d992010455ad9d",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Posiedzenie komisji konkursowej odbywa się w terminie nieprzekraczającym 21 dni od dnia upływu terminu składania ofert przez kandydatów, określonego w ogłoszeniu o konkursie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przewodniczący komisji konkursowej ustala termin albo terminy i miejsce posiedzenia komisji konkursowej, o czym powiadamia na piśmie członków tej komisji oraz kandydatów, nie później niż na 7 dni przed terminem posiedzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8f9f60bf5a2b5d31510fe91533e0b683de69c9df223cb8bc8f54fd2241bb4a56",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustala spełnienie przez kandydatów wymagań formalnych określonych w ogłoszeniu o konkursie;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dopuszcza kandydatów spełniaj ą cych wymagania formalne do drugiego etapu konkursu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przeprowadza rozmowy z kandydatami w celu dokonania oceny merytorycznej kandydatów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wyłania kandydata na stanowisko kuratora oświaty."
+            }
+          ],
+          "text": "Komisja konkursowa obraduje podczas posiedzenia, na którym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W sprawach, o których mowa w ust. 1 pkt 1 i 2, komisja konkursowa podejmuje rozstrzygnięcia zwykłą większością głosów. W razie równej liczby głosów rozstrzyga głos przewodniczącego komisji konkursowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Komisja konkursowa podejmuje rozstrzygnięcia w głosowaniu jawnym, z zastrzeżeniem § 8 ust. 3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Każdej osobie wchodzącej w skład komisji konkursowej przysługuje jeden głos.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "aa3e7e263b411ff223aac882c959a5001cd2a85c61c4678d2188bb49f0436825",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Na podstawie dokumentów złożonych przez kandydatów komisja konkursowa rozstrzyga o dopuszczeniu albo odmowie dopuszczenia ich do drugiego etapu konkursu. Komisja konkursowa ocenia, czy ze złożonych dokumentów wynika, że kandydat spełnia wymagania określone w ogłoszeniu o konkursie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Oferty złożone po terminie, oferty niezawierające wszystkich wymaganych dokumentów oraz oferty, z których wynika, że kandydat nie spełnia wymagań formalnych określonych w ogłoszeniu o konkursie, podlegają odrzuceniu, a kandydaci, którzy złożyli takie oferty, nie są dopuszczeni do drugiego etapu konkursu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Rozstrzygnięcie komisji konkursowej o dopuszczeniu albo odmowie dopuszczenia kandydata do drugiego etapu konkursu jest ostateczne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przewodniczący komisji konkursowej ustnie informuje kandydatów o dopuszczeniu albo odmowie dopuszczenia kandydata do drugiego etapu konkursu i przyczynach niedopuszczenia, bezpośrednio po zakończeniu pierwszego etapu konkursu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Kandydat, któremu odmówiono dopuszczenia do drugiego etapu konkursu, może, w terminie 3 dni od dnia otrzymania informacji o odmowie dopuszczenia do drugiego etapu konkursu, wystąpić z pisemnym wnioskiem o podanie przyczyn odmowy. Przewodniczący komisji konkursowej informuje kandydata na piśmie o przyczynach odmowy dopuszczenia do drugiego etapu konkursu w terminie 7 dni od dnia złożenia wniosku.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c44feda0a7de79baa23cb7af334e04b60ca46ba1a661590164c3480568d63950",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Komisja konkursowa dokonuje merytorycznej oceny kandydatów dopuszczonych do drugiego etapu konkursu. Ocenie podlega w szczególności przedłożona i zaprezentowana przez kandydata koncepcja realizacji zadań nadzoru pedagogicznego, a także organizacji i zarządzania kuratorium oświaty.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Członkowie komisji konkursowej mogą zadawać kandydatom pytania dotyczące w szczególności zaprezentowanej koncepcji, o której mowa w ust. 1, oraz znajomości prawa oświatowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Komisja konkursowa wyłania kandydata na stanowisko kuratora oświaty w głosowaniu tajnym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Członkowie komisji konkursowej głosują na kartach do głosowania, na których są umieszczone w kolejności alfabetycznej nazwiska wszystkich kandydatów dopuszczonych do drugiego etapu konkursu. Każdy członek komisji konkursowej dokonuje wyboru jednego kandydata, stawiając przy jego nazwisku znak „xˮ.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Konkurs jest rozstrzygnięty, jeżeli kandydat uzyskał w głosowaniu zwykłą większość oddanych głosów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku gdy żaden z kandydatów nie uzyskał zwykłej większości oddanych głosów, przeprowadza się drugą turę głosowania. Do drugiej tury głosowania są dopuszczeni kandydaci, którzy uzyskali tę samą największą liczbę głosów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Konkurs jest rozstrzygnięty, jeżeli w drugiej turze głosowania jeden z kandydatów uzyskał zwykłą większość oddanych głosów. W przypadku równej liczby głosów o wyniku głosowania decyduje głos przewodniczącego komisji konkursowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "beae4ccbb54ee2bd35014787e3a0227f06625cc14acb03c4802b2c835de7e954",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Z prac komisji konkursowej i przebiegu głosowania sporządza się protokół, który podpisują wszyscy członkowie tej komisji obecni na posiedzeniu."
+    },
+    {
+      "content_hash": "4fa933cd7bf49319a47a8b9273ef406945ec7159e71ce6da304dab0252e90c68",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "O wynikach konkursu przewodniczący komisji konkursowej niezwłocznie powiadamia ministra właściwego do spraw oświaty i wychowania oraz właściwego wojewodę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informację o wynikach konkursu zamieszcza się na stronie podmiotowej Biuletynu Informacji Publicznej wojewody oraz w miejscu ogólnodostępnym w siedzibie urzędu wojewódzkiego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b80ca6db98f2140284401fd1b98b400775df1f23409b0e3f5d6c7cdc96874be6",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nieuzasadnionego odrzucenia oferty;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "naruszenia tajno ś ci głosowania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "niepowiadomienia kandydata lub członka komisji konkursowej lub powiadomienia z naruszeniem § 5 ust. 2 o terminie lub miejscu posiedzenia komisji konkursowej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przeprowadzenia przez komisję konkursową konkursu bez wymaganej obecności 2/3 jej członków;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "innych nieprawidłowości w trakcie konkursu, które mogły wpłynąć na wynik konkursu."
+            }
+          ],
+          "text": "Wojewoda unieważnia konkurs w przypadku stwierdzenia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku, o którym mowa w ust. 1, wojewoda niezwłocznie powiadamia ministra właściwego do spraw oświaty i wychowania, a także kandydatów, którzy uczestniczyli w konkursie, o przyczynach jego unieważnienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6870ff58d891583e089a9712b1ce33592abf55110a66950fbac8ff0cdbcb1430",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uzasadnienie przystąpienia do konkursu wraz z pisemną koncepcją realizacji zadań nadzoru pedagogicznego, a także organizacji i zarządzania kuratorium oświaty;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "życiorys z opisem przebiegu pracy zawodowej;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wymagane wykształcenie,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kwalifikacje do zajmowania stanowiska nauczyciela – w przypadku gdy ich posiadanie nie wynika z dokumentu potwierdzającego wymagane wykształcenie,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "znajomość języka polskiego – w przypadku kandydata będącego cudzoziemcem,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "co najmniej siedmioletni staż pracy w charakterze nauczyciela (świadectwa pracy, zaświadczenia o zatrudnieniu lub inne dokumenty potwierdzające okres zatrudnienia),"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "dodatkowe kompetencje przydatne na stanowisku kierowniczym;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "poświadczone przez kandydata za zgodność z oryginałem kopie dokumentów potwierdzających:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zaświadczenia lekarskiego o braku przeciwwskazań zdrowotnych do wykonywania pracy na stanowisku kierowniczym, wydanego nie wcześniej niż 3 miesiące przed dniem, w którym upływa termin składania ofert przez kandydatów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "aktu nadania stopnia nauczyciela mianowanego lub dyplomowanego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dowodu osobistego lub innego dokumentu potwierdzającego tożsamość;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "poświadczone przez kandydata za zgodność z oryginałem kopie:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "ma pełną zdolność do czynności prawnych i korzysta z pełni praw publicznych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "nie był karany karą dyscyplinarną i nie toczy się przeciwko niemu postępowanie dyscyplinarne,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nie był skazany prawomocnym wyrokiem za umyślne przestępstwo lub umyślne przestępstwo skarbowe oraz że nie toczy się przeciwko niemu postępowanie o przestępstwo ścigane z oskarżenia publicznego,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "nie był karany zakazem pełnienia funkcji związanych z dysponowaniem środkami publicznymi, o którym mowa w art. 31 ust. 1 pkt 4 ustawy z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych (Dz. U. z 2013 r. poz. 168, z 2012 r. poz. 1529 oraz z 2016 r. poz. 1020, 1250 i 1920),"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "nie był karany karą porządkową, o której mowa w art. 108 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2016 r. poz. 1666 i 2138),"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "wyraża zgodę na przeprowadzenie postępowania sprawdzającego na podstawie przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2016 r. poz. 1167 i 1948),"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "dopełnił obowiązku, o którym mowa w art. 7 ust. 1 i 3a ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpiecze ń stwa pa ń stwa z lat 1944–1990 oraz tre ś ci tych dokumentów (Dz. U. z 2016 r. poz. 1721 i 1948) – dotyczy kandydatów urodzonych przed dniem 1 sierpnia 1972 r."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "oświadczenia, że kandydat:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "złożyć w siedzibie Urzędu Wojewódzkiego w ……………………….. lub"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przesłać pocztą na adres: Urząd Wojewódzki w .............................................. ul. ............................................................................ ................................................................................."
+            }
+          ],
+          "text": "Oferty, w zamkniętych kopertach z dopiskiem „Konkurs na stanowisko kuratora oświatyˮ, należy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Oferty należy złożyć w terminie ............... dni od dnia ukazania się ogłoszenia. O złożeniu oferty w terminie decyduje data dostarczenia oferty do urzędu lub data stempla pocztowego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 stycznia 2017 r. Minister Edukacji Narodowej: A. Zalewska WZÓR OGŁOSZENIE O KONKURSIE Wojewoda …………………………………………………………………. ogłasza konkurs na stanowisko Kuratora Oświaty. 1. Kandydatami przystępującymi do konkursu mogą być osoby, które posiadają wykształcenie wyższe magisterskie, stopień nauczyciela mianowanego lub dyplomowanego oraz co najmniej siedmioletni staż pracy w charakterze nauczyciela. 2. Oferty kandydatów powinny zawierać:"
+    }
+  ],
+  "content_hash": "5018fc7824916046b6352dfd132e8804a8d001733a75f2dad69dc8f1f860eb80",
   "eli": "DU/2016/2150",
   "metadata": {
     "act_type": "Rozporządzenie",

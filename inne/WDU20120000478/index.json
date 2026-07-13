@@ -1,7 +1,493 @@
 {
   "address": "WDU20120000478",
-  "articles": [],
-  "content_hash": "a1e8ca82d7d6fd581a2a2c7b99e625dce2a58d1d0d6f08fa58f2a364873149e8",
+  "articles": [
+    {
+      "content_hash": "039eba0058cedd04c51c6ecd2598ad577ec07fe74a5501c23dc94d565fb74f9a",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa tryb i szczegółowy zakres prowadzenia inspekcji badań klinicznych weterynaryjnych w zakresie zgodności tych badań z wymaganiami Dobrej Praktyki Klinicznej Weterynaryjnej."
+    },
+    {
+      "content_hash": "5500b544c43b648b5bfe42b65cfe8f5e57d4d10074328527ac3a3fccfd35cbd2",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "czy badanie prowadzone jest na podstawie pozwolenia wydanego przez Prezesa Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych, zwanego dalej „Prezesem Urzędu”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "czy przestrzegane są warunki pozwolenia, o którym mowa w pkt 1;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "planowania badania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "organizacji badania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zgodności prowadzenia badania klinicznego weterynaryjnego z zatwierdzonym protokołem i z zaakceptowanymi zmianami do tego protokołu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "realizacji obowiązków osób prowadzących badanie, nadzorujących badanie i odpowiedzialnych za badanie,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "monitorowania przebiegu badania,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "dokumentowania i przechowywania dokumentacji,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "raportowania;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "czy badanie prowadzone jest zgodnie z wymaganiami Dobrej Praktyki Klinicznej Weterynaryjnej w szczególności w zakresie:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykorzystywanych w badaniu klinicznym weterynaryjnym pomieszczeń i sprzętu;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wykonania przez podmiot poddany inspekcji zaleceń poinspekcyjnych, o których mowa w § 9."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Inspekcja badań klinicznych weterynaryjnych, zwana dalej „inspekcją”, obejmuje sprawdzenie:"
+    },
+    {
+      "content_hash": "9ce0322e907a1c8a9dcb7379b6cab52171db039c89023d1407ae162be1cc3574",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmiot objęty inspekcją oraz sponsor są zawiadamiani o przeprowadzanej inspekcji co najmniej na 30 dni przed planowanym terminem inspekcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Inspektor, przed przystąpieniem do inspekcji, przekazuje podmiotowi objętemu inspekcją oraz sponsorowi plan inspekcji wraz z kopią upoważnienia Prezesa Urzędu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku zaistnienia podejrzenia, że w trakcie badania klinicznego weterynaryjnego zagrożone jest zdrowie lub życie ludzi lub zwierząt, inspekcję można przeprowadzić bez wcześniejszego zawiadomienia, o którym mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "98fa93ee48386e9fd77fba8bbdca1ef40ec10e1e7b02d661c036fc9eae5eaa60",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko inspektora lub eksperta;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę podmiotu objętego planowaną inspekcją oraz określenie jej miejsc;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "proponowaną datę rozpoczęcia inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "cel i zakres inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "imiona i nazwiska osób, których obecność będzie obowiązkowa podczas inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "proponowany harmonogram inspekcji, w szczególności godziny jej rozpoczynania;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "plan przewidywanych spotkań."
+            }
+          ],
+          "text": "Inspekcję przeprowadza się na podstawie planu inspekcji, który zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podmiot objęty inspekcją może zgłosić zastrzeżenia do planu inspekcji; zastrzeżenia powinny być rozstrzygnięte przed rozpoczęciem inspekcji; prawo do składania zastrzeżeń nie przysługuje w przypadku, o którym mowa w § 3 ust. 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c7c5c328945867a2151189868fdeba58bea0e6f0e93926dc7984d13a4af62504",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Inspektor lub ekspert może przystąpić do inspekcji po okazaniu oryginału upoważnienia wydanego przez Prezesa Urzędu."
+    },
+    {
+      "content_hash": "d792425c8fc320073f910e05ff66197f340a3f00a473af4fe785c23cc2d50f25",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Inspekcję rozpoczyna spotkanie inspektora lub eksperta z osobami, o których mowa w § 4 ust. 1 pkt 5, którego celem jest szczegółowe omówienie zakresu inspekcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W uzasadnionych przypadkach harmonogram inspekcji może ulec zmianom, o których niezwłocznie powiadamiany jest podmiot objęty inspekcją oraz sponsor.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Inspekcji dokonuje się w obecności osób, o których mowa w § 4 ust. 1 pkt 5; niestawiennictwo którejkolwiek z tych osób nie wstrzymuje przeprowadzania inspekcji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Inspekcję kończy spotkanie inspektora lub eksperta z osobami, o których mowa w § 4 ust. 1 pkt 5; celem spotkania jest podsumowanie inspekcji oraz zapoznanie się inspektora lub eksperta z wyjaśnieniami osób uczestniczących w spotkaniu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "4379ad8f53f93b978ef2dffa4d9c71aa170505e5a8e854bd58fd93ad0f6b93a4",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pozyskiwanie informacji przez inspektora lub eksperta może być dokonywane na podstawie dokumentów, danych dotyczących badania klinicznego weterynaryjnego, obserwacji oraz wyjaśnień sponsora, a także podmiotu objętego inspekcją.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informacje uzyskiwane w formie ustnego przekazu lub obserwacji, mające w ocenie inspektora lub eksperta wpływ na wynik inspekcji, wymagają stwierdzenia i potwierdzenia na piśmie.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "66ae4629641df8a94998437140db0bdb710bf51a838d844c88743e385be09f30",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Po zakończeniu inspekcji inspektor wystawia zaświadczenie o przeprowadzeniu inspekcji oraz – w terminie nie dłuższym niż 30 dni od dnia jej zakończenia – sporządza raport z inspekcji zawierający ewentualne zalecenia poinspekcyjne i niezwłocznie przekazuje go Prezesowi Urzędu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zaświadczenie, o którym mowa w ust. 1, otrzymują podmiot objęty inspekcją oraz sponsor.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zakres przeprowadzonej inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę podmiotu objętego inspekcją oraz określenie miejsc przeprowadzonych inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "termin przeprowadzonej inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "imię i nazwisko inspektora oraz eksperta, jeżeli uczestniczył w inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "datę wystawienia zaświadczenia;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "podpis inspektora oraz eksperta, jeżeli uczestniczył w inspekcji."
+            }
+          ],
+          "text": "Zaświadczenie, o którym mowa w ust. 1, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "imię i nazwisko inspektora oraz eksperta, jeżeli uczestniczył w inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "datę przeprowadzonej inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "cel i zakres inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "imiona i nazwiska osób obecnych podczas inspekcji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "określenie miejsc, w których przeprowadzono inspekcję;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "opis przeprowadzonych czynności inspekcyjnych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "opis zastosowanych metod i procedur;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "wyniki i wnioski z przeprowadzonej inspekcji, a w przypadku stwierdzenia nieprawidłowości lub uchybień – szczegółowy ich opis oraz zalecenia poinspekcyjne;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "listę podmiotów, które powinny otrzymać raport;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "podpis inspektora oraz eksperta, jeżeli uczestniczył w inspekcji, i datę sporządzenia raportu."
+            }
+          ],
+          "text": "Raport, o którym mowa w ust. 1, zawiera:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "W przypadku stwierdzenia nieprawidłowości zagrażających życiu lub zdrowiu ludzi lub zwierząt poddanych badaniu inspektor lub ekspert niezwłocznie powiadamiają o tym Prezesa Urzędu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "W przypadku powzięcia w trakcie prowadzonej inspekcji podejrzenia, że w związku z prowadzonym badaniem klinicznym zostało popełnione przestępstwo, inspektor niezwłocznie powiadamia o tym organy ścigania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "88bf058ab45804219398aae6ea22e77d3eb7c45ba2bbff94be3e0a9f57d4e99f",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku stwierdzonych i udokumentowanych w raporcie, o którym mowa w § 8 ust. 1, nieprawidłowości i uchybień Prezes Urzędu przekazuje sponsorowi oraz badaczowi raport zawierający zalecenia poinspekcyjne wraz z wnioskiem o usunięcie nieprawidłowości i uchybień w terminie 30 dni od dnia otrzymania wniosku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sponsor i badacz niezwłocznie przesyłają Prezesowi Urzędu informacje o wykonaniu zaleceń poinspekcyjnych lub o przyczynach ich niewykonania.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "df7c93c9a35f89cb90bd44e0bba113a25f4dc6077841799ccd89149c8ce35dfa",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Kontrole wszczęte i niezakończone przed dniem wejścia w życie rozporządzenia prowadzi się na podstawie przepisów dotychczasowych."
+    },
+    {
+      "content_hash": "da967d6d8dbe50536e81b8108f0c981137e6b4377894e902072818d209b8e367",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem ogłoszenia. Minister Zdrowia: B.A. Arłukowicz"
+    }
+  ],
+  "content_hash": "e9cf4e65f564cb8dc90889d38bc7e16ae0d936bdcc3caa7e615c1bfd44d78759",
   "eli": "DU/2012/478",
   "metadata": {
     "act_type": "Rozporządzenie",

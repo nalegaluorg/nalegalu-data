@@ -1,7 +1,612 @@
 {
   "address": "WDU20180002048",
-  "articles": [],
-  "content_hash": "f5c0ef3087b4e34be4c309e8e69b5492e98a8f8376f99bd90df6d348b8aaa558",
+  "articles": [
+    {
+      "content_hash": "caceca47cf142cee02191f6d2be1e67e08119c984ca2f63095dffd9e467c1c2e",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowe warunki wywozu ludzkich komórek, tkanek i narządów z terytorium Rzeczypospolitej Polskiej i przywozu tych komórek, tkanek i narządów na to terytorium oraz sposób monitorowania stanu wywożonych i przywożonych ludzkich komórek, tkanek i narządów w drodze między dawcą a biorcą."
+    },
+    {
+      "content_hash": "3ea5e73289655b2cf945986e967cb931d1679facae43bb637959428cd0119f59",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wniosek o wydanie zgody na wywóz ludzkich komórek, tkanek i narządów z terytorium Rzeczypospolitej Polskiej i przywóz tych komórek, tkanek i narządów na to terytorium przesyła się środkami komunikacji elektronicznej w rozumieniu ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2017 r. poz. 1219 oraz z 2018 r. poz. 650).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wniosek powinien zawierać żądanie doręczenia decyzji w sprawie zgód, o których mowa w ust. 1, za pomocą środków komunikacji elektronicznej w rozumieniu ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Do wniosku, w celu potwierdzenia informacji o spełnianiu wymagań, o których mowa w art. 37a ust. 8 pkt 2 ustawy z dnia 1 lipca 2005 r. o pobieraniu, przechowywaniu i przeszczepianiu komórek, tkanek i narządów, zwanej dalej „ustawą”, dołącza się pozwolenia, certyfikaty lub akredytacje w zakresie spełniania warunków jakości i bezpieczeństwa komórek, tkanek i narządów przeznaczonych do przeszczepienia, wydane przez uprawnione organy lub instytucje państwowe.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2af23d5d4e7ae9366c4ba65a1295659c538b801c926d600a70076fa05a32996a",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "danych zawartych w karcie dawcy, o której mowa w art. 29 ust. 2 pkt 5 ustawy;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "pobrania komórek, tkanek lub narządów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przetwarzania, w tym testowania i sterylizacji komórek lub tkanek,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "przechowywania komórek, tkanek lub narządów,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "dystrybucji komórek, tkanek lub narządów;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "warunków:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "stosowanych wyrobów medycznych i materiałów mających bezpośrednio kontakt z komórkami, tkankami lub narządami."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wywóz z terytorium Rzeczypospolitej Polskiej i przywóz na to terytorium ludzkich komórek, tkanek i narządów może być dokonywany w przypadku podejmowania działań umożliwiających bieżącą analizę i weryfikację spełniania szczegółowych wymagań w zakresie jakości i bezpieczeństwa dotyczących:"
+    },
+    {
+      "content_hash": "f76504fce1a84150650d4b7a1329685f84f5506efd260db8ebdd0b9287895f2b",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numeru rejestru, nazwy i adresu podmiotu pobierającego komórki, tkanki lub narządy oraz podmiotu, który ma odebrać pobrane komórki, tkanki lub narządy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "danych identyfikacyjnych dawcy komórek, tkanek lub narządów (imię, nazwisko, numer PESEL, wiek i płeć), danych osób, które dokonały identyfikacji dawcy (imię, nazwisko, stanowisko i oznaczenie podmiotu, w którym dokonano identyfikacji dawcy), oraz ich podpisów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "daty i godziny śmierci dawcy komórek, tkanek lub narządów – w przypadku dawcy zmarłego;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "warunków przechowywania zwłok (godziny umieszczenia zwłok w chłodni i godziny ich wyjęcia z chłodni) – w przypadku dawcy zmarłego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "daty i godziny pobrania komórek, tkanek lub narządów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "opisu miejsca, w którym dokonano pobrania komórek, tkanek lub narządów (sala operacyjna, sala sekcyjna);"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "danych osób (imię, nazwisko, stanowisko), które pobrały komórki, tkanki lub narządy, oraz ich podpisów;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "zastosowanych procesów i czynności przy pobraniu komórek, tkanek lub narządów;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "zastosowanych odczynników i roztworów;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "informacji identyfikujących pobrane komórki, tkanki lub narządy, w tym o pobraniu próbek do badań (testów)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Analiza i weryfikacja, o których mowa w § 3 pkt 2 lit. a, dotyczą:"
+    },
+    {
+      "content_hash": "7894047050b7de259b3f576fe8256a0ae5f58a73f3ec67fc337ac183be91783f",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "krytycznych warunków przetwarzania określających kliniczną skuteczność lub szkodliwość dla biorcy przetwarzanych komórek lub tkanek;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "powtarzalności stosowanych procesów i czynności przetwarzania;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "udokumentowanej i zatwierdzonej skuteczności stosowanych procesów inaktywacji drobnoustrojów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "procesów i czynności przetwarzania w celu zapewnienia bezpieczeństwa i jakości przetwarzanych komórek lub tkanek;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sposobu zatwierdzania i dokumentowania zmian w procesie przetwarzania;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "systemu identyfikacji komórek lub tkanek na każdym etapie przetwarzania, umożliwiającego rozróżnienie produktów dopuszczonych od niedopuszczonych do przetwarzania;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "powtarzalności stosowanych procesów i czynności testowania;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "sposobu i procedury usuwania lub wycofywania komórek lub tkanek nieodpowiadających kryteriom jakości i bezpieczeństwa."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Analiza i weryfikacja, o których mowa w § 3 pkt 2 lit. b, dotyczą:"
+    },
+    {
+      "content_hash": "8006d69f61995184d6248e7999dfb97012c5367c9c303f2d567a79ace31fdc14",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "odrębnych warunków przechowywania i maksymalnego czasu przechowywania dla każdego rodzaju komórek, tkanek lub narządów, z uwzględnieniem możliwości pogorszenia się, w czasie przechowywania, właściwości komórek, tkanek lub narządów;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "odrębnych warunków przechowywania i maksymalnego czasu przechowywania dla każdego rodzaju przetworzonych komórek lub tkanek, z uwzględnieniem możliwości pogorszenia się ich właściwości;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposobu inwentaryzacji i identyfikacji komórek, tkanek lub narządów na każdym etapie przechowywania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Analiza i weryfikacja, o których mowa w § 3 pkt 2 lit. c, dotyczą:"
+    },
+    {
+      "content_hash": "6a94f2a5aa84972e9fe8125a26a5373fb8864c605240b98a01621c323440327c",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "krytycznych warunków transportu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zabezpieczeń zapewniających utrzymanie komórek, tkanek lub narządów w określonych warunkach;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zachowania warunków, o których mowa w pkt 2, przez podmioty dystrybuujące;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "obowiązków i działań osoby dokonującej dystrybucji lub wycofania komórek, tkanek lub narządów;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "sposobu udostępniania podmiotom leczniczym komórek, tkanek lub narządów;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "sposobu postępowania z nieprzeszczepionymi komórkami, tkankami lub narządami;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sposobu oznakowania pojemników transportowych zawierających komórki, tkanki lub narządy;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "sposobu postępowania z komórkami, tkankami lub narządami przeznaczonymi do bezpośredniej dystrybucji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Analiza i weryfikacja, o których mowa w § 3 pkt 2 lit. d, dotyczą:"
+    },
+    {
+      "content_hash": "2e4ea169bad63763556bb2a0c84fdb389d9710b84436c0f04c767b5adfcb9f7e",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "pełnej nazwy wytwórcy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numeru własnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numeru wersji;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwy, a w przypadku nabywanego materiału – również jego numeru kodowego;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "daty sporządzenia, zatwierdzenia i weryfikacji;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "podpisu osoby sporządzającej, zatwierdzającej i weryfikującej;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "krótkiej charakterystyki;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "obowiązujących wymagań lub norm i metod badań stosowanych w celu kontroli jakości;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "opisu opakowania i sposobu jego oznakowania;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "warunków przechowywania i transportu;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "okresu przydatności do użycia;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "wykazu dokumentów związanych z technologią produkcji i kontrolą jakości;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "wykazu zatwierdzonych dostawców wyrobów medycznych i materiałów mających bezpośrednio kontakt z komórkami, tkankami lub narządami."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Analiza i weryfikacja, o których mowa w § 3 pkt 3, dotyczą następujących danych o wyrobie medycznym lub materiale mającymi bezpośrednio kontakt z komórkami, tkankami lub narządami:"
+    },
+    {
+      "content_hash": "817e01abd6395ec8275790ef166e56bc07f5fc2e92230524739a0e4b857bf74c",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "niepowtarzalnego oznakowania umożliwiającego identyfikację wywożonych i przywożonych komórek, tkanek lub narządów na każdym etapie wywozu lub przywozu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "szczegółowych wymagań w zakresie jakości i bezpieczeństwa określonych w § 3–8;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "potwierdzenia zgodności dokumentacji odnoszącej się do wywożonych lub przywożonych komórek, tkanek lub narządów z komórkami, tkankami lub narządami wydanymi lub przyjętymi w celu przeszczepienia przez zakład opieki zdrowotnej, bank tkanek i komórek lub medyczne laboratorium diagnostyczne."
+            }
+          ],
+          "text": "Monitorowanie stanu wywożonych i przywożonych komórek, tkanek lub narządów w drodze między dawcą a biorcą prowadzi się przez analizę i weryfikację danych dotyczących:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podmiocie leczniczym – kierownik tego podmiotu lub osoba przez niego pisemnie upoważniona;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "banku tkanek i komórek – osoba odpowiedzialna lub osoba przez nią pisemnie upoważniona;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "medycznym laboratorium diagnostycznym – kierownik tego laboratorium lub osoba przez niego pisemnie upoważniona."
+            }
+          ],
+          "text": "Analizy i potwierdzania danych, o których mowa w ust. 1 pkt 3, dokonuje w:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Stwierdzenie przy przyjęciu komórek, tkanek lub narządów niezgodności w dokumentacji lub uszkodzeń przesyłki powoduje wstrzymanie dalszego postępowania z komórkami, tkankami lub narządami do czasu dokonania czynności wyjaśniających.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Po przeprowadzeniu czynności wyjaśniających uszkodzone lub niezgodne z dołączoną dokumentacją komórki, tkanki lub narządy poddaje się niezwłocznie utylizacji zgodnie z przepisami w sprawie szczegółowego sposobu postępowania z odpadami medycznymi.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b82da3886bc298c7565863adb7f12b5b995e8f509e9fc6a6e5b0a7e520b98479",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Dyrektor Centrum Organizacyjno-Koordynacyjnego do Spraw Transplantacji „Poltransplant” lub dyrektor Krajowego Centrum Bankowania Tkanek i Komórek przesyłają niezwłocznie decyzję w sprawie zgody na wywóz lub przywóz komórek, tkanek lub narządów za pomocą środków komunikacji elektronicznej podmiotowi, który wystąpił z wnioskiem o wydanie takiej zgody."
+    },
+    {
+      "content_hash": "212e90afa118a4207815b9929df7924833fdff5a7a0d50c1ea9c78cbaa340239",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do wywożonych lub przywożonych komórek, tkanek i narządów dołącza się decyzję o wydaniu zgody na wywóz lub przywóz komórek, tkanek lub narządów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Podmiot wywożący lub przywożący komórki, tkanki lub narządy udostępnia bez wezwania, podczas kontroli, funkcjonariuszowi celnemu decyzję o wydaniu zgody na wywóz lub przywóz komórek, tkanek lub narządów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ef3e17ae2a71b1aea9f749881a8fa6322d731932dcffe96fcc36789dc59655f1",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: Ł. Szumowski"
+    }
+  ],
+  "content_hash": "deaf3b117fd8a3589a2609694b25f895dd627ed4ed9b4eb801f1fa69751ff87e",
   "eli": "DU/2018/2048",
   "metadata": {
     "act_type": "Rozporządzenie",

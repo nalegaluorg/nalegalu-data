@@ -1,7 +1,645 @@
 {
   "address": "WDU20170001018",
-  "articles": [],
-  "content_hash": "682e50e0fc97aac773565a3cd14fdee972bacc012b46b61682a42624a5290fc1",
+  "articles": [
+    {
+      "content_hash": "de6f9eba18b04bf49756bc631317475866f55b3ccd0e1c5320b51b4b610d9336",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób archiwizacji danych związanych z urządzanymi grami hazardowymi przez sieć Internet, w tym wymagania dotyczące urządzeń archiwizujących oraz ich oprogramowania;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zakres danych, które podmiot urządzający gry hazardowe przez sieć Internet jest obowiązany archiwizować."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "c4a296aed6550a92ee0e0df1511059b6c7d299b4864d33f3e1c82fa96db1025b",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Archiwizacji danych dokonuje się w sposób zapewniający integralność, kompletność, poufność i rozliczalność danych podczas wszystkich procesów dotyczących danych, w tym ich przesyłania, przechowywania i udostępniania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane archiwizuje się w sposób zapewniający uzyskanie jednoznacznej informacji o czasie zdarzenia oraz czasie jego zapisania, z podaniem daty i czasu z dokładnością pozwalającą na określenie kolejności zdarzeń i ich archiwizacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zapisu danych dokonuje się w sposób uniemożliwiający ich zmianę bez wykrycia tego zdarzenia przez oprogramowanie urządzenia archiwizującego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Urządzenie archiwizujące oraz jego oprogramowanie zapewniają możliwość odtworzenia zarchiwizowanych danych w razie ich niezamierzonej całkowitej lub częściowej utraty przed upływem 5 lat, licząc od końca roku kalendarzowego, w którym dokonano ich archiwizacji, w szczególności poprzez ich kopiowanie na zewnętrzne nośniki.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "99aa8d3e98af2269fdcfbf3390fc17663f4e2c4adf53846d7e8c94d343c30c08",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyszukiwanie, sortowanie, filtrowanie, przeglądanie i wydruk danych, o których mowa w § 5 i § 6, odrębnie dla gier hazardowych urządzanych na różnych stronach internetowych i w ramach poszczególnych zezwoleń;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kopiowanie danych z urządzenia archiwizującego na informatyczne nośniki danych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zdalny dostęp do danych i pobieranie tych danych, uporządkowanych w sposób pozwalający na ich późniejszą analizę."
+            }
+          ],
+          "text": "Urządzenie archiwizujące oraz jego oprogramowanie zapewniają:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Urządzenie archiwizujące oraz jego oprogramowanie uniemożliwiają usunięcie danych przed upływem 5 lat, licząc od końca roku kalendarzowego, w którym dokonano ich archiwizacji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapewniają ciągłą, niemodyfikowalną i jednoznacznie identyfikującą każde zdarzenie niepowtarzalną numerację dla każdego typu archiwizowanych zdarzeń, w szczególności założenia konta, dokonania wpłaty stawki pieniężnej czy wypłaty wygranej, sposobu obstawienia zakładu wzajemnego lub określonego działania w grze hazardowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "obliczają dla każdego archiwizowanego zdarzenia skrót kryptograficzny obliczany przy wykorzystaniu niesymetrycznego algorytmu SHA2, zgodnego z normą ISO/IEC 10118-3:2004, zwanego dalej „skrótem SHA2”;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "systematycznie weryfikują ciągłość numeracji zarchiwizowanych zdarzeń oraz ich zgodność z odpowiadającymi im i obliczonymi zgodnie z ust. 4 skrótami SHA2."
+            }
+          ],
+          "text": "W celu realizacji wymogu, o którym mowa w § 2 ust. 1, urządzenie archiwizujące oraz jego oprogramowanie w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Skrót SHA2 jest obliczany od zawartości cyfrowej reprezentacji tego zdarzenia oraz skrótu SHA2 zdarzenia bezpośrednio poprzedzającego w numeracji, przy czym dla pierwszego zdarzenia w numeracji pomija się skrót SHA2 zdarzenia bezpośrednio poprzedzającego.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "261ab363577049b8939bba14211c1cf8caab5b10a43ded2081ff6f6f752fdd9f",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "są zabezpieczone przed nieuprawnionym dostępem, w szczególności poprzez zastosowanie mechanizmów uwierzytelniania i autoryzacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewniają ciągłość i prawidłowość działania, w tym poprzez zastosowanie rozwiązań sprzętowych oraz programowych na wypadek zdarzeń losowych, które mogłyby grozić zmianą bądź utratą zarchiwizowanych danych albo brakiem ich archiwizacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Urządzenie archiwizujące oraz jego oprogramowanie:"
+    },
+    {
+      "content_hash": "32eac6354f71f20d71ec07c55033b88afbf73355a479d0269b5556885a88946b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "katalog prowadzonych przez podmiot zakładów wzajemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "liczbę przyjętych zakładów wzajemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "stawki poszczególnych zakładów wzajemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "liczbę wygranych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "liczbę przegranych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "typowania przez uczestników zakładów wzajemnych wyników sportowego współzawodnictwa ludzi lub zwierząt, będących przedmiotem zakładów wzajemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "typowania przez uczestników zakładów wzajemnych zaistnienia różnych zdarzeń będących przedmiotem zakładów wzajemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "wyniki sportowego współzawodnictwa ludzi lub zwierząt będące przedmiotem zakładów wzajemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "i",
+                  "kind": "litera",
+                  "label": "i)",
+                  "text": "zdarzenia będące przedmiotem zakładów wzajemnych,"
+                },
+                {
+                  "children": [],
+                  "key": "j",
+                  "kind": "litera",
+                  "label": "j)",
+                  "text": "działania wykonane przez uczestników zakładów wzajemnych na kontach służących do rozpoczęcia i prowadzenia zakładów wzajemnych urządzanych przez sieć Internet, utworzonych na urządzeniu archiwizującym dane dotyczące zakładów wzajemnych urządzanych przez sieć Internet, zwanych dalej „kontami”,"
+                },
+                {
+                  "children": [],
+                  "key": "k",
+                  "kind": "litera",
+                  "label": "k)",
+                  "text": "operacje dotyczące zakładów wzajemnych zrealizowane przez uczestników zakładów wzajemnych, a także wszelkie dane związane z saldem na kontach, w szczególności wartość wpłat, wartość wygranych uczestnika zakładów wzajemnych oraz kwot zwróconych na konto;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane pozwalające na ustalenie przebiegu i wyniku zakładów wzajemnych, obejmujące:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wpływy z tytułu wpłaty uczestnika zakładu wzajemnego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kwoty wypłacone przez podmiot uczestnikowi zakładu wzajemnego wraz z tytułem wypłaty,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer rachunku płatniczego uczestnika zakładu wzajemnego służącego do rozliczeń z podmiotem urządzającym zakłady wzajemne,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer rachunku płatniczego podmiotu urządzającego zakłady wzajemne służącego do rozliczeń z uczestnikiem zakładu wzajemnego;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane pozwalające na ustalenie przeprowadzonych transakcji związanych z zakładem wzajemnym, dotyczące przepływów finansowych wynikających z zawieranych zakładów wzajemnych przypisanych do poszczególnych uczestników zakładów wzajemnych, obejmujące:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona) i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "adres zamieszkania oraz adres poczty elektronicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "identyfikator pozwalający na dostęp do konta (login),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "pseudonim – nazwę uczestnika zakładu wzajemnego, jeżeli jest inna niż login,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "dane teleinformatyczne o połączeniu uczestnika zakładu wzajemnego ze stroną podmiotu urządzającego zakłady wzajemne,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "profile uczestników zakładów wzajemnych aktywowane w chwili założenia konta i zawierające historię zakładów wzajemnych zawieranych przez danego uczestnika i ich przebieg;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane niezbędne do identyfikacji uczestnika zakładu wzajemnego, obejmujące:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "modyfikacje urządzeń archiwizujących lub oprogramowania oraz inne czynności techniczne w toku ich eksploatacji, w tym zmiany ustawień urządzenia archiwizującego lub oprogramowania, w szczególności ustawień zegara czasu rzeczywistego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kontrole przeprowadzane z inicjatywy podmiotu urządzającego zakłady wzajemne, w szczególności zakres, wyniki i osoby odpowiedzialne za przeprowadzenie tych kontroli,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dodanie, usunięcie lub modyfikację danych lub próby dokonania tych działań,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "błędy oraz inne sytuacje awaryjne, zaistniałe w trakcie pracy urządzenia archiwizującego i oprogramowania, w szczególności błędy wykryte podczas weryfikacji, o której mowa w § 3 ust. 3 pkt 3, oraz podjęte działania naprawcze,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "udostępnianie zarchiwizowanych danych, w szczególności informacje o osobach, którym dane udostępniono, oraz o podstawie prawnej udostępnienia danych."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dane związane z funkcjonowaniem urządzeń archiwizujących oraz ich oprogramowania, obejmujące:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Archiwizacji w zakresie zakładów wzajemnych podlegają:"
+    },
+    {
+      "content_hash": "379a3927f16d0f9457f60288163723de8e2d10c9726ffcf2fa4e1feb52f537b5",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "katalog organizowanych przez podmiot gier,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "liczbę przeprowadzonych gier,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "stawki w poszczególnych grach,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "liczbę wygranych,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "liczbę przegranych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "przebieg poszczególnych gier, w tym działania wykonane przez uczestników gier w ramach poszczególnych gier,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "działania wykonane przez uczestników gier na kontach służących do rozpoczęcia i prowadzenia gier urządzanych przez sieć Internet, utworzonych na urządzeniu archiwizującym dane dotyczące gier urządzanych przez sieć Internet, zwanych dalej „kontami gier”,"
+                },
+                {
+                  "children": [],
+                  "key": "h",
+                  "kind": "litera",
+                  "label": "h)",
+                  "text": "operacje dotyczące gier zrealizowane przez uczestników tych gier, a także wszelkie dane związane z saldem na kontach gier, w szczególności wartość wpłat, wartość wygranych uczestnika gier oraz kwot zwróconych na konto gry;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane pozwalające na ustalenie przebiegu i wyniku gier hazardowych, obejmujące:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wpływy z tytułu wpłaty uczestnika gry,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kwoty wypłacone przez podmiot uczestnikowi gry wraz z tytułem wypłaty,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "numer rachunku płatniczego uczestnika gry służącego do rozliczeń z podmiotem urządzającym gry hazardowe,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "numer rachunku płatniczego podmiotu urządzającego gry hazardowe służącego do rozliczeń z uczestnikiem gry;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dane pozwalające na ustalenie przeprowadzonych transakcji związanych z grą, dotyczące przepływów finansowych wynikających z działań wykonanych przez uczestnika gry w ramach poszczególnych gier, obejmujące:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "imię (imiona) i nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "adres zamieszkania oraz adres poczty elektronicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "identyfikator pozwalający na dostęp do konta gry (login),"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "pseudonim – nazwę uczestnika gry, jeżeli jest inna niż login,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "dane teleinformatyczne o połączeniu uczestnika gry ze stroną podmiotu urządzającego gry hazardowe,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "profile uczestników gry aktywowane w chwili założenia konta gry i zawierające historię gier danego uczestnika i ich przebieg;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane niezbędne do identyfikacji uczestnika gry, obejmujące:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "modyfikacje urządzeń archiwizujących lub oprogramowania oraz inne czynności techniczne w toku ich eksploatacji, w tym zmiany ustawień urządzenia archiwizującego lub oprogramowania, w szczególności ustawień zegara czasu rzeczywistego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kontrole przeprowadzane z inicjatywy podmiotu urządzającego gry, w szczególności zakres, wyniki i osoby odpowiedzialne za przeprowadzenie tych kontroli,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "dodanie, usunięcie lub modyfikację danych lub próby dokonania tych działań,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "błędy oraz inne sytuacje awaryjne, zaistniałe w trakcie pracy urządzenia archiwizującego i oprogramowania, w szczególności błędy wykryte podczas weryfikacji, o której mowa w § 3 ust. 3 pkt 3, oraz podjęte działania naprawcze,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "udostępnianie zarchiwizowanych danych, w szczególności informacje o osobach, którym dane udostępniono, oraz o podstawie prawnej udostępnienia danych."
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dane związane z funkcjonowaniem urządzeń archiwizujących oraz ich oprogramowania, obejmujące:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Archiwizacji w zakresie gier hazardowych innych niż określone w § 5 podlegają:"
+    },
+    {
+      "content_hash": "c081747eb010a31f45616afdc09ae6fa30ab0ab9e2ed69d4224785180600f9f4",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Podmioty posiadające w dniu wejścia w życie niniejszego rozporządzenia zezwolenie na urządzanie gier hazardowych przez sieć Internet lub urządzające gry hazardowe przez sieć Internet na podstawie zatwierdzonego regulaminu dostosują sposób oraz zakres archiwizacji danych w okresie 3 miesięcy od dnia wejścia w życie niniejszego rozporządzenia."
+    },
+    {
+      "content_hash": "5bd8f0f30fb0e1ccd89ce0bd5a3705d6c7cb3be30994ad35412e6b962218f565",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Rozwoju i Finansów: wz. W. Janczyk"
+    }
+  ],
+  "content_hash": "20470c6058393d561fde8f978217510a0f126187c6d83defcda58ce96473e7e7",
   "eli": "DU/2017/1018",
   "metadata": {
     "act_type": "Rozporządzenie",

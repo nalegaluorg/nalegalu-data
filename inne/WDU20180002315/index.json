@@ -1,7 +1,167 @@
 {
   "address": "WDU20180002315",
-  "articles": [],
-  "content_hash": "8c9528c9e36704f810e2658e62b718c39bac7f79835c98d876d616853b001969",
+  "articles": [
+    {
+      "content_hash": "5517be479e14b535b866a33d253e38883500e645a87a995b7daf2aedfbff4769",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa wzory formularzy służących do przekazywania Prezesowi Urzędu Komunikacji Elektronicznej danych dotyczących rodzaju i zakresu wykonywanej działalności telekomunikacyjnej oraz wielkości sprzedaży usług telekomunikacyjnych, wraz z objaśnieniami co do sposobu ich wypełniania, a także sposób i elektroniczny format przekazywania danych."
+    },
+    {
+      "content_hash": "f3d5aca3c550912405b363daeb8206fc8d479cc13a38603d340606147edacdef",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Określa się wzór „Formularza 00 – Informacja o przedsiębiorcy telekomunikacyjnym”, stanowiący załącznik nr 1 do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "„Formularz 01 – Usługi telefoniczne świadczone w stacjonarnej publicznej sieci telekomunikacyjnej”,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "„Formularz 02 – Współpraca międzyoperatorska w stacjonarnej publicznej sieci telekomunikacyjnej”,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "„Formularz 03 – Współpraca międzyoperatorska w ruchomej publicznej sieci telekomunikacyjnej”,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "„Formularz 04 – Usługi detaliczne świadczone użytkownikom końcowym w ruchomej publicznej sieci telekomunikacyjnej”,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "„Formularz 05 – Usługi dostępu do sieci Internet świadczone użytkownikom końcowym”,"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "„Formularz 06 – Usługi wiązane”,"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "„Formularz 07 – Usługi telefonii VoIP świadczone w publicznej sieci telekomunikacyjnej”,"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "„Formularz 08 – Usługi telewizyjne świadczone użytkownikom końcowym” – stanowiące załącznik nr 2 do rozporządzenia."
+            }
+          ],
+          "text": "Określa się wzory następujących formularzy załączanych przez przedsiębiorcę telekomunikacyjnego do formularza, o którym mowa w ust. 1, w zależności od rodzaju i zakresu wykonywanej działalności telekomunikacyjnej:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "83e1957b6f76f93ecf05cee1aaa8638f27a918a177b8be5bf2e80055d28f88a4",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Minister Cyfryzacji kieruje działem administracji rządowej – informatyzacja, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów z dnia 20 kwietnia 2018 r. w sprawie szczegółowego zakresu działania Ministra Cyfryzacji (Dz. U. poz. 761)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Dane, o których mowa w § 1, przekazywane są w formacie XML, przy użyciu formularzy elektronicznych w rozumieniu art. 3 pkt 25 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2017 r. poz. 570 oraz z 2018 r. poz. 1000, 1544 i 1669), udostępnionych w tym celu przez Prezesa Urzędu Komunikacji Elektronicznej na Platformie Usług Elektronicznych będącej elektroniczną skrzynką podawczą w rozumieniu art. 3 pkt 17 tej ustawy, i za pośrednictwem tej skrzynki podawczej."
+    },
+    {
+      "content_hash": "247c52fe5fcb1ca6cd1e82ce6b162d4efc265e9a0a327fe7d6741ea799873693",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Przy przekazywaniu danych, o których mowa w § 1, za rok 2018, w przypadku braku danych dopuszcza się przekazanie Prezesowi Urzędu Komunikacji Elektronicznej danych szacunkowych wraz z informacją na ten temat w polu „Uwagi” odpowiedniego formularza. Jeżeli nie jest możliwe przekazanie danych szacunkowych, dopuszcza się wpisanie w odpowiednie pole formularza oznaczenia braku danych „bd.”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli przedsiębiorca telekomunikacyjny załącza do formularza, o którym mowa w § 2 ust. 1, Formularz 06 – Usługi wiązane, przy przekazywaniu danych, o których mowa w § 1, za rok 2019, w przypadku braku danych przekazywanych w tym formularzu dopuszcza się przekazanie Prezesowi Urzędu Komunikacji Elektronicznej danych szacunkowych wraz z informacją na ten temat w polu „Uwagi” Formularza 06 – Usługi wiązane. Jeżeli nie jest możliwe przekazanie danych szacunkowych, dopuszcza się wpisanie w odpowiednie pole tego formularza oznaczenia braku danych „bd.”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "be95496687b55af029e8d1b0a104e8be5af5291f4b768464a96d6d2c9588a1c7",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Administracji i Cyfryzacji z dnia 10 grudnia 2014 r. w sprawie wzorów formularzy służących do przekazywania danych dotyczących działalności telekomunikacyjnej (Dz. U. poz. 1890), które traci moc z dniem wejścia w życie niniejszego rozporządzenia na podstawie art. 15 ustawy z dnia 10 maja 2018 r. o zmianie ustawy – Prawo telekomunikacyjne oraz niektórych innych ustaw (Dz. U. poz. 1118)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 12 grudnia 2018 r. 2) Minister Cyfryzacji: wz. K. Okoński"
+    }
+  ],
+  "content_hash": "76a2524d57f9aa6f55c7b5f75f642d8ce96f756fe4236fc4204bea621383074b",
   "eli": "DU/2018/2315",
   "metadata": {
     "act_type": "Rozporządzenie",

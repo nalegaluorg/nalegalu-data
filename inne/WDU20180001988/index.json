@@ -1,7 +1,526 @@
 {
   "address": "WDU20180001988",
-  "articles": [],
-  "content_hash": "fe941aa007b385b7204b631fcccbfe39262ccab40f044dbd8983a1b5f6382c69",
+  "articles": [
+    {
+      "content_hash": "0d816469a2b961373c5f2cbc699bc05a331c6900fac8b192c11e8c75e8226155",
+      "key": "1",
+      "label": "Artykuł 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": ""
+            }
+          ],
+          "text": "„skazanie” oznacza jakąkolwiek karę lub środek polegający na pozbawieniu wolności, orzeczone przez sąd, za popełnienie przestępstwa, „orzeczenie” oznacza jakąkolwiek decyzję sądową o skazaniu, „państwo skazania” oznacza państwo, w którym skazano osobę, która może być przekazana lub została przekazana w celu odbycia kary, „państwo wykonania” oznacza państwo, do którego osoba skazana może być przekazana lub została przekazana w celu odbycia kary, „osoba skazana” oznacza osobę, wobec której wydano na terytorium jednej ze Stron prawomocne orzeczenie o skazaniu, „obywatel” oznacza, w odniesieniu do Rzeczypospolitej Polskiej – każdą osobę, która zgodnie z polskim prawem posiada polskie obywatelstwo, a w odniesieniu do Federacyjnej Republiki Brazylii – obywatela zgodnie z Konstytucją Brazylii.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Definicje W rozumieniu niniejszej Umowy:"
+    },
+    {
+      "content_hash": "123e73c7bb349f7928a4b131869de43a64057e0a2f3cfb7c4f3742c9d3eea0ae",
+      "key": "2",
+      "label": "Artykuł 2.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Zasady ogólne 1. Strony zobowiązują się do udzielania sobie, na zasadach określonych w niniejszej Umowie, możliwie najszerszej pomocy w zakresie przekazywania osób skazanych. 2. Osoba skazana na terytorium jednej Strony może być przekazana na terytorium drugiej Strony w celu odbycia orzeczonej kary. W tym celu osoba skazana może wyrazić wobec państwa skazania lub państwa wykonania swoje życzenie przekazania. 3. O przekazanie osoby skazanej może wnosić każda ze Stron."
+    },
+    {
+      "content_hash": "0b1a4cbabd571f16df0e0c30cd431c1f0fdc842862e3166135389a8f9c320fa8",
+      "key": "3",
+      "label": "Artykuł 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Prawa osób skazanych 1. Państwo skazania powinno udzielić osobie skazanej, do której może mieć zastosowanie niniejsza Umowa informacji o jej treści. Informacja powinna zostać udzielona w języku zrozumiałym dla osoby skazanej. Nie wyłącza to uprawnienia państwa wykonania do udzielenia osobie skazanej takich informacji. 2. Osoba skazana lub jej przedstawiciel ustawowy może wystąpić do każdej ze Stron z inicjatywą podjęcia czynności mających na celu przekazanie. Strona ta poinformuje osobę skazaną lub jej przedstawiciela ustawowego o podjętych czynnościach."
+    },
+    {
+      "content_hash": "70c70a22563508a1ac9b22ed1f2a789fac1be9ee8161219c345c4fbc118b8d3e",
+      "key": "4",
+      "label": "Artykuł 4.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": ""
+            }
+          ],
+          "text": "osoba ta jest obywatelem państwa wykonania, orzeczenie jest prawomocne i wykonalne, w chwili otrzymania wniosku o przekazanie, okres kary jaki pozostał do odbycia wynosi co najmniej jeden rok lub jest nieokreślony, osoba skazana wyraża zgodę na przekazanie lub gdy jedno z państw uzna to za konieczne ze względu na jej wiek lub stan fizyczny i psychiczny, zgodę taką wyraża jej przedstawiciel ustawowy, działanie lub zaniechanie, stanowiące podstawę skazania stanowi przestępstwo w rozumieniu prawa państwa wykonania lub stanowiłby przestępstwo, w wypadku popełnienia na jego terytorium, państwo skazania i państwo wykonania wyrażają zgodę na przekazanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W wyjątkowych wypadkach Strony mogą uzgodnić przekazanie również wtedy, gdy okres kary pozostały do odbycia przez osobę skazaną jest krótszy od określonego w ustępie 1 litera c).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Warunki przekazania osób skazanych 1. Przekazanie osoby skazanej w trybie niniejszej Umowy następuje jedynie wtedy, gdy łącznie spełnione są następujące warunki:"
+    },
+    {
+      "content_hash": "fdf372cd4c8837659bb5f18d7384e1132ca08cda5f1b8057093592ad85f9c2a7",
+      "key": "5",
+      "label": "Artykuł 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": ""
+            }
+          ],
+          "text": "imię i nazwisko, datę i miejsce urodzenia osoby skazanej oraz jej miejsce zamieszkania lub ostatniego pobytu w państwie wykonania, opis czynu będącego podstawą skazania, rodzaj i wymiar kary oraz datę rozpoczęcia jej wykonywania, inne informacje, które mogą mieć znaczenie dla przekazania osoby skazanej lub wykonania skazania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli osoba skazana wyraziła wobec państwa wykonania swoje życzenie przekazania w trybie niniejszej Umowy, państwo skazania niezwłocznie przekazuje temu państwu, na jego wniosek, informacje określone w ustępie 2,",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Obowiązek przekazania informacji 1. Jeżeli osoba skazana wyraziła wobec państwa skazania swoje życzenie przekazania w trybie niniejszej Umowy, państwo to informuje o tym niezwłocznie państwo wykonania. 2. Wraz z informacją, o której mowa w ustępie 1, należy podać:"
+    },
+    {
+      "content_hash": "30692378f7084adaeb313c656d13ac7495cbf663bc0e37bf9f25e6f065e894e2",
+      "key": "6",
+      "label": "Artykuł 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Porozumiewanie się Stron 1. Porozumiewanie się Stron w sprawach objętych niniejszą Umową następuje na piśmie. 2. W pilnych wypadkach mogą być wykorzystane środki szybkiego komunikowania się, łącznie z faksem lub pocztą elektroniczną. Jeżeli wnosi o to którakolwiek ze Stron, konieczne jest pisemne potwierdzenie informacji przekazanych w ten sposób. 3. Strony informują się niezwłocznie o wyrażeniu zgody na przekazanie lub o przyczynach odmowy przekazania. 4. Przekazanie osoby skazanej nastąpi w czasie i miejscu uzgodnionym przez obie Strony."
+    },
+    {
+      "content_hash": "98f7c9501087ec527f2ecd46e6ff8fe1cf917ea471851957d5a129c935450fa6",
+      "key": "7",
+      "label": "Artykuł 7.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": ""
+            }
+          ],
+          "text": "dokument stwierdzający, że osoba skazana jest obywatelem państwa wykonania, tekst przepisów, z których wynika, że działanie lub zaniechanie, stanowiące podstawę skazania stanowi przestępstwo w rozumieniu prawa państwa wykonania lub stanowiłby przestępstwo, w wypadku popełnienia na jego terytorium.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": ""
+            }
+          ],
+          "text": "W razie złożenia wniosku o przekazanie, państwo skazania przekazuje państwu wykonania następujące dokumenty: uwierzytelniony odpis orzeczenia skazującego ze stwierdzeniem prawomocności i wykonalności, tekst przepisów prawnych stanowiących podstawę skazania oraz przepisów dotyczących przedawnienia wykonania kary, informację określającą datę zakończenia wykonywania kary, okres kary, który został już odbyty, w tym informacje o areszcie tymczasowym i o innych faktach istotnych dla wykonania kary, dokument zawierający zgodę osoby skazanej na przekazanie, gdy jest to niezbędne, wszelkie dokumenty lekarskie dotyczące skazanego, informacje o postępowaniu z nim w państwie skazania oraz wszelkie zalecenia co do dalszego postępowania z nim w państwie wykonania. inne dokumenty, które mogą mieć znaczenie dla rozstrzygnięcia wniosku.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Jeżeli Strona uzna przekazane jej dane i dokumenty za niewystarczające dla rozstrzygnięcia wniosku, może zwrócić się o ich uzupełnienie, ustalając stosowny termin. Na uzasadniony wniosek termin ten można przedłużyć. W wypadku braku uzupełnienia, wniosek rozstrzyga się na podstawie posiadanych danych i dokumentów posiadanych przez Stronę.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Przed wystąpieniem z wnioskiem o przekazanie lub przed podjęciem decyzji o wyrażeniu zgody lub odmowie, każda ze Stron może żądać nadesłania dokumentów określonych w ustępach 1 i 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Załączane dokumenty 1. Państwo wykonania przekazuje państwu skazania na jego wniosek;"
+    },
+    {
+      "content_hash": "a8729e7daa37cdd5bb757577abe0ef02723ce28d3d912a49d4ccb584d0c68341",
+      "key": "8",
+      "label": "Artykuł 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Zgoda osoby skazanej i jej weryfikacja 1. Państwo skazania zapewni, aby osoba, której zgoda na przekazanie jest wymagana zgodnie z artykułem 4 ustęp 1 litera d), wyraziła ją dobrowolnie i ze świadomością jej skutków prawnych. 2. Państwo skazania zapewni państwu wykonania możliwość sprawdzenia, czy zgoda została wyrażona zgodnie z warunkami określonymi w ustępie 1. Sprawdzenia dokonuje konsul lub inny urzędnik wyznaczony w porozumieniu z państwem wykonania."
+    },
+    {
+      "content_hash": "0a2dbf36a41c8cdb450c9cd483a102e4dd7ba149dc78a2f7979c2595ab6e49c1",
+      "key": "9",
+      "label": "Artykuł 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Wykonywanie orzeczeń 1. Dalsze wykonywanie skazania po przekazaniu podlega prawu oraz procedurom państwa wykonania, włącznie z tymi, które dotyczą warunków odbywania kary pozbawienia wolności, odosobnienia lub pozbawienia wolności w innej formie, oraz tymi, które umożliwiają skrócenie okresu kary pozbawienia wolności, odosobnienia lub pozbawienia wolności w innej formie przez warunkowe zwolnienie, darowanie kary lub w inny sposób. 2. Państwo wykonania jest związane rodzajem i wymiarem skazania określonymi przez państwo skazania. 3. Wykonywanie skazania powinno możliwie najbardziej odpowiadać karze wymierzonej w państwie skazania. Żadna kara pozbawienia wolności nie będzie wykonywana przez państwo wykonania w sposób, który by ją wydłużał poza termin określony w orzeczeniu sądu państwa skazania. 4. Jeżeli państwo skazania rewiduje, zmieni lub uchyli orzeczenie lub w inny sposób skróci, zmieni lub zakończy karę, państwo wykonania, po powiadomieniu go o takiej decyzji, nada jej moc obowiązującą zgodnie z niniejszym artykułem. 5. Karę odbytą w państwie skazania zalicza się na poczet kary w państwie wykonania."
+    },
+    {
+      "content_hash": "e333cce6ba9884f09bcf543dc5d592ed4d3906584d1220b36830faa6435992d1",
+      "key": "10",
+      "label": "Artykuł 10.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Skutki przekazania 1. Przejęcie osoby skazanej przez państwo wykonania powoduje zaprzestanie wykonywania kary w państwie skazania. 2. Państwo skazania jest uprawnione do wykonania pozostałej części kary, jeżeli osoba skazana, dążąc do uchylenia się od wykonania kary, opuściła terytorium państwa wykonania i powróciła na terytorium państwa skazania. W takich wypadkach państwo wykonania zawiadamia o tym państwo skazania. 3. Państwo skazania nie może wykonać kary, jeżeli państwo wykonania uzna ją za wykonaną."
+    },
+    {
+      "content_hash": "cf904954b2fe38001176b32762c8f6f74f8dc567a52d0bd85274628a34f866fe",
+      "key": "11",
+      "label": "Artykuł 11.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": ""
+            }
+          ],
+          "text": "gdy wnosi o to państwo skazania, gdy kara została wykonana lub uznana za wykonaną, gdy osoba skazana zbiegła przed wykonaniem kary.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": ""
+            }
+          ],
+          "text": "Państwo skazania informuje państwo wykonania o: amnestii, uchyleniu lub zmianie orzeczenia, wydaniu orzeczenia pozbawiającego karę wykonalności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Informacje o wykonywaniu 1. Strony zawiadamiają się wzajemnie o okolicznościach, które mają wpływ na wykonanie skazania. 2. Państwo wykonania przekazuje państwu skazania informacje dotyczące wykonywania kary:"
+    },
+    {
+      "content_hash": "6663d623a34b548e5b5224f79d1e7693a71ae7e307a7826529efca630c50386b",
+      "key": "12",
+      "label": "Artykuł 12.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": ""
+            }
+          ],
+          "text": "skazany jest jej obywatelem lub przestępstwo, za które nastąpiło skazanie, nie stanowi przestępstwa w rozumieniu jej prawa.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wniosek o tranzyt i odpowiedź powinny być przekazywane w sposób określony w artykułach 6, 13 i 14.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wniosek o tranzyt nie jest wymagany, jeżeli korzysta się z drogi lotniczej nad terytorium Strony, z wyjątkiem wypadków gdy transport odbywa się przy pomocy samolotów sił zbrojnych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Tranzyt 1. Każda ze Stron, zgodnie ze swoim prawem wewnętrznym, powinna wykonać wniosek o tranzyt skazanego przez jej terytorium, jeżeli z wnioskiem wystąpiła druga Strona, która uzgodniła z państwem trzecim przekazanie danej osoby z lub na jej terytorium. 2. Strona może odmówić zgody na tranzyt, jeżeli:"
+    },
+    {
+      "content_hash": "b28c8054c9fbc9091b304918f328abfc591f885e3b4d713aadb5733d59af1d79",
+      "key": "13",
+      "label": "Artykuł 13.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Organy centralne 1. W sprawach objętych niniejszą Umową Strony porozumiewają się za pośrednictwem ich organów centralnych. 2. Organem centralnym w Rzeczypospolitej Polskiej jest Minister Sprawiedliwości, a w Federacyjnej Republice Brazylii – Ministerstwo Sprawiedliwości. 3. Nie wyklucza to możliwości porozumiewania się drogą dyplomatyczną, jeżeli zachodzi taka potrzeba."
+    },
+    {
+      "content_hash": "43275af455e5c9926e41d25bd7984c26e1b406579205b6f00cbba72ffa48ee52",
+      "key": "14",
+      "label": "Artykuł 14.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Język i uwierzytelnianie 1. Do wniosku o przekazanie oraz innych dokumentów przekazywanych na podstawie niniejszej Umowy dołącza się ich tłumaczenie na język urzędowy drugiej Strony. 2. Wniosek o przekazanie oraz inne dokumenty przekazywane na podstawie niniejszej Umowy nie wymagają uwierzytelnienia, o ile Umowa niniejsza nie stanowi inaczej."
+    },
+    {
+      "content_hash": "a0069cfc53d2fbbcd41e7c6fa29ca818ad50be2ec4cecce1a09c0c55a3f65796",
+      "key": "15",
+      "label": "Artykuł 15.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": ""
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": ""
+            }
+          ],
+          "text": "przekazania osoby skazanej, z wyjątkiem kosztów powstałych na terytorium państwa skazania, dalszego wykonywania kary po przekazaniu osoby skazanej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Państwo wykonania może podjąć działania mające na celu odzyskanie od osoby skazanej całości lub części kosztów związanych z jej przekazaniem.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Koszty 1. Państwo wykonania ponosi koszty:"
+    },
+    {
+      "content_hash": "7492dab8d29e6967b6c39b4f67300d9f978e7256ddd2e575154af68658a84f4c",
+      "key": "16",
+      "label": "Artykuł 16.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Stosunek do umów międzynarodowych Umowa niniejsza nie narusza zobowiązań Stron wynikających z innych umów międzynarodowych."
+    },
+    {
+      "content_hash": "5a52613aff8ea03109ee66225caf64ec82f67aff60eff0d60f5ab98c4f5087fb",
+      "key": "17",
+      "label": "Artykuł 17.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Zakres czasowy Niniejszą Umowę stosuje się wobec osób skazanych zarówno przed, jak i po jej wejściu w życie."
+    },
+    {
+      "content_hash": "6f0b1f8c3a91cbecf4fdc89266a5fd54bc8b7fd0eb620d71a7bd934b7decb84c",
+      "key": "18",
+      "label": "Artykuł 18.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Konsultacje Na wniosek jednej ze Stron podjęte zostaną konsultacje dotyczące wykładni lub stosowania niniejszej Umowy."
+    },
+    {
+      "content_hash": "003f4f55498916cb9579934a8ef369421bead1ec3ae2c9e9bb927898045aaf8a",
+      "key": "19",
+      "label": "Artykuł 19.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ratyfikacja, wejście w życie i wypowiedzenie 1. Umowa niniejsza podlega ratyfikacji. 2. Umowa niniejsza wejdzie w życie po upływie sześćdziesięciu dni od dnia otrzymania drugiej noty dyplomatycznej potwierdzającej jej ratyfikację. 3. Umowa niniejsza zawarta jest na czas nieokreślony. Może być wypowiedziana w drodze notyfikacji przez każdą ze Stron. W takim wypadku utraci ona moc po upływie sześciu miesięcy od dnia otrzymania notyfikacji. Wypowiedzenie nie wywołuje skutków wobec postępowań będących w toku. Na dowód czego pełnomocnicy Stron należycie do tego upoważnieni podpisali niniejszą Umowę i opatrzyli ją pieczęciami. Sporządzono w Brasilii dnia 26 listopada 2012 roku w dwóch egzemplarzach, każdy w językach polskim, portugalskim i angielskim, przy czym wszystkie teksty są jednakowo autentyczne. Po zaznajomieniu się z powyższą umową, w imieniu Rzeczypospolitej Polskiej oświadczam, że: – została ona uznana za słuszną zarówno w całości, jak i każde z postanowień w niej zawartych, – jest przyjęta, ratyfikowana i potwierdzona, – będzie niezmiennie zachowywana. Na dowód czego wydany został akt niniejszy, opatrzony pieczęcią Rzeczypospolitej Polskiej. Dano w Warszawie dnia 9 września 2014 r. Dodatek nr 1 – Tekst umowy w języku portugalskim patrz oryginał Dodatek nr 2 – Tekst umowy w języku angielskim patrz oryginał"
+    }
+  ],
+  "content_hash": "a282afa6b0fb912293f5cf96896a03e78b95423c0b7c7c2d7b2cabab12eab9fb",
   "eli": "DU/2018/1988",
   "metadata": {
     "act_type": "Umowa międzynarodowa",

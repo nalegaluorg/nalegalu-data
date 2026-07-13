@@ -1,7 +1,1946 @@
 {
   "address": "WDU20230000971",
-  "articles": [],
-  "content_hash": "0b52114851daa29b70687b2f6cd2d03d6c9a6944f55f655639a00cc9297b485d",
+  "articles": [
+    {
+      "content_hash": "c2219f12b7ae0666e4688ae6880372bb07452be28d54513cb11056af6f1adb69",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rozporządzenie określa sposób prowadzenia rejestru fundacji rodzinnych, szczegółową treść wpisów w tym rejestrze oraz tryb i sposób udzielania informacji z tego rejestru."
+    },
+    {
+      "content_hash": "75a311fcfdd968f2208827a0ed0c1d8a770b836a5bab4dfccc790c58cc43c590",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ustawie – rozumie się przez to ustawę z dnia 26 stycznia 2023 r. o fundacji rodzinnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "rejestrze – rozumie się przez to rejestr fundacji rodzinnych, o którym mowa w art. 4 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sądzie rejestrowym – rozumie się przez to Sąd Okręgowy w Piotrkowie Trybunalskim;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numerze RFR – rozumie się przez to numer, pod którym fundacja rodzinna jest wpisana do rejestru."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "b45b1f367c827858c26c5888408c328caa2c6c86f02b6de7a40cbabf08449464",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rejestr prowadzi się w systemie informatycznym."
+    },
+    {
+      "content_hash": "f4d0f587930c93332412b3de16d1793d164f37f747f6b2b829f1f92d8c430474",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Sąd rejestrowy, prowadząc rejestr, wydaje orzeczenia o wpisie, wykonuje je wprowadzając wynikające z nich dane do systemu informatycznego, oraz prowadzi i udostępnia akta rejestrowe."
+    },
+    {
+      "content_hash": "f453391997390b7b2e3fd1f144d60ba73a1bb3783cbf907664649c79f95c45f5",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Przepisy ogólne"
+      ],
+      "text": "Rejestr obejmuje 5 działów podzielonych na rubryki, podrubryki i pola. Szczegółową zawartość rejestru określają przepisy rozdziału 2 i 3."
+    },
+    {
+      "content_hash": "37fe197d7e78e03b3b726e73f428b68fa0289392a29226f6158f07f7adb54f29",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wpis dotyczący danych zawartych w jednym polu następuje przez zmianę całości zawartości tego pola.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli dla fundacji rodzinnej nie występuje okoliczność, dla której wpisania jest przewidziane oddzielne pole, pola tego nie wypełnia się.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wpisy w rejestrze fundacji rodzinnych – przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "fd043b657ffbd12b53823ed06a43084e1f838b39a038927d506cd1d9466d08eb",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wpisy w rejestrze fundacji rodzinnych – przepisy ogólne"
+      ],
+      "text": "W postanowieniu o wpisie do rejestru sąd rejestrowy szczegółowo określa jego treść, ze wskazaniem odpowiednio działu, rubryki, podrubryki i pola, w których należy ujawnić poszczególny wpis."
+    },
+    {
+      "content_hash": "d3d5a03046a2e9e77799da3cb3040e64e2ad5e99d82cfdb8d60f137701da612d",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wpisu do rejestru dokonuje się w wielkimi literami w pisowni opartej na alfabecie łacińskim, według standardu Unicode UTF-8 określonego przez normę ISO/IEC 10646 wraz ze zmianami lub normę ją zastępującą.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Maksymalna liczba znaków pisarskich w poszczególnych polach rejestru jest określona w załączniku do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wpisy w rejestrze fundacji rodzinnych – przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "690fcd5c1e4e81af80a90c72404d302b5847f4fe2192e0d2cb83488fb238f319",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wpisy w rejestrze fundacji rodzinnych – przepisy ogólne"
+      ],
+      "text": "Każdą fundację rodzinną wpisuje się do rejestru pod oddzielną pozycją rejestru."
+    },
+    {
+      "content_hash": "6fa3a3eb171b4c7387716b0f0ade7b6208a08e54796559a3b351d9d6de515dca",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Sąd rejestrowy sprawdza poprawność danych wskazanych we wniosku o wpis do rejestru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zgłoszenia wykonywania działalności gospodarczej sąd rejestrowy bada, czy kod i opis przedmiotu działalności gospodarczej zgłoszony we wniosku jest zgodny z art. 5 ustawy. Wskazany we wniosku opis przedmiotu działalności gospodarczej nie musi się pokrywać z opisem przedmiotu w Polskiej Klasyfikacji Działalności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wpisy w rejestrze fundacji rodzinnych – przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2697646e0c0206609c8ea5fe13f24c2197610a8a5aa8bed242fe9f1f74deedb4",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wpisy w rejestrze fundacji rodzinnych – przepisy ogólne"
+      ],
+      "text": "W przypadku gdy podmiot, którego dane umieszcza się w rejestrze, nie ma obowiązku posiadania numeru identyfikacyjnego REGON, wymogi określone w art. 118 pkt 2 ustawy są zachowane przez podanie odpowiednio jego nazwy lub firmy."
+    },
+    {
+      "content_hash": "2cb60e314fa9cce9e2b2b2d04ef43ce7b99906322789b45453f0c4b7c7d46880",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kolejny numer wpisu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "oznaczenie sądu dokonującego wpisu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sygnaturę sprawy o wpis;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "datę dokonania wpisu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rejestrację fundacji rodzinnej w rejestrze,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wykreślenie fundacji rodzinnej z rejestru,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "zmianę danych w rejestrze, w miarę potrzeby określoną jako: – sprostowanie wpisu, – uzupełnienie wpisu, – wpis dokonany w wyniku rozpoznania środków zaskarżania, – wpis z urzędu na podstawie art. 123 ust. 3 i 4 ustawy,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "uchylenie wpisu wykreślającego fundację rodzinną;"
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "rodzaj wpisu, co obejmuje jeden z następujących rodzajów wpisu:"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wzmiankę o nieprawomocności wpisu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "datę uprawomocnienia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wpisy w rejestrze fundacji rodzinnych – przepisy ogólne"
+      ],
+      "text": "Dla każdego wpisu w pozycji rejestru zamieszcza się następujące dane:"
+    },
+    {
+      "content_hash": "0811c16eb843dc533be2a6f6b0f0968b5c2c7b1a198c01696a8f77fea2e7af2b",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Wpisy w rejestrze fundacji rodzinnych – przepisy ogólne"
+      ],
+      "text": "Dla wpisów postanowień co do istoty sprawy skutecznych i wykonalnych z chwilą ich wydania, nie zamieszcza się danych, o których mowa w § 12 pkt 6 i 7."
+    },
+    {
+      "content_hash": "a3973eb7144e37fbd761dcd98f89ca4693e63cd4d37d3992fd21ef55c398a70c",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla osoby fizycznej – nazwisko;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla spółki prawa handlowego – firmę spółki;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dla pozostałych podmiotów – nazwę."
+            }
+          ],
+          "text": "Ilekroć przepisy rozporządzenia pozostawiają wybór pomiędzy wpisaniem nazwiska, nazwy lub firmy, należy wpisać odpowiednio:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dla osoby fizycznej – numer PESEL, a w przypadku gdy osoba, której dane umieszcza się w rejestrze, nie ma obowiązku posiadania tego numeru – datę urodzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dla pozostałych podmiotów – numer identyfikacyjny REGON."
+            }
+          ],
+          "text": "Ilekroć przepisy rozporządzenia pozostawiają wybór pomiędzy wpisaniem daty urodzenia a wpisaniem numeru PESEL lub numeru identyfikacyjnego REGON, należy wpisać odpowiednio:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Podmiot inny niż osoba fizyczna wpisuje się do rejestru w określonym charakterze lub jako pełniący określoną funkcję, o ile na podstawie przepisów szczególnych może on występować w tym charakterze lub pełnić tę funkcję.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wpisując adres do doręczeń znajdujący się w Rzeczypospolitej Polskiej zamieszcza się dane obejmujące: województwo, powiat, gminę, miejscowość, ulicę, numer budynku lub lokalu oraz miejscowość poczty zgodnie z krajowym rejestrem urzędowym podziału terytorialnego kraju.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 2 Wpisy w rejestrze fundacji rodzinnych – przepisy ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "7e8f84169358a982c46e602416c105c03ca732fb0fb705c5451b3e68030f7a3a",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – numer identyfikacyjny REGON, jeżeli został nadany,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – numer identyfikacji podatkowej (NIP), jeżeli został nadany, lub informację o jego unieważnieniu lub uchyleniu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu trzecim – nazwę fundacji rodzinnej;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w rubryce pierwszej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – siedzibę fundacji rodzinnej zgodnie z krajowym rejestrem urzędowym podziału terytorialnego kraju,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – adres fundacji rodzinnej zgodnie z krajowym rejestrem urzędowym podziału terytorialnego kraju,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu trzecim – adres poczty elektronicznej,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "w polu czwartym – adres strony internetowej,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "w polu piątym – adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2023 r. poz. 285), wpisany do bazy adresów elektronicznych;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w rubryce drugiej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – nazwę jednostki terenowej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – siedzibę jednostki terenowej zgodnie z krajowym rejestrem urzędowym podziału terytorialnego kraju,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu trzecim – adres jednostki terenowej zgodnie z krajowym rejestrem urzędowym podziału terytorialnego kraju;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w rubryce trzeciej – dane posiadanych przez fundację rodzinną jednostek terenowych:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w rubryce czwartej ‒ informacje o statucie fundacji rodzinnej: w polu pierwszym – informacje o sporządzeniu lub zmianie statutu fundacji rodzinnej, co obejmuje: datę sporządzenia aktu notarialnego, oznaczenie notariusza i kancelarii notarialnej oraz wskazanie oznaczenia i numeru repertorium, w przypadku zaś zmiany statutu – także oznaczenie zmienionych jednostek redakcyjnych statutu, a w przypadku ustalenia nowego tekstu statutu zaznaczenie tej okoliczności;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "w rubryce piątej – informacje o czasie trwania fundacji rodzinnej: w polu pierwszym – okres, na jaki została utworzona fundacja rodzinna; jeżeli fundacja rodzinna została utworzona na czas nieoznaczony, wpisuje się wyrazy „na czas nieoznaczony”;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – nazwisko, nazwę lub firmę,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – imiona,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu trzecim – numer PESEL lub datę urodzenia lub numer identyfikacyjny REGON,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "w polu czwartym – numer KRS,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "w polu piątym – adres do doręczeń członka zgromadzenia beneficjentów;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "w rubryce szóstej – dane członków zgromadzenia beneficjentów:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "w rubryce siódmej – dane o funduszu założycielskim fundacji rodzinnej: w polu pierwszym – wysokość funduszu założycielskiego fundacji rodzinnej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": "W dziale 1 rejestru wpisuje się:"
+    },
+    {
+      "content_hash": "d0ca1d032f96e7c4f0bdcae4aecf162b3368100cf825799199fbadce9b35748a",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": "W przypadku gdy w dziale 1 rejestru w rubryce 4 lub 6 zachodzi konieczność wpisania więcej niż jednego elementu, dane dotyczące każdego z nich wpisuje się kolejno w odpowiedniej rubryce."
+    },
+    {
+      "content_hash": "19cf4069cec77ec13a87d3e370ba371d27c75e184135a13be0c433488d21bbc8",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – sposób reprezentacji fundacji rodzinnej, co obejmuje sposób reprezentowania fundacji rodzinnej przez zarząd,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w podrubryce pierwszej – dane osób wchodzących w skład zarządu: – w polu pierwszym – nazwisko, – w polu drugim – imiona, – w polu trzecim – numer PESEL lub datę urodzenia, – w polu czwartym – funkcję w zarządzie, – w polu piątym – adres do doręczeń członka zarządu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w rubryce pierwszej – dane dotyczące zarządu fundacji rodzinnej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – imiona,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu trzecim – numer PESEL lub datę urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "w polu czwartym – adres do doręczeń członka rady nadzorczej;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w rubryce drugiej – dane osób wchodzących w skład rady nadzorczej fundacji rodzinnej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – nazwisko,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – imiona,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu trzecim – numer PESEL lub datę urodzenia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "w polu czwartym – adres do doręczeń pełnomocnika ogólnego."
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w rubryce trzeciej – dane pełnomocników ogólnych fundacji rodzinnej:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": "W dziale 2 rejestru wpisuje się:"
+    },
+    {
+      "content_hash": "3f915d22275d5fcb4cecca70a3e972fb00645eec5117ab587d55af012a0340fe",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": "W przypadku gdy w dziale 2 rejestru w podrubryce pierwszej rubryki 1 lub rubryce 2 i 3 zachodzi konieczność wpisania więcej niż jednego elementu, dane dotyczące każdego z nich wpisuje się kolejno w odpowiedniej podrubryce lub rubryce."
+    },
+    {
+      "content_hash": "1ab79ac06d7e0d91064a4b1bd4ce98ad911cb6b039c5992ebd183ef06e087bb1",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w rubryce pierwszej – informację o wykonywanej przez fundację rodzinną działalności gospodarczej: w polu pierwszym – przedmiot działalności gospodarczej fundacji rodzinnej według Polskiej Klasyfikacji Działalności (PKD), określony rodzajem działalności;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – wzmiankę o złożeniu rocznego sprawozdania finansowego, informację za jaki okres złożono dokument i datę jego złożenia,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – wzmiankę o złożeniu sprawozdania z badania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu trzecim – wzmiankę o złożeniu uchwały o zatwierdzeniu sprawozdania finansowego i podziale lub pokryciu wyniku finansowego netto;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w rubryce drugiej – wzmianki o złożonych dokumentach:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w rubryce trzeciej – informację o dniu kończącym rok obrotowy: w polu pierwszym – datę dnia kończącego rok obrotowy, co obejmuje datę dnia kończącego pierwszy rok obrotowy, a w razie połączenia przez fundację rodzinną, która rozpoczęła działalność w drugiej połowie roku obrotowego, ksiąg rachunkowych i sprawozdania finansowego za ten okres z księgami rachunkowymi i sprawozdaniem finansowym za rok następny – datę dnia kończącego pierwszy rok obrotowy, za który należy złożyć sprawozdanie; w razie zmiany roku obrotowego wpisuje się datę dnia kończącego rok obrotowy po zmianie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": "W dziale 3 rejestru wpisuje się:"
+    },
+    {
+      "content_hash": "9e9a777f9d533a288d4113baad2eff8bbeaf008e2eeda19cf150083cec55b2bd",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W przypadku gdy w dziale 3 rejestru w rubryce 1 zachodzi konieczność wpisania więcej niż jednego elementu, dane dotyczące każdego z nich wpisuje się kolejno w tej rubryce 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy w dziale 3 rejestru w rubryce 2 lub 3 zachodzi konieczność wpisania informacji o dokumentach za kolejne okresy, informacje o tych dokumentach wpisuje się kolejno w odpowiednich polach rubryki 2 lub 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f3eb2636b80cf8a83be628480431f7ecc46636479e789fb44167844077f835b2",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w polu pierwszym – nazwisko;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w polu drugim – imiona;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w polu trzecim – numer PESEL lub datę urodzenia;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w polu czwartym – podstawę powołania kuratora i zakres jego działania;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "w polu piątym – datę powołania kuratora;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "w polu szóstym – datę, do której kurator ma działać."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": "W dziale 4 rejestru wpisuje się w rubryce pierwszej dane kuratora:"
+    },
+    {
+      "content_hash": "9b527791cd7d55f554ab4d93139d48f1d7c6aa5d85ffaeef3a0e9f8ba3971218",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wykreślenie kuratora jest równoznaczne ze wzmianką o jego odwołaniu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy w dziale 4 rejestru w rubryce 1 zachodzi konieczność wpisania więcej niż jednego elementu, dane dotyczące każdego z nich wpisuje się kolejno w rubryce 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "32b1bd2f45b847b71dc64e49aab4e680f28289820bdc0e4b61a70451dec1ce82",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – informacje o otwarciu likwidacji: – w przypadku otwarcia likwidacji orzeczeniem sądu – nazwę sądu prowadzącego postępowanie, datę orzeczenia, sygnaturę sprawy, – w przypadku otwarcia likwidacji uchwałą – organ podejmujący uchwałę, datę podjęcia uchwały, numer uchwały, a jeżeli uchwała została podjęta w formie aktu notarialnego – datę jego sporządzenia, oznaczenie notariusza i kancelarii notarialnej oraz wskazanie oznaczenia i numeru repertorium,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – informacje o zakończeniu likwidacji, co obejmuje datę zakończenia likwidacji oraz informację o sposobie jej zakończenia,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu trzecim – sposób reprezentacji fundacji rodzinnej przez likwidatorów,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "w podrubryce pierwszej – dane likwidatorów: – w polu pierwszym – nazwisko, – w polu drugim – imiona, – w polu trzecim – numer PESEL lub data urodzenia;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "w rubryce pierwszej – informacje o likwidacji:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – określenie okoliczności rozwiązania, co obejmuje rozwiązanie albo rozwiązanie bez przeprowadzania likwidacji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – informacje o rozwiązaniu fundacji rodzinnej, co obejmuje: wskazanie przyczyny rozwiązania, wskazanie, czy rozwiązanie nastąpiło orzeczeniem sądu lub uchwałą, oraz odpowiednio: nazwę sądu prowadzącego postępowanie, datę wydania prawomocnego orzeczenia lub datę wydania postanowienia o rozwiązaniu podmiotu na podstawie art. 105 ustawy, sygnaturę sprawy lub oznaczenie notariusza i kancelarii notarialnej, datę sporządzenia aktu notarialnego zawierającego uchwałę, wskazanie oznaczenia i numeru repertorium;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w rubryce drugiej – informacje o rozwiązaniu fundacji rodzinnej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – okres, na jaki zarząd lub zarząd komisaryczny został ustanowiony,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – sposób reprezentacji fundacji rodzinnej przez zarządcę lub zarządcę komisarycznego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w podrubryce pierwszej – dane zarządcy lub zarządcy komisarycznego: – w polu pierwszym – nazwisko, nazwę lub firmę, – w polu drugim – imiona, – w polu trzecim – numer PESEL lub datę urodzenia lub numer identyfikacyjny REGON, – w polu czwartym – numer KRS, – w polu piątym – funkcję;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "w rubryce trzeciej – informacje o ustanowieniu zarządu i zarządu komisarycznego dla fundacji rodzinnej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – informacje o ogłoszeniu upadłości, co obejmuje: nazwę sądu prowadzącego postępowanie, datę orzeczenia, sygnaturę sprawy,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – informacje o zakończeniu postępowania upadłościowego, co obejmuje sposób zakończenia i datę zakończenia postępowania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu czwartym – informacje o uchyleniu układu, co obejmuje: nazwę sądu, datę orzeczenia, sygnaturę sprawy i rodzaj postępowania,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "w podrubryce pierwszej – dane syndyka: – w polu pierwszym – nazwisko, nazwę lub firmę, – w polu drugim – imiona, – w polu trzecim – numer PESEL lub datę urodzenia lub numer identyfikacyjny REGON, – w polu czwartym – numer KRS,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "w podrubryce drugiej – dane osoby powołanej w toku postępowania upadłościowego: – w polu pierwszym – nazwisko, nazwę lub firmę, – w polu drugim – imiona, – w polu trzecim – numer PESEL lub datę urodzenia lub numer identyfikacyjny REGON, – w polu czwartym – numer KRS, – w polu piątym – określenie osoby, co obejmuje jedną z następujących funkcji: „zarządca przymusowy”, „nadzorca sądowy”, „zarządca”, „zarządca zagraniczny”, „osoba powołana w toku postępowania upadłościowego do reprezentowania upadłego”;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w rubryce trzeciej – informacje o postępowaniu upadłościowym:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "w polu pierwszym – informacje o otwarciu postępowania restrukturyzacyjnego, co obejmuje: nazwę sądu, datę, sygnaturę lub znak sprawy i rodzaj postępowania,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "w polu drugim – informacje o ukończeniu postępowania restrukturyzacyjnego, co obejmuje sposób i datę ukończenia postępowania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "w polu trzecim – informacje o uchyleniu układu, co obejmuje: nazwę sądu, datę orzeczenia, sygnaturę sprawy,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "w podrubryce pierwszej – dane nadzorcy sądowego, zarządcy, nadzorcy układu wykonującego uprawnienia nadzorcy sądowego oraz osoby powołanej w toku postępowania restrukturyzacyjnego do reprezentowania fundacji rodzinnej: – w polu pierwszym – nazwisko, nazwę lub firmę, – w polu drugim – imiona, – w polu trzecim – numer PESEL lub datę urodzenia lub numer identyfikacyjny REGON, – w polu czwartym – numer KRS, – w polu piątym – funkcję."
+                }
+              ],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "w rubryce piątej – informacje o postępowaniach restrukturyzacyjnych:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": "W dziale 5 rejestru wpisuje się:"
+    },
+    {
+      "content_hash": "20c7626db42e7b8349f177a68550957b9c675eb569b91e8dadbe07b2a3ef1b18",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Wpisy w rejestrze fundacji rodzinnych – przepisy szczegółowe"
+      ],
+      "text": "W przypadku gdy w dziale 5 rejestru w rubrykach 1–5, w podrubryce 1 rubryki 1, w podrubryce 1 rubryki 3, w podrubryce 1 lub 2 rubryki 4 lub w podrubryce 1 rubryki 5 zachodzi konieczność wpisania więcej niż jednego elementu, dane dotyczące każdego z nich wpisuje się kolejno w odpowiedniej rubryce lub podrubryce."
+    },
+    {
+      "content_hash": "e0fb317b0412106c9c079d30092203f7bd9f892b6e051450f41d3c5cb2779d68",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": "Informacje z rejestru udostępnia się każdemu w siedzibie sądu rejestrowego, pod nadzorem upoważnionego pracownika sądowego."
+    },
+    {
+      "content_hash": "267ea6e549736da543b37a9aaa01c23f75b1ff3e3378cc989827ae7a9087d637",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": "Odpisy, wyciągi, zaświadczenia i informacje z rejestru wydaje się na podstawie danych wyszukanych w rejestrze, dokładnie odpowiadających danym zawartym we wniosku."
+    },
+    {
+      "content_hash": "288841733abcdabf6ac3bf7ed250610718c2d50644ba629d23772d034643f074",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": "Odpis z rejestru może być pełny lub aktualny."
+    },
+    {
+      "content_hash": "fb07ab02546c297d5be16ec14babbebf38e7ebfed64f7c8186b60c13ac9a9337",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Odpis pełny zawiera treść wszystkich wpisów w rejestrze dokonanych od chwili pierwszego wpisu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Odpis aktualny zawiera aktualną treść wpisów w rejestrze pod danym numerem RFR.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2a34b9ae3c159b21c82ca7ceffa6c824b961b3c1df7b25d6154400b475b5fd73",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": "Wyciąg z rejestru zawiera aktualną treść wpisów dotyczącą fundacji rodzinnej wpisanej do rejestru pod danym numerem RFR, obejmującą wskazane przez wnioskodawcę działy rejestru."
+    },
+    {
+      "content_hash": "03ee3c8d21838557b200826d6cb2eac953db47c6bdbe0352602ba05e41f197b5",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zaświadczenie, że fundacja rodzinna jest wpisana do rejestru pod danym numerem RFR;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zaświadczenie, że fundacja rodzinna nie jest wpisana do rejestru;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zaświadczenie, że fundacja rodzinna została wykreślona z rejestru."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": "Wydaje się następujące zaświadczenia:"
+    },
+    {
+      "content_hash": "248b69041edf8e602be2b2f34d990f4641b402c82a34d100544f282cfef72233",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "We wniosku o wydanie odpisu lub wyciągu należy określić rodzaj żądanego odpisu lub wskazać działy rejestru, które ma obejmować wyciąg i podać numer RFR, pod którym fundacja rodzinna jest wpisana do rejestru.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer REGON;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer NIP;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "określenie pełnej nazwy fundacji rodzinnej oraz siedziby."
+            }
+          ],
+          "text": "We wniosku o wydanie zaświadczenia, że dana fundacja rodzinna nie jest wpisana do rejestru, należy podać jedną z następujących danych identyfikacyjnych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku zamieszczenia we wniosku więcej niż jednej z danych identyfikacyjnych wyszukanie w rejestrze fundacji rodzinnych następuje tylko na podstawie jednej z nich, według kolejności danych wynikającej z numeracji w ust. 2.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "86329f408b894488b55d7a6cb85c45525fc111dd2bb7e8256fe7e94f62bf3c0f",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer RFR;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer REGON – jeżeli znajduje się w rejestrze;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "numer NIP – jeżeli znajduje się w rejestrze;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "nazwę fundacji rodzinnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "siedzibę fundacji rodzinnej."
+            }
+          ],
+          "text": "W zaświadczeniach, o których mowa w § 30 pkt 1 i 3, zamieszcza się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W zaświadczeniu, o którym mowa w § 30 pkt 3, zamieszcza się także informację, czy postanowienie o wykreśleniu jest prawomocne, oraz datę wykreślenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W zaświadczeniu, o którym mowa w § 30 pkt 2, zamieszcza się tylko te dane, które zostały podane we wniosku o wydanie tego zaświadczenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "f157a0a2200111ac90a4f4fe32e53ae8eec576bd0a0adeed607ec52eb33caa20",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli nie jest możliwe wydanie odpisu lub wyciągu ze względu na to, że fundacja rodzinna wskazana we wniosku nie jest wpisana do rejestru, wydaje się pisemną informację wskazującą okoliczności uniemożliwiające wydanie odpisu lub wyciągu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli na podstawie danych wpisanych do rejestru nie jest możliwe wydanie zaświadczenia, o którym mowa w § 30 pkt 2, zgodnie ze złożonym wnioskiem, wydaje się pisemną informację wskazującą okoliczności uniemożliwiające wydanie żądanego zaświadczenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ee29be65f26b7983ec3d3282e2d70791140dcee3aa0df573df420332b694db17",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Z rejestru udziela się w postaci papierowej informacji o numerze RFR, pod którym jest wpisana dana fundacja rodzinna.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer REGON;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "numer NIP;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwę oraz informację o siedzibie ograniczoną do wskazania województwa, powiatu lub gminy."
+            }
+          ],
+          "text": "Informacje wydaje się na wniosek. We wniosku o podanie numeru RFR należy podać jedną z następujących danych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku zamieszczenia we wniosku więcej niż jednej z danych identyfikacyjnych wyszukanie w rejestrze następuje tylko na podstawie jednej z nich, według kolejności danych wynikającej z określonej numeracji w ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "numer RFR;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę fundacji rodzinnej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "siedzibę;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "numer REGON – jeżeli znajduje się w rejestrze;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "numer NIP – jeżeli znajduje się w rejestrze."
+            }
+          ],
+          "text": "Informacja uzyskana w wyniku złożenia wniosku o podanie numeru RFR zawiera następujące dane:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Informacja w postaci papierowej zawiera wskazanie liczby wszystkich wyszukanych pozycji oraz dane odpowiadające nie więcej niż 20 wyszukanym pozycjom według kolejności ich wyszukania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Jeżeli na podstawie danych podanych we wniosku nie został wyszukany w rejestrze żaden podmiot spełniający podane kryteria, wydaje się pisemną informację o braku numeru RFR podmiotu o wskazanych we wniosku danych identyfikacyjnych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "34d2e8a532eea56e72b1e8c8136ebc886cffee41a53c45751b15417f9be67a16",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Na wniosek organu wymiaru sprawiedliwości, organu ścigania, administracyjnego organu egzekucyjnego, sądowego organu egzekucyjnego oraz innego organu upoważnionego na mocy przepisów szczególnych, udziela się informacji w postaci papierowej odnośnie do statusu osoby fizycznej lub osoby prawnej w fundacjach rodzinnych wpisanych do rejestru w poszczególnych jego działach.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "osoby fizycznej – imię i nazwisko oraz numer PESEL albo datę urodzenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "osoby prawnej – nazwę lub firmę, a w razie potrzeby także oznaczenie formy prawnej podmiotu i numer KRS lub REGON."
+            }
+          ],
+          "text": "We wniosku należy wskazać w przypadku:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "aebd3856be4a6e8551c4a69bb1c7524d6fbe998f2d6b2f4f28b11f9d8165416b",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": "Wnioski o wydanie odpisu, wyciągu, zaświadczenia lub o udzielenie innych informacji składa się w sądzie rejestrowym."
+    },
+    {
+      "content_hash": "7dbc68c15cf86dab3dfe8032fef2bce13f01f2d1777c1a048c98eeda4b5455b8",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": "Wniosek złożony z naruszeniem § 31 ust. 1 i 2, § 34 ust. 2 i § 35 ust. 2, wniosek nieopłacony lub wniosek, od którego uiszczono opłatę w wysokości niższej od należnej, pozostawia się bez nadania biegu, informując o tym wnioskodawcę."
+    },
+    {
+      "content_hash": "d34b11416402d50ffadd87afe16444580f973a8bf4b1abd90f7a41b54c5b4156",
+      "key": "38",
+      "label": "§ 38.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wnioski wpisuje się do ewidencji wniosków prowadzonej przez sąd rejestrowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W ewidencji wniosków wpisuje się w szczególności datę wpływu wniosku, rodzaj wniosku oraz sposób i datę jego załatwienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "8dc32d443bbb800f87fac430246d06ee46b51abfd8bcabad28922863449882fb",
+      "key": "39",
+      "label": "§ 39.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Każdy odpis, wyciąg, zaświadczenie oraz pozostałe informacje w postaci papierowej są podpisane przez upoważnionego pracownika i opatrzone pieczęcią urzędową oraz zawierają, poza właściwą treścią, także oznaczenie miejsca i datę wydania dokumentu oraz datę i czas stanu rejestru fundacji rodzinnych, według którego zostały wydane. Poszczególne strony dokumentu są ponumerowane ze wskazaniem całkowitej liczby stron.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli dokument, o którym mowa w ust. 1, jest przesyłany drogą elektroniczną, opatruje się go kwalifikowanym podpisem elektronicznym uprawnionego pracownika sądu rejestrowego lub kwalifikowaną pieczęcią elektroniczną.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Tryb i sposób udzielania informacji z rejestru"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ed43df3cadab798eac2d9802dc55c5fb71585c1ae19600f8d1cf891f7ae37a46",
+      "key": "40",
+      "label": "§ 40.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "imię pierwsze: 24"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "imię drugie: 24"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "nazwisko lub pierwszy człon nazwiska złożonego: 50"
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "drugi człon nazwiska złożonego: 50"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "kraj: 100"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "miejscowość: 90"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "gmina: 50"
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "województwo: 50"
+            },
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "ulica: 210"
+            },
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": "kod pocztowy: 15"
+            },
+            {
+              "children": [],
+              "key": "g",
+              "kind": "litera",
+              "label": "g)",
+              "text": "poczta: 50"
+            },
+            {
+              "children": [],
+              "key": "h",
+              "kind": "litera",
+              "label": "h)",
+              "text": "numer domu: 10"
+            },
+            {
+              "children": [],
+              "key": "i",
+              "kind": "litera",
+              "label": "i)",
+              "text": "numer lokalu: 10"
+            },
+            {
+              "children": [],
+              "key": "j",
+              "kind": "litera",
+              "label": "j)",
+              "text": "adres strony internetowej: 100"
+            },
+            {
+              "children": [],
+              "key": "k",
+              "kind": "litera",
+              "label": "k)",
+              "text": "adres poczty elektronicznej: 100"
+            },
+            {
+              "children": [],
+              "key": "l",
+              "kind": "litera",
+              "label": "l)",
+              "text": "adres do doręczeń elektronicznych wpisany do bazy adresów elektronicznych: 100"
+            }
+          ],
+          "text": "W polach adresu:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "nazwę: – podmiotu niebędącego osobą fizyczną: 2000 – podmiotu będącego osobą fizyczną: 2000 – jednostki terenowej fundacji rodzinnej: 2000"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "okres, na jaki fundacja została utworzona: 100"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "nazwę sądu prowadzącego postępowanie: 1000"
+            }
+          ],
+          "text": "W polu zawierającym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "całości: 15"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "dziesiętne (po przecinku): 2"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "waluta: 3"
+            }
+          ],
+          "text": "W polach zawierających kwotę pieniężną (wysokość kwoty):",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "sygnatury lub inne oznaczenie sprawy: 50"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "numeru w rejestrze, ewidencji (nie dotyczy numerów KRS, NIP, REGON i PESEL), decyzji, itp.: 50"
+            }
+          ],
+          "text": "W polach zawierających oznaczenie:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Sposób reprezentacji przez zarząd: 2000",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "7",
+          "label": "7.",
+          "points": [],
+          "text": "Funkcja: 200",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "8",
+          "label": "8.",
+          "points": [],
+          "text": "W polach zawierających informacje o przedmiocie działalności: 245",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "9",
+          "label": "9.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "nazwa typu dokumentu: 254"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "oznaczenie okresu, za jaki złożono dokument: 100"
+            }
+          ],
+          "text": "W polach zawierających informacje o złożonych dokumentach:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "10",
+          "label": "10.",
+          "points": [],
+          "text": "W polach zawierających informacje o rodzaju postępowania: 230",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "11",
+          "label": "11.",
+          "points": [],
+          "text": "W polach zawierających informację o podstawie powołania kuratora: 4000",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "12",
+          "label": "12.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "okres, na jaki został powołany zarząd komisaryczny: 100"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "rodzaj zarządu: 254"
+            }
+          ],
+          "text": "W polach zawierających dane o zarządzie komisarycznym:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "13",
+          "label": "13.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "informacje o ogłoszeniu upadłości: 2000"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "informacje o zakończeniu postępowania upadłościowego: 2000"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "określenie sposobu prowadzenia postępowania upadłościowego: 2000"
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "informacje o otwarciu postępowania restrukturyzacyjnego: 2000"
+            },
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "informacje o ukończeniu postępowania restrukturyzacyjnego: 2000"
+            },
+            {
+              "children": [],
+              "key": "f",
+              "kind": "litera",
+              "label": "f)",
+              "text": "informacje o uchyleniu układu: 2000"
+            }
+          ],
+          "text": "W polach zawierających informację o postępowaniu upadłościowym lub postępowaniach restrukturyzacyjnych:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "14",
+          "label": "14.",
+          "points": [],
+          "text": "Pola zawierające datę należy wypełnić w formacie: dd.mm.rrrr: 10",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "15",
+          "label": "15.",
+          "points": [],
+          "text": "W pozostałych polach: 4000",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "16",
+          "label": "16.",
+          "points": [
+            {
+              "children": [],
+              "key": "a",
+              "kind": "litera",
+              "label": "a)",
+              "text": "sygnatura sprawy: – prefiks: 8 – nr kolejny sprawy w roku: 6 – dwie ostatnie cyfry roku: 2 – liczba kontrolna 3"
+            },
+            {
+              "children": [],
+              "key": "b",
+              "kind": "litera",
+              "label": "b)",
+              "text": "numer PESEL: 11"
+            },
+            {
+              "children": [],
+              "key": "c",
+              "kind": "litera",
+              "label": "c)",
+              "text": "numer KRS: 10"
+            },
+            {
+              "children": [],
+              "key": "d",
+              "kind": "litera",
+              "label": "d)",
+              "text": "numer REGON: 9"
+            },
+            {
+              "children": [],
+              "key": "e",
+              "kind": "litera",
+              "label": "e)",
+              "text": "numer NIP: 10"
+            }
+          ],
+          "text": "W polach pozostałych zawierających znaki liczbowe:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Przepis końcowy"
+      ],
+      "text": "Rozporządzenie wchodzi w życie z dniem 22 maja 2023 r. Minister Sprawiedliwości: Z. Ziobro MAKSYMALNA LICZBA ZNAKÓW PISARSKICH W POSZCZEGÓLNYCH POLACH REJESTRU FUNDACJI RODZINNYCH Pole: liczba znaków: 1. W polach zawierających imię i nazwisko osób fizycznych:"
+    }
+  ],
+  "content_hash": "233bf6804e9f822b5b7c9fd9b8ed103feaee6a86bf89d45f57f86aeb62ff2c8a",
   "eli": "DU/2023/971",
   "metadata": {
     "act_type": "Rozporządzenie",

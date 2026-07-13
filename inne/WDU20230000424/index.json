@@ -1,7 +1,428 @@
 {
   "address": "WDU20230000424",
-  "articles": [],
-  "content_hash": "6059841861890099169497be1d7fc62cb1f4ab1c37224ca47047ed46007073f9",
+  "articles": [
+    {
+      "content_hash": "5e5c037f669cb049021c499a2b023f73c1ca470531b7ad0cb0354308ecff057a",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "tryb nadania dostępu do Krajowego Systemu Informatycznego (KSI) oraz tryb cofania tego dostępu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sposób przydzielania osobom uprawnionym do dostępu osobistych i niepowtarzalnych identyfikatorów użytkownika indywidualnego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób prowadzenia ewidencji użytkowników końcowych oraz użytkowników indywidualnych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wzór upoważnienia dla użytkownika indywidualnego do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "8723f36f5856b17ad0209c1f27142d4eea179f8c9d9e0bc18fa568df64080c79",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "certyfikacie – należy przez to rozumieć elektroniczne zaświadczenie będące elementem infrastruktury klucza publicznego (PKI), wydane zgodnie z obowiązującą polityką certyfikacji, zapewniające poufność przesyłanych danych oraz bezpieczeństwo procesu uwierzytelniania użytkownika indywidualnego i użytkownika instytucjonalnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "organie – należy przez to rozumieć organ, służbę lub podmiot uprawniony do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI), o których mowa w art. 3 ust. 1 i 2, art. 4 ust. 1–3, art. 7 i art. 8, art. 10 oraz art. 35 ust. 2 ustawy z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym, lub organ lub służbę posiadające dostęp do Wizowego Systemu Informacyjnego realizowany poprzez Krajowy System Informatyczny (KSI), o których mowa w art. 5 ust. 1 oraz art. 6 wymienionej ustawy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "fe5c6526236037a6ea326b0120d55f537c959395213f293c59458803046e7632",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "występuje pisemnie do centralnego organu technicznego KSI o wydanie certyfikatu uwierzytelniającego jego system teleinformatyczny oraz o przekazanie opisu interfejsu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zestawia bezpieczne połączenie z wykorzystaniem certyfikatu uwierzytelniającego jego system teleinformatyczny – we współpracy z centralnym organem technicznym KSI;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przygotowuje na podstawie opisu interfejsu własny system teleinformatyczny do współpracy z Krajowym Systemem Informatycznym (KSI);"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "występuje pisemnie do centralnego organu technicznego KSI o potwierdzenie poprawnej konfiguracji połączenia własnego systemu teleinformatycznego z Krajowym Systemem Informatycznym (KSI)."
+            }
+          ],
+          "text": "Aby otrzymać dostęp do Krajowego Systemu Informatycznego (KSI) jako użytkownik instytucjonalny, organ:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Po spełnieniu wymagań, o których mowa w ust. 1, centralny organ techniczny KSI nadaje organowi uprawnienie do dostępu do Krajowego Systemu Informatycznego (KSI).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "df27d10dceddbee3f0cb28fde141fc7ceea261635c8d784c5b1cae367e2b73d6",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W celu otrzymania przez organ dostępu do Krajowego Systemu Informatycznego (KSI) dla użytkownika indywidualnego przepisy § 3 ust. 1 pkt 1, 2 i 4 stosuje się odpowiednio."
+    },
+    {
+      "content_hash": "ac6289c17b685e7e08270c61a507ce5b629519066bf2a0ace42f09ae3a0c8e70",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "korzystania z oprogramowania udostępnionego przez centralny organ techniczny KSI;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI)."
+            }
+          ],
+          "text": "Organ wyznacza użytkowników indywidualnych do:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nadanie lub cofnięcie uprawnienia dla użytkownika indywidualnego do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wydanie osobistego i niepowtarzalnego identyfikatora użytkownika indywidualnego."
+            }
+          ],
+          "text": "Organ występuje do centralnego organu technicznego KSI o:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "c0b02cf784c930ef8423aea4fef7eb5dfe2d4f2d116018d7a0e625a6ab13d075",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu nadania uprawnienia, o którym mowa w § 5 ust. 2 pkt 1, organ przedstawia centralnemu organowi technicznemu KSI dwa egzemplarze pisemnego upoważnienia dla użytkownika indywidualnego do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI), zwanego dalej „upoważnieniem”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Upoważnienie wystawia się na czas oznaczony albo na czas nieoznaczony.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Wzór upoważnienia jest określony w załączniku do rozporządzenia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9c2a4abe5bf275693dc50c5b810c4735a705a0e6d2fe043568b4e748c78db654",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Centralny organ techniczny KSI zatwierdza przedstawione upoważnienie albo odmawia zatwierdzenia przedstawionego upoważnienia w wyniku przeprowadzonej weryfikacji kompletności i prawidłowości tego upoważnienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Nadanie przez centralny organ techniczny KSI uprawnienia dla użytkownika indywidualnego do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI) następuje przez zatwierdzenie upoważnienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Po zatwierdzeniu upoważnienia egzemplarz nr 1 przekazuje się użytkownikowi indywidualnemu, a egzemplarz nr 2 przechowuje centralny organ techniczny KSI.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W przypadku odmowy zatwierdzenia upoważnienia centralny organ techniczny KSI zwraca oba przedstawione egzemplarze organowi wraz z określeniem przyczyn odmowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Ponowne wystąpienie, zgodnie z § 5 ust. 2, jest możliwe po usunięciu określonych przez centralny organ techniczny KSI przyczyn odmowy zatwierdzenia upoważnienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "cac76c2962fa49b8957979f1dd19c501e9039af6a68b70a8cc3f83d5385f4fd0",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "W celu cofnięcia uprawnienia, o którym mowa w § 5 ust. 2 pkt 1, organ przedstawia centralnemu organowi technicznemu KSI pisemny wniosek.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Centralny organ techniczny KSI, w wyniku przeprowadzonej weryfikacji wniosku pod kątem jego kompletności i prawidłowości, cofa uprawnienie albo odmawia cofnięcia uprawnienia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "O cofnięciu uprawnienia centralny organ techniczny KSI informuje organ pisemnie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "O odmowie cofnięcia uprawnienia centralny organ techniczny KSI informuje organ pisemnie wraz z określeniem przyczyn odmowy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Ponowne wystąpienie przez organ z wnioskiem, o którym mowa w ust. 1, jest możliwe po usunięciu określonych przez centralny organ techniczny KSI przyczyn odmowy cofnięcia uprawnienia.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "791bd28edc4ac9747b7b93b88a1e30d8817ef8cbfc033447c2cc7116126f4d8f",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Użytkownik instytucjonalny wyznacza, w zakresie posiadanych przez siebie uprawnień, użytkowników końcowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Użytkownik instytucjonalny wystawia w jednym egzemplarzu każdemu użytkownikowi końcowemu pisemne upoważnienie do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI), zwane dalej „upoważnieniem dla użytkownika końcowego”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Upoważnienie dla użytkownika końcowego może mieć postać papierową lub elektroniczną.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "a5f09ab26a77ca2b65c00520b9c86b23681b0f178a0570d8fd69605ff6428498",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "użytkowników upoważnionych do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych SIS poprzez Krajowy System Informatyczny (KSI);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "użytkowników upoważnionych do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych VIS poprzez Krajowy System Informatyczny (KSI)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ewidencje wskazane w art. 25 ust. 3 i 6 ustawy z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym mogą być prowadzone w postaci papierowej lub elektronicznej, oddzielnie dla:"
+    },
+    {
+      "content_hash": "d50bf1c6eadf8da6917296124997dd05e87aa849544408ed88ef961c9826f766",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Upoważnienia dla użytkowników indywidualnych do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych, o których mowa w § 6 ust. 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 3 stycznia 2020 r. w sprawie dostępu i wzoru upoważnienia do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych (Dz. U. poz. 74), stają się upoważnieniami dla użytkowników indywidualnych do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI), o których mowa w § 6 ust. 1 niniejszego rozporządzenia, na okres nie dłuższy niż 12 miesięcy od dnia wejścia w życie niniejszego rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Upoważnienia dla użytkowników końcowych do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych, o których mowa w § 9 ust. 2 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 3 stycznia 2020 r. w sprawie dostępu i wzoru upoważnienia do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych, stają się upoważnieniami dla użytkowników końcowych do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI), o których mowa w § 9 ust. 2 niniejszego rozporządzenia, na okres wskazany w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Uprawnienia dla użytkowników indywidualnych do dostępu do Krajowego Systemu Informatycznego (KSI), o których mowa w § 5 ust. 2 pkt 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 3 stycznia 2020 r. w sprawie dostępu i wzoru upoważnienia do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych, stają się uprawnieniami dla użytkowników indywidualnych do dostępu do Krajowego Systemu Informatycznego (KSI) oraz przetwarzania danych poprzez Krajowy System Informatyczny (KSI), o których mowa w § 5 ust. 2 pkt 1 niniejszego rozporządzenia, na okres wskazany w ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Upoważnienia dla użytkowników indywidualnych, o których mowa w ust. 1, oraz upoważnienia dla użytkowników końcowych, o których mowa w ust. 2, obowiązują w zakresie wynikającym z uprawnień organów, które wyznaczyły tych użytkowników indywidualnych, oraz użytkowników instytucjonalnych, którzy wyznaczyli tych użytkowników końcowych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Przed upływem okresu wskazanego w ust. 1 organ wyznacza użytkowników indywidualnych w zakresie wskazanym w § 5 ust. 1, a użytkownik instytucjonalny użytkowników końcowych w zakresie wskazanym w § 9 ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "418833c0414d0374c0cec7edabafef932d77c3f01696e077ee98017db3dd7a2f",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem 7 marca 2023 r. Minister Spraw Wewnętrznych i Administracji: wz. M. Wąsik WZÓR ZATWIERDZAM Egz. nr …. …………………………………. …………………………………. ………………..……………………………. ………………..………………………………."
+    }
+  ],
+  "content_hash": "2de50618e1c27fc29363958228bc03f1212fccd7a22429451fe2b0dc7b73e453",
   "eli": "DU/2023/424",
   "metadata": {
     "act_type": "Rozporządzenie",

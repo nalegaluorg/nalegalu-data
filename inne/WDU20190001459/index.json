@@ -1,7 +1,279 @@
 {
   "address": "WDU20190001459",
-  "articles": [],
-  "content_hash": "d3674cf1dff5ba63cf5329e2f0e4d113eceeecf28b82bcf093b0a79015e2ab6a",
+  "articles": [
+    {
+      "content_hash": "56991d5e5081b183a367e5784f185d3e2ec374b0ef9f52be63683164356127f9",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o ustawie, należy przez to rozumieć ustawę z dnia 19 sierpnia 2011 r. o usługach płatniczych."
+    },
+    {
+      "content_hash": "de59ec5eb02cb460cda78c498d084c4b911345ee0546a41dfa12825f50a8d4d8",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wartości wniosków o zwrot dotyczących roszczeń, o których mowa w art. 46 ust. 1b i 1c oraz art. 144 ust. 2c ustawy, zwanych dalej „wnioskami o zwrot”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "liczby inicjowanych transakcji płatniczych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rodzaju prowadzonej działalności;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wartości inicjowanych transakcji płatniczych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Minimalną sumę gwarancyjną ubezpieczenia, sumę gwarancji bankowej, sumę gwarancji ubezpieczeniowej lub wartość innego zabezpieczenia roszczeń użytkownika, o których mowa w art. 61b ust. 1 ustawy, zwaną dalej „minimalną sumą”, oblicza się w skali roku jako sumę następujących wskaźników:"
+    },
+    {
+      "content_hash": "b867565ca608898861ae1bf02f75a68130ffff1a707df859c4eab308f8e4bcde",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyrażoną w euro łączną wartość roszczeń wynikającą ze wszystkich wniosków o zwrot złożonych dostawcy świadczącemu usługę inicjowania transakcji płatniczej, zwanemu dalej „dostawcą”, przez użytkowników lub dostawców usług płatniczych prowadzących rachunek płatniczy dla płatnika, w okresie ostatnich 12 miesięcy; w przypadku gdy w tym okresie nie został złożony dostawcy żaden wniosek o zwrot, wskaźnika wartości wniosków o zwrot nie uwzględnia się przy obliczaniu minimalnej sumy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyrażoną w euro łączną wartość roszczeń wynikającą z wniosków o zwrot przewidywanych przez wnioskodawcę zamierzającego świadczyć usługę inicjowania transakcji płatniczej, zwanego dalej „wnioskodawcą”, lub przez dostawcę na potrzeby złożenia wniosku o udzielenie zezwolenia, o którym mowa w art. 60 ustawy – w przypadku gdy nie świadczyli usługi inicjowania transakcji płatniczej w okresie ostatnich 12 miesięcy; w przypadku nieokreślenia przewidywanej wartości roszczeń wynikającej z wniosków o zwrot lub jeżeli przewidywana ich wartość jest niższa niż 50 000 euro, przyjmuje się, że wartość wskaźnika wartości wniosków o zwrot wynosi 50 000 euro."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wartość wskaźnika, o którym mowa w § 2 pkt 1, oblicza się jako:"
+    },
+    {
+      "content_hash": "ef12768558331f3c4f303109a99ec37dda0c307358e725a0b739abe3ef37d0ed",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "40% części L do 10 000 transakcji włącznie,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "25% części L powyżej 10 000 do 100 000 transakcji włącznie,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "10% części L powyżej 100 000 do 1 000 000 transakcji włącznie,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "5% części L powyżej 1 000 000 do 10 000 000 transakcji włącznie,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "0,025% części L powyżej 10 000 000 transakcji – gdzie „L” oznacza liczbę transakcji płatniczych inicjowanych przez dostawcę w okresie ostatnich 12 miesięcy, z wyłączeniem transakcji płatniczych, o których mowa w art. 76 ust. 2a ustawy."
+            }
+          ],
+          "text": "Wartość wskaźnika, o którym mowa w § 2 pkt 2, oblicza się jako wyrażoną w euro sumę następujących elementów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku wnioskodawcy lub dostawcy, którzy nie świadczyli usługi inicjowania transakcji płatniczej w okresie ostatnich 12 miesięcy, sumę, o której mowa w ust. 1, oblicza się w oparciu o liczbę inicjowanych transakcji płatniczych przewidywaną przez wnioskodawcę lub przez dostawcę na potrzeby złożenia wniosku o udzielenie zezwolenia, o którym mowa w art. 60 ustawy; w przypadku nieokreślenia przewidywanej liczby inicjowanych transakcji płatniczych lub gdy wartość wskaźnika liczby inicjowanych transakcji płatniczych, obliczona w oparciu o przewidywaną liczbę inicjowanych transakcji płatniczych, jest niższa niż 50 000 euro, przyjmuje się, że wartość wskaźnika liczby inicjowanych transakcji płatniczych wynosi 50 000 euro.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "86263f7762fa758154a59dc586bf3a2e24d5841ca143a965314278a2d0d46c58",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przyjmuje wartość 50 000 euro, w przypadku gdy wnioskodawca lub dostawca prowadzi działalność w zakresie świadczenia usług innych niż usługi płatnicze i nie zachodzą okoliczności wskazane w pkt 2;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "przyjmuje wartość 0, w przypadku gdy wnioskodawca lub dostawca prowadzi działalność w zakresie świadczenia usług innych niż usługi płatnicze oraz posiada odpowiednie ubezpieczenie, gwarancję bankową, gwarancję ubezpieczeniową lub inny rodzaj zabezpieczenia odpowiadający zobowiązaniom wynikającym z prowadzenia takiej działalności lub działalność w zakresie usług płatniczych została wyodrębniona zgodnie z art. 68 ustawy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przyjmuje wartość 0, w przypadku gdy wnioskodawca lub dostawca prowadzi działalność wyłącznie w zakresie świadczenia usług płatniczych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Wskaźnik, o którym mowa w § 2 pkt 3:"
+    },
+    {
+      "content_hash": "75f398c728f183b97f6c8d91e2695dcbb8356086de129906ef05b71a43ffa4bd",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "40% części W do 500 000 euro włącznie,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "25% części W powyżej 500 000 euro do 1 000 000 euro włącznie,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "10% części W powyżej 1 000 000 euro do 5 000 000 euro włącznie,"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "5% części W powyżej 5 000 000 euro do 10 000 000 euro włącznie,"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "0,025% części W powyżej 10 000 000 euro – gdzie „W” oznacza całkowitą wartość wszystkich transakcji płatniczych inicjowanych przez dostawcę w okresie ostatnich 12 miesięcy, z wyłączeniem transakcji płatniczych, o których mowa w art. 76 ust. 2a ustawy."
+            }
+          ],
+          "text": "Wartość wskaźnika, o którym mowa w § 2 pkt 4, oblicza się jako wyrażoną w euro sumę następujących elementów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku wnioskodawcy lub dostawcy, którzy nie świadczyli usługi inicjowania transakcji płatniczej w okresie ostatnich 12 miesięcy, sumę, o której mowa w ust. 1, oblicza się w oparciu o wartość inicjowanych transakcji płatniczych przewidywaną przez wnioskodawcę lub przez dostawcę na potrzeby złożenia wniosku o udzielenie zezwolenia, o którym mowa w art. 60 ustawy; w przypadku nieokreślenia przewidywanej wartości inicjowanych transakcji płatniczych lub gdy wartość wskaźnika wartości inicjowanych transakcji płatniczych, obliczona w oparciu o przewidywaną wartość inicjowanych transakcji płatniczych, jest niższa niż 50 000 euro, przyjmuje się, że wartość wskaźnika wartości inicjowanych transakcji płatniczych wynosi 50 000 euro.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6efd4ba0ee6500a3d4fed7b8846eda4f1eba6e4f32d3ae3940198e75a3b38c2f",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Na potrzeby obliczenia wartości wskaźników, o których mowa w § 2 pkt 1 i 4, wartość inicjowanych transakcji płatniczych w walucie innej niż euro oraz wartość dotyczących ich wniosków o zwrot oblicza się z zastosowaniem średniego kursu ogłaszanego przez Narodowy Bank Polski po raz pierwszy w roku, w którym zawierana jest umowa w zakresie ubezpieczenia odpowiedzialności cywilnej, gwarancji bankowej, gwarancji ubezpieczeniowej lub innego zabezpieczenia, o których mowa w art. 61b ust. 1 ustawy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Minimalną sumę przelicza się na złote z zastosowaniem średniego kursu euro ogłaszanego przez Narodowy Bank Polski po raz pierwszy w roku, w którym zawierana jest umowa w zakresie ubezpieczenia odpowiedzialności cywilnej, gwarancji bankowej, gwarancji ubezpieczeniowej lub innego zabezpieczenia, o których mowa w art. 61b ust. 1 ustawy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d9ce83daacb4827000d80611a95e3376a96b7d81025488a36cef2356db57f77f",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Finansów: M. Banaś"
+    }
+  ],
+  "content_hash": "cb48b76c05b1c8298172f9354dd2b03f20150d1fdcc29fcd917d3fdee9759517",
   "eli": "DU/2019/1459",
   "metadata": {
     "act_type": "Rozporządzenie",

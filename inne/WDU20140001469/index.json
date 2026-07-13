@@ -1,7 +1,558 @@
 {
   "address": "WDU20140001469",
-  "articles": [],
-  "content_hash": "aaca45f26b1c464b48caae48a6b54084d9f67f9da2ff266373ae080f35e518f9",
+  "articles": [
+    {
+      "content_hash": "d018cf1705b0d161840c462e0817542dc991486520896a76252ed8cf182b89ed",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dane podlegające wpisowi do rejestru obszarów górniczych i zamkniętych podziemnych składowisk dwutlenku węgla, zwanego dalej „rejestrem”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "termin i tryb przekazywania dokumentów stanowiących podstawę wpisu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób prowadzenia rejestru;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "rodzaje dokumentów przechowywanych w rejestrze;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "termin przekazywania map obszarów górniczych: przedsiębiorcy oraz właściwemu organowi koncesyjnemu, organowi nadzoru górniczego oraz wójtowi (burmistrzowi, prezydentowi miasta)."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "af4d2f536e2082c3392ef104bb5bc1d1318089894c9e3835890a52c3aa228850",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "księgę rejestrową;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zbiór dokumentów stanowiących podstawę dokonania wpisu i przechowywanych w rejestrze;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zbiór danych, w tym danych przestrzennych, przechowywanych na informatycznych nośnikach danych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rejestr obejmuje:"
+    },
+    {
+      "content_hash": "4e9fdb808bb3c0f010746683f7ccd3c44d3ab948d0189e33ea43b1c6fc22f1d2",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "obszaru górniczego, z oznaczeniem „obszar górniczy”,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zamkniętego podziemnego składowiska dwutlenku węgla, z oznaczeniem „zamknięte podziemne składowisko dwutlenku węgla”;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "nazwę:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nazwę terenu górniczego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nazwę złoża i rodzaj kopaliny;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "obszaru górniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zamkniętego podziemnego składowiska dwutlenku węgla;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "powierzchnię:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "powierzchnię terenu górniczego;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "obszaru górniczego oraz terenu górniczego,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zamkniętego podziemnego składowiska dwutlenku węgla;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "położenie administracyjne:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "nazwę i siedzibę oraz numer identyfikacyjny REGON przedsiębiorcy, który uzyskał koncesję na wydobywanie kopaliny ze złoża, podziemne bezzbiornikowe magazynowanie substancji, podziemne składowanie odpadów albo podziemne składowanie dwutlenku węgla w obszarze górniczym;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "znak i datę wydania decyzji o udzieleniu koncesji, w której wyznaczono obszar górniczy, wraz z oznaczeniem organu wydającego decyzję oraz okres, na jaki została udzielona koncesja;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "znak i datę wydania kolejnych decyzji o zmianie lub przeniesieniu na inny podmiot koncesji, w której wyznaczono obszar górniczy, wraz z oznaczeniem organu wydającego decyzję;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "znak i datę wydania decyzji stwierdzającej wygaśnięcie albo cofnięcie koncesji, w której wyznaczono obszar górniczy, wraz z oznaczeniem organu wydającego decyzję;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "informację o wyznaczeniu, w granicach obszaru górniczego, innego obszaru górniczego, ze wskazaniem jego nazwy, znaku i daty wydania decyzji wyznaczającej granice obszaru górniczego i terenu górniczego oraz dolnej i górnej granicy nowo wyznaczonego obszaru górniczego, jeżeli zostały określone w koncesji;"
+            },
+            {
+              "children": [],
+              "key": "12",
+              "kind": "punkt",
+              "label": "12)",
+              "text": "informację o lokalizacji obszaru górniczego w układzie współrzędnych płaskich prostokątnych „PL-1992”, ze wskazaniem numeru arkusza, jego godła i nazwy na mapie Polski w skali 1:50 000;"
+            },
+            {
+              "children": [],
+              "key": "13",
+              "kind": "punkt",
+              "label": "13)",
+              "text": "informację o przekazaniu Krajowemu Administratorowi Podziemnych Składowisk Dwutlenku Węgla odpowiedzialności za podziemne składowisko dwutlenku węgla, z oznaczeniem daty przejęcia odpowiedzialności;"
+            },
+            {
+              "children": [],
+              "key": "14",
+              "kind": "punkt",
+              "label": "14)",
+              "text": "oznaczenie teczki ze zbiorem dokumentów, o którym mowa w § 2 pkt 2."
+            }
+          ],
+          "text": "Do księgi rejestrowej wpisuje się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zmiany wpisu oznaczenia w księdze rejestrowej, polegającej na zastąpieniu oznaczenia „obszar górniczyˮ na „zamknięte podziemne składowisko dwutlenku węglaˮ, dokonuje się w przypadku wygaśnięcia albo cofnięcia koncesji na podziemne składowanie dwutlenku węgla.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "2dd6708f8aa898f9f5719e2b23a5413b5cce7c40bae35d373399eb1b32ee0576",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiór dokumentów, o którym mowa w § 2 pkt 2, prowadzi się dla każdego obszaru górniczego i dla każdego zamkniętego podziemnego składowiska dwutlenku węgla.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "kopie decyzji o udzieleniu koncesji, a jeżeli zostały wydane: decyzji o zmianie lub przeniesieniu koncesji, decyzji o cofnięciu albo stwierdzeniu wygaśnięcia koncesji oraz decyzji o przekazaniu odpowiedzialności za zamknięte podziemne składowisko dwutlenku węgla Krajowemu Administratorowi Podziemnych Składowisk Dwutlenku Węgla;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "mapę obszaru górniczego i terenu górniczego, mapy i przekroje zasięgu przestrzennego kompleksu: podziemnego składowania dwutlenku węgla oraz zamkniętych podziemnych składowisk dwutlenku węgla, stanowiące załączniki do decyzji wskazanych w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "kopię decyzji o zatwierdzeniu lub kopię zawiadomienia o przyjęciu dokumentacji geologicznej złoża kopaliny, a w przypadku podziemnego bezzbiornikowego magazynowania substancji, podziemnego składowania odpadów oraz podziemnego składowania dwutlenku węgla – kopię decyzji o zatwierdzeniu dokumentacji hydrogeologicznej i geologiczno-inżynierskiej lub kopię zawiadomienia o przyjęciu dokumentacji hydrogeologicznej i geologiczno-inżynierskiej oraz kopie wszystkich decyzji o zatwierdzeniu dodatku do dokumentacji hydrogeologicznej lub geologiczno-inżynierskiej."
+            }
+          ],
+          "text": "W zbiorze dokumentów przechowuje się dokumenty stanowiące podstawę dokonania wpisu do księgi rejestrowej:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "f09438d9f364d9fd725326ca00fbc229810446ea76ad18e513107b19ec1878b4",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Dokumenty określone w § 4 ust. 2 organ koncesyjny przekazuje prowadzącemu rejestr w terminie 14 dni od dnia, w którym decyzje wskazane w § 4 ust. 2 pkt 1 stały się ostateczne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dokumenty określone w § 4 ust. 2 przekazuje się w jednym egzemplarzu celem umieszczenia ich w rejestrze i dodatkowo przekazuje się dokumenty wskazane w § 4 ust. 2 pkt 2, w ilości egzemplarzy odpowiedniej do liczby adresatów, o których mowa w § 9 pkt 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "ca32f22df7cb8ad29e490bf5e7303a250811fbd65f2211c50b10d49337c61910",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "węgla kamiennego i węgla brunatnego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "węglowodorów;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "rud metali, z wyjątkiem darniowych rud żelaza, metali w stanie rodzimym i rud pierwiastków promieniotwórczych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "soli kamiennej, soli potasowej i soli potasowo-magnezowej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wód leczniczych, wód termalnych i solanek;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "siarki rodzimej, gipsu i anhydrytu;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "pozostałych kopalin innych niż wskazane w pkt 1– 6;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "podziemnego bezzbiornikowego magazynowania substancji, podziemnego składowania odpadów oraz podziemnego składowania dwutlenku węgla."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Księgę rejestrową prowadzi się w postaci papierowej, w odrębnych tomach obejmujących obszary górnicze, dla:"
+    },
+    {
+      "content_hash": "b6bba249879d03e51d708e5d9a0e1405fd5a8a0e7e0456e81fdcfe1ef181e7bb",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Poszczególne tomy księgi rejestrowej oprawia się w sposób trwały i oznacza numeracją umieszczaną na grzbiecie danego tomu.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku gdy liczba wpisów przekroczy objętość tomu, zakłada się nowy tom, który oznacza się numerem danego tomu księgi rejestrowej łamanym („/ˮ) przez numer tomu dodatkowego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Poszczególne strony każdego tomu numeruje się kolejno. Liczbę stron każdego tomu poświadcza na ostatniej stronie swoim imieniem i nazwiskiem osoba upoważniona przez prowadzącego rejestr.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "98e777fa269c3a6b47c48510c2d32cfa2318fdbf2cde795dda3d0207dc058625",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zbiór danych przechowywanych na informatycznych nośnikach danych, o którym mowa w § 2 pkt 3, zawiera dane określone w § 3 ust. 1 oraz współrzędne punktów wyznaczających granice obszaru górniczego i terenu górniczego, wraz z konturami obszaru górniczego i terenu górniczego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Współrzędne punktów wyznaczających granice obszaru górniczego podaje się w układzie współrzędnych płaskich prostokątnych, oznaczonym symbolem „PL-1992”.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Dane są przechowywane na informatycznych nośnikach danych, zapewniających trwałość zapisu informacji.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d71de465ddfb274a43825496b3aacfb6142a99c6785188508772addf9e1f350d",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dokonuje wpisu danych, o których mowa w § 3 ust. 1, do księgi rejestrowej,"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zamieszcza na każdym egzemplarzu mapy obszaru górniczego adnotację o wpisie obszaru górniczego do rejestru,"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przekazuje mapę obszaru górniczego wraz z adnotacją o wpisie tego obszaru do rejestru: przedsiębiorcy, właściwemu miejscowo organowi koncesyjnemu, organowi nadzoru górniczego oraz wójtowi (burmistrzowi, prezydentowi miasta) – w terminie 14 dni od dnia otrzymania kompletu dokumentów będących podstawą wpisu."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Prowadzący rejestr:"
+    },
+    {
+      "content_hash": "5a906c8f123ddea7503b836111ec329aab135e1cb0c060e13aadd2a32381de53",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zmiany wpisu w księdze rejestrowej dokonuje się w sposób pozwalający odczytać wpis poprzedni.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do zmian w rejestrze stosuje się odpowiednio przepisy § 5 i § 9.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "9cee08abd1b8fec7a652f50e00cf8d61de800c8f9a570472536b3519c3fb197f",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Obszar górniczy wykreśla się z rejestru, z urzędu, w terminie 14 dni od dnia otrzymania decyzji o wygaśnięciu albo cofnięciu koncesji.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do wykreślenia obszaru górniczego z rejestru stosuje się odpowiednio przepisy § 5 i § 9 pkt 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8dee38473f5c4de871f1915fade4037222c0345a4652350e3620849374185a25",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Środowiska: M.H. Grabowski"
+    }
+  ],
+  "content_hash": "83460ff90da5032d56984e6f2caf0079bed36e90473e8d74da1524023ca42f8a",
   "eli": "DU/2014/1469",
   "metadata": {
     "act_type": "Rozporządzenie",

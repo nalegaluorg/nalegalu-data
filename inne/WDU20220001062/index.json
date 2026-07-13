@@ -1,7 +1,152 @@
 {
   "address": "WDU20220001062",
-  "articles": [],
-  "content_hash": "0878d8943ddd24838854c2835bf5f100af089f69733832b1eb51ec37737a9b1e",
+  "articles": [
+    {
+      "content_hash": "1c63dd676910af08dd8e7155c4185679d4a2d85acafb5fb7eb1eb07953662d96",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa wymagania, jakie muszą spełnić płatnicy składek przekazujący zgłoszenia do ubezpieczeń społecznych, imienne raporty miesięczne, deklaracje rozliczeniowe oraz inne dokumenty niezbędne do prowadzenia kont płatników składek i kont ubezpieczonych oraz korekty tych dokumentów w formie dokumentu elektronicznego poprzez transmisję danych."
+    },
+    {
+      "content_hash": "e974a853919501550126fe579182e3e7ee9f2cf0ff6f9e0131d5e166e7d9e57e",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "błąd krytyczny – błąd w dokumentach ubezpieczeniowych przekazywanych przez płatnika składek poprzez transmisję danych, uniemożliwiający przetworzenie dokumentów w systemie teleinformatycznym Zakładu Ubezpieczeń Społecznych, zwanego dalej „Zakładem”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dokument ubezpieczeniowy w formie elektronicznej – dokument ubezpieczeniowy przekazywany do Zakładu w formie dokumentu elektronicznego środkami komunikacji elektronicznej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zestaw dokumentów ubezpieczeniowych w formie elektronicznej – plik zawierający jeden bądź więcej dokumentów ubezpieczeniowych w formie elektronicznej przekazywanych w jednym procesie transmisji danych i podpisany zgodnie z przepisami ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Użyte w rozporządzeniu określenia oznaczają:"
+    },
+    {
+      "content_hash": "da7987ce8c8617a21bae404a5ec51c4003c35ebff410adbc0467f9ac73e926d8",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Płatnik składek przekazuje dokumenty ubezpieczeniowe w formie elektronicznej z wykorzystaniem ogólnodostępnej sieci teleinformatycznej i oprogramowania interfejsowego, określonego w art. 3 pkt 11 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2021 r. poz. 2070), którego zgodność z wymaganiami określonymi przez Zakład została potwierdzona w sposób określony w tej ustawie, lub za pośrednictwem systemu teleinformatycznego udostępnionego przez Zakład."
+    },
+    {
+      "content_hash": "6ceeaacedf6431269777996af1b13377a21b4c284016bccd6571c97e4f6e7d10",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "potwierdzenie odbioru przez Zakład zestawu dokumentów ubezpieczeniowych w formie elektronicznej – w przypadku gdy zestaw dokumentów ubezpieczeniowych w formie elektronicznej nie zawiera błędów krytycznych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informacje o błędach krytycznych, jakie zostały wykryte przez Zakład w przekazanym zestawie dokumentów ubezpieczeniowych w formie elektronicznej – w przypadku gdy zestaw dokumentów ubezpieczeniowych w formie elektronicznej zawierał błędy krytyczne;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dane wygenerowane z rejestru Zakładu, przeznaczone do weryfikacji i usunięcia rozbieżności pomiędzy danymi w systemie teleinformatycznym płatnika składek i w rejestrach Zakładu."
+            }
+          ],
+          "text": "Płatnik składek pobiera wystawione przez Zakład, w formie dokumentu elektronicznego, komunikaty zawierające:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Komunikaty, o których mowa w ust. 1, płatnik składek pobiera za pośrednictwem ogólnodostępnej sieci teleinformatycznej w terminie 30 dni od dnia przekazania do Zakładu zestawu dokumentów ubezpieczeniowych w formie elektronicznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zestaw dokumentów ubezpieczeniowych w formie elektronicznej zawierający co najmniej jeden błąd krytyczny jest traktowany jako nieprzekazany.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Wykaz błędów krytycznych Zakład publikuje w Biuletynie Informacji Publicznej na stronie podmiotowej Zakładu Ubezpieczeń Społecznych lub na stronie internetowej Zakładu Ubezpieczeń Społecznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "b090cbdac84c00f8192543ca38e6db5f5753b64994e2e73f27334d0ce37192f3",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Płatnik składek otrzymujący w komunikacie, o którym mowa w § 4 ust. 1 pkt 3, dane osobowe ubezpieczonych używa wskazanych lub udostępnionych przez Zakład metod uwierzytelniania oraz ochrony przekazywanych danych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Informacje dotyczące metod, o których mowa w ust. 1, Zakład publikuje w Biuletynie Informacji Publicznej na stronie podmiotowej Zakładu Ubezpieczeń Społecznych lub na stronie internetowej Zakładu Ubezpieczeń Społecznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "7b0e2869cfa5559d0ca8236fc457f623b58efc237ee485dead8bf459a5e4d436",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Rodziny i Polityki Społecznej: M. Maląg"
+    }
+  ],
+  "content_hash": "f752b56165ed5d1ae7c4e54432e5c74ab4b8c099281cd4caebfe1def4b59dfd7",
   "eli": "DU/2022/1062",
   "metadata": {
     "act_type": "Rozporządzenie",

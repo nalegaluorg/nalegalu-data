@@ -1,7 +1,4001 @@
 {
   "address": "WDU20220001257",
-  "articles": [],
-  "content_hash": "cc23cf9862b7f290a3f88fa0c3ea3cc8ab973c8c1485df7414abb8c7ebaa369d",
+  "articles": [
+    {
+      "content_hash": "96e2114b4b433a7cbf2e0bde5e7f2c034bae4ebb6be8d1ae6f8a5a36bf94bf69",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "minimalny operacyjny czas życia zespołu urządzeń służących do wyprowadzenia mocy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "minimalną dostępność i maksymalną utratę mocy zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób wyznaczania tej minimalnej dostępności;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "wymagania dla urządzeń i systemów telekomunikacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "wymagania w zakresie ochrony urządzeń obwodów wtórnych, urządzeń współpracujących z nimi oraz urządzeń telekomunikacyjnych przed czynnikami środowiskowymi;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "minimalny zakres ocen, analiz i raportów, o których mowa w art. 82 ust. 5 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, zwanej dalej „ustawą”, oraz terminy ich sporządzania i przekazywania operatorowi systemu przesyłowego;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "wymagania w zakresie zabiegów eksploatacyjnych i przeglądów."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy oraz dla elementów stacji elektroenergetycznych zlokalizowanych na morzu, w szczególności:"
+    },
+    {
+      "content_hash": "4d7ca33675da2989634bc65d2fc97ab964b6b850772b42baecdcc4bc8a9b4826",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 1 Wymagania w zakresie rozdzielnicy wysokiego napięcia izolowanej gazem"
+      ],
+      "text": "Rozdzielnicę wysokiego napięcia izolowaną gazem, zwaną dalej „rozdzielnicą GIS”, wyposaża się w urządzenia i układy obwodów pierwotnych o napięciu, na którym został wybudowany zespół urządzeń służących do wyprowadzenia mocy."
+    },
+    {
+      "content_hash": "9d6e1f63ca627f7a328a351db2ea491aaaa82591c9a1f9598a41bc9fc3e3b219",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Rozdzielnicę GIS umieszcza się w oddzielnym, przeznaczonym do tego celu pomieszczeniu, jeżeli nie została przystosowana do pracy napowietrznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku stacji elektroenergetycznej zlokalizowanej na morzu dopuszcza się, aby w pomieszczeniu, w którym jest umieszczona rozdzielnica GIS, były umieszczone systemy sterowania i automatyki zabezpieczeniowej, pod warunkiem spełnienia wymagań, o których mowa w rozdziale 8.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 1 Wymagania w zakresie rozdzielnicy wysokiego napięcia izolowanej gazem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b57303ac223ec84e05b5bd97fcbb2a60410ea598e4e565a86aa17b74a5987d9d",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "minimalizujący zakres koniecznych wyłączeń w przypadku przeprowadzania zabiegów eksploatacyjnych lub serwisowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uniemożliwiający ubytek gazu w każdym module tej rozdzielnicy powyżej 0,5% objętości gazu na rok;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapewniający zastępowalność między modułami pełniącymi tę samą funkcję w rozdzielnicy GIS – jako jednolite dla całej rozdzielnicy GIS."
+            }
+          ],
+          "text": "Przedziały gazowe rozdzielnicy GIS projektuje się i buduje w sposób:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W każdym przedziale gazowym rozdzielnicy GIS instaluje się układy do monitorowania gęstości gazu.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 1 Wymagania w zakresie rozdzielnicy wysokiego napięcia izolowanej gazem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2c5aa0d9bf2904f82b20e6402493a16c2ef36ba9f3fef0d36c7683dc4ac2b94b",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 1 Wymagania w zakresie rozdzielnicy wysokiego napięcia izolowanej gazem"
+      ],
+      "text": "Do połączeń między transformatorem a rozdzielnicą GIS zainstalowaną na stacji elektroenergetycznej zlokalizowanej na morzu stosuje się kable elektryczne lub szynoprzewody izolowane gazem."
+    },
+    {
+      "content_hash": "a177e950b4a76ccd8a93020937ee0b60012e0bc0b604fbe4b58f35bbf332765e",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 1 Wymagania w zakresie rozdzielnicy wysokiego napięcia izolowanej gazem"
+      ],
+      "text": "Przekładniki napięciowe dostosowuje się w zakresie wytrzymałości elektromechanicznej i termicznej do rozładowywania pojemności kablowej linii eksportowej lub stosuje się inne, równoważne rozwiązanie umożliwiające rozładowanie pojemności kablowej linii eksportowej."
+    },
+    {
+      "content_hash": "cfb4d27eb0dc54c2fe775694e71f4f6de1f1d32c05de19dc70bf14d497822a74",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wyłączniki instalowane w polach dławika, w polach kablowej linii eksportowej kompensowanej oraz w polach transformatora mocy wyposaża się w układ kontrolowanego łączenia biegunów.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Odstąpienie od wymagania, o którym mowa w ust. 1, jest możliwe w przypadku, gdy operator systemu przesyłowego zaakceptuje przedstawione przez wytwórcę, o którym mowa w art. 3 pkt 12 ustawy, analizy potwierdzające możliwości łączeniowe wyłącznika bez układu kontrolowanego łączenia biegunów, w szczególności analizy potwierdzające, że zastosowanie wyłączników bez układu kontrolowanego łączenia biegunów nie pogorszy warunków pracy innych elementów systemu elektroenergetycznego w porównaniu z warunkami dla wyłączników wyposażonych w układ kontrolowanego łączenia biegunów.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 1 Wymagania w zakresie rozdzielnicy wysokiego napięcia izolowanej gazem"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "59ae94ede08e4c8518189927ed6dadf0d58c429edf1c838888570c38ddf96b3b",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przeprowadza się analizy możliwości łączenia obciążeń indukcyjnych, analizy stanów dynamicznych oraz analizy przepięciowe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wyznacza się charakterystyki możliwych napięć powrotnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 1 Wymagania w zakresie rozdzielnicy wysokiego napięcia izolowanej gazem"
+      ],
+      "text": "Dla wyłączników instalowanych w polach dławika, w polach kablowej linii eksportowej oraz w polach transformatora mocy:"
+    },
+    {
+      "content_hash": "a35d8a3492b09ce6f61bc3338ac411bd100c4c395058967bf5c25c696d531a89",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 1 Wymagania w zakresie rozdzielnicy wysokiego napięcia izolowanej gazem"
+      ],
+      "text": "W dokumentacji projektowej rozdzielnicy GIS wskazuje się jej elementy rezerwowe."
+    },
+    {
+      "content_hash": "d80391da7dc632aed356d691115a54ea1c91bcf97ddb6d7562bff1db63b7477c",
+      "key": "10",
+      "label": "§ 10.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 2 Wymagania w zakresie urządzeń do kompensacji mocy biernej i regulacji napięcia"
+      ],
+      "text": "Zespół urządzeń służących do wyprowadzenia mocy wyposaża się w urządzenia do kompensacji mocy biernej i regulacji napięcia oraz w filtry pozwalające uniknąć wprowadzania do sieci wyższych harmonicznych przez ten zespół urządzeń oraz morską farmę wiatrową i ograniczyć wystąpienie rezonansu w układzie elektrycznym."
+    },
+    {
+      "content_hash": "cac25773a26b20a4ffa21529bf46e25edba45dad0f11faba45581adc2d059684",
+      "key": "11",
+      "label": "§ 11.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 2 Wymagania w zakresie urządzeń do kompensacji mocy biernej i regulacji napięcia"
+      ],
+      "text": "Urządzenia do kompensacji mocy biernej i regulacji napięcia instaluje się w stacji elektroenergetycznej zlokalizowanej na lądzie lub w stacji elektroenergetycznej zlokalizowanej na morzu oraz, w razie potrzeby, w morskiej stacji kompensacyjnej."
+    },
+    {
+      "content_hash": "31282afb208ed7e88276db9f1af19d0bc36e008097fd4038be6a7b27ce220477",
+      "key": "12",
+      "label": "§ 12.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyników analiz rozpływu mocy i rozkładu napięć determinujących poziom kompensacji w stacjach, o których mowa w § 11;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "parametrów i charakterystyki pracy kablowych linii eksportowych zespołu urządzeń służących do wyprowadzenia mocy i morskiej farmy wiatrowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "parametrów i charakterystyki pracy filtrów, o których mowa w § 10."
+            }
+          ],
+          "text": "Parametry urządzeń do kompensacji mocy biernej i regulacji napięcia dobiera się z uwzględnieniem w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zakres analiz, o których mowa w ust. 1 pkt 1, obejmuje co najmniej zespół urządzeń służących do wyprowadzenia mocy, morską farmę wiatrową i sieć przesyłową w pobliżu miejsca przyłączenia morskiej farmy wiatrowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 2 Wymagania w zakresie urządzeń do kompensacji mocy biernej i regulacji napięcia"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "c4bbe1fe8cbb7321f9e9a0c7e6df42793c66f677a8ab132eb9166b1077757237",
+      "key": "13",
+      "label": "§ 13.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 2 Wymagania w zakresie urządzeń do kompensacji mocy biernej i regulacji napięcia"
+      ],
+      "text": "W przypadku instalacji dławików z podobciążeniową regulacją mocy przeprowadza się analizę określającą pozycję przełącznika zaczepów przy operacyjnym załączaniu i wyłączaniu zespołu urządzeń służących do wyprowadzenia mocy."
+    },
+    {
+      "content_hash": "74a301edf7998b45b1e7cd15a8bbcc9e8fa0e2b22b01d92c23bf69c8fab7e513",
+      "key": "14",
+      "label": "§ 14.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 2 Wymagania w zakresie urządzeń do kompensacji mocy biernej i regulacji napięcia"
+      ],
+      "text": "Zespół urządzeń służących do wyprowadzenia mocy załącza się w sposób pozwalający na zminimalizowanie występowania szybkozmiennych przepięć, które mogą powstać w związku z ferrorezonansem między dławikami a kablowymi liniami eksportowymi."
+    },
+    {
+      "content_hash": "287c6a5e00f81ac93ca803ff20b58c9b1769232e3213f867ecd01139e9f13147",
+      "key": "15",
+      "label": "§ 15.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 1 Szczegółowe wymagania dla elementów zespołu urządzeń służących do wyprowadzenia mocy",
+        "Oddział 2 Wymagania w zakresie urządzeń do kompensacji mocy biernej i regulacji napięcia"
+      ],
+      "text": "Działania podejmowane w celu ograniczenia zjawisk, o których mowa w § 10 i 14, poprzedza się analizami przeprowadzonymi na modelach układu odwzorowującego co najmniej zespół urządzeń służących do wyprowadzenia mocy, morską farmę wiatrową i fragment sieci przesyłowej w pobliżu miejsca przyłączenia morskiej farmy wiatrowej."
+    },
+    {
+      "content_hash": "9825ea6b353379bfd542540ded806c21324e81ddfc50e3ab0302f8dfb9a8ccfd",
+      "key": "16",
+      "label": "§ 16.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Minimalny operacyjny czas życia zespołu urządzeń służących do wyprowadzenia mocy"
+      ],
+      "text": "Minimalny operacyjny czas życia zespołu urządzeń służących do wyprowadzenia mocy wynosi 25 lat i jest wskazywany w projekcie wykonawczym tego zespołu urządzeń."
+    },
+    {
+      "content_hash": "f61fb0acefa0e641b2a970dbf491e5efb34aa49aa8b290da869e98868f46260c",
+      "key": "17",
+      "label": "§ 17.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 2 Minimalny operacyjny czas życia zespołu urządzeń służących do wyprowadzenia mocy"
+      ],
+      "text": "Nie później niż 5 lat przed upływem projektowanego operacyjnego czasu życia zespołu urządzeń służących do wyprowadzenia mocy, na podstawie danych technicznych zebranych przez okres dotychczasowej eksploatacji tego zespołu urządzeń, w celu oceny możliwości wydłużenia jego operacyjnego czasu życia przeprowadza się ocenę tego zespołu urządzeń zgodnie z § 140."
+    },
+    {
+      "content_hash": "c4226552cc777d209715f451d42cf317572defc79d4b8b3c18fc2ae07ed79da4",
+      "key": "18",
+      "label": "§ 18.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Minimalną dostępność zespołu urządzeń służących do wyprowadzenia mocy określa się przez dostępność projektową, dostępność operacyjną w odniesieniu do mocy przyłączeniowej morskiej farmy wiatrowej i dostępność operacyjną w odniesieniu do wytwarzania energii elektrycznej w morskiej farmie wiatrowej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przez dostępność zespołu urządzeń służących do wyprowadzenia mocy rozumie się zdolność tego zespołu urządzeń do wyprowadzania mocy z morskiej farmy wiatrowej na poziomie równym mocy przyłączeniowej tej morskiej farmy wiatrowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Minimalna dostępność i maksymalna utrata mocy zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób wyznaczania tej minimalnej dostępności",
+        "Oddział 1 Minimalna dostępność zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób jej wyznaczania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d64d64d4b9a308c2918e88fc5135185ae714adecdbec641ca113ff61e2ed5f74",
+      "key": "19",
+      "label": "§ 19.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 3 Minimalna dostępność i maksymalna utrata mocy zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób wyznaczania tej minimalnej dostępności",
+        "Oddział 1 Minimalna dostępność zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób jej wyznaczania"
+      ],
+      "text": "Dostępność projektową zespołu urządzeń służących do wyprowadzenia mocy określa się w dokumentacji projektowej tego zespołu urządzeń przekazywanej operatorowi systemu przesyłowego."
+    },
+    {
+      "content_hash": "c653102cd1cf8b46c55ed67b1a703a582f36607f316deb3a38090c6484133535",
+      "key": "20",
+      "label": "§ 20.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zespół urządzeń służących do wyprowadzenia mocy projektuje się, buduje i eksploatuje w sposób zapewniający uzyskanie minimalnej dostępności operacyjnej w odniesieniu do wytwarzania energii elektrycznej w morskiej farmie wiatrowej na poziomie nie niższym niż 99%, obliczonej zgodnie z § 21 ust. 1 pkt 2, przy czym w całym okresie minimalnego operacyjnego czasu życia tego zespołu urządzeń dostępność operacyjna w odniesieniu do wytwarzania energii elektrycznej w morskiej farmie wiatrowej dwukrotnie może być na poziomie niższym niż 99%, jednak nie niższym niż 97%.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku zespołu urządzeń służących do wyprowadzenia mocy z jednym połączeniem między morską farmą wiatrową a punktem przyłączenia zapewnia się uzyskanie minimalnej dostępności operacyjnej w odniesieniu do wytwarzania energii elektrycznej w morskiej farmie wiatrowej na poziomie nie niższym niż 98%, przy czym w całym okresie minimalnego operacyjnego czasu życia tego zespołu urządzeń dostępność operacyjna w odniesieniu do wytwarzania energii elektrycznej w morskiej farmie wiatrowej dwukrotnie może być na poziomie niższym niż 98%, jednak nie niższym niż 83%.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Minimalna dostępność i maksymalna utrata mocy zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób wyznaczania tej minimalnej dostępności",
+        "Oddział 1 Minimalna dostępność zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób jej wyznaczania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "a9f2aeea36fdb43a598b3ce553c0c5a6020a0f978497584728f1036425807f16",
+      "key": "21",
+      "label": "§ 21.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dostępność operacyjna w odniesieniu do mocy przyłączeniowej morskiej farmy wiatrowej: ∑ (1- )∙100 D = k gdzie poszczególne symbole oznaczają: D – wartość dostępności operacyjnej w odniesieniu do mocy przyłączeniowej morskiej farmy wiatrowej, wyrażoną w %, P – wartość mocy przyłączeniowej morskiej farmy wiatrowej, wyrażoną w MW, P – wartość mocy, której nie można wyprowadzić z morskiej farmy wiatrowej do miejsca rozgraniczenia własności określonego w umowie o przyłączenie, w kwadransie x roku, z powodu niedostępności urządzenia lub urządzeń wchodzących w skład zespołu urządzeń służących do wyprowadzenia mocy, wyrażoną w MW, k – liczbę kwadransów w roku, dla których w rocznym planie dostępności zespołu urządzeń służących do wyprowadzenia mocy, o którym mowa w § 22, uzgodniono dostępność operacyjną tego zespołu urządzeń na poziomie równym mocy przyłączeniowej morskiej farmy wiatrowej, x – kolejne kwadranse roku, liczone od pierwszego kwadransa roku do kwadransa k;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "dostępność operacyjna w odniesieniu do wytwarzania energii elektrycznej w morskiej farmie wiatrowej: ∑ ∙100 D = k gdzie poszczególne symbole oznaczają: D – wartość dostępności operacyjnej w odniesieniu do wytwarzania energii elektrycznej w morskiej farmie wiatrowej, wyrażoną w %, EW – wartość energii czynnej wyprowadzonej z morskiej farmy wiatrowej, wyrażoną w MWh, zmierzoną w punkcie rozgraniczenia własności określonym w umowie o przyłączenie w kwadransie x roku, EP – prognozowaną wartość energii czynnej, wyrażoną w MWh, możliwą do wytworzenia w morskiej farmie wiatrowej w kwadransie x roku, dla zmierzonych warunków wietrzności występujących w tym okresie, bez uwzględnienia ograniczeń związanych z serwisowaniem, uszkodzeniami lub awariami limitującymi wartość mocy możliwej do wyprowadzenia z morskiej farmy wiatrowej przez zespół urządzeń służących do wyprowadzenia mocy, wyliczaną dla punktu rozgraniczenia własności określonego w umowie o przyłączenie."
+            }
+          ],
+          "text": "Dostępność operacyjną oblicza się za dany rok kalendarzowy według następujących wzorów:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wytwórca, który nie jest właścicielem zespołu urządzeń, przekazuje właścicielowi zespołu urządzeń informacje o prognozowanym wytwarzaniu energii czynnej dla danego roku kalendarzowego, wyrażonej w MWh, możliwej do wytworzenia w morskiej farmie wiatrowej, niezbędne do wyznaczenia parametru EP , o którym mowa w § 21 ust. 1 pkt 2, w terminie umożliwiającym właścicielowi zespołu urządzeń wykonanie obliczeń na potrzeby raportu, o którym mowa w § 23.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "klęski żywiołowe, w tym pożar, powódź, suszę, trzęsienie ziemi, huragan, sztorm, sadź,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "akty władzy państwowej, w tym stan wojenny, stan wyjątkowy, embarga, blokady,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "działania wojenne, akty sabotażu, akty terroryzmu,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "strajki powszechne lub inne niepokoje społeczne, w tym publiczne demonstracje, lokaut;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zdarzeń będących następstwem siły wyższej, rozumianej jako zdarzenia nagłe, nieprzewidywalne i niezależne od woli wytwórcy lub właściciela zespołu urządzeń, których skutkom nie można zapobiec ani przeciwdziałać przy zachowaniu należytej staranności, obejmującej w szczególności:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "systemie przesyłowym lub dystrybucyjnym lub"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "zespole urządzeń służących do wyprowadzenia mocy – wywołanych działaniem lub zaniechaniem osób trzecich, za które właściciel zespołu urządzeń lub wytwórca nie ponoszą odpowiedzialności."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zdarzeń w:"
+            }
+          ],
+          "text": "W obliczeniach dostępności operacyjnej nie uwzględnia się ograniczeń w wyprowadzaniu mocy albo braku możliwości wprowadzenia mocy przez wytwórcę do systemu przesyłowego będących skutkiem:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dostępność operacyjną oblicza się po raz pierwszy dla części roku kalendarzowego następującej po dniu uzgodnienia planu, o którym mowa w § 22 ust. 3.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Minimalna dostępność i maksymalna utrata mocy zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób wyznaczania tej minimalnej dostępności",
+        "Oddział 1 Minimalna dostępność zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób jej wyznaczania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "ff9b19e1c2376a782b352035e18553a22e15033ec789a4df44a2fcff25239d3c",
+      "key": "22",
+      "label": "§ 22.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "listę i czas trwania planowych działań prowadzących do braku dostępności tego zespołu urządzeń na poziomie równym mocy przyłączeniowej morskiej farmy wiatrowej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wartość parametru k, o którym mowa w § 21 ust. 1 pkt 1, w szczególności z uwzględnieniem listy i czasu trwania planowych działań, o których mowa w pkt 1."
+            }
+          ],
+          "text": "W rocznym planie dostępności zespołu urządzeń służących do wyprowadzenia mocy określa się:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wytwórca albo"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "właściciel zespołu urządzeń niebędący wytwórcą, po uprzednim uzgodnieniu z wytwórcą – uzgadnia z operatorem systemu przesyłowego w terminie do 30 dni przed końcem każdego roku kalendarzowego poprzedzającego rok, dla którego oblicza się minimalną dostępność operacyjną zespołu urządzeń służących do wyprowadzenia mocy."
+            }
+          ],
+          "text": "Plan, o którym mowa w ust. 1:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Pierwszy plan, o którym mowa w ust. 1, uzgadnia się w terminie do 30 dni od dnia wydania przez operatora systemu przesyłowego ostatecznego pozwolenia na użytkowanie (FON) w rozumieniu art. 2 pkt 62 rozporządzenia Komisji (UE) 2016/631 z dnia 14 kwietnia 2016 r. ustanawiającego kodeks sieci dotyczący wymogów w zakresie przyłączenia jednostek wytwórczych do sieci (Dz. Urz. UE L 112 z 27.04.2016, str. 1, z późn. zm. ) na pozostałą część roku, następującą po upływie 30 dni od daty wydania ostatecznego pozwolenia na użytkowanie (FON), jeżeli do końca tego roku pozostało więcej niż 60 dni.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Plan, o którym mowa w ust. 1, może być aktualizowany na wniosek właściciela zespołu urządzeń, wytwórcy lub operatora systemu przesyłowego, przy czym nowa wartość parametru k, o którym mowa w § 21 ust. 1 pkt 1, nie może być niższa niż uzgodniona zgodnie z ust. 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "uzgadnia z wytwórcą, w terminie umożliwiającym wytwórcy aktualizację danych o źródle wytwórczym na potrzeby tworzonych przez operatora systemu przesyłowego planów koordynacyjnych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "niezwłocznie zgłasza do operatora systemu przesyłowego."
+            }
+          ],
+          "text": "Właściciel zespołu urządzeń każdą planowaną niedostępność zespołu urządzeń służących do wyprowadzenia mocy:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "Właściciel zespołu urządzeń niezwłocznie zgłasza do operatora systemu przesyłowego i wytwórcy każdą nieplanowaną niedostępność zespołu urządzeń służących do wyprowadzenia mocy.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Minimalna dostępność i maksymalna utrata mocy zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób wyznaczania tej minimalnej dostępności",
+        "Oddział 1 Minimalna dostępność zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób jej wyznaczania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "b09119a3ea06efe847b279bf3e2154c974600de1a6f366a850926d93d76688b0",
+      "key": "23",
+      "label": "§ 23.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wyniki obliczeń dostępności operacyjnej zespołu urządzeń służących do wyprowadzenia mocy oraz dane wejściowe do obliczeń, o których mowa w § 21, zamieszcza się w raporcie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Raport, o którym mowa w ust. 1, sporządza się za dany rok i przekazuje operatorowi systemu przesyłowego w terminie do 30 dni od rozpoczęcia roku kalendarzowego następującego po roku, za który jest sporządzany raport.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Minimalna dostępność i maksymalna utrata mocy zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób wyznaczania tej minimalnej dostępności",
+        "Oddział 1 Minimalna dostępność zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób jej wyznaczania"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "40f3b5e500006599c22b08238e91bcd26bab7dc71db3b0f5b02d1b4011c09574",
+      "key": "24",
+      "label": "§ 24.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "2/3 mocy przyłączeniowej morskiej farmy wiatrowej – dla układów z więcej niż jednym połączeniem między morską farmą wiatrową a punktem przyłączenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "incydentalnej utraty generacji mocy czynnej (1100 MW)."
+            }
+          ],
+          "text": "Maksymalna utrata mocy z morskiej farmy wiatrowej przez zespół urządzeń służących do wyprowadzenia mocy – w następstwie nieplanowanego lub planowanego wyłączenia pojedynczego urządzenia tego zespołu urządzeń – nie może przekraczać mniejszej z dwóch następujących wartości:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Przez utratę mocy zespołu urządzeń służących do wyprowadzenia mocy rozumie się ograniczenie zdolności tego zespołu urządzeń do wyprowadzania mocy czynnej z morskiej farmy wiatrowej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 3 Minimalna dostępność i maksymalna utrata mocy zespołu urządzeń służących do wyprowadzenia mocy oraz szczegółowy sposób wyznaczania tej minimalnej dostępności",
+        "Oddział 2 Maksymalna utrata mocy zespołu urządzeń służących do wyprowadzenia mocy"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "97d32cd1e2aaf42c23140893e06eef66a8a46e105fba869a122ca79e3a0a179a",
+      "key": "25",
+      "label": "§ 25.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "funkcjonowanie stacji bez stałej obsługi w normalnych warunkach;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wymianę najważniejszych komponentów, w szczególności transformatora mocy, dławika, modułu rozdzielnicy GIS lub komponentów układu zasilania potrzeb własnych, w taki sposób, aby konieczny był demontaż jak najmniejszej liczby elementów konstrukcyjnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 1 Projektowanie i budowa elementów stacji elektroenergetycznych"
+      ],
+      "text": "Elementy stacji elektroenergetycznej zlokalizowanej na lądzie oraz elementy stacji elektroenergetycznej zlokalizowanej na morzu projektuje się i buduje w sposób pozwalający na:"
+    },
+    {
+      "content_hash": "84db4ad75bdce610676646a73762981d45dd865c9fd2020ba53d2dbc6d3aa17c",
+      "key": "26",
+      "label": "§ 26.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 1 Projektowanie i budowa elementów stacji elektroenergetycznych"
+      ],
+      "text": "Elementy stacji elektroenergetycznej zlokalizowanej na morzu projektuje się i buduje w sposób zapewniający niezakłóconą pracę zespołu urządzeń służących do wyprowadzenia mocy, w szczególności uwzględniając przenoszenie przez te elementy wibracji wynikających z oddziaływania fal i pływów morskich oraz wiatru."
+    },
+    {
+      "content_hash": "3af44ede8fd2b436c110998f55b8acab1399cb64faa0cec696f47845104c1bf4",
+      "key": "27",
+      "label": "§ 27.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 1 Projektowanie i budowa elementów stacji elektroenergetycznych"
+      ],
+      "text": "Lokalizację infrastruktury znajdującej się w stacji elektroenergetycznej zlokalizowanej na morzu, w szczególności żurawia i miejsca rozładunku, projektuje się w sposób zapewniający minimalizację ryzyka uszkodzenia elementów zespołu urządzeń służących do wyprowadzenia mocy podczas budowy i eksploatacji tej stacji."
+    },
+    {
+      "content_hash": "7e56dc7cf72c653f9b8d92fa15b10164a0c7b8d546e8fb3c52c57549283c6659",
+      "key": "28",
+      "label": "§ 28.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 1 Projektowanie i budowa elementów stacji elektroenergetycznych"
+      ],
+      "text": "Rozmieszczenie elementów stacji elektroenergetycznej zlokalizowanej na morzu projektuje się w sposób uwzględniający środek ciężkości tej stacji oraz masę i wielkość poszczególnych elementów znajdujących się na tej stacji, jak również konieczność przemieszczania tych elementów w obrębie tej stacji w czasie przeprowadzania czynności eksploatacyjnych lub remontowych."
+    },
+    {
+      "content_hash": "6761436e0843eb8b6ffa31ae318ef68896895ba6c3e984f69ae6b8ca70a8e01c",
+      "key": "29",
+      "label": "§ 29.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 1 Projektowanie i budowa elementów stacji elektroenergetycznych"
+      ],
+      "text": "W pomieszczeniach, w których na stacji elektroenergetycznej zlokalizowanej na lądzie oraz na stacji elektroenergetycznej zlokalizowanej na morzu są instalowane i przechowywane jednostki główne systemów ochrony technicznej, zapewnia się realizację wymagań, o których mowa w rozdziale 8."
+    },
+    {
+      "content_hash": "162c935b51dec231c36163acdd0f943eaade1ee08355d2b42ff6e5cfd246fe1b",
+      "key": "30",
+      "label": "§ 30.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 1 Projektowanie i budowa elementów stacji elektroenergetycznych"
+      ],
+      "text": "Elementy stacji elektroenergetycznej zlokalizowanej na morzu projektuje się i buduje w sposób zapewniający samoczynne wykrycie pożaru i powiadomienie o jego wystąpieniu personelu właściwego do podjęcia działań związanych z tym zagrożeniem."
+    },
+    {
+      "content_hash": "bcda9a597576001ed2a356da4ff9e0355118127c479a86ca00a0b9cf0fe21205",
+      "key": "31",
+      "label": "§ 31.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Jeżeli rozdzielnica GIS zainstalowana w stacji elektroenergetycznej zlokalizowanej na lądzie lub w stacji elektroenergetycznej zlokalizowanej na morzu jest wypełniona heksafluorkiem siarki (SF6) i pomieszczenie, w którym jest umieszczona, posiada kanały kablowe, w tych kanałach umieszcza się czujniki gazu SF6. Czujniki te lokalizuje się w sposób pozwalający objąć ich zasięgiem wszystkie miejsca, w których może gromadzić się gaz podczas wycieku z rozdzielnicy GIS.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wytwórca opracowuje sposób usunięcia gazu w przypadku, o którym mowa w ust. 1, oraz sporządza wykaz narzędzi niezbędnych do wykonania tej czynności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 1 Projektowanie i budowa elementów stacji elektroenergetycznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d9df86fa39d5444b47b8a6370392ffc96463963aa41b12a9c41a3fcb62638798",
+      "key": "32",
+      "label": "§ 32.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 2 Minimalny operacyjny czas życia stacji elektroenergetycznej zlokalizowanej na morzu"
+      ],
+      "text": "Minimalny operacyjny czas życia stacji elektroenergetycznej zlokalizowanej na morzu wynosi 25 lat i jest wskazany w projekcie wykonawczym tej stacji."
+    },
+    {
+      "content_hash": "d22a3f94237d1bbb0d5e4bd83f653f522ca2dea92fdc48a9d61e82312d4ded2c",
+      "key": "33",
+      "label": "§ 33.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 2 Minimalny operacyjny czas życia stacji elektroenergetycznej zlokalizowanej na morzu"
+      ],
+      "text": "Nie później niż 5 lat przed upływem projektowanego operacyjnego czasu życia stacji elektroenergetycznej zlokalizowanej na morzu wskazanego w projekcie wykonawczym, na podstawie danych technicznych zebranych przez okres dotychczasowej eksploatacji tej stacji oraz badania aktualnego stanu technicznego konstrukcji, w celu oceny możliwości wydłużenia operacyjnego czasu życia tej stacji przeprowadza się ocenę jej stanu technicznego."
+    },
+    {
+      "content_hash": "307ccfd336379c91e4f9c61dc13b2fb402d95363a274019a35f8acd3efa67093",
+      "key": "34",
+      "label": "§ 34.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 3 Potrzeby własne stacji elektroenergetycznych"
+      ],
+      "text": "W stacji elektroenergetycznej zlokalizowanej na lądzie oraz w stacji elektroenergetycznej zlokalizowanej na morzu instaluje się co najmniej dwa w pełni redundantne i niezależne transformatory potrzeb własnych – lub inne urządzenia pełniące równoważną funkcję zasilającą – z których każdy musi być w stanie zasilić 100% potrzeb własnych takiej stacji niezależnie od miejsca ich przyłączenia."
+    },
+    {
+      "content_hash": "8d029975b3630b9cc2612111a1ca9a3c6f59afe3d90a950551686b46bede8c6b",
+      "key": "35",
+      "label": "§ 35.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "7 dni – w przypadku stacji elektroenergetycznej zlokalizowanej na morzu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "24 godziny – w przypadku stacji elektroenergetycznej zlokalizowanej na lądzie."
+            }
+          ],
+          "text": "Stacja elektroenergetyczna zlokalizowana na lądzie oraz stacja elektroenergetyczna zlokalizowana na morzu posiada wewnętrzny, niezależny system zasilania awaryjnego i bezprzerwowego, w szczególności w postaci agregatu oraz baterii akumulatorów, który w przypadku braku zasilania podstawowego zapewnia ciągłe zasilanie wszystkich odbiorów gwarantujących prawidłowe funkcjonowanie i bezpieczeństwo obsługi tej stacji przez:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Zastosowanie zewnętrznego systemu zasilania awaryjnego, w szczególności z wykorzystaniem sąsiedniej stacji elektroenergetycznej, jest dopuszczalne, jeżeli przy jego użyciu zostanie zapewnione zasilanie wszystkich odbiorów gwarantujących prawidłowe funkcjonowanie i bezpieczeństwo obsługi stacji elektroenergetycznej w okresach, o których mowa w ust. 1. W przypadku stacji elektroenergetycznej zlokalizowanej na morzu jest dopuszczalne zastosowanie także innych równoważnych rozwiązań technicznych zapewniających zasilanie odbiorów gwarantujących prawidłowe funkcjonowanie i bezpieczeństwo obsługi tej stacji przez okres, o którym mowa w ust. 1 pkt 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 3 Potrzeby własne stacji elektroenergetycznych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "2be010b9a5e44f0e4f4c69813942deb464eeee488a8fe1b519de487ceabab9a5",
+      "key": "36",
+      "label": "§ 36.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 3 Potrzeby własne stacji elektroenergetycznych"
+      ],
+      "text": "Jeżeli system zasilania awaryjnego wyposaża się w baterie akumulatorów, baterie te instaluje się w przeznaczonym do tego celu pomieszczeniu z wentylacją i środkami zabezpieczającymi przed pożarem lub wybuchem."
+    },
+    {
+      "content_hash": "4ab0dd875a745f251e91563835c249e2d8ec76e93cf77cc6cc6f81baffa72724",
+      "key": "37",
+      "label": "§ 37.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 3 Potrzeby własne stacji elektroenergetycznych"
+      ],
+      "text": "Dla stacji elektroenergetycznej zlokalizowanej na lądzie oraz dla stacji elektroenergetycznej zlokalizowanej na morzu opracowuje się plan prób układu zasilania awaryjnego."
+    },
+    {
+      "content_hash": "72675a650cff5eae5a44e9a967f96eb413d42b9fb96d7b5b1ad7dd3131471671",
+      "key": "38",
+      "label": "§ 38.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 4 System ochrony technicznej stacji elektroenergetycznych"
+      ],
+      "text": "System ochrony technicznej stacji elektroenergetycznej zlokalizowanej na lądzie oraz stacji elektroenergetycznej zlokalizowanej na morzu projektuje się i wdraża w sposób zapewniający podniesienie poziomu bezpieczeństwa tej stacji oraz personelu przebywającego na terenie tej stacji, minimalizujący ryzyko uszkodzenia znajdującego się na niej wyposażenia oraz zwiększający poziom ochrony informacji wrażliwych i uwzględniający bezpieczeństwo ekip ratowniczych."
+    },
+    {
+      "content_hash": "c6b59e47bd6c8b4c3b6242dc60f9eccf407e30b89b499acf88545e6c16f99177",
+      "key": "39",
+      "label": "§ 39.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 4 System ochrony technicznej stacji elektroenergetycznych"
+      ],
+      "text": "System ochrony technicznej, o którym mowa w § 38, składa się co najmniej z systemu sygnalizacji włamania i napadu, systemu sygnalizacji pożarowej, systemu kontroli dostępu, telewizji dozorowej oraz zabezpieczeń budowlanych i mechanicznych. Systemy, o których mowa w zdaniu pierwszym, są zintegrowane lokalnie oraz z nadrzędnymi centrami monitorowania tego zespołu urządzeń służących do wyprowadzenia mocy."
+    },
+    {
+      "content_hash": "931edc20b66287c0cc62420598b593edaf4c5a36515f2f8912a8f71000e20a6f",
+      "key": "40",
+      "label": "§ 40.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "potencjalne zagrożenia i okoliczności sprzyjające ich powstaniu, w szczególności zagrożenia związane z działalnością przestępczą, atakami terrorystycznymi, aktami wandalizmu, wadliwym i nieprawidłowym funkcjonowaniem urządzeń, zagrożenia wynikające ze społecznego odbioru stacji elektroenergetycznej zlokalizowanej na lądzie oraz z nieuprawnionej ingerencji w oprogramowanie i sprzęt komputerowy na tej stacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "konieczność zabezpieczenia elementów służących do wyprowadzenia mocy z kierunku stacji elektroenergetycznej zlokalizowanej na morzu, w szczególności ochronę miejsca połączenia odcinka morskiego z odcinkiem lądowym kablowej linii eksportowej i ochronę odcinka lądowego kablowej linii eksportowej;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sposób prowadzenia nadzoru nad pracą poszczególnych systemów, o których mowa w § 39, oraz tryb prowadzenia prac diagnostycznych i serwisowych tych systemów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "konieczność zapewnienia pełnej, nieprzerwanej transmisji sygnałów i strumieni wideo do centrów alarmowych oraz podmiotów odpowiedzialnych za bezpieczeństwo fizyczne stacji elektroenergetycznej zlokalizowanej na lądzie;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "niebezpieczeństwo związane z pożarem, wybuchem lub innym miejscowym zagrożeniem;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "stosowanie systemów ochrony technicznej do zabezpieczenia kablowej linii eksportowej, z uwzględnieniem redundancji ich elementów;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "odporność na warunki środowiskowe, w tym generowanie niechcianych i fałszywych pobudzeń."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 4 System ochrony technicznej stacji elektroenergetycznych"
+      ],
+      "text": "System ochrony technicznej stacji elektroenergetycznej zlokalizowanej na lądzie uwzględnia:"
+    },
+    {
+      "content_hash": "30f34a99fa6bb0e95c5fed7ea254f93e1ccb2387aaa825c71bf28148aeef0753",
+      "key": "41",
+      "label": "§ 41.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "potencjalne zagrożenia i okoliczności sprzyjające ich powstaniu, w szczególności zagrożenia związane z działalnością przestępczą, aktami terrorystycznymi, aktami wandalizmu, wadliwym i nieprawidłowym funkcjonowaniem urządzeń, zagrożenia wynikające ze społecznego odbioru stacji elektroenergetycznej zlokalizowanej na morzu oraz z nieuprawnionej ingerencji w oprogramowanie i sprzęt komputerowy na tej stacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "specyfikę budowy tej stacji, miejsca dokowania, miejsca rozładunkowe, miejsca związane z transportem obsługi oraz drogami ewakuacyjnymi;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "odporność na warunki środowiskowe, w tym wyładowania atmosferyczne i generowanie niechcianych i fałszywych pobudzeń;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "możliwość wykrywania i rejestracji działań realizowanych przez zdalnie sterowane jednostki pływające nawodne i podwodne oraz obiekty latające, w tym bezzałogowe statki powietrzne w rejonie tej stacji;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "konieczność zabezpieczenia elementów służących do wyprowadzenia mocy w kierunku stacji elektroenergetycznych zlokalizowanych na lądzie, w szczególności ochronę kablowej linii eksportowej;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "planowane i nieplanowane zabiegi eksploatacyjne;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "sposób prowadzenia nadzoru nad pracą poszczególnych systemów, o których mowa w § 39, oraz pracami serwisowymi tych systemów;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "konieczność zapewnienia pełnej, odpornej na przerwanie transmisji sygnałów i strumieni wideo do centrów alarmowych przy wykorzystaniu co najmniej dwóch różnych i niezależnych torów transmisji;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "niebezpieczeństwo związane z pożarem, wybuchem lub innym miejscowym zagrożeniem."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 4 System ochrony technicznej stacji elektroenergetycznych"
+      ],
+      "text": "System ochrony technicznej stacji elektroenergetycznej zlokalizowanej na morzu uwzględnia:"
+    },
+    {
+      "content_hash": "368c57bba29bf0dbaaede0983b4534765d5d7cd0b249e70e92c351ac6875aeb2",
+      "key": "42",
+      "label": "§ 42.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 4 System ochrony technicznej stacji elektroenergetycznych"
+      ],
+      "text": "Projektowanie systemu ochrony technicznej stacji elektroenergetycznej zlokalizowanej na lądzie oraz stacji elektroenergetycznej zlokalizowanej na morzu poprzedza się przeprowadzeniem analizy zagrożeń, identyfikacją ryzyka i podatności na te zagrożenia i ryzyka oraz określeniem ich potencjalnych skutków."
+    },
+    {
+      "content_hash": "10bd546946fb2b04a6804463da92ba078d93c03656d1212d3c2333f9b79d0eec",
+      "key": "43",
+      "label": "§ 43.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 4 Wymagania dla elementów stacji elektroenergetycznych, w tym wymagania budowlane",
+        "Oddział 4 System ochrony technicznej stacji elektroenergetycznych"
+      ],
+      "text": "Urządzenia stosowane w ramach systemu ochrony technicznej stacji elektroenergetycznej zlokalizowanej na lądzie lub stacji elektroenergetycznej zlokalizowanej na morzu mają wsparcie techniczne producentów przez okres nie krótszy niż 10 lat od dnia ich uruchomienia na stacji."
+    },
+    {
+      "content_hash": "4ad237654f8dc0617547e54fae05517857e482805454204dddc44c8c60e7d5d5",
+      "key": "44",
+      "label": "§ 44.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Kablowa linia eksportowa stanowi linię elektroenergetyczną wchodzącą w skład zespołu urządzeń służących do wyprowadzenia mocy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Do projektowania, budowy, przebudowy i remontu kablowej linii eksportowej lub kabla światłowodowego, o którym mowa w § 68, nie stosuje się wymagań dla telekomunikacyjnych obiektów budowlanych, określonych w przepisach wykonawczych wydanych na podstawie art. 7 ust. 2 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2021 r. poz. 2351 oraz z 2022 r. poz. 88).",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "analiz i badań dotyczących wieloletnich rozkładów warunków wiatrowych i przewidywanych najbardziej niekorzystnych scenariuszy obciążenia;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "badań geotechnicznych gruntu wzdłuż trasy danej kablowej linii eksportowej, w szczególności w celu określenia rezystancji cieplnej gruntu przyjmowanej do obliczeń dopuszczalnej obciążalności tej linii."
+            }
+          ],
+          "text": "Dobór parametrów technicznych kablowej linii eksportowej poprzedza się wykonaniem:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 1 Wymagania wspólne dla kablowej linii eksportowej na odcinku lądowym i na odcinku morskim"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "86f2b04ffeecd234f379ef18cd8fc067cbc41d8c5230eb85983526bbd0c5c06c",
+      "key": "45",
+      "label": "§ 45.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 1 Wymagania wspólne dla kablowej linii eksportowej na odcinku lądowym i na odcinku morskim"
+      ],
+      "text": "Parametry kablowej linii eksportowej wyznacza się z uwzględnieniem przesyłu mocy w stanie normalnym (N-0) na poziomie 100% mocy przyłączeniowej morskiej farmy wiatrowej oraz wartości prądu zwarcia 1-fazowego i 3-fazowego, dla czasu trwania zwarcia wynoszącego co najmniej 0,6 s, nie mniejszego jednak niż wynikający z analiz zwarciowych."
+    },
+    {
+      "content_hash": "b62587c34786589a16d3de1d8c9d4d059daf736bfb6568821d6152ee5ecf7b00",
+      "key": "46",
+      "label": "§ 46.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 1 Wymagania wspólne dla kablowej linii eksportowej na odcinku lądowym i na odcinku morskim"
+      ],
+      "text": "Przy wyznaczaniu przekroju poprzecznego żyły roboczej kabla uwzględnia się w szczególności maksymalną temperaturę żyły roboczej nie wyższą niż 90°C z wyjątkiem zwarć o czasie trwania nie dłuższym niż 5 s, dla których maksymalna temperatura żyły roboczej nie może przekroczyć 250°C."
+    },
+    {
+      "content_hash": "fb0972bbc979899f98f4ee6773d6ee7a944c86311575374348f37fad5b428d15",
+      "key": "47",
+      "label": "§ 47.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 1 Wymagania wspólne dla kablowej linii eksportowej na odcinku lądowym i na odcinku morskim"
+      ],
+      "text": "Przy doborze konstrukcji kabli i osprzętu do wymaganej wytrzymałości zwarciowej jako stan początkowy występujący w kablu w chwili wystąpienia zwarcia przyjmuje się nagrzanie żyły roboczej do temperatury 90°C oraz żyły powrotnej do temperatury 80°C."
+    },
+    {
+      "content_hash": "d76bed4aecf2f8f198e16abd37c0733ddacd4f962ba6af91db48db79698edda1",
+      "key": "48",
+      "label": "§ 48.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyposaża się w system monitorowania temperatury linii;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "wykonuje się przy użyciu kabli o żyłach roboczych jedno- lub wielodrutowych z miedzi lub aluminium;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "oznacza się w sposób umożliwiający jej jednoznaczną identyfikację na całej długości;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "eksploatuje się w sposób uniemożliwiający, z wyłączeniem zwarcia, przekroczenie temperatury żyły roboczej 90°C."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 1 Wymagania wspólne dla kablowej linii eksportowej na odcinku lądowym i na odcinku morskim"
+      ],
+      "text": "Kablową linię eksportową:"
+    },
+    {
+      "content_hash": "27f3a7646738761768b69c96f8877b37d8b12c3ca50e2ee8c5068813d093fa7b",
+      "key": "49",
+      "label": "§ 49.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 1 Wymagania wspólne dla kablowej linii eksportowej na odcinku lądowym i na odcinku morskim"
+      ],
+      "text": "Osprzęt kablowy dobiera się do stosowanego kabla oraz sposobu i miejsca ułożenia kabla."
+    },
+    {
+      "content_hash": "ac069b3958982c326b8a00dcd27aed5b15b45bdca0db79d703bf44e1ee60e6d0",
+      "key": "50",
+      "label": "§ 50.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 1 Wymagania wspólne dla kablowej linii eksportowej na odcinku lądowym i na odcinku morskim"
+      ],
+      "text": "Kabel i elementy osprzętu kablowego przeznaczone do zakańczania i łączenia kabla tworzą system kablowy, którego eksploatację poprzedzają zakończone wynikiem pozytywnym badania prekwalifikacyjne i badania typu potwierdzające, że długoterminowe parametry eksploatacyjne systemu kablowego odpowiadają przewidzianemu zastosowaniu."
+    },
+    {
+      "content_hash": "8aa82f24403b3c0bb2f98a12a0d9ad8784608462209185336e29fff72c75f6b6",
+      "key": "51",
+      "label": "§ 51.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 2 Wymagania dla kablowej linii eksportowej na odcinku morskim"
+      ],
+      "text": "W przypadku gdy jest to technologicznie możliwe, kablową linię eksportową wykonuje się z jednego odcinka kabla lub kabli, bez stosowania połączeń za pomocą osprzętu kablowego służącego do łączenia odcinków kabli, zwanego dalej „mufą kablową”."
+    },
+    {
+      "content_hash": "9f03b2f50f83cad75afc982a26072c5a89ef33c3449009e3a4b6a6513ec1a1d6",
+      "key": "52",
+      "label": "§ 52.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 2 Wymagania dla kablowej linii eksportowej na odcinku morskim"
+      ],
+      "text": "Konstrukcję kabla dobiera się do maksymalnego ciśnienia, jakie występuje na dnie morza, uwzględniając przebieg całej trasy kablowej linii eksportowej."
+    },
+    {
+      "content_hash": "a40a3a0c2288c26455aa972d163380083fc945db410c05e478ec5c14ca1952bc",
+      "key": "53",
+      "label": "§ 53.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "elementy zapewniające wzdłużną i promieniową wodoszczelność, odpowiednią dla wody morskiej oraz głębokości ułożenia kabla;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "warstwę zewnętrzną wykonaną z materiałów odpornych na warunki fizykochemiczne panujące w miejscu układania."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 2 Wymagania dla kablowej linii eksportowej na odcinku morskim"
+      ],
+      "text": "Kable użyte do wykonania kablowej linii eksportowej wyposaża się w:"
+    },
+    {
+      "content_hash": "b24776acfbc590d7b0c4d5b08875b57df2def5fb2f377f7480dd516b2a492319",
+      "key": "54",
+      "label": "§ 54.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 2 Wymagania dla kablowej linii eksportowej na odcinku morskim"
+      ],
+      "text": "Pancerz-zbrojenie kabla zapewnia odpowiednią wytrzymałość mechaniczną i kontrolę sił skrętnych w czasie układania kabla oraz ochronę kabla po ułożeniu. Pancerz-zbrojenie kabla zabezpiecza się przed korozją."
+    },
+    {
+      "content_hash": "c7838a88e2bc3e1752279bc4c6371b3eee28d5e9ee7efb553faea1388796d164",
+      "key": "55",
+      "label": "§ 55.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 2 Wymagania dla kablowej linii eksportowej na odcinku morskim"
+      ],
+      "text": "W przypadku ułożenia odcinka przybrzeżnego kablowej linii eksportowej wychodzącego na ląd w przepustach rurowych w celu usunięcia awarii zapewnia się możliwość wymiany uszkodzonego odcinka kabla lub ułożenia dodatkowego kabla."
+    },
+    {
+      "content_hash": "99c45f5ddf4cf1ee6045912d85fd944e884fcae83c36b730021c32df5bb2077f",
+      "key": "56",
+      "label": "§ 56.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 2 Wymagania dla kablowej linii eksportowej na odcinku morskim"
+      ],
+      "text": "Kablową linię eksportową chroni się przed uszkodzeniami mechanicznymi. W miejscach skrzyżowania ze szlakami żeglugowymi oraz inną infrastrukturą morską stosuje się dodatkowe zabezpieczenie przed uszkodzeniami mechanicznymi, w szczególności przez zastosowanie osłon kablowej linii eksportowej lub zwiększenie głębokości jej pogrążenia w dnie morskim."
+    },
+    {
+      "content_hash": "f2ed695fbbcb43e519f832e6934e7c2f8b792233e233e2ca41004928a7463c8e",
+      "key": "57",
+      "label": "§ 57.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 2 Wymagania dla kablowej linii eksportowej na odcinku morskim"
+      ],
+      "text": "Minimalną odległość między sąsiednimi kablowymi liniami eksportowymi ustala się w sposób umożliwiający wykonanie naprawy uszkodzonego odcinka kabla bez ingerencji w sąsiednią kablową linię eksportową oraz bez wpływu na jej warunki pracy lub możliwość naprawy."
+    },
+    {
+      "content_hash": "9d3255cf660af462530a76bbd725f543f71d49b0fb5a0fd2b4fc2b5b2ef0c6c9",
+      "key": "58",
+      "label": "§ 58.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "Trasa projektowanej kablowej linii eksportowej uwzględnia istniejącą i planowaną infrastrukturę, a przy jej wyborze uwzględnia się aspekt minimalizacji ryzyka uszkodzenia kabli, swobodny dostęp do elementów kablowej linii eksportowej oraz wymaganą szerokość pasa technologicznego."
+    },
+    {
+      "content_hash": "547cbcfa832fa58af3e8f991e7acb893abdee1a9294200fbfa3a656516154aa3",
+      "key": "59",
+      "label": "§ 59.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "Minimalną odległość poziomą między skrajnymi kablami sąsiednich kablowych linii eksportowych ustala się na podstawie obliczeń wzajemnego oddziaływania cieplnego linii. Minimalna odległość pozioma zapewnia możliwość wykonania naprawy uszkodzonego odcinka kabla bez ingerencji w warunki pracy lub możliwość naprawy sąsiedniej kablowej linii eksportowej, przy czym odległość ta nie może być mniejsza niż 1 m."
+    },
+    {
+      "content_hash": "ff97d33d3b65dbdec44df441ae47f06364e82cf690ec0ea4d0edef2ee850d900",
+      "key": "60",
+      "label": "§ 60.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "Przebieg trasy kablowej linii eksportowej, jeżeli jest to możliwe i nie utrudni użytkowania terenu nad tą linią, oznacza się na powierzchni gruntu przy użyciu słupków oznacznikowych wykonanych w szczególności z betonu lub tworzywa sztucznego i oznaczonych literą „K”. Lokalizację muf kablowych oznacza się słupkami oznacznikowymi oznaczonymi literą „M”."
+    },
+    {
+      "content_hash": "3809bf4827af76bcef29cb01a52a4276c2f58f5f3ccec33f798ee9a44a16fc61",
+      "key": "61",
+      "label": "§ 61.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "poza obszarem stacji elektroenergetycznej układa się na głębokości nie mniejszej niż 1,3 m, licząc od górnej powierzchni najwyżej usytuowanego kabla do powierzchni gruntu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "w przypadku ułożenia metodą wykopu otwartego chroni się przez ułożenie osłon ochronnych, w szczególności płyt betonowych, osłaniających wszystkie kable na całej szerokości tej linii."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "Kablową linię eksportową umieszczoną w gruncie:"
+    },
+    {
+      "content_hash": "ad00a8b8e6000eac32456c9d49e3015eb75b8fedef00d2920c5b909612c212e7",
+      "key": "62",
+      "label": "§ 62.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "W przypadku układania kablowej linii eksportowej metodą wykopu otwartego wzdłuż całej długości tej linii eksportowej nad osłonami ochronnymi układa się ostrzegawczą taśmę kablową koloru czerwonego, która posiada trwały i widoczny perforowany napis ostrzegawczy powtarzający się nie rzadziej niż co 1 m."
+    },
+    {
+      "content_hash": "5515d6ef3722ca55db9fd71d9e82ceb46855981acfb86062b4fb672ba997f22e",
+      "key": "63",
+      "label": "§ 63.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "Kable umieszczone w wykopach wyposaża się w oznaczniki informacyjne na całej długości każdego kabla należącego do toru prądowego oraz na przewodach ciągłości uziemienia, jeżeli są stosowane. Oznaczniki na kablach zawierają następujące informacje: poziomy napięć znamionowych (U0/U), nazwa linii (relacja z numerem toru w przypadku linii wielotorowych), faza, producent i typ kabla oraz rok budowy kablowej linii eksportowej. Oznaczniki na przewodach ciągłości uziemienia zawierają napis „Przewód ECC”."
+    },
+    {
+      "content_hash": "e5811670dd9c8a14771630d013f50a6ae6f46c765f04945485cd574ad386ecd0",
+      "key": "64",
+      "label": "§ 64.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "Szerokość pasa technologicznego kablowej linii eksportowej jednotorowej wynosi co najmniej 5 m, przy czym odległość skrajnego kabla tej linii od granicy pasa technologicznego nie może być mniejsza niż 2 m. Pasy sąsiadujących kablowych linii eksportowych mogą się częściowo pokrywać."
+    },
+    {
+      "content_hash": "5791b148db2ce3a478ad660d5bde3c9bde92118b272cc60af692ef91becdf642",
+      "key": "65",
+      "label": "§ 65.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "W przypadku gdy na trasie kablowej linii eksportowej występują zróżnicowane warunki ułożenia kabli wpływające znacząco na obciążalność kablowej linii eksportowej, dopuszcza się zastosowanie kabli o dwóch różnych przekrojach żył roboczych pod warunkiem wykazania, że takie rozwiązanie nie spowoduje zwiększenia liczby muf kablowych w stosunku do liczby muf, która byłaby użyta w przypadku zastosowania wyłącznie kabla o większym przekroju żyły roboczej."
+    },
+    {
+      "content_hash": "b242b90d12cf3498707141bba0fa80b9119f23fd204a0e74daf226b5b0774e42",
+      "key": "66",
+      "label": "§ 66.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "System uziemienia żył powrotnych kabla wybiera się na podstawie przeprowadzonych analiz uwzględniających w szczególności długość kablowej linii eksportowej, sposób ułożenia kabli, warunki terenowe, warunki zwarciowe, wytrzymałość elektryczną powłoki kabli i ograniczenie strat w przesyle energii elektrycznej."
+    },
+    {
+      "content_hash": "40e535a957ed96d7e78453911164804cb85a8858edc8af3aba06902e0750b2a7",
+      "key": "67",
+      "label": "§ 67.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "Żyły powrotne kabla chroni się ogranicznikami przepięć."
+    },
+    {
+      "content_hash": "c065f22df7109df60e16f891fecd8e0fcccd57a4a2247f1175e831592365fea3",
+      "key": "68",
+      "label": "§ 68.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 3 Wymagania dla kablowej linii eksportowej na odcinku lądowym"
+      ],
+      "text": "Kabel światłowodowy towarzyszący kablowej linii eksportowej układa się wzdłuż kablowej linii eksportowej w tym samym wykopie, nad kablową linią eksportową, po zewnętrznej stronie wykopu, chroniąc go przez umieszczenie w rurociągu kablowym. Nad rurociągiem, w połowie głębokości zakopania rurociągu, umieszcza się ostrzegawczą taśmę kablową koloru pomarańczowego z napisem ostrzegawczym powtarzającym się nie rzadziej niż co 1 m."
+    },
+    {
+      "content_hash": "9499d18b853d2c67ed83679e358c5c6534f6d6b43380de5723c209994e397c68",
+      "key": "69",
+      "label": "§ 69.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 4 Wymagania dla połączenia odcinka morskiego i odcinka lądowego kablowej linii eksportowej"
+      ],
+      "text": "Połączenia odcinka morskiego i odcinka lądowego kablowej linii eksportowej wykonuje się w sposób zapewniający prawidłowe warunki pracy kabli i osprzętu kablowego."
+    },
+    {
+      "content_hash": "008157f92958650c6ba608a433e8d7440a64396b88bc484c606c437b3180a6c6",
+      "key": "70",
+      "label": "§ 70.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 4 Wymagania dla połączenia odcinka morskiego i odcinka lądowego kablowej linii eksportowej"
+      ],
+      "text": "Do połączenia odcinka morskiego i odcinka lądowego kablowej linii eksportowej stosuje się mufy kablowe prefabrykowane."
+    },
+    {
+      "content_hash": "ba8e8f88c65342c7d52b57965c79ee3da420646929080f6e2123479b1246ea20",
+      "key": "71",
+      "label": "§ 71.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 5 Wymagania dla kablowej linii eksportowej służącej do wyprowadzenia mocy z morskich farm wiatrowych",
+        "Oddział 4 Wymagania dla połączenia odcinka morskiego i odcinka lądowego kablowej linii eksportowej"
+      ],
+      "text": "Mufa kablowa prefabrykowana zapewnia wodoszczelność, umożliwia połączenie kabla światłowodowego umieszczonego w konstrukcji kabla odcinka morskiego z kablem światłowodowym odcinka lądowego oraz umożliwia zamocowanie pancerza-zbrojenia kabla morskiego."
+    },
+    {
+      "content_hash": "5d63a0efb5714ddcc10185ff6781f94ccec6956b5bff7daeba92b3a0395b8807",
+      "key": "72",
+      "label": "§ 72.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "szybką, selektywną i samoczynną eliminację zakłóceń występujących w chronionych elementach zespołu urządzeń służących do wyprowadzenia mocy i w innych elementach systemu elektroenergetycznego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "lokalizację miejsca wystąpienia zakłócenia, o którym mowa w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "niezawodność i autodiagnostykę;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "bezpieczeństwo działania i obsługi, w tym bezpieczeństwo fizyczne i cyberbezpieczeństwo;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "realizację funkcji automatyki i sterowania;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "rejestrację zdarzeń i przebiegów zakłóceń, o których mowa w pkt 1;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "monitoring i sygnalizację wybranych parametrów i ich zmian;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "pomiar energii elektrycznej i pomiar jakości energii elektrycznej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Urządzenia i układy obwodów wtórnych zapewniają co najmniej:"
+    },
+    {
+      "content_hash": "739b0e6b3c613a765f52fe4a29fdb4c8f497382e9fb313a9100c5bbb1d86ef55",
+      "key": "73",
+      "label": "§ 73.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zachowanie warunków stabilności dynamicznej sieci;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zmniejszenie zakresu uszkodzeń w miejscach powstałych zakłóceń;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zapobieganie nadmiernemu starzeniu się urządzeń;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zmniejszenie zakłóceń technologicznych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "bezpieczeństwo ludzi i urządzeń w obiektach sieci elektroenergetycznej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Układy i urządzenia elektroenergetycznej automatyki zabezpieczeniowej, zwane dalej „układami i urządzeniami EAZ”, działają w sposób umożliwiający jak najszybszą eliminację zakłóceń. Czas działania układów i urządzeń EAZ zapewnia:"
+    },
+    {
+      "content_hash": "a7ade896d253a96ac735d92be6c88f509bd17f020418923aa4e6073391092bc5",
+      "key": "74",
+      "label": "§ 74.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Całkowity czas eliminacji zwarcia nie może przekraczać czasu określonego w przepisach wykonawczych wydanych na podstawie art. 9 ust. 3 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2021 r. poz. 716, z późn. zm. )."
+    },
+    {
+      "content_hash": "2bd21e20303defe17393f3091afd4b8aff08411ca3382ca54a6b4049cd2b6cd5",
+      "key": "75",
+      "label": "§ 75.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Zapewnia się redundancję funkcjonalną krytycznych układów lub systemów automatyki elektroenergetycznej, w szczególności układów i urządzeń EAZ. W celu zapewnienia niezależności poszczególnych rezerwujących się układów lub systemów automatyki elektroenergetycznej każdy z nich musi być zasilany z oddzielnych obwodów zasilających oraz współpracować z oddzielnymi obwodami pomiarowymi prądowymi i napięciowymi, obwodami napięcia pomocniczego sterowniczego oraz obwodami wyłączającymi."
+    },
+    {
+      "content_hash": "cc68b16efc306b6808c3db636a72debf4b710f637f8f2f961098e4234a1a0907",
+      "key": "76",
+      "label": "§ 76.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Układy obwodów wtórnych, w szczególności układy i urządzenia EAZ, realizujące przekazywanie krytycznych czasowo i niezawodnościowo sygnałów, wykonuje się w technologii konwencjonalnej, z wykorzystaniem połączeń miedzianych i przesyłanych, za pomocą tych połączeń, pomiarów analogowych oraz sygnałów napięciowych dwustanowych."
+    },
+    {
+      "content_hash": "96ffcfd590c8dae60ee572cb402f5db0c2971dd67541b871614302a447e7f940",
+      "key": "77",
+      "label": "§ 77.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "W stacjach elektroenergetycznych instaluje się urządzenia obwodów wtórnych i urządzenia z nimi współpracujące wykonane zgodnie ze standardami stosowanymi w sieci przesyłowej na obszarze ENTSO-E."
+    },
+    {
+      "content_hash": "eb24e1f1c7b86035689f213be5188425847cf01dda57e7c80fe9be48d27229f3",
+      "key": "78",
+      "label": "§ 78.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Urządzenia i układy obwodów wtórnych oraz urządzenia i układy z nimi współpracujące stosowane w stacji elektroenergetycznej zlokalizowanej na lądzie lub stacji elektroenergetycznej zlokalizowanej na morzu mają wsparcie techniczne producentów przez okres nie krótszy niż 10 lat od dnia ich uruchomienia na tej stacji."
+    },
+    {
+      "content_hash": "2e0985b6faa8c8b47aed57d884385fb5fefd5a0977dce2d78eea8e0cf3d5568d",
+      "key": "79",
+      "label": "§ 79.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Każdy z elementów zespołu urządzeń służących do wyprowadzenia mocy wyposaża się w niezależne zestawy układów i urządzeń EAZ, których liczba i układ pracy zapewnią ciągłość pracy tego zespołu urządzeń w przypadku uszkodzenia jednego z tych zestawów."
+    },
+    {
+      "content_hash": "1957263d6c4227f51870e8bf8b402d042b1897b6e1b858a0439e80498419f81d",
+      "key": "80",
+      "label": "§ 80.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Nastawienia układów i urządzeń EAZ poszczególnych elementów zespołu urządzeń służących do wyprowadzenia mocy muszą być skoordynowane między sobą oraz z nastawieniami układów i urządzeń EAZ innych elementów systemu elektroenergetycznego, w szczególności morskiej farmy wiatrowej oraz stacji elektroenergetycznej, do której jest przyłączony dany zespół urządzeń służących do wyprowadzenia mocy."
+    },
+    {
+      "content_hash": "63499627ecc5db3765bf20ca9253903a0298e39bfd869f85819fa948c61c1ec2",
+      "key": "81",
+      "label": "§ 81.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "lokalne – w ramach układów i urządzeń EAZ poszczególnych elementów zespołu urządzeń służących do wyprowadzenia mocy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zdalne – między układami i urządzeniami EAZ elementów zespołu urządzeń służących do wyprowadzenia mocy, a także w odniesieniu do układów i urządzeń EAZ innych elementów systemu elektroenergetycznego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "W celu zwiększenia skuteczności likwidacji zakłóceń przez układy i urządzenia EAZ stosuje się rezerwowanie zabezpieczeń:"
+    },
+    {
+      "content_hash": "d985ed9dd93c8c25d0aa02a286857cef3e19fdfd8ef3313c8d6590e31e849419",
+      "key": "82",
+      "label": "§ 82.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do zapewnienia działania układów i urządzeń EAZ wykorzystujących urządzenia zainstalowane w różnych lokalizacjach geograficznych lub sygnały pochodzące z urządzeń zainstalowanych w różnych lokalizacjach geograficznych oraz do zapewnienia zdalnego rezerwowania zabezpieczeń i przesyłania stanów łączników wykorzystywanych w algorytmach blokad łączeniowych stosuje się redundantne łącza telekomunikacyjne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Redundancję łączy telekomunikacyjnych, o których mowa w ust. 1, zapewnia się przez wykorzystanie wyłącznie do tego przeznaczonych i lokalizacyjnie odrębnych systemów telekomunikacyjnych zapewniających bezpieczeństwo i niezawodność łączy technologicznych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "bbc110b2720ec6b220e5674634a4d65a89be5d36eb02c948c98d75a77f232fff",
+      "key": "83",
+      "label": "§ 83.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Jeżeli struktura zespołu urządzeń służących do wyprowadzenia mocy dopuszcza pracę jako sieć zamknięta, elementy tego zespołu urządzeń wyposaża się w układy kontroli synchronizmu."
+    },
+    {
+      "content_hash": "b7831e5c07c5bd410403fcbf5f34adaf88b75f2cfcfb8fbe7692f8ada6f31437",
+      "key": "84",
+      "label": "§ 84.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "klasę dokładności nie gorszą niż 5P20;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "moc rdzeni dostosowaną do obwodów do nich przyłączonych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przekładnie dostosowane do warunków zwarciowych i obciążeniowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "niezależne rdzenie przekładników dla rezerwujących się układów i urządzeń EAZ."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Przekładniki prądowe wykorzystywane dla układów i urządzeń EAZ zapewniają:"
+    },
+    {
+      "content_hash": "6def96bed9d1ad42dc643bc12516913498407c132b0873235773cb9115a8ac33",
+      "key": "85",
+      "label": "§ 85.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "klasę dokładności nie gorszą niż 3P;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "moc uzwojeń dostosowaną do obwodów do nich przyłączonych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "niezależne uzwojenia przekładników dla rezerwujących się układów i urządzeń EAZ;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przynajmniej jedno uzwojenie połączone w układ otwartego trójkąta."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Przekładniki napięciowe wykorzystywane dla układów i urządzeń EAZ zapewniają:"
+    },
+    {
+      "content_hash": "6d7e9c2bedcaf5b94ec4cc66fe201e0f7015c460c1d6e9090c370b37c3809cca",
+      "key": "86",
+      "label": "§ 86.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Obwody napięciowe przyłączone do strony wtórnej przekładników napięciowych wyposaża się w zabezpieczenia od przeciążeń."
+    },
+    {
+      "content_hash": "5d75817bfd3d2116a6d5adf5cd0afc6763ec71f2ac216c65691d8b5cf2b73bea",
+      "key": "87",
+      "label": "§ 87.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zabezpieczenie od niezgodności położenia biegunów – w przypadku niesprzężonych mechanicznie biegunów,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "blokadę, która po wyłączeniu wyłącznika uniemożliwia jego załączenie od ewentualnego trwałego impulsu załączającego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "komplet zestyków pomocniczych w liczbie i konfiguracji dostosowanej do potrzeb obwodów wtórnych pola;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "wyposaża się w:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "umożliwiają realizację funkcji samoczynnego ponownego załączania, zwaną dalej „SPZ”, o ile SPZ ma zastosowanie w polu, w którym wyłącznik jest instalowany."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Wyłączniki, na potrzeby układów i urządzeń EAZ:"
+    },
+    {
+      "content_hash": "e31d4b47bec7adc52c6264ede255511c26da1f43c5cf2461118d675df31b6536",
+      "key": "88",
+      "label": "§ 88.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "realizację pomiarów energii czynnej i biernej w dwóch kierunkach oraz energii strat obciążeniowych i jałowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "przechowywanie danych pomiarowych przez urządzenia pomiarowe przez okres nie krótszy niż 45 dni;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zapewniają:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przekładniki w układach pomiarowych zapewniające klasę dokładności nie gorszą niż 0,2S dla przekładników prądowych i 0,2 dla przekładników napięciowych, przy zachowaniu obciążenia po stronie wtórnej w zakresie od 25% do 100% mocy znamionowych rdzeni lub uzwojeń tych urządzeń; współczynnik bezpieczeństwa przyrządu przekładników prądowych w układach pomiarowo-rozliczeniowych wynosi FS ≤5,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "liczniki energii elektrycznej zastosowane w układach pomiarowych zapewniające klasę dokładności nie gorszą niż 0,2S dla pomiaru energii czynnej, 0,5S dla pomiaru energii biernej i 1 dla pomiaru energii strat,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "analizatory jakości energii elektrycznej realizujące pomiary parametrów jakości energii elektrycznej określonych w przepisach wykonawczych wydanych na podstawie art. 11x ust. 2 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "są wyposażone w:"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "realizują zdalną transmisję do nadrzędnych systemów odczytowych, z zapewnieniem redundantnych dróg łączności przez dwa niezależne kanały transmisji danych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Układy stosowane do pomiarów energii elektrycznej i pomiarów jakości energii elektrycznej:"
+    },
+    {
+      "content_hash": "a9115d434d904640b45f68c6cf11c6d9763ebab218e12de609dee323890e44e3",
+      "key": "89",
+      "label": "§ 89.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "funkcjonalnym testom zgodności i technologicznym testom zgodności,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "funkcjonalnym testom działania i systemowym testom działania,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "uaktualniającym testom typu;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "testom typu, co najmniej:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "testom akceptacji fabrycznej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "testom dopuszczającym do eksploatacji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "okresowym testom w okres eksploatacji."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "testom indywidualnym, co najmniej:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Urządzenia i układy obwodów wtórnych oraz urządzenia i układy z nimi współpracujące są testowane i sprawdzane na każdym etapie ich przygotowywania, uruchamiania i eksploatacji. Urządzenia i układy te poddawane są co najmniej:"
+    },
+    {
+      "content_hash": "ca0c46b94134a5d866f69497eb1e22f1fc3a23a56b9a7e8e6132c4716b66a635",
+      "key": "90",
+      "label": "§ 90.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Układy obwodów wtórnych stacji elektroenergetycznych wyposaża się w lokalne źródła czasu zapewniające urządzeniom obwodów wtórnych i urządzeniom z nimi współpracującym możliwość uzyskania synchronizacji czasu z wymaganą przez te urządzenia dokładnością, nie gorszą niż 1 ms.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dobór liczby i rodzaju lokalnych źródeł czasu, o których mowa w ust. 1, jest realizowany z uwzględnieniem powiązań funkcjonalnych danego urządzenia lub układu z innymi urządzeniami lub układami oraz z uwzględnieniem oczekiwanego poziomu niezawodności synchronizacji czasu dla poszczególnych urządzeń i układów oraz między nimi.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Zapewnia się synchronizację czasu lokalnych źródeł czasu w stacjach elektroenergetycznych z systemem GPS lub z innymi źródłami czasu wykorzystywanymi w systemie elektroenergetycznym, a wymagany sposób, zakres i dokładność tej synchronizacji czasu są uzależnione od wymagań stawianych tym lokalnym źródłom czasu przez urządzenia i układy obwodów wtórnych lub urządzenia i układy z nimi współpracujące.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "0bc73cf1fa2430ffed991160bbdfd9d50b768b0ea30db703362ce115cde1dc34",
+      "key": "91",
+      "label": "§ 91.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Obwody układów i urządzeń EAZ wyposaża się w układy kontroli ciągłości obwodów wyłączania."
+    },
+    {
+      "content_hash": "75633a13ff82d2dd37d1b339481c7ce19ebe1da1a2d1729a880d692100c82af0",
+      "key": "92",
+      "label": "§ 92.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W celu zapewnienia wysokiej dyspozycyjności urządzeniom zabezpieczeniowym, stanowiącym podstawowe elementy układów i urządzeń EAZ, stosuje się urządzenia z układami lub funkcjami ciągłej autodiagnostyki oraz układami lub funkcjami ciągłej kontroli i testowania urządzeń i układów współpracujących, w szczególności wykorzystywanych łączy telekomunikacyjnych."
+    },
+    {
+      "content_hash": "ae6751b3f452f313c7e7a9360b9a144efe25665f2d08c5ce898f4654abfb72ef",
+      "key": "93",
+      "label": "§ 93.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Rezerwujące się urządzenia zabezpieczeniowe podstawowe pochodzą od różnych producentów."
+    },
+    {
+      "content_hash": "3c912f0ef750d9aa44e38fa9209a03399238f48cde754d0bbb1928c80f02ab98",
+      "key": "94",
+      "label": "§ 94.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dwa niezależne rezerwujące się urządzenia zabezpieczeniowe podstawowe, z których każde realizuje co najmniej następujące funkcje zabezpieczeniowe: różnicowo-prądową linii, odległościową, ziemnozwarciową zerowo-prądową kierunkową, blokadę od kołysań mocy, funkcję zabezpieczającą przy załączeniu na zwarcie, uwspółbieżnienia działania z zabezpieczeniami na drugim końcu linii, lokalizacji miejsca zwarcia oraz funkcje umożliwiające wyłączenia trójfazowe, a w przypadku linii napowietrznej także jednofazowe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "moduł wyłącznikowy realizujący co najmniej funkcję kontroli synchronizmu oraz – w przypadku linii napowietrznej, dla której ma to zastosowanie – SPZ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "urządzenia realizujące inne funkcje automatyki, jeżeli są niezbędne ze względu na warunki systemowe, w szczególności funkcje zapobiegające nadmiernemu wzrostowi napięcia elementów sieci lub kołysaniom mocy;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "dwa rezerwujące się komplety telezabezpieczeń, umożliwiające współpracę z zabezpieczeniami po drugiej stronie linii."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W polu linii elektroenergetycznej stosuje się co najmniej następujące niezależnie zasilane urządzenia zabezpieczeniowe:"
+    },
+    {
+      "content_hash": "d0259b536e94dd9beb72335c5e7d83a2ed09e9149b5a178031dff67a0b1d00bc",
+      "key": "95",
+      "label": "§ 95.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W liniach elektroenergetycznych, w zależności od konfiguracji i układu pracy zespołu urządzeń służących do wyprowadzenia mocy, stosuje się wyłączenia oraz łączenia operacyjne jednofazowe i trójfazowe lub wyłącznie trójfazowe."
+    },
+    {
+      "content_hash": "f9d84402c7e22ff037f5be48939fc3068d5071fd6253333348b03e36a5b14314",
+      "key": "96",
+      "label": "§ 96.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "trójfazowe – dla zwarć wielofazowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "jednofazowe lub trójfazowe, w zależności od konfiguracji i układu pracy zespołu urządzeń służących do wyprowadzenia mocy – dla zwarć jednofazowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W liniach elektroenergetycznych napowietrznych, w których ma zastosowanie SPZ, jest stosowane SPZ jednokrotne oraz:"
+    },
+    {
+      "content_hash": "bb0702212adba10c88ec592ea36693b2ead952f23b2ecefb55d70b62b9f17776",
+      "key": "97",
+      "label": "§ 97.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "realizuje się tylko wyłączenia trójfazowe oraz łączenia operacyjne trójfazowe;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nie stosuje się automatyki SPZ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "dla potrzeb zabezpieczeniowych stosuje się łącza telekomunikacyjne światłowodowe, w pełni redundantne dla układów i urządzeń EAZ oraz urządzeń telezabezpieczeniowych, wykorzystujące co najmniej dwa niezależne od siebie kable światłowodowe;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w przypadku obecności wyłącznie jednego kabla eksportowego, w tym wyposażonego w dwa zintegrowane kable światłowodowe, zapewnia się możliwość bezzwłocznego działania zabezpieczeń tego kabla eksportowego, niezależnie od dostępności łączności światłowodowej i przy zachowaniu selektywności działania względem układów i urządzeń EAZ innych elementów zespołu urządzeń służących do wyprowadzenia mocy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Do ochrony kablowej linii eksportowej stosuje się co najmniej urządzenia zabezpieczeniowe, o których mowa w § 94, z uwzględnieniem następujących różnic:"
+    },
+    {
+      "content_hash": "efa926ef0aa36b41c07b63a9d4a3329de607ae896c88102f1ada6a16c340363a",
+      "key": "98",
+      "label": "§ 98.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dwa niezależne urządzenia zabezpieczeniowe podstawowe, z których każde realizuje co najmniej funkcję zabezpieczeniową różnicowo-prądową transformatora i różnicowo-prądową ziemnozwarciową;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "urządzenie zabezpieczeniowe rezerwowe po stronie górnej oraz urządzenie zabezpieczeniowe rezerwowe po stronie dolnej, z których każde realizuje co najmniej funkcję zabezpieczeniową odległościową i ziemnozwarciową zerowo-prądową kierunkową oraz – opcjonalnie – funkcję kontroli synchronizmu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "urządzenie zabezpieczeniowe w punkcie gwiazdowym, z główną funkcją nadprądową zerową zwłoczną o charakterystyce niezależnej;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "w przypadku wykorzystywania uzwojenia średniego napięcia, zwanego dalej „SN”, transformatora – dwa niezależne zabezpieczenia podstawowe po stronie SN, z których każde realizuje co najmniej funkcję zabezpieczeniową nadprądową bezzwłoczną oraz zwłoczną o charakterystyce niezależnej i nadnapięciową zerową zwłoczną o charakterystyce niezależnej;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "moduł wyłącznikowy realizujący co najmniej kontrolę synchronizmu;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "przekaźnik gazowo-przepływowy (dwustopniowy) kadzi transformatora,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "jednostopniowy przekaźnik przepływowy przełącznika zaczepów,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "ciśnieniowe zawory bezpieczeństwa kadzi transformatora,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "ciśnieniowe zawory bezpieczeństwa przełącznika zaczepów,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "zawór odcinający wypływ oleju z konserwatora,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "czujniki temperatury oleju,"
+                },
+                {
+                  "children": [],
+                  "key": "g",
+                  "kind": "litera",
+                  "label": "g)",
+                  "text": "model cieplny."
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "komplet zabezpieczeń technologicznych, co najmniej:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Do ochrony transformatora stosuje się co najmniej następujące niezależnie zasilane urządzenia zabezpieczeniowe:"
+    },
+    {
+      "content_hash": "c6430ca693f1d02c374e7021e8c2cf7889eafbf15ee4736c1305b19db65d7720",
+      "key": "99",
+      "label": "§ 99.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "dwa niezależne urządzenia zabezpieczeniowe podstawowe, z których każde realizuje co najmniej funkcję zabezpieczeniową odległościową, ziemnozwarciową zerowo-prądową kierunkową i nadprądową zwłoczną o charakterystyce niezależnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "moduł wyłącznikowy realizujący co najmniej kontrolę synchronizmu i posiadający możliwość realizacji SPZ;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "urządzenia realizujące inne funkcje automatyki dla pól łączników szyn poprzeczno-obejściowych przeznaczonych do zastępowania pól linii elektroenergetycznych, jeżeli są one niezbędne ze względu na warunki pracy sieci elektroenergetycznej w danym miejscu i w danej konfiguracji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W polu łącznika szyn zbiorczych stosuje się co najmniej następujące niezależnie zasilane urządzenia zabezpieczeniowe:"
+    },
+    {
+      "content_hash": "15c01a774a70defb134a343fc879925a4ade75925015039a33365e176df1647e",
+      "key": "100",
+      "label": "§ 100.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W polu baterii kondensatorów stosuje się co najmniej dwa niezależnie zasilane urządzenia zabezpieczeniowe podstawowe, z których każde realizuje co najmniej funkcję zabezpieczeniową różnicowo-prądową, nadprądową bezzwłoczną, nadprądową zwłoczną o charakterystyce niezależnej, nadprądową zerową zwłoczną o charakterystyce niezależnej, nadprądową zwłoczną o charakterystyce zależnej, nadprądową od przeciążeń, nadprądową zerową od przeciążeń, nadprądową zwłoczną reagującą na składową przeciwną prądu, nadnapięciową oraz podnapięciową."
+    },
+    {
+      "content_hash": "ffca7ee1f715d7560b2def115ea74b1d6896f97e4a618a6e1995b0efa3a9ff3b",
+      "key": "101",
+      "label": "§ 101.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W polu baterii kondensatorów SN stosuje się co najmniej urządzenie zabezpieczeniowe realizujące co najmniej funkcję zabezpieczeniową nadprądową bezzwłoczną, nadprądową zwłoczną o charakterystyce niezależnej, nadprądową zerową zwłoczną o charakterystyce niezależnej, nadprądową zwłoczną o charakterystyce zależnej, nadprądową od przeciążeń, nadprądową zerową od przeciążeń, ziemnozwarciową zerowo-prądową kierunkową, nadprądową zwłoczną reagującą na składową przeciwną prądu, nadnapięciową oraz podnapięciową."
+    },
+    {
+      "content_hash": "9e032ae4b4be47c1692d294814489f1168ea19f8472101fc0f02f3c8db301c75",
+      "key": "102",
+      "label": "§ 102.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W polu dławika kompensacyjnego stosuje się co najmniej dwa niezależnie zasilane urządzenia zabezpieczeniowe podstawowe, z których każde realizuje co najmniej funkcję zabezpieczeniową różnicowo-prądową, różnicowo-prądową ziemnozwarciową, nadprądową bezzwłoczną, nadprądową zwłoczną o charakterystyce niezależnej, nadprądową zerową zwłoczną o charakterystyce niezależnej, ziemnozwarciową zerowo-prądową kierunkową oraz nadprądową zwłoczną reagującą na składową przeciwną prądu."
+    },
+    {
+      "content_hash": "b309edce703c663026d4e86b0a743914c2955421f2ed0a1ea7d46ec297d4811e",
+      "key": "103",
+      "label": "§ 103.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "podstawowe realizujące co najmniej funkcję zabezpieczeniową nadprądową bezzwłoczną, nadprądową zwłoczną o charakterystyce niezależnej oraz nadprądową zerową zwłoczną o charakterystyce niezależnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "od zwarć wewnętrznych realizujące co najmniej funkcję zabezpieczeniową nadprądową zwłoczną reagującą na składową przeciwną prądu oraz nadnapięciową zerową zwłoczną o charakterystyce niezależnej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W polu dławika kompensacyjnego SN stosuje się co najmniej dwa niezależnie zasilane urządzenia zabezpieczeniowe:"
+    },
+    {
+      "content_hash": "8327e82804e3306dd5c1d8f7b56e2ca020104630167e4f3d09d27c705490d53b",
+      "key": "104",
+      "label": "§ 104.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Szyny zbiorcze rozdzielni wyposaża się w co najmniej jeden układ zabezpieczenia szyn zbiorczych, zwany dalej „ZSZ”, zapewniający wyłączenie zwarć w systemach lub sekcjach szyn zbiorczych, z uwzględnieniem zwarć zlokalizowanych w strefie między wyłącznikiem a przekładnikiem prądowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli wymagają tego warunki systemowe lub konfiguracja zespołu urządzeń służących do wyprowadzenia mocy, szyny zbiorcze rozdzielni wyposaża się w co najmniej dwa układy ZSZ.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "dd8d25cb701e02838cd9e0f5252700d0e939fb719cdc1d3cf8543fdc293bff20",
+      "key": "105",
+      "label": "§ 105.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Wszystkie rozdzielnie wyposaża się w co najmniej jeden układ lokalnej rezerwy wyłącznikowej, zwanej dalej „LRW”. Przed wyłączeniem odpowiedniego systemu szyn dokonuje się impulsowania uzupełniającego przez element układu LRW przypisany polu, w którym nie zadziałał wyłącznik. Jeżeli wymagają tego warunki pracy sieci elektroenergetycznej w danym miejscu, dopuszcza się pominięcie impulsowania uzupełniającego lub skrócenie działania układów LRW.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Jeżeli wymagają tego warunki pracy sieci elektroenergetycznej w danym miejscu lub konfiguracja zespołu urządzeń służących do wyprowadzenia mocy, rozdzielnie wyposaża się w co najmniej dwa układy LRW, z których każdy umożliwia realizację czynności, o których mowa w ust. 1.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "716e7fbe429f83276d04a6cf3dd0407661a3112f6ce93838ed31716c82bf05c6",
+      "key": "106",
+      "label": "§ 106.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W przypadku zastosowania jednego układu LRW musi być on niezależny od układu ZSZ. W rozdzielniach wyposażonych w redundantne układy LRW i redundantne układy ZSZ dopuszcza się zintegrowanie tych układów, z zachowaniem niezależności układów ZSZ lub układów LRW wzajemnie się rezerwujących."
+    },
+    {
+      "content_hash": "40751f17de4492b973a0a337b59c5b5ec4279f8817d08296e1948db1d1b70553",
+      "key": "107",
+      "label": "§ 107.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Układy kompensacji mocy biernej oraz filtry wyższych harmonicznych wyposaża się w zabezpieczenia technologiczne i dodatkowe układy i urządzenia EAZ zalecone przez ich producenta. Działanie tych układów i urządzeń EAZ koordynuje się z działaniem układów i urządzeń EAZ pozostałej aparatury stacji elektroenergetycznej, w której układy kompensacji mocy biernej lub filtry wyższych harmonicznych są zainstalowane, oraz z układami i urządzeniami EAZ linii elektroenergetycznych wychodzących z tej stacji elektroenergetycznej w celu zapewnienia selektywności działania układów i urządzeń EAZ poszczególnych elementów zespołu urządzeń służących do wyprowadzenia mocy.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "W przypadku przyłączenia filtrów wyższych harmonicznych lub układów kompensacji mocy biernej do wyprowadzenia linii elektroenergetycznej za wyłącznikiem w polu tej linii od strony szyn stosuje się układy i urządzenia EAZ zapewniające ochronę także takich odgałęzień.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "821e821563a187fe4b18e7f064efd3f2f55b2f2f1b2f9b6b4d12b5ed573efb6a",
+      "key": "108",
+      "label": "§ 108.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "realizujące główne funkcje nadprądowe bezzwłoczne i zwłoczne oraz funkcję nadnapięciową zerową zwłoczną o charakterystyce niezależnej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "temperaturowe, których drugi stopień działa na wyłączenie strony niskiego napięcia."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W celu ochrony transformatora potrzeb własnych stosuje się co najmniej urządzenia zabezpieczeniowe:"
+    },
+    {
+      "content_hash": "db2c995e7b0a3eaf0f07572e1d900ed8a2641ffdf41fbe2db3fa4c4a150507de",
+      "key": "109",
+      "label": "§ 109.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Rozdzielnie SN trójpolowe lub większe wyposaża się w niezależny układ ZSZ z funkcją różnicowo-prądową lub porównawczo-fazową szyn zbiorczych oraz z funkcją LRW. Dopuszcza się stosowanie uproszczonych układów ZSZ w rozdzielniach SN, opartych na logice stykowej zabezpieczeń nadprądowych."
+    },
+    {
+      "content_hash": "e813026a477f7d8658d22bba98f76ae4b6ffcbac7ab5e8f35f5a317b52130d71",
+      "key": "110",
+      "label": "§ 110.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "stacyjny rejestrator zakłóceń, realizujący funkcje rejestracji sygnałów szybkozmiennych i rejestracji sygnałów wolnozmiennych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rezerwowej sygnalizacji awaryjnej – dla stacji elektroenergetycznych zlokalizowanych na lądzie,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "synchronizatora stacji – jeżeli ma zastosowanie,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "automatycznej regulacji napięcia,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "automatyki odciążającej – jeżeli ma zastosowanie,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "zdalnego dostępu inżynierskiego do układów i urządzeń EAZ stacji."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "układ:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Oprócz urządzeń i systemów w poszczególnych polach i rozdzielniach w stacjach elektroenergetycznych instaluje się co najmniej następujące ogólnostacyjne układy automatyki:"
+    },
+    {
+      "content_hash": "5cc6e18fea2ab1378463ade7facfeac1e2b4c5329ea0b85e92e68f1b05fd2c81",
+      "key": "111",
+      "label": "§ 111.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W przypadku zastosowania trzech transformatorów jednofazowych lub trzech kabli eksportowych jednofazowych przeznaczonych do pracy w układzie trójfazowym zapewnia się trójfazowy charakter wyłączeń oraz łączeń operacyjnych dla takiego układu."
+    },
+    {
+      "content_hash": "2a377829b667ea8fea9ec43dcfad3358762e3352656a778458a8e3fc82ed8f5f",
+      "key": "112",
+      "label": "§ 112.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "niezbędnych do realizacji funkcji zabezpieczeń odcinkowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "niezbędnych do uwspółbieżnienia funkcji zabezpieczeń odległościowych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "od układu zdalnego rezerwowania wyłączników na wydłużenie stref odległościowych i blokadę SPZ, na drugim końcu linii, jeżeli SPZ jest stosowane, lub na bezwarunkowe wyłączenie elementu systemu linii na drugim jej końcu w przypadku zadziałania układu LRW mostka środkowego w układach 3/2W;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "od zadziałania układu ZSZ w strefie między wyłącznikiem a przekładnikiem prądowym, na drugi koniec linii, w celu przyspieszenia działania funkcji zabezpieczeń odległościowych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "odwzorowania stanów łączników pól przeciwległych dla automatyk systemowych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Łącza telekomunikacyjne wykorzystywane w układach i urządzeniach EAZ służących do ochrony linii elektroenergetycznych, w tym urządzenia telezabezpieczeń, umożliwiają przesyłanie co najmniej sygnałów:"
+    },
+    {
+      "content_hash": "173df27898252f63036ee4dfb85040ffd2fbcef6be90d3f6a11e3c1810c99d4c",
+      "key": "113",
+      "label": "§ 113.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Zapewnia się rozdzielność systemu sterowania i nadzoru, zwanego dalej „SSiN”, zespołu urządzeń służących do wyprowadzenia mocy względem SSiN morskiej farmy wiatrowej."
+    },
+    {
+      "content_hash": "bee5d6fa24dc51f3c6554f7f9740c0797f58784b532a6abeac6638dccb850d06",
+      "key": "114",
+      "label": "§ 114.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "jest przystosowany do współpracy z SSiN operatora systemu przesyłowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "uwzględnia właściwe sygnały służące do sterowania, monitorowania i diagnostyki stanu pracy oraz stanów awaryjnych wszystkich urządzeń, aparatów łączeniowych i funkcji automatyki służących do wyprowadzenia mocy;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ma strukturę dostosowaną do zastosowanych rozwiązań obwodów wtórnych w rozdzielni i stacji elektroenergetycznej, w której jest instalowany, z uwzględnieniem modernizacji i rozbudowy, w tym w zakresie funkcjonalnym;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "zapewnia redundancję, w zakresie komunikacji i zasilania, poziomu sterowników centralnych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zachowuje zdolność do funkcjonowania zgodnie z zasadą, że w przypadku gdy jakikolwiek element SSiN ulegnie awarii, nie może to powodować niesprawności całego systemu;"
+            },
+            {
+              "children": [],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "zapewnia synchronizację zegara czasu rzeczywistego przez sieć lokalną (LAN) lub z użyciem lokalnego odbiornika GPS, w szczególności synchronizację elementów SSiN;"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "jest wyposażony w serwer usług sieciowych;"
+            },
+            {
+              "children": [],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "w przypadku zakłóceń, w szczególności utraty zasilania, nie wprowadza błędnych informacji, w tym sygnałów binarnych, pomiarów lub sterowań, a po powrocie zasilania odbudowuje i automatycznie uaktualnia stan urządzeń;"
+            },
+            {
+              "children": [],
+              "key": "9",
+              "kind": "punkt",
+              "label": "9)",
+              "text": "jest systemem autotestującym, a jego konfiguracja umożliwia izolowanie głównych zespołów w celu łatwego i dokładnego wykrywania usterek;"
+            },
+            {
+              "children": [],
+              "key": "10",
+              "kind": "punkt",
+              "label": "10)",
+              "text": "zapewnia wizualizację, grafikę i realizację sterowań na stanowiskach interfejsu człowiek – maszyna, zwanych dalej „HMI”, oraz na panelach sterowniczych sterowników polowych wymaganych tylko w części lądowej;"
+            },
+            {
+              "children": [],
+              "key": "11",
+              "kind": "punkt",
+              "label": "11)",
+              "text": "zapewnia, aby wszystkie sygnały były znakowane czasowo, przy czym cecha czasu rzeczywistego zdarzenia lub pomiaru jest nadawana w chwili powstawania sygnału, którą jest moment jego pojawienia się na płycie wejść/wyjść binarnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "SSiN:"
+    },
+    {
+      "content_hash": "7b899ac5fe4e8b8ab3b116aac3673d419b78c571211a282d94ff9f519caf49a6",
+      "key": "115",
+      "label": "§ 115.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sterowanie z SSiN, z ośrodka nadrzędnego lub z HMI stacji elektroenergetycznej, według przyznanych uprawnień;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sterowanie z panelu sterowania rezerwowego z uwzględnieniem funkcji realizowanych przez SSiN;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "sterowanie z panelu sterowania bez uwzględnienia funkcji realizowanych przez SSiN."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W SSiN stosuje się następujące poziomy sterowań zdalnych:"
+    },
+    {
+      "content_hash": "4a9d09ab9ec2d721653a369bb1bc31a6e424d18302ac2536d0243f58073bc276",
+      "key": "116",
+      "label": "§ 116.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Zarządzanie uprawnieniami do sterowania z SSiN podlega weryfikacji i jest realizowane na poziomie sterowników centralnych i polowych."
+    },
+    {
+      "content_hash": "65daaa48299302abdf5505087df45bd41e054315539861bf7766219c04ebff55",
+      "key": "117",
+      "label": "§ 117.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W stacjach elektroenergetycznych zlokalizowanych na lądzie jest uruchamiana redundantna wymiana danych między SSiN a systemem akwizycji danych w morskiej farmie wiatrowej. Wymiana danych odbywa się za pomocą połączeń punkt-punkt lub przez protokoły umożliwiające filtrowanie ruchu sieciowego."
+    },
+    {
+      "content_hash": "1a92005231d6507f227820ff058ad471cf5f6325273a77c849845e0bff4e1e3d",
+      "key": "118",
+      "label": "§ 118.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "W przypadku uszkodzenia jakiejkolwiek funkcji lub elementu SSiN system ten alarmuje o tym zdarzeniu, a informacja ta jest raportowana i archiwizowana."
+    },
+    {
+      "content_hash": "350c8d8b6c54d80b908c5752d0a5a4b0196dc42f79b163581223addba41a2069",
+      "key": "119",
+      "label": "§ 119.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Układy pomiarowo-rozliczeniowe podstawowe i rezerwowe instaluje się w miejscach przyłączenia morskiej farmy wiatrowej do sieci przesyłowej oraz w polach linii zasilających potrzeby własne stacji elektroenergetycznej zlokalizowanej na morzu lub stacji elektroenergetycznej zlokalizowanej na lądzie."
+    },
+    {
+      "content_hash": "1670d7f8acab84ac644880a81937dbd3de2d6553a8e08e8f55a3336ce6b785ac",
+      "key": "120",
+      "label": "§ 120.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Stację elektroenergetyczną zlokalizowaną na morzu oraz stację elektroenergetyczną zlokalizowaną na lądzie wyposaża się w układy bilansowo-kontrolne tak, aby było możliwe bilansowanie w zakresie energii czynnej i biernej dla poszczególnych rozdzielni oraz przyłączonych do nich elementów sieci, takich jak linie, transformatory lub układy kompensacji mocy biernej."
+    },
+    {
+      "content_hash": "2d78793f8a3561a162075f83e2994b573769be8ad28570b6e671ba4010e3d054",
+      "key": "121",
+      "label": "§ 121.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Analizatory jakości energii elektrycznej instaluje się w miejscach przyłączenia morskiej farmy wiatrowej do sieci przesyłowej, a także po górnych i dolnych stronach transformatorów najwyższych napięć w stacji elektroenergetycznej zlokalizowanej na morzu. W stacji elektroenergetycznej zlokalizowanej na lądzie zapewnia się możliwość zainstalowania analizatorów jakości energii elektrycznej po górnych i dolnych stronach transformatorów najwyższych napięć."
+    },
+    {
+      "content_hash": "cd5f50fb609723c2d663b9e16bc18d6a8d17863d3b587f8c8f10298228a8898f",
+      "key": "122",
+      "label": "§ 122.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Przekładniki prądowe i napięciowe do pomiaru energii elektrycznej instaluje się bezpośrednio w każdym z pól w sposób uniemożliwiający przesyłanie energii elektrycznej z pominięciem jej pomiaru przez układy pomiarowe w poszczególnych polach."
+    },
+    {
+      "content_hash": "24a2166ba0117186063b395dbf73d7bb37d142cad7994e585875e7b9570b14bc",
+      "key": "123",
+      "label": "§ 123.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "systemem regulacji częstotliwości mocy;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "systemem operatywnej współpracy z elektrowniami, jeżeli są jednostkami grafikowymi aktywnymi na rynku bilansującym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "nadrzędnym systemem sterowania i nadzoru operatora systemu przesyłowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "Morska farma wiatrowa posiada zdolność współpracy z:"
+    },
+    {
+      "content_hash": "49fbd36d8d3ff99dc269ff9331fa57fa85fdce1bc402b37582a51032f443246b",
+      "key": "124",
+      "label": "§ 124.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "możliwość przyjmowania do realizacji przez system sterowania i regulacji napięcia i mocy biernej morskiej farmy wiatrowej wartości zadanych mocy biernej;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "kanał komunikacyjny przeznaczony dla nadrzędnego układu regulacji napięcia i mocy biernej."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 6 Wymagania dla urządzeń i układów obwodów wtórnych oraz urządzeń i układów współpracujących z nimi",
+        "Oddział 2 Wymagania dotyczące funkcjonalności urządzeń i układów obwodów wtórnych"
+      ],
+      "text": "System sterowania i regulacji napięcia i mocy biernej morskiej farmy wiatrowej ma zdolność do pracy skoordynowanej z zainstalowanym nadrzędnym układem regulacji napięcia i mocy biernej w stacji elektroenergetycznej. W ramach zapewnienia zdolności współpracy z nadrzędnym układem regulacji napięcia i mocy biernej zapewnia się:"
+    },
+    {
+      "content_hash": "e4d312e3fe14ad04d1864484ff057b509acee019cd5d1ca6c1937593ee3392d3",
+      "key": "125",
+      "label": "§ 125.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "łączności ruchowej z systemem dyspozytorskim i wewnątrz stacji;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "nadawania i odbioru danych niezbędnych do planowania i zarządzania pracą krajowego systemu elektroenergetycznego oraz do prowadzenia ruchu sieciowego, w tym w szczególności sygnałów z i do układów telemechaniki w zakresie telesygnalizacji, telemetrii i telesterowania oraz teleregulacji;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "transmisji sygnałów układów telezabezpieczeń i automatyk systemowych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "przesyłania danych pomiarowych do celów rozliczeniowych, a także informacji techniczno-handlowych."
+            }
+          ],
+          "text": "Zespół urządzeń służących do wyprowadzenia mocy, w tym stacje elektroenergetyczne zlokalizowane na lądzie oraz kablowe linie eksportowe, a także stacje elektroenergetyczne zlokalizowane na morzu, wyposaża się w środki łączności umożliwiające realizację wszystkich potrzeb telekomunikacyjnych, w szczególności:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kanały telekomunikacyjne, niezbędne do realizacji potrzeb, o których mowa w ust. 1, posiadają pełną, fizycznie niezależną rezerwację łączy telekomunikacyjnych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Urządzenia, systemy teleinformatyczne oraz kanały telekomunikacyjne wykorzystywane do wymiany informacji w zakresie wskazanym w ust. 1 zapewniają wymagane bezpieczeństwo, obejmujące poufność, dostępność oraz integralność danych wraz z ich autentycznością.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "d6e2a92512d8794ca3703d4378c8b12cd2bf403814af93f52fa88a7feaad4659",
+      "key": "126",
+      "label": "§ 126.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Urządzenia i systemy telekomunikacyjne w stacjach elektroenergetycznych zlokalizowanych na morzu oraz stacjach elektroenergetycznych zlokalizowanych na lądzie, w szczególności systemy teletransmisji światłowodowej, systemy łączności głosowej, systemy i urządzenia sieci lokalnych (LAN) lub sieci rozległych (WAN) lub urządzenia realizujące funkcję telezabezpieczeń, zapewniają kompatybilność z odpowiadającymi im urządzeniami i systemami stosowanymi przez operatora systemu przesyłowego oraz z odpowiadającymi im właściwymi systemami zarządzania i nadzoru wykorzystywanymi przez operatora systemu przesyłowego."
+    },
+    {
+      "content_hash": "743d7680b71d538b44876fb92547d02d18335c9efb36f2307801a18c58eeab79",
+      "key": "127",
+      "label": "§ 127.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "W stacjach elektroenergetycznych instaluje się urządzenia do transmisji sygnałów elektroenergetycznej automatyki zabezpieczeniowej wykonane zgodnie ze standardami stosowanymi w sieci przesyłowej na obszarze ENTSO-E."
+    },
+    {
+      "content_hash": "3998b1cf59ee99a2f8a94fc079af6b2aac73a39e828907550771eed84cd6502e",
+      "key": "128",
+      "label": "§ 128.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 1 Wymagania ogólne"
+      ],
+      "text": "Urządzenia i systemy telekomunikacyjne stosowane w stacji elektroenergetycznej zlokalizowanej na lądzie lub stacji elektroenergetycznej zlokalizowanej na morzu mają wsparcie techniczne producentów przez okres nie krótszy niż 10 lat od dnia ich uruchomienia na tej stacji."
+    },
+    {
+      "content_hash": "86df5f846cedaa48c781a80b261ca9aba4c92335b9214f6c3e866d9825bdb487",
+      "key": "129",
+      "label": "§ 129.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Stacja elektroenergetyczna zlokalizowana na morzu jest połączona ze stacją elektroenergetyczną zlokalizowaną na lądzie przynajmniej dwoma niezależnymi kablami światłowodowymi, z których dwa spełniają warunek redundancji połączeń światłowodowych, a każdy z nich jest zintegrowany z osobnym kablem eksportowym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kable światłowodowe są prowadzone z zachowaniem niezależnej trasy na całej ich długości.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku zastosowania tylko jednego kabla eksportowego i braku możliwości powiązania światłowodowego stacji elektroenergetycznej zlokalizowanej na morzu z innymi stacjami elektroenergetycznymi zlokalizowanymi na morzu wyposażonymi w kable eksportowe dopuszcza się odstąpienie od wymagania, o którym mowa w ust. 2, i zastosowanie dwóch kabli światłowodowych zintegrowanych z jednym kablem eksportowym pod warunkiem zastosowania dodatkowego kanału łączności mogącego stanowić częściową redundancję dla połączeń światłowodowych, w szczególności na potrzeby komunikacji głosowej i transmisji sygnałów automatyki elektroenergetycznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 2 Wymagania w zakresie powiązań komunikacyjnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "cbc5f89d8b7796acb65e2f739651842093b8d905a08d89aa2a9065b2419fb3c4",
+      "key": "130",
+      "label": "§ 130.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do połączenia, o którym mowa w § 129, oprócz kabli światłowodowych zintegrowanych z kablem eksportowym można stosować niezależne kable optotelekomunikacyjne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Kable, które są stosowane do połączenia, o którym mowa w § 129, zawierają włókna światłowodowe jednomodowe zgodne z zaleceniami Międzynarodowego Związku Telekomunikacyjnego (ITU) G.652.D, G.655.D lub G.654, przy czym wybór rodzaju włókien dostosowuje się do wymagań systemów teletransmisji światłowodowej pracujących na tych włóknach.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 2 Wymagania w zakresie powiązań komunikacyjnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "287fc2663d904bc1a92ef2f8906b930fc67ce58384e0cb9e1964000d82861d20",
+      "key": "131",
+      "label": "§ 131.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 2 Wymagania w zakresie powiązań komunikacyjnych"
+      ],
+      "text": "Kabel eksportowy wyposaża się w co najmniej jeden zintegrowany kabel światłowodowy."
+    },
+    {
+      "content_hash": "b50ef42e40dd999a067ccd9a322050cb58157c91b1f281ca842d4bb47468b3f1",
+      "key": "132",
+      "label": "§ 132.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 2 Wymagania w zakresie powiązań komunikacyjnych"
+      ],
+      "text": "Do tworzenia połączeń światłowodowych stacji elektroenergetycznych zlokalizowanych na morzu ze stacjami elektroenergetycznymi zlokalizowanymi na lądzie z wykorzystaniem połączeń światłowodowych sąsiedniej stacji elektroenergetycznej zlokalizowanej na morzu dopuszcza się wykorzystanie kabli światłowodowych podmorskich, łączących te sąsiednie stacje elektroenergetyczne zlokalizowane na morzu. Warunek redundancji, o którym mowa w § 129 ust. 1 i 2, jest w takim przypadku spełniony, jeżeli trasa takiego połączenia na całej swojej długości nie ma punktów wspólnych z trasą bezpośrednią."
+    },
+    {
+      "content_hash": "c34170ffbe1ffca854e99b77de2ce41ba8b42e5e40d8007932ec6f6aea0cf842",
+      "key": "133",
+      "label": "§ 133.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "rezerwowej komunikacji ze stacją elektroenergetyczną zlokalizowaną na morzu w przypadku braku lub awarii łączy światłowodowych, przy czym w takim przypadku dopuszcza się spełnienie potrzeb komunikacyjnych w zakresie ograniczonym do komunikacji głosowej oraz wymiany danych, do których nieprzerwany dostęp jest niezbędny operatorowi systemu przesyłowego do prowadzenia ruchu sieciowego oraz zapewnienia bezpieczeństwa personelu i sprzętu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "powiązań między stacjami elektroenergetycznymi zlokalizowanymi na morzu w oparciu o łącza radiowe."
+            }
+          ],
+          "text": "Do komunikacji między stacją elektroenergetyczną zlokalizowaną na morzu a stacją elektroenergetyczną zlokalizowaną na lądzie można, oprócz redundantnych połączeń światłowodowych, wykorzystywać dodatkowo radiowe i satelitarne systemy łączności. Systemy takie mogą być wykorzystane w szczególności do zapewnienia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Komunikacja radiowa lub satelitarna nie stanowi pełnej redundancji dla połączeń światłowodowych.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 2 Wymagania w zakresie powiązań komunikacyjnych"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "fc75f0b44e7f918cd5618585834a96339021c9559e565b0e6f25f06528424cbc",
+      "key": "134",
+      "label": "§ 134.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 3 Wymagania w zakresie systemów łączności głosowej"
+      ],
+      "text": "Stację elektroenergetyczną zlokalizowaną na lądzie oraz stację elektroenergetyczną zlokalizowaną na morzu wyposaża się w podstawowy i rezerwowy system łączności głosowej umożliwiający komunikację z centrami dyspozytorskimi i między stacjami elektroenergetycznymi."
+    },
+    {
+      "content_hash": "6dd1d44b31210ef9ba19e2b679309703325e552a6b7a301128375948c88f207c",
+      "key": "135",
+      "label": "§ 135.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Do budowy podstawowego systemu łączności głosowej wykorzystuje się przeznaczony wyłącznie do tego system telefoniczny zainstalowany w stacji elektroenergetycznej.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wraz z podstawowym systemem łączności instaluje się zintegrowany z systemem podstawowym system łączności bezprzewodowej wykorzystujący technologie radiowe, obejmujący zasięgiem obszar stacji elektroenergetycznej.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 3 Wymagania w zakresie systemów łączności głosowej"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "fda5492e9a5f629910c288bea15a8b75abe923fec10e67f645b256f2a0fef0aa",
+      "key": "136",
+      "label": "§ 136.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 7 Wymagania dla urządzeń i systemów telekomunikacyjnych",
+        "Oddział 3 Wymagania w zakresie systemów łączności głosowej"
+      ],
+      "text": "Do budowy rezerwowego systemu łączności można wykorzystywać satelitarne systemy łączności głosowej, w tym terminale stacjonarne i noszone, lub systemy łączności radiowej przeznaczone dla służb elektroenergetyki."
+    },
+    {
+      "content_hash": "3a09fc297c9fff33542fd5fedd7a97f90e55334da19f2e9a022c0d9afb5b651d",
+      "key": "137",
+      "label": "§ 137.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Wymagania w zakresie ochrony urządzeń obwodów wtórnych, urządzeń współpracujących z nimi oraz urządzeń telekomunikacyjnych przed czynnikami środowiskowymi"
+      ],
+      "text": "Urządzenia obwodów wtórnych, urządzenia z nimi współpracujące oraz urządzenia telekomunikacyjne dobiera się do warunków środowiskowych panujących w miejscu ich zainstalowania lub przechowywania."
+    },
+    {
+      "content_hash": "e78102bdd2e6b011e421902df0f43ea634b71e80b1144eb043c4d8185dc515fc",
+      "key": "138",
+      "label": "§ 138.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 8 Wymagania w zakresie ochrony urządzeń obwodów wtórnych, urządzeń współpracujących z nimi oraz urządzeń telekomunikacyjnych przed czynnikami środowiskowymi"
+      ],
+      "text": "Urządzeń obwodów wtórnych, urządzeń z nimi współpracujących ani urządzeń telekomunikacyjnych nie instaluje się ani nie przechowuje w stacji elektroenergetycznej zlokalizowanej na morzu na zewnątrz obiektu bez ochrony przed wpływem czynników atmosferycznych."
+    },
+    {
+      "content_hash": "657899f434eafb1d68b16ef6ab141c18ad48aafe457fa49c2b03af4e44c27faf",
+      "key": "139",
+      "label": "§ 139.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Stacji elektroenergetycznej zlokalizowanej na morzu oraz stacji elektroenergetycznej zlokalizowanej na lądzie zapewnia się niezbędny poziom kondycjonowania powietrza w pomieszczeniach, w których są instalowane lub przechowywane urządzenia obwodów wtórnych i urządzenia z nimi współpracujące lub urządzenia telekomunikacyjne.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obejmuje w szczególności oczyszczanie i filtrowanie powietrza, klimatyzację, ogrzewanie i wentylację;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zapewnia powstanie w pomieszczeniach warunków środowiskowych zgodnych z wymaganiami dla urządzeń przeznaczonych do pracy lub przechowywania w tych pomieszczeniach;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "jest wykonywane za pomocą podstawowych i dodatkowych układów kondycjonowania powietrza, przy czym układy dodatkowe zapewniają redundancję umożliwiającą zachowanie warunków środowiskowych, o których mowa w pkt 2, również w przypadku awarii podstawowych układów kondycjonowania powietrza."
+            }
+          ],
+          "text": "Kondycjonowanie powietrza w pomieszczeniach, o których mowa w ust. 1:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 8 Wymagania w zakresie ochrony urządzeń obwodów wtórnych, urządzeń współpracujących z nimi oraz urządzeń telekomunikacyjnych przed czynnikami środowiskowymi"
+      ],
+      "text": ""
+    },
+    {
+      "content_hash": "1619364098934c068448ac55bda9887f909db06fe511dfbddef8aada4ea648ef",
+      "key": "140",
+      "label": "§ 140.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "stanu technicznego: – urządzeń elektrycznych należących do zespołu urządzeń służących do wyprowadzenia mocy znajdujących się na stacji elektroenergetycznej zlokalizowanej na morzu, – wszystkich kablowych linii eksportowych łączących stację elektroenergetyczną zlokalizowaną na morzu i stację elektroenergetyczną zlokalizowaną na lądzie, – elementów konstrukcji stalowych oraz konstrukcji wsporczych i spełnienia wymagań projektowych związanych z możliwym obciążeniem struktury stacji elektroenergetycznej zlokalizowanej na morzu i z jej wytrzymałością mechaniczną, – elementów infrastruktury i urządzeń niesłużących do wyprowadzenia mocy znajdujących się na stacji elektroenergetycznej zlokalizowanej na morzu, w tym technicznych środków zabezpieczenia przeciwpożarowego, – urządzeń obwodów wtórnych i urządzeń telekomunikacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "koniecznych działań konserwacyjnych i naprawczych w zakresie elementów i urządzeń, o których mowa w lit. a tiret drugie–piąte,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "elementów i urządzeń, o których mowa w lit. a tiret drugie–piąte, wymagających całkowitej wymiany,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "dodatkowych nakładów finansowych, które należy ponieść w celu wydłużenia operacyjnego czasu życia zespołu urządzeń służących do wyprowadzenia mocy;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "informacje dotyczące:"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "określenie czasu i wielkości ograniczeń w wyprowadzeniu mocy dla zespołu urządzeń służących do wyprowadzenia mocy niezbędnych do realizacji koniecznych działań naprawczych lub wymiany elementów lub urządzeń tego zespołu urządzeń;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "opis ograniczeń w dostępności zespołu urządzeń służących do wyprowadzenia mocy wynikających ze starzenia się elementów tworzących dany zespół urządzeń;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "ocenę stanu bezpieczeństwa pożarowego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 9 Minimalny zakres ocen, analiz i raportów, o których mowa w art. 82 ust. 5 ustawy"
+      ],
+      "text": "Minimalny zakres ocen, o których mowa w art. 82 ust. 5 ustawy, obejmuje w szczególności:"
+    },
+    {
+      "content_hash": "2547c3632a84feef5fe626fa0f01a992fac66f06ac88642b2df2aad1976c7829",
+      "key": "141",
+      "label": "§ 141.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 9 Minimalny zakres ocen, analiz i raportów, o których mowa w art. 82 ust. 5 ustawy"
+      ],
+      "text": "W raporcie przekazywanym operatorowi systemu przesyłowego zamieszcza się wyniki oceny stanu technicznego, o której mowa w § 17, wraz z informacją w zakresie planowanego przedłużenia operacyjnego czasu życia zespołu urządzeń służących do wyprowadzenia mocy, niezwłocznie po dokonaniu tej oceny, jednak nie później niż na 4 lata przed upływem minimalnego operacyjnego czasu życia tego zespołu urządzeń wskazanego w projekcie wykonawczym."
+    },
+    {
+      "content_hash": "91aa1c4001fb220bcfccfc944e3216ac99bc8ad116a0c3f4fe8305dba81ca074",
+      "key": "142",
+      "label": "§ 142.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "transformatorów mocy w najgorszych warunkach łączeniowych,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "kabli eksportowych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "kabli międzyturbinowych;"
+                }
+              ],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "analizę fluktuacji napięcia w punkcie przyłączenia określającą wielkość możliwych wahań napięcia w celu doboru stosowanych środków służących zapobieganiu tym zjawiskom, z uwzględnieniem załączania:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "zakres regulacji mocy biernej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "możliwe obciążenia kabla eksportowego i transformatorów mocy służące do doboru, dla wyznaczonych wielkości, odpowiednich parametrów prądowych,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "straty mocy przy wyprowadzeniu mocy z morskich farm wiatrowych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "spadki napięć,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "parametry oraz lokalizację instalacji urządzeń kompensacyjnych,"
+                },
+                {
+                  "children": [],
+                  "key": "f",
+                  "kind": "litera",
+                  "label": "f)",
+                  "text": "odpowiedni zakres regulacji przełącznika zaczepów transformatorów instalowanych w stacjach elektroenergetycznych – które przeprowadza się dla wszystkich odcinków kabla eksportowego, z uwzględnieniem odcinków podejścia kabla eksportowego na ląd oraz odcinka wprowadzenia kabla do stacji elektroenergetycznej zlokalizowanej na lądzie;"
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "analizę rozpływu mocy, która pozwoli wyznaczyć:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wartości maksymalne prądu zwarciowego w celu odpowiedniego doboru wytrzymałości urządzeń,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "wartości prądów zwarciowych dla różnych poziomów generacji wiatrowej, z uwzględnieniem doboru funkcjonalności, nastaw oraz poprawności działania automatyki zabezpieczeniowej, działającej przy różnych poziomach energii wytwarzanej przez turbiny,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "nastawy zabezpieczeń w celu prawidłowego wykrycia zwarć symetrycznych i niesymetrycznych w każdym miejscu układu, niezależnie od liczby pracujących morskich turbin wiatrowych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "zdolność pozostawania morskiej farmy wiatrowej w pracy podczas zwarcia w punkcie przyłączenia oraz możliwości utrzymania napięcia w punkcie przyłączenia przed zwarciem, w trakcie zwarcia i po zwarciu,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "udział generatorów morskich turbin wiatrowych w prądzie zwarcia odniesionym do ich mocy zainstalowanej lub do skutecznej wartości składowej okresowej prądu zwarciowego w pierwszej chwili zwarcia;"
+                }
+              ],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "analizę zwarciową pozwalającą wyznaczyć:"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "analizę koordynacji izolacji w celu wyznaczenia poziomów napięć wytrzymywanych izolacji dla instalowanych urządzeń oraz określenia środków zabezpieczania urządzeń przed wpływem przepięć szybkozmiennych;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "analizę parametrów znamionowych urządzeń pozwalającą określić wpływ spadków napięć na podstawowe parametry elektryczne urządzeń dla połączeń kablowych między rozdzielniami w stacjach elektroenergetycznych zlokalizowanych na morzu a punktami przyłączeń w stacjach elektroenergetycznych zlokalizowanych na lądzie;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "identyfikację możliwych zjawisk rezonansowych między kablami, transformatorami, dławikami i innymi urządzeniami kompensacyjnymi, w różnych konfiguracjach układu,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "określenie i przedstawienie środków zapobiegania zjawiskom rezonansowym;"
+                }
+              ],
+              "key": "6",
+              "kind": "punkt",
+              "label": "6)",
+              "text": "analizę harmonicznych i zjawisk rezonansowych pozwalającą wyznaczyć spodziewane harmoniczne napięcia, uwzględniającą:"
+            },
+            {
+              "children": [],
+              "key": "7",
+              "kind": "punkt",
+              "label": "7)",
+              "text": "analizę przepięciową, na modelach urządzeń, dla różnych zjawisk i operacji w układzie, takich jak w szczególności załączanie urządzeń pod napięcie, wyłączenie urządzeń spod napięcia, łączenie obciążeń, zwarcia oraz dla różnych konfiguracji zespołu urządzeń służących do wyprowadzenia mocy z morskich farm wiatrowych;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wpływ stanów przejściowych na warunki pracy zespołu urządzeń służących do wyprowadzenia mocy z morskich farm wiatrowych, w tym wpływ wahań napięcia na realizację procesu kompensacji mocy biernej,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "interakcje występujące między przyłączanym obiektem a systemem elektroenergetycznym i innymi obiektami pracującymi w otoczeniu miejsca przyłączenia tego obiektu,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "występowanie wyższych harmonicznych od układów falownikowych,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "zachowanie układu w przypadku różnych stanów zakłóceniowych występujących w sieci operatora systemu przesyłowego lub w sieci wewnętrznej."
+                }
+              ],
+              "key": "8",
+              "kind": "punkt",
+              "label": "8)",
+              "text": "analizy uwzględniające:"
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 9 Minimalny zakres ocen, analiz i raportów, o których mowa w art. 82 ust. 5 ustawy"
+      ],
+      "text": "Minimalny zakres analiz, o których mowa w art. 82 ust. 5 ustawy, obejmuje:"
+    },
+    {
+      "content_hash": "1dd1a8232287f9c28839f4a9614c93b8a82edee6db3914c4a557da9268663d0a",
+      "key": "143",
+      "label": "§ 143.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "przeprowadza się zgodnie z najnowszą wiedzą w obszarze, którego dotyczą;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "sporządza się przed zakończeniem każdego projektu wykonawczego elementów stacji elektroenergetycznych zlokalizowanych na morzu oraz zespołu urządzeń służących do wyprowadzenia mocy, dla którego analiza jest wymagana;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "przekazuje się operatorowi systemu przesyłowego nie później niż 30 dni od dnia zakończenia analizy lub ostatniej analizy z grupy analiz, jeżeli są przeprowadzane równocześnie."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 9 Minimalny zakres ocen, analiz i raportów, o których mowa w art. 82 ust. 5 ustawy"
+      ],
+      "text": "Analizy, o których mowa w § 142:"
+    },
+    {
+      "content_hash": "ecc210dfcd2d88ebf7855e75f07821f59632bf4b19098a3cb086317b85079d86",
+      "key": "144",
+      "label": "§ 144.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 9 Minimalny zakres ocen, analiz i raportów, o których mowa w art. 82 ust. 5 ustawy"
+      ],
+      "text": "Minimalny zakres raportów, o których mowa w art. 82 ust. 5 ustawy, oraz terminy ich sporządzania i przekazywania operatorowi systemu przesyłowego jest określony w § 23 i § 149."
+    },
+    {
+      "content_hash": "29ebe6c54448962873205211bd05f95e3f731935618e33904ec359f02498e944",
+      "key": "145",
+      "label": "§ 145.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "skutki potencjalnych awarii;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "bezpieczeństwo ludzi i sprzętu;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "czas naprawy lub wymiany uszkodzonych elementów;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "wykrywalność awarii;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "plan eksploatacji tego zespołu urządzeń uwzględniający metodologię utrzymania zorientowanego na niezawodność."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 10 Wymagania w zakresie zabiegów eksploatacyjnych i przeglądów"
+      ],
+      "text": "Na etapie projektowania zespołu urządzeń służących do wyprowadzenia mocy przeprowadza się ocenę możliwości niezawodnej eksploatacji tego zespołu urządzeń uwzględniającą:"
+    },
+    {
+      "content_hash": "fd7bc37d1c96a1212b6a481f0201236ec295d971722eba2889667344345d7b9e",
+      "key": "146",
+      "label": "§ 146.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 10 Wymagania w zakresie zabiegów eksploatacyjnych i przeglądów"
+      ],
+      "text": "Zespół urządzeń służących do wyprowadzenia mocy posiada plan wymaganych przeglądów opracowany zgodnie z metodologią analiz przyczyn, skutków i krytyczności awarii, uwzględniający wytyczne producenta poszczególnych elementów tego zespołu."
+    },
+    {
+      "content_hash": "4f0cd8ed6e8b21a4ed97669586a42480364852a685d88b9ba31157fae5a76b2b",
+      "key": "147",
+      "label": "§ 147.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 10 Wymagania w zakresie zabiegów eksploatacyjnych i przeglądów"
+      ],
+      "text": "Elementy stacji elektroenergetycznej zlokalizowanej na morzu dostosowuje się do przeprowadzania na tej stacji niezbędnych przeglądów przewidzianych w planie, o którym mowa w § 146, oraz diagnostyki zespołu urządzeń służących do wyprowadzenia mocy."
+    },
+    {
+      "content_hash": "17795c516972b081911f196078a818bfe18640eaebdcf2cc249c13c24621d744",
+      "key": "148",
+      "label": "§ 148.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "urządzenia wchodzące w skład zespołu urządzeń służących do wyprowadzenia mocy lub stacji elektroenergetycznej zlokalizowanej na morzu są zaprojektowane w sposób wymagający jak najmniejszej liczby zabiegów eksploatacyjnych, minimalizujący czas wykonania tych zabiegów oraz umożliwiający przegląd i serwis urządzeń na miejscu;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "stacja elektroenergetyczna zlokalizowana na morzu jest wyposażona we wszystkie urządzenia i narzędzia konieczne do przeprowadzania prac serwisowych, w szczególności w dźwigi i niezbędne części zamienne, a także dysponuje miejscem do rozładunku."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 10 Wymagania w zakresie zabiegów eksploatacyjnych i przeglądów"
+      ],
+      "text": "Na etapie projektowania i budowy zespołu urządzeń służących do wyprowadzenia mocy i stacji elektroenergetycznej zlokalizowanej na morzu zapewnia się środki techniczno-organizacyjne umożliwiające i ułatwiające przeprowadzanie zabiegów eksploatacyjnych elementów tych instalacji, w szczególności:"
+    },
+    {
+      "content_hash": "4a1bf0d8fb61301517482f89fa2f7b5210f47c3f4e9e56e7a7b042367f553192",
+      "key": "149",
+      "label": "§ 149.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "plan, o którym mowa w § 146, obejmujący swoim zakresem cały projektowany operacyjny czas życia – sporządza się i przedkłada operatorowi systemu przesyłowego przed uzyskaniem pozwolenia na podanie napięcia (EON) w rozumieniu art. 2 pkt 63 rozporządzenia Komisji (UE) 2016/631 z dnia 14 kwietnia 2016 r. ustanawiającego kodeks sieci dotyczący wymogów w zakresie przyłączenia jednostek wytwórczych do sieci;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "plan, o którym mowa w § 146, oraz wyniki oceny, o której mowa w § 145 – sporządza się i przedkłada operatorowi systemu przesyłowego nie później niż 30 dni przed końcem każdego roku poprzedzającego rok planowanych zabiegów eksploatacyjnych."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [
+        "Rozdział 10 Wymagania w zakresie zabiegów eksploatacyjnych i przeglądów"
+      ],
+      "text": "Raport zawierający:"
+    },
+    {
+      "content_hash": "8fd09172f9a015f54752042834b974291ba1a74dcdd26a4952cf846a1365b4cb",
+      "key": "150",
+      "label": "§ 150.",
+      "paragraphs": [],
+      "section_path": [
+        "Rozdział 10 Wymagania w zakresie zabiegów eksploatacyjnych i przeglądów"
+      ],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Klimatu i Środowiska: wz. M. Golińska"
+    }
+  ],
+  "content_hash": "e8caf60bd345017495aabf9b4d03607be54eab009605ac839051e011b710bb34",
   "eli": "DU/2022/1257",
   "metadata": {
     "act_type": "Rozporządzenie",

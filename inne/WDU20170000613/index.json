@@ -1,7 +1,278 @@
 {
   "address": "WDU20170000613",
-  "articles": [],
-  "content_hash": "e4d66bece2ecf85874dd811699b47281811c2f4409fede96dfcc6781b3652b11",
+  "articles": [
+    {
+      "content_hash": "ce275759541a3e43deee6ddbee8681ec3dde3bc340c025d89cb62e22b8ee8501",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa wzór formularza mandatu karnego i sposób nakładania grzywien w drodze mandatu karnego."
+    },
+    {
+      "content_hash": "efd6bb0c73b213a783658de3b528c60ef54d2698079868f7904c97701266785a",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Z zastrzeżeniem § 2a formularz, przy wykorzystaniu którego nakłada się grzywnę w drodze mandatu karnego, składa się z 5 odcinków: „A”, „B”, „C”, „D” i „E”, oznaczonych serią i numerem, ułożonych w książkę w postaci bloczka, umieszczoną w zespolonym pakiecie, z zachowaniem ciągłości numeracji. Odcinki „A”, „B”, „C” i „D” są wykonane na papierze samokopiującym.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzór odcinków formularza mandatu karnego, zwanego dalej „formularzem”, określa załącznik do rozporządzenia.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Parametry techniczne odcinka A i B formularza, o którym mowa w ust. 2, określa Polska Norma PN-F-01101 „Bankowość i pokrewne usługi finansowe ‒ Wzory formularzy bankowych ‒ Wzór formularza polecenia przelewu/wpłaty gotówkowej (W/P)”.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "bbe4a38d82a595c05c17497ee0d9f10d5f2b551be4b12b019ea80a9ace971e9c",
+      "key": "2a",
+      "label": "§ 2a.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Nakładając grzywnę w drodze mandatu karnego, dopuszcza się użycie przez funkcjonariusza formularza mandatu wygenerowanego przy wykorzystaniu systemu teleinformatycznego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Wzór formularza mandatu, o którym mowa w ust. 1, odpowiada wzorowi określonemu w załączniku, z tym że nie jest on ułożony w książkę w postaci bloczka i nie posiada odcinków samokopiujących, a seria i numer mandatu są nadawane przez system automatycznie z puli numerów przydzielonych.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Na mandacie wygenerowanym przy wykorzystaniu systemu teleinformatycznego pieczęć organu nakładającego i własnoręczny podpis funkcjonariusza, który nałożył mandat, mogą być odtworzone mechanicznie, jeżeli odcinki „C”, „D” i „E” formularza zawierają unikatowy identyfikator funkcjonariusza nakładającego mandat, a zabezpieczenia systemu odtwarzającego ten identyfikator wykluczają posłużenie się nim przez osobę nieuprawnioną, system zaś spełnia wymogi określone w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2017 r. poz. 570).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "6b0461ecade0d7abedc9903ca77dbe3f0d77f8d1103e1886636cff11cdeb100a",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Jeżeli przepisy szczególne nie stanowią inaczej, funkcjonariusz nakładający grzywnę, zwany dalej „funkcjonariuszem”, na żądanie sprawcy wykroczenia jest obowiązany okazać dokument uprawniający go do nałożenia grzywny w drodze mandatu karnego."
+    },
+    {
+      "content_hash": "a8e6c0614ca1b1cd238b86b08ee17f6dcf742b01c71d631f1097bae327f9f32e",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "na odcinku „A” formularza wpisuje wysokość nałożonej grzywny;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "wpisuje wysokość nałożonej grzywny,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "oznacza rodzaj mandatu oraz wypełnia rubryki dotyczące ukaranego zgodnie z opisem; w razie niemożności stwierdzenia numeru PESEL wpisuje się datę urodzenia ukaranego,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "wpisuje rodzaj i charakter wykroczenia oraz kwalifikację prawną,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "w przypadku naruszenia przepisów o ruchu drogowym, wpisuje liczbę punktów przewidzianych za to naruszenie na podstawie odrębnych przepisów,"
+                },
+                {
+                  "children": [],
+                  "key": "e",
+                  "kind": "litera",
+                  "label": "e)",
+                  "text": "wpisuje swój numer służbowy, datę nałożenia mandatu oraz składa swój podpis."
+                }
+              ],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "na odcinku „C” formularza:"
+            }
+          ],
+          "text": "Funkcjonariusz, nakładając na sprawcę wykroczenia mandat karny kredytowany, po oddzieleniu części A i B od części C‒E:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sprawca wykroczenia potwierdza przyjęcie mandatu karnego kredytowanego, składając czytelny podpis na odcinku „C” formularza.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Sprawca wykroczenia ukarany mandatem karnym kredytowanym otrzymuje odcinki „A”, „B” i „C” formularza.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "de7f2b617ae22562c894b214b8002252af6c4e7d45da448abeb75968be5da137",
+      "key": "4a",
+      "label": "§ 4a.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Jeżeli sprawca wykroczenia został pouczony, zgodnie z § 6, i pisemnie wyraził zgodę na przyjęcie mandatu karnego kredytowanego w określonej wysokości, odcinki „A”, „B” i „C” formularza mogą zostać mu doręczone przesyłką poleconą za zwrotnym poświadczeniem odbioru. W takim przypadku potwierdzeniem przyjęcia mandatu jest załączona do odcinka „D” pisemna zgoda sprawcy wykroczenia na jego przyjęcie wraz ze zwrotnym poświadczeniem doręczenia przesyłki zawierającej mandat. Za datę przyjęcia mandatu przyjmuje się dzień jego doręczenia."
+    },
+    {
+      "content_hash": "e1dcddd7e141e3792ba4540e4003ab9382504c2ec202fd49813e6ad0820a502e",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Funkcjonariusz, nakładając na sprawcę wykroczenia mandat karny uiszczany w gotówce, wpisuje wysokość grzywny na odcinku „C” formularza, a następnie wypełnia ten odcinek zgodnie z § 4 ust. 1 pkt 2.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sprawca wykroczenia potwierdza przyjęcie mandatu karnego uiszczanego w gotówce, składając czytelny podpis na odcinku „C” formularza.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Sprawca wykroczenia ukarany mandatem karnym uiszczanym w gotówce otrzymuje odcinek „C” formularza.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "878116d08121607fb0aabd5ea163f6e7ba283f47df55276de06f2d6693c6d400",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Przed potwierdzeniem przez sprawcę wykroczenia przyjęcia mandatu karnego, o którym mowa w § 4 ust. 2 lub § 5 ust. 2, funkcjonariusz poucza sprawcę wykroczenia o prawie odmowy przyjęcia mandatu karnego i o skutkach prawnych takiej odmowy."
+    },
+    {
+      "content_hash": "d5726ae46d6810aad65008c02e764617adbcbb43e16aad884893f47f25417f01",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Funkcjonariusz, nakładając na sprawcę wykroczenia mandat karny zaoczny, wypełnia go zgodnie z § 4 ust. 1.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Sprawcy wykroczenia ukaranemu mandatem karnym zaocznym pozostawia się odcinki „A”, „B” i „C” formularza.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Mandat karny zaoczny można pozostawić osobie pełnoletniej, która zobowiąże się do przekazania go sprawcy wykroczenia. Osoba ta potwierdza otrzymanie odcinków „A”, „B” i „C”, wpisując swoje imię, nazwisko i adres miejsca zamieszkania na odwrocie odcinka „D” oraz potwierdzając prawdziwość tych danych własnoręcznym podpisem.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "W razie niemożności doręczenia osobiście sprawcy wykroczenia odcinków formularza mandatu karnego, o których mowa w ust. 2, na drzwiach mieszkania sprawcy wykroczenia lub w miejscu widocznym na nieruchomości lub ruchomości, w tym na pojeździe należącym do sprawcy bądź przez niego użytkowanym, umieszcza się zawiadomienie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Zawiadomienie, o którym mowa w ust. 4, powinno wskazywać, gdzie i kiedy odcinki mandatu karnego pozostawiono, oraz że należy je odebrać w ciągu 7 dni, wraz z pouczeniem, że odcinki mandatu karnego nieodebrane w terminie uważa się za doręczone.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "6",
+          "label": "6.",
+          "points": [],
+          "text": "(uchylony).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "8c276a657db41112fb242f39fb087fe4d3a3ec9ab7600de89fd980cb5ddabddc",
+      "key": "7a",
+      "label": "§ 7a.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "(pominięty)."
+    },
+    {
+      "content_hash": "ff742a8c9de44eaa8330b04d421bd0ef400f3d3c8e0e82675ea8168403db46a5",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . Załącznik do rozporządzenia Prezesa Rady Ministrów z dnia 22 lutego 2002 r. WZÓR WZÓR Odcinek A Odcinek A P L N MANDAT KARNY SERIA Aa NUMER 0000000 06 Ze zmianami wprowadzonymi przez § 1 pkt 3 rozporządzenia, o którym mowa w odnośniku 2, oraz § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 7. Odcinek B Odcinek B P L N MANDAT KARNY SERIA Aa NUMER 0000000 Odcinek C – strona 1 Odcinek C – strona 1 MANDAT KARNY 0000000 Odcinek C – strona 2 Odcinek C – strona 2 Odcinek D – strona 1 Odcinek D – strona 1 MANDAT KARNY 0000000 Odcinek D – strona 2 Odcinek D – strona 2 …...………………………………………………………………………………………… …...………………………………………………………………………………………… …………………………………………… Odcinek E Odcinek E MANDAT KARNY"
+    }
+  ],
+  "content_hash": "2c1571e55eaf741e14466de7ce741edf8bff4e93f878d3701ae76345142f132e",
   "eli": "DU/2017/613",
   "metadata": {
     "act_type": "Obwieszczenie",

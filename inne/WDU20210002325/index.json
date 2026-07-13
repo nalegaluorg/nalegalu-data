@@ -1,7 +1,215 @@
 {
   "address": "WDU20210002325",
-  "articles": [],
-  "content_hash": "22cfa1c1bd021167657474b27312e68f08a2f7232be04b31f57b8d0d167417d3",
+  "articles": [
+    {
+      "content_hash": "9b6757596996c0b9a615392289acd14514c661b70dcf2579ce2be86095b86a73",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "sposób i tryb przekazywania Bankowemu Funduszowi Gwarancyjnemu, zwanemu dalej „Funduszem”, przez podmioty informacji, o których mowa w art. 99a ust. 1 i 3 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, zwanych dalej „informacjami”;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "terminy przekazywania Funduszowi informacji przez spółdzielcze kasy oszczędnościowo-kredytowe, zwane dalej „kasami”."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Rozporządzenie określa:"
+    },
+    {
+      "content_hash": "290fd0c197681f4ab728e1a2eae42368528d6b438dc67ae5e4398264b49b9a06",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "banku spółdzielczym – rozumie się przez to bank spółdzielczy, o którym mowa w art. 2 pkt 1 ustawy z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających (Dz. U. z 2021 r. poz. 102, 680 i 2140);"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "podmiocie zobowiązanym – rozumie się przez to podmiot krajowy, o którym mowa w art. 2 pkt 40 ustawy, oraz podmiot, o którym mowa w art. 64 pkt 2 lit. b–d ustawy, dla których Fundusz określił minimalny poziom funduszy własnych i zobowiązań kwalifikowalnych, z wyjątkiem podmiotów, dla których plan przymusowej restrukturyzacji zakłada przeprowadzenie postępowania upadłościowego;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "ustawie – rozumie się przez to ustawę z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "1132c0328993f2de8011555d1cdd0347a540cbecd1b765d4737791a7d32d553e",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Podmioty zobowiązane przekazują informacje za pomocą systemu teleinformatycznego udostępnionego przez Fundusz.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "utworzonych zgodnie ze schematami XSD udostępnionymi albo wskazanymi przez Fundusz na stronie internetowej Funduszu, w stronie kodowej UTF-8 bez BOM; poszczególne elementy składające się na plik XML znajdują się w kolejnych liniach i są oddzielone znakiem końca linii;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "opatrzonych przez osoby upoważnione do składania oświadczeń woli w zakresie praw i obowiązków majątkowych podmiotu zobowiązanego przesyłającego informacje kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "szyfrowanych kluczem publicznym Funduszu za pomocą certyfikatu pobranego ze strony internetowej Funduszu."
+            }
+          ],
+          "text": "Informacje są przekazywane w postaci plików XML:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "W przypadku braku możliwości przekazania informacji za pomocą systemu teleinformatycznego, o którym mowa w ust. 1, informacje mogą być przekazywane Funduszowi na informatycznym nośniku danych jednokrotnego zapisu osobiście przez osobę upoważnioną przez podmiot zobowiązany albo za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2020 r. poz. 1041 i 2320).",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "85d1ec1b1d1d738b1931887eefd7f2af6eff0e973554f21e51771c900e7579bf",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Kasa przekazuje Funduszowi informacje, o których mowa w art. 99a ust. 1 pkt 2 i 3 oraz ust. 3 pkt 1 ustawy, zgodnie ze wzorem określonym w załączniku do rozporządzenia."
+    },
+    {
+      "content_hash": "469db108275688b791aff12e7720f1d0aa2a1860015c7faf052b321acdbc6f21",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Zrzeszony bank spółdzielczy przekazuje Funduszowi informacje za pośrednictwem banku zrzeszającego.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Bank spółdzielczy niebędący zrzeszonym bankiem spółdzielczym może przekazywać Funduszowi informacje za pośrednictwem banku zrzeszającego pod warunkiem przedstawienia Funduszowi umowy lub innego dokumentu, z których wynika zobowiązanie banku zrzeszającego do przekazywania tych informacji, wraz z pisemnym oświadczeniem banku zrzeszającego określającym dzień, od którego taki tryb przekazywania informacji będzie stosowany. Bank zrzeszający niezwłocznie zawiadamia Fundusz o każdym przypadku wygaśnięcia jego zobowiązania do wykonywania tych czynności.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "d3bbd44370d2e3203e6625efb8a29a1a70d35d93a4b5903bd739a1078d8e7d7f",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "ust. 3 pkt 1 ustawy, dotyczące wyłącznie kwot funduszy własnych i zobowiązań kwalifikowalnych wraz z ich elementami składowymi – w terminie do dnia 18 sierpnia każdego roku, według stanu na dzień 30 czerwca tego roku;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "ust. 1 pkt 2 i 3 oraz ust. 3 pkt 1 ustawy, sporządzone w podziale na grupy wierzycieli i uwzględniające terminy zapadalności zobowiązań niewyłączonych z umorzenia lub konwersji zobowiązań, dotyczące stopnia uprzywilejowania w postępowaniu upadłościowym oraz uregulowanych przez przepisy państwa trzeciego – w terminie do dnia 18 lutego każdego roku, według stanu na dzień 31 grudnia roku poprzedzającego."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Kasa przekazuje Funduszowi informacje, o których mowa w art. 99a:"
+    },
+    {
+      "content_hash": "6d194aabb26934a9049c8a8d7c316de018a0943ff1232f4fcb5417d75a8d2903",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "W przypadku konieczności dokonania aktualizacji lub korekty informacji przekazanych Funduszowi podmiot zobowiązany przekazuje Funduszowi informacje w wersji zaktualizowanej lub skorygowanej według stanu na koniec okresu, którego dotyczy ta aktualizacja lub korekta, nie później niż w terminie 7 dni roboczych od dnia dokonania takiej aktualizacji lub korekty."
+    },
+    {
+      "content_hash": "8cf2b052522d869c7583d816a5d063994ee48c4e7286f8b038a9ade66bfc8d89",
+      "key": "8",
+      "label": "§ 8.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Kasa przekazuje po raz pierwszy informacje, o których mowa w § 6 pkt 2, w terminie do dnia 18 lutego 2022 r., według stanu na dzień 31 grudnia 2021 r."
+    },
+    {
+      "content_hash": "95dbf322212012d01f0cb88174cf4528ac11f5e5463cbffb04abfedc965230af",
+      "key": "9",
+      "label": "§ 9.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Finansów: T. Kościński Załącznik do rozporządzenia Ministra Finansów z dnia 10 grudnia 2021 r. (poz. …) WZÓR –"
+    }
+  ],
+  "content_hash": "ed6c3736192010ada37a65e7b85120a5fdd3d479dd672a3e98669d862436288f",
   "eli": "DU/2021/2325",
   "metadata": {
     "act_type": "Rozporządzenie",
