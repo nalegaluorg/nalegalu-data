@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-07-17T16:05:09Z",
+  "source": "SAOS (saos.org.pl) via nalegalu tracking DB",
+  "judgments": 537454,
+  "rows": 539577,
+  "judgments_without_text": 28629,
+  "clamped_dates": 3,
+  "columns": [
+    "case_number",
+    "saos_id",
+    "court_type",
+    "date",
+    "type",
+    "has_text"
+  ],
+  "note": "Existence index of all SAOS judgments known to the pipeline, all court levels included (district courts too, unlike the per-article orzecznictwo CSVs). has_text=0 means SAOS holds no text for the judgment, so quotes cannot be verified against it. Administrative courts (NSA/WSA) are absent from SAOS entirely."
+}
