@@ -1,7 +1,7 @@
 # nalegalu-data
 machine-readable nalegalu JSON repo
 
-**1 stycznia 2027 r.** Dodano 54 akty, dla których ELI podaje tę datę jako dzień wejścia w życie. Dodano również [nowelizację dotyczącą VAT](prawo-podatkowe/WDU20260001745/index.json) z 6 listopada 2026 r. Baza zawiera 20 492 akty. [Pozycje do sprawdzenia w ELI](WERYFIKACJA-2027-01-01.csv)
+**1 stycznia 2027 r.** Dodano 54 akty, dla których ELI podaje tę datę jako dzień wejścia w życie. Dodano również [nowelizację dotyczącą VAT](prawo-podatkowe/WDU20260001745/index.json) z 6 listopada 2026 r. Dodano też 30 wcześniej odłożonych aktów po porównaniu ich treści z PDF-ami Sejmu. Baza zawiera 20 522 akty. [Pozycje do sprawdzenia w ELI](WERYFIKACJA-2027-01-01.csv)
 
 ## Aktualizacja częściowa z 31 grudnia 2026 r.
 
