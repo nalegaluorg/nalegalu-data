@@ -1,9 +1,11 @@
 # nalegalu-data
 machine-readable nalegalu JSON repo
 
+**1 stycznia 2027 r.** Dodano 54 akty, dla których ELI podaje tę datę jako dzień wejścia w życie. Baza zawiera 20 491 aktów. [Pozycje do sprawdzenia w ELI](WERYFIKACJA-2027-01-01.csv)
+
 ## Aktualizacja częściowa z 31 grudnia 2026 r.
 
-Partia odpowiada [nalegalu #39](https://github.com/nalegaluorg/nalegalu/pull/39). Obejmuje 159 nowych aktów i dwie zaktualizowane ustawy. Zbiór zawiera 20 437 plików `index.json`. Plik `METRICS.json` dotyczy poprzedniego pełnego przebiegu.
+Partia odpowiada [nalegalu #39](https://github.com/nalegaluorg/nalegalu/pull/39). Obejmuje 159 nowych aktów i dwie zaktualizowane ustawy. Po tej partii zbiór zawierał 20 437 plików `index.json`. Plik `METRICS.json` dotyczy poprzedniego pełnego przebiegu.
 
 [Wykaz do weryfikacji](WERYFIKACJA-2026-12-31.csv) wskazuje pozycje pominięte w tej partii i wcześniejsze wersje, w tym akty oznaczone w ELI jako uchylone lub wygasłe. Przed użyciem sprawdź status aktu w źródle.
 
