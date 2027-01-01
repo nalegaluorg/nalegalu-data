@@ -1,0 +1,322 @@
+{
+  "address": "WDU20260001470",
+  "articles": [
+    {
+      "content_hash": "88e3b690b60394ab12aa5057ebe4caf2eb430744d721ef4a595c72b0c6149c8e",
+      "key": "1",
+      "label": "§ 1.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie określa organizację i funkcjonowanie oraz wymagania techniczne dla centralnego punktu systemu powiadamiania ratunkowego."
+    },
+    {
+      "content_hash": "d1f676c348ffd649f67ceb43a57afb2954df8ee707e5b5cca89acffda56eaae2",
+      "key": "2",
+      "label": "§ 2.",
+      "paragraphs": [
+        {
+          "key": "",
+          "label": ".",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "Platformie Lokalizacyjno-Informacyjnej z Centralną Bazą Danych, zwanej dalej „PLI CBD” – należy przez to rozumieć system gromadzący i udostępniający informacje i dane dotyczące połączeń i lokalizacji zakończenia sieci lub urządzenia końcowego, z którego wykonano połączenie do numeru alarmowego;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "certyfikacie – należy przez to rozumieć elektroniczne poświadczenie będące elementem infrastruktury klucza publicznego, wykorzystywane w mechanizmach uwierzytelniania oraz zabezpieczania komunikacji, wydawane przez podmiot odpowiedzialny za tę infrastrukturę;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "Centralnym Punkcie Systemu Powiadamiania Ratunkowego, zwanym dalej „CP SPR” – należy przez to rozumieć zespół urządzeń i oprogramowania umożliwiający bezpieczną komunikację między zapewnianą przez ministra właściwego do spraw wewnętrznych siecią teleinformatyczną na potrzeby obsługi numerów alarmowych a innymi sieciami teleinformatycznymi, z którymi się łączy."
+            }
+          ],
+          "text": "",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": "Ilekroć w rozporządzeniu jest mowa o:"
+    },
+    {
+      "content_hash": "d0e27310025987f06f5b81437fc3f3eb41985205d4c50b86604d35679f894d18",
+      "key": "3",
+      "label": "§ 3.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "obsługę przekazania do PLI CBD zapytań o informacje o lokalizacji i dane z systemu teleinformatycznego centrów powiadamiania ratunkowego i systemów teleinformatycznych podmiotów ratowniczych i pomocniczych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "obsługę przekazania z PLI CBD odpowiedzi zawierających informacje o lokalizacji i dane do systemu teleinformatycznego centrów powiadamiania ratunkowego i systemów teleinformatycznych podmiotów ratowniczych i pomocniczych;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "obsługę przekazania do PLI CBD zapytań podmiotów ratowniczych i pomocniczych o informacje o lokalizacji i dane, a także przekazania tym podmiotom odpowiedzi z PLI CBD, za pomocą właściwych protokołów komunikacyjnych, w tym HTTPS z wykorzystaniem protokołu TLS, zapewniających poufność, integralność oraz uwierzytelnianie komunikacji przez cały czas trwania sesji komunikacyjnej między klientem a serwerem w przypadku awarii któregokolwiek z systemów, o których mowa w pkt 1, lub w przypadku gdy podmioty ratownicze i pomocnicze nie posiadają własnego systemu teleinformatycznego;"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "key": "a",
+                  "kind": "litera",
+                  "label": "a)",
+                  "text": "rejestrację faktu przekazania zapytania o informacje o lokalizacji i dane z centrów powiadamiania ratunkowego i podmiotów ratowniczych i pomocniczych do CP SPR, wraz ze wskazaniem czasu tej rejestracji,"
+                },
+                {
+                  "children": [],
+                  "key": "b",
+                  "kind": "litera",
+                  "label": "b)",
+                  "text": "rejestrację faktu przekazania zapytania o informacje o lokalizacji i dane z CP SPR do PLI CBD wraz ze wskazaniem czasu tej rejestracji,"
+                },
+                {
+                  "children": [],
+                  "key": "c",
+                  "kind": "litera",
+                  "label": "c)",
+                  "text": "rejestrację faktu przekazania odpowiedzi zawierających informacje o lokalizacji i dane z PLI CBD do CP SPR wraz ze wskazaniem czasu tej rejestracji,"
+                },
+                {
+                  "children": [],
+                  "key": "d",
+                  "kind": "litera",
+                  "label": "d)",
+                  "text": "rejestrację faktu przekazania odpowiedzi zawierających informacje o lokalizacji i dane z CP SPR do centrów powiadamiania ratunkowego i podmiotów ratowniczych i pomocniczych wraz ze wskazaniem czasu tej rejestracji;"
+                }
+              ],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "gromadzenie i przetwarzanie danych o połączeniach, w tym:"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "zabezpieczony dostęp do sieci Internet dla wydzielonej infrastruktury systemu teleinformatycznego centrów powiadamiania ratunkowego."
+            }
+          ],
+          "text": "CP SPR zapewnia:",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Dane o połączeniach, o których mowa w ust. 1 pkt 4, gromadzi się i przechowuje przez 12 miesięcy od ostatniego dnia miesiąca, w którym nastąpiło połączenie w celu zapewnienia kontroli obiegu informacji i danych, statystyki oraz diagnostyki.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [],
+          "text": "Minimalny zakres przechowywanych danych, o których mowa w ust. 2, obejmuje co najmniej wykaz transakcji oraz status przekazania.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "4",
+          "label": "4.",
+          "points": [],
+          "text": "Dane o połączeniach, o których mowa w ust. 1 pkt 4, nie zawierają informacji ani danych przesyłanych w ramach zapytań i odpowiedzi, o których mowa w ust. 1 pkt 1–3.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "5",
+          "label": "5.",
+          "points": [],
+          "text": "Zapytania i odpowiedzi, o których mowa w ust. 1 pkt 1 i 2, mają formę komunikatów zgodnych ze specyfikacją techniczną ETSI TS 102 164.",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "fb9d342165f4802aba0a72c2dead32631db5f8183cceed9115b2dcf934080592",
+      "key": "4",
+      "label": "§ 4.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Połączenia między CP SPR a centrami powiadamiania ratunkowego oraz podmiotami ratowniczymi i pomocniczymi są realizowane przez zapewnianą przez ministra właściwego do spraw wewnętrznych sieć teleinformatyczną na potrzeby obsługi numerów alarmowych, której operatorem jest Komendant Główny Policji, w trybie bezpiecznego połączenia z wykorzystaniem szyfrowanej komunikacji i wzajemnego uwierzytelniania stron przy użyciu certyfikatów."
+    },
+    {
+      "content_hash": "db742b7b3db41b575bc8342e8f622297120a20a5987669a6cf580a46665c2dd4",
+      "key": "5",
+      "label": "§ 5.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Operator, o którym mowa w § 4, odpowiada za obsługę, administrowanie oraz serwis techniczny sieci teleinformatycznej, o której mowa w § 4, oraz za obsługę, administrowanie oraz serwis techniczny CP SPR.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "po upływie okresu przechowywania danych, o którym mowa w § 3 ust. 2, niezwłocznie, trwale usuwa te dane ze wszystkich struktur bazodanowych oraz nośników kopii zapasowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "informuje użytkowników CP SPR o wszelkich awariach uniemożliwiających przekazywanie przez CP SPR informacji i danych oraz uniemożliwiających zapewnienie gromadzenia i przechowywania danych o połączeniach realizowanych przez CP SPR;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "informuje użytkowników CP SPR o incydentach bezpieczeństwa, zdarzeniach mogących wpływać na bezpieczeństwo lub ciągłość działania CP SPR, przypadkach kompromitacji certyfikatów lub kluczy oraz zdarzeniach wpływających na poufność, integralność lub dostępność przekazywanych danych;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "uzgadnia z użytkownikami CP SPR szczegółowe standardy techniczne przekazywania informacji i danych przez CP SPR, w tym ich format z wykorzystaniem wersjonowanego dokumentu interfejsu wymiany danych między systemami;"
+            },
+            {
+              "children": [],
+              "key": "5",
+              "kind": "punkt",
+              "label": "5)",
+              "text": "na wniosek użytkowników CP SPR udostępnia dane o połączeniach dotyczących własnego systemu, o których mowa w pkt 1."
+            }
+          ],
+          "text": "Operator, o którym mowa w § 4:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "040aeebf46d8ac3dbd0cca863f8f35a19c6641574a89c304cc5ce61615cd9afc",
+      "key": "6",
+      "label": "§ 6.",
+      "paragraphs": [
+        {
+          "key": "1",
+          "label": "1.",
+          "points": [],
+          "text": "Pomieszczenia CP SPR wyposażone są w sygnalizację włamania i napadu, kontrolę dostępu, sygnalizację pożarową, system gaszenia gazem, klimatyzację, ochronę przepięciową i rezerwowe zasilanie.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "2",
+          "label": "2.",
+          "points": [],
+          "text": "Pomieszczenia, o których mowa w ust. 1, spełniają warunki techniczne i lokalizacyjne zapewniające ciągłość działania CP SPR w przypadku braku zasilania w energię elektryczną, pożaru lub przerwania łączności.",
+          "uses_paragraph_sign": false
+        },
+        {
+          "key": "3",
+          "label": "3.",
+          "points": [
+            {
+              "children": [],
+              "key": "1",
+              "kind": "punkt",
+              "label": "1)",
+              "text": "zachowanie ciągłości funkcjonowania CP SPR, w tym podczas prowadzenia prac serwisowych przez zapewnienie redundancji komponentów krytycznych, niezależnych łączy telekomunikacyjnych, lokalizacji zapasowej lub równoważnego rozwiązania, kopii zapasowych, procedur awaryjnych oraz okresowych testów odtworzeniowych;"
+            },
+            {
+              "children": [],
+              "key": "2",
+              "kind": "punkt",
+              "label": "2)",
+              "text": "zabezpieczenie przed nieuprawnionym dostępem do jakiejkolwiek części CP SPR;"
+            },
+            {
+              "children": [],
+              "key": "3",
+              "kind": "punkt",
+              "label": "3)",
+              "text": "zabezpieczenie przed możliwymi atakami, przeprowadzanymi również przez sieć teleinformatyczną;"
+            },
+            {
+              "children": [],
+              "key": "4",
+              "kind": "punkt",
+              "label": "4)",
+              "text": "odporność na uszkodzenia w pojedynczym punkcie, przez co należy rozumieć stworzenie takich warunków technicznych, aby pomimo awarii jednego elementu CP SPR była zapewniona jego funkcjonalność."
+            }
+          ],
+          "text": "CP SPR jest wyposażony w rozwiązania architektoniczne i teleinformatyczne, które zapewniają:",
+          "uses_paragraph_sign": false
+        }
+      ],
+      "section_path": [],
+      "text": ""
+    },
+    {
+      "content_hash": "052af55484b215f46c68199042ebc1ecc4ba6be62b47dce66d8a2f89e529daaa",
+      "key": "7",
+      "label": "§ 7.",
+      "paragraphs": [],
+      "section_path": [],
+      "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem § 3 ust. 1 pkt 5, który wchodzi w życie z dniem 30 czerwca 2027 r. Minister Spraw Wewnętrznych i Administracji: wz. W. Leśniakiewicz"
+    }
+  ],
+  "content_hash": "7426f88486f7479c0e66dec5b994da5719151e14ce5dbea9f7cae3bb7aa90372",
+  "eli": "DU/2026/1470",
+  "metadata": {
+    "act_type": "Rozporządzenie",
+    "announced_date": "2026-11-06",
+    "display_address": "Dz.U. 2026 poz. 1470",
+    "domain": "inne",
+    "has_text_html": false,
+    "has_text_pdf": true,
+    "in_force": true,
+    "issued_date": "2026-11-05",
+    "last_change_date": "2026-11-09T10:29:55",
+    "pdf_type": "O",
+    "pos": 1470,
+    "publisher": "DU",
+    "repealed_date": null,
+    "source": "pdf",
+    "status": "obowiązujący",
+    "text_type": null,
+    "valid_from": "2026-11-07",
+    "valid_to": null,
+    "year": 2026
+  },
+  "orzecznictwo_path": "inne/WDU20260001470/orzecznictwo.json",
+  "preamble_text": "w sprawie centralnego punktu systemu powiadamiania ratunkowego Na podstawie art. 13a ust. 2 ustawy z dnia 22 listopada 2013 r. o systemie powiadamiania ratunkowego (Dz. U. z 2025 r.\npoz. 1354) zarządza się, co następuje:",
+  "public_markdown_path": "inne/WDU20260001470/index.md",
+  "schema_version": 1,
+  "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 5 listopada 2026 r. w sprawie centralnego punktu systemu powiadamiania ratunkowego"
+}
